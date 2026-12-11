@@ -354,13 +354,19 @@
      "platform": "met_newsroom",
      "url": "https://news.met.police.uk/videos/officers-find-vans-1-dot-mp4-123443",
      "embed_url": "https://mnd-assets.mynewsdesk.dev/videos/wpqkxacaxoxla0ekoakvo6bmbvy968zt/player",
-     "title": "Metropolitan Police footage: officers find the vans (11 Dec 2026)"
+     "title": "Metropolitan Police footage: officers find the vans (11 Dec 2026)",
+     "embeddable": true,
+     "embed_type": "iframe",
+     "embed_check": "frameable HTTP 200"
     },
     {
      "platform": "met_newsroom",
      "url": "https://news.met.police.uk/videos/roberts-buying-tools-1-dot-mp4-123442",
      "embed_url": "https://mnd-assets.mynewsdesk.dev/videos/ywsmgeuxuxj2lwxzcrhdy4u3lexlmspb/player",
-     "title": "Metropolitan Police footage: Roberts buying tools (11 Dec 2026)"
+     "title": "Metropolitan Police footage: Roberts buying tools (11 Dec 2026)",
+     "embeddable": true,
+     "embed_type": "iframe",
+     "embed_check": "frameable HTTP 200"
     }
    ],
    "verification_tier": "tier1_official",
@@ -374,7 +380,8 @@
    "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/82a9/live/deada980-f583-11f1-9aeb-93c1e64a38f2.jpg",
    "image_source": "https://www.bbc.co.uk/news/articles/crwy4k4q4dego",
    "image_alt": "A fully automatic machine pistol",
-   "image_publisher": "BBC News"
+   "image_publisher": "BBC News",
+   "has_embed": true
   },
   {
    "id": "2026-12-11-schoolgirl-rescued-after-members-of-the-public-ale-4972c0",
@@ -1877,7 +1884,10 @@
      "platform": "news",
      "url": "https://www.bbc.com/news/articles/cknv49mpr2ero",
      "embed_url": null,
-     "title": "BBC News: 'Watch: A shop worker fought off masked robbers' (video on article page)"
+     "title": "BBC News: 'Watch: A shop worker fought off masked robbers' (video on article page)",
+     "embeddable": false,
+     "embed_type": "link",
+     "embed_check": "article page (not playable inline)"
     }
    ],
    "stage_detail": "Sentenced (guilty pleas)",
@@ -4547,25 +4557,37 @@
      "platform": "met_newsroom",
      "url": "https://news.met.police.uk/videos/streatham-attempted-kidnap-cctv-dot-mp4-123447",
      "embed_url": "https://mnd-assets.mynewsdesk.dev/videos/qhl0otpc5cyufrmxx90ibdepbzrpdvr9/player",
-     "title": "Metropolitan Police: Streatham attempted kidnap CCTV (released 11 Dec 2026)"
+     "title": "Metropolitan Police: Streatham attempted kidnap CCTV (released 11 Dec 2026)",
+     "embeddable": true,
+     "embed_type": "iframe",
+     "embed_check": "frameable HTTP 200"
     },
     {
      "platform": "x",
      "url": "https://x.com/LBC/status/2131362110848549310",
      "embed_url": null,
-     "title": "LBC on X: CCTV footage of the moment a man attempted to abduct a three-year-old girl in Streatham (11 Dec 2026)"
+     "title": "LBC on X: CCTV footage of the moment a man attempted to abduct a three-year-old girl in Streatham (11 Dec 2026)",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video"
     },
     {
      "platform": "x",
      "url": "https://x.com/LBC/status/2131306344489595064",
      "embed_url": null,
-     "title": "LBC on X: Watch the shocking moment a man tries to abduct three-year-old girl (11 Dec 2026)"
+     "title": "LBC on X: Watch the shocking moment a man tries to abduct three-year-old girl (11 Dec 2026)",
+     "embeddable": false,
+     "embed_type": "link",
+     "embed_check": "media: none"
     },
     {
      "platform": "news",
      "url": "https://www.lbc.co.uk/article/streatham-child-abduction-watch-5HjdpJc_2/",
      "embed_url": null,
-     "title": "LBC article containing the CCTV footage"
+     "title": "LBC article containing the CCTV footage",
+     "embeddable": false,
+     "embed_type": "link",
+     "embed_check": "article page (not playable inline)"
     }
    ],
    "stage_detail": "Reported; under investigation; no arrests",
@@ -4574,7 +4596,8 @@
    "image_url": "https://images.globalplayer.com/images/861817?crop=16_9&width=1200&signature=e0N62OVfJTxqaU-Rq7yN060XiDU=",
    "image_source": "https://www.lbc.co.uk/article/streatham-child-abduction-watch-5HjdpJc_2/",
    "image_alt": "Man allegedly tries to abduct three-year-old girl walking with her mother in Streatham",
-   "image_publisher": "LBC"
+   "image_publisher": "LBC",
+   "has_embed": true
   },
   {
    "id": "2026-12-07-man-jailed-for-life-for-murdering-partner-while-th-723b85",
@@ -4755,7 +4778,10 @@
      "platform": "news",
      "url": "https://www.cornwalllive.com/news/cornwall-news/chaotic-scenes-video-large-disorder-11273413",
      "embed_url": null,
-     "title": "Cornwall Live: video of the disorder in Falmouth (hosted on the article page)"
+     "title": "Cornwall Live: video of the disorder in Falmouth (hosted on the article page)",
+     "embeddable": false,
+     "embed_type": "link",
+     "embed_check": "article page (not playable inline)"
     }
    ],
    "stage_detail": "Arrested; released on police bail",
@@ -6798,7 +6824,10 @@
      "platform": "x",
      "url": "https://x.com/MerseyPolice/status/2109962894825705855",
      "embed_url": null,
-     "title": "Video posted by Merseyside Police (@MerseyPolice) on X, 2026-10-13"
+     "title": "Video posted by Merseyside Police (@MerseyPolice) on X, 2026-10-13",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video"
     }
    ],
    "prosecution_status": "no_prosecution_known_at_post_date",
@@ -6806,7 +6835,8 @@
    "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/2109962854593966080/pu/img/1bzf2abdI_if5zqL?format=webp&name=large",
    "image_source": "https://x.com/MerseyPolice/status/2109962894825705855",
    "image_alt": "Today, we are releasing new CCTV footage showing four males who we believe could have information about the murder of Sam Rimmer.",
-   "image_publisher": "Merseyside Police (@MerseyPolice) on X"
+   "image_publisher": "Merseyside Police (@MerseyPolice) on X",
+   "has_embed": true
   },
   {
    "id": "2026-10-12-in-september-2024-tommi-harwood-raped-a-16-year-ol-93d8b2",
@@ -6840,14 +6870,18 @@
      "platform": "x",
      "url": "https://x.com/BTP/status/2109651524347461839",
      "embed_url": null,
-     "title": "Video posted by British Transport Police (@BTP) on X, 2026-10-12"
+     "title": "Video posted by British Transport Police (@BTP) on X, 2026-10-12",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video"
     }
    ],
    "stage_tag": "Convicted",
    "image_url": "https://pbs.twimg.com/amplify_video_thumb/2109651452637462528/img/q-7omRiaPlWHDxLC?format=webp&name=large",
    "image_source": "https://x.com/BTP/status/2109651524347461839",
    "image_alt": "In September 2024 Tommi Harwood raped a 16-year-old girl at Romford station.",
-   "image_publisher": "British Transport Police (@BTP) on X"
+   "image_publisher": "British Transport Police (@BTP) on X",
+   "has_embed": true
   },
   {
    "id": "2026-10-12-hma-v-martin-wilson-560b8c",
@@ -6942,7 +6976,10 @@
      "platform": "x",
      "url": "https://x.com/MerseyPolice/status/2109713371872317714",
      "embed_url": null,
-     "title": "Video posted by Merseyside Police (@MerseyPolice) on X, 2026-10-12"
+     "title": "Video posted by Merseyside Police (@MerseyPolice) on X, 2026-10-12",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video"
     }
    ],
    "prosecution_status": "no_prosecution_known_at_post_date",
@@ -6950,7 +6987,8 @@
    "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/2109713333020405760/pu/img/x6NkWkX-go7goebq?format=webp&name=large",
    "image_source": "https://x.com/MerseyPolice/status/2109713371872317714",
    "image_alt": "Do you know who the three males in this CCTV clip are?",
-   "image_publisher": "Merseyside Police (@MerseyPolice) on X"
+   "image_publisher": "Merseyside Police (@MerseyPolice) on X",
+   "has_embed": true
   },
   {
    "id": "2026-10-09-son-jailed-for-murdering-his-mother-on-new-year-s-9da17c",
@@ -12041,7 +12079,10 @@
      "platform": "x",
      "url": "https://x.com/ASPolice/status/2053869118286131525",
      "embed_url": null,
-     "title": "Video posted by Avon and Somerset Police (@ASPolice) on X, 2026-05-11"
+     "title": "Video posted by Avon and Somerset Police (@ASPolice) on X, 2026-05-11",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video"
     }
    ],
    "prosecution_status": "no_prosecution_known_at_post_date",
@@ -12049,7 +12090,8 @@
    "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/2053869066868166656/pu/img/Ff0x-OtPR9d8Hb8N?format=webp&name=large",
    "image_source": "https://x.com/ASPolice/status/2053869118286131525",
    "image_alt": "CCTV shows a man wearing a black hoodie walking Little George Street, Bristol, on 29 November who we wish to speak to about an assault.",
-   "image_publisher": "Avon and Somerset Police (@ASPolice) on X"
+   "image_publisher": "Avon and Somerset Police (@ASPolice) on X",
+   "has_embed": true
   },
   {
    "id": "2026-05-08-mother-and-former-partner-jailed-following-death-o-c2ca1c",
@@ -13129,7 +13171,10 @@
      "platform": "x",
      "url": "https://x.com/BTP/status/2044418022551486506",
      "embed_url": null,
-     "title": "Video posted by British Transport Police (@BTP) on X, 2026-04-15"
+     "title": "Video posted by British Transport Police (@BTP) on X, 2026-04-15",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video"
     }
    ],
    "stage_tag": "Convicted",
@@ -13137,7 +13182,8 @@
    "image_source": "https://x.com/BTP/status/2044418022551486506",
    "image_alt": "Dino Donaldson has been found guilty of stabbing a university student to death at a West London station in January 2024.",
    "image_publisher": "British Transport Police (@BTP) on X",
-   "offence_period": "2024-01"
+   "offence_period": "2024-01",
+   "has_embed": true
   },
   {
    "id": "2026-04-13-rapist-who-attacked-a-vulnerable-teenager-is-jaile-baee09",
@@ -13476,14 +13522,18 @@
      "platform": "x",
      "url": "https://x.com/SkyNews/status/2037594770667618339",
      "embed_url": null,
-     "title": "Video posted by Sky News (@SkyNews) on X, 2026-03-27"
+     "title": "Video posted by Sky News (@SkyNews) on X, 2026-03-27",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video"
     }
    ],
    "stage_tag": "Convicted",
    "image_url": "https://pbs.twimg.com/media/HEb91IEXQAATOTH?format=webp&name=large",
    "image_source": "https://x.com/SkyNews/status/2037594770667618339",
    "image_alt": "Matvei Rumiantsev was jailed for four years for assault and perverting the course of justice, after Donald Trump's son told UK police he had",
-   "image_publisher": "Sky News (@SkyNews) on X"
+   "image_publisher": "Sky News (@SkyNews) on X",
+   "has_embed": true
   },
   {
    "id": "2026-03-26-updated-convicted-murderer-who-stabbed-pregnant-gi-ca58fa",
@@ -14839,14 +14889,18 @@
      "platform": "x",
      "url": "https://x.com/BTP/status/2027434327626178716",
      "embed_url": null,
-     "title": "Video posted by British Transport Police (@BTP) on X, 2026-02-27"
+     "title": "Video posted by British Transport Police (@BTP) on X, 2026-02-27",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video"
     }
    ],
    "stage_tag": "Convicted",
    "image_url": "https://pbs.twimg.com/media/HCLkxpvWIAESka8?format=webp&name=large",
    "image_source": "https://x.com/BTP/status/2027434327626178716",
    "image_alt": "Jason McDonagh carried out a shocking unprovoked knife attack at Bognor Regis station.",
-   "image_publisher": "British Transport Police (@BTP) on X"
+   "image_publisher": "British Transport Police (@BTP) on X",
+   "has_embed": true
   },
   {
    "id": "2026-02-27-hma-v-ryan-carvil-saad-qayyum-ajaydeep-singh-adeal-06ed11",
@@ -15496,14 +15550,18 @@
      "platform": "x",
      "url": "https://x.com/BTP/status/2022313558785102140",
      "embed_url": null,
-     "title": "Video posted by British Transport Police (@BTP) on X, 2026-02-13"
+     "title": "Video posted by British Transport Police (@BTP) on X, 2026-02-13",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video"
     }
    ],
    "stage_tag": "Convicted",
    "image_url": "https://pbs.twimg.com/media/HBCzdrxW8AAwXa8?format=webp&name=large",
    "image_source": "https://x.com/BTP/status/2022313558785102140",
    "image_alt": "CCTV footage captured Brian Patterson’s violent attack clear as day 📹 Watch the moment he violently swung an axe at his victim, before carry",
-   "image_publisher": "British Transport Police (@BTP) on X"
+   "image_publisher": "British Transport Police (@BTP) on X",
+   "has_embed": true
   },
   {
    "id": "2026-02-12-weapons-making-couple-jailed-for-stockpiling-firea-9d686e",
@@ -16132,7 +16190,10 @@
      "platform": "x",
      "url": "https://x.com/BTP/status/2017176466723590234",
      "embed_url": null,
-     "title": "Video posted by British Transport Police (@BTP) on X, 2026-01-30"
+     "title": "Video posted by British Transport Police (@BTP) on X, 2026-01-30",
+     "embeddable": false,
+     "embed_type": "link",
+     "embed_check": "media: none"
     }
    ],
    "stage_tag": "Convicted",
@@ -17428,7 +17489,10 @@
      "platform": "x",
      "url": "https://x.com/ASPolice/status/2005989362962423888",
      "embed_url": null,
-     "title": "Video posted by Avon and Somerset Police (@ASPolice) on X, 2025-12-30"
+     "title": "Video posted by Avon and Somerset Police (@ASPolice) on X, 2025-12-30",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video"
     }
    ],
    "prosecution_status": "no_prosecution_known_at_post_date",
@@ -17436,7 +17500,8 @@
    "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/2005989325352161281/pu/img/FhxzNeuCqiUColT0?format=webp&name=large",
    "image_source": "https://x.com/ASPolice/status/2005989362962423888",
    "image_alt": "We're releasing CCTV footage of six teenagers we want to speak to in connection with an assault in Frome earlier this month.",
-   "image_publisher": "Avon and Somerset Police (@ASPolice) on X"
+   "image_publisher": "Avon and Somerset Police (@ASPolice) on X",
+   "has_embed": true
   },
   {
    "id": "2025-12-29-rise-in-coercive-control-charges-marks-a-decade-of-70c736",
@@ -17740,14 +17805,18 @@
      "platform": "x",
      "url": "https://x.com/metpoliceuk/status/2002014436530237724",
      "embed_url": null,
-     "title": "Video posted by Metropolitan Police (@metpoliceuk) on X, 2025-12-19"
+     "title": "Video posted by Metropolitan Police (@metpoliceuk) on X, 2025-12-19",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video"
     }
    ],
    "stage_tag": "Convicted",
    "image_url": "https://pbs.twimg.com/amplify_video_thumb/2002014368079208448/img/YIxlFGQamytmdOW1?format=webp&name=large",
    "image_source": "https://x.com/metpoliceuk/status/2002014436530237724",
    "image_alt": "Two gang members receive a combined total 29+ years behind bars, after a shooting in at a rival gang.",
-   "image_publisher": "Metropolitan Police (@metpoliceuk) on X"
+   "image_publisher": "Metropolitan Police (@metpoliceuk) on X",
+   "has_embed": true
   },
   {
    "id": "2025-12-19-gorseinon-man-jailed-for-attempted-murder-8337bf",
@@ -20043,14 +20112,18 @@
      "platform": "x",
      "url": "https://x.com/metpoliceuk/status/1981753542210633762",
      "embed_url": null,
-     "title": "Video posted by Metropolitan Police (@metpoliceuk) on X, 2025-10-24"
+     "title": "Video posted by Metropolitan Police (@metpoliceuk) on X, 2025-10-24",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video"
     }
    ],
    "stage_tag": "Convicted",
    "image_url": "https://pbs.twimg.com/media/G4CaV1tWsAIfT70?format=webp&name=large",
    "image_source": "https://x.com/metpoliceuk/status/1981753542210633762",
    "image_alt": "17 years in prison. CCTV, phone data and forensic evidence helped convict Dylan Earl, one of five men involved in a Russian-ordered arson at",
-   "image_publisher": "Metropolitan Police (@metpoliceuk) on X"
+   "image_publisher": "Metropolitan Police (@metpoliceuk) on X",
+   "has_embed": true
   },
   {
    "id": "2025-10-22-youth-sentenced-for-murdering-15-year-old-harvey-w-99f422",
@@ -20272,14 +20345,18 @@
      "platform": "x",
      "url": "https://x.com/MerseyPolice/status/1978778775090335927",
      "embed_url": null,
-     "title": "Video posted by Merseyside Police (@MerseyPolice) on X, 2025-10-16"
+     "title": "Video posted by Merseyside Police (@MerseyPolice) on X, 2025-10-16",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video"
     }
    ],
    "stage_tag": "Fresh",
    "image_url": "https://pbs.twimg.com/amplify_video_thumb/1978777706490695680/img/EpnwU42kn93PFkow?format=webp&name=large",
    "image_source": "https://x.com/MerseyPolice/status/1978778775090335927",
    "image_alt": "Watch the moment Michael Ormandy was arrested for the murder of Rebekah Campbell.",
-   "image_publisher": "Merseyside Police (@MerseyPolice) on X"
+   "image_publisher": "Merseyside Police (@MerseyPolice) on X",
+   "has_embed": true
   },
   {
    "id": "2025-10-16-hma-v-owen-mclaren-dccd10",
@@ -21287,14 +21364,18 @@
      "platform": "x",
      "url": "https://x.com/BTP/status/1966476253134836138",
      "embed_url": null,
-     "title": "Video posted by British Transport Police (@BTP) on X, 2025-09-12"
+     "title": "Video posted by British Transport Police (@BTP) on X, 2025-09-12",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video"
     }
    ],
    "stage_tag": "Convicted",
    "image_url": "https://pbs.twimg.com/media/G0pTuppWAAAj1Fv?format=webp&name=large",
    "image_source": "https://x.com/BTP/status/1966476253134836138",
    "image_alt": "Watch the exact moment dangerous and determined thief Teddy Kelt was arrested in his garden, following a four-day spree of robberies in Lond",
-   "image_publisher": "British Transport Police (@BTP) on X"
+   "image_publisher": "British Transport Police (@BTP) on X",
+   "has_embed": true
   },
   {
    "id": "2025-09-12-sentenced-maths-teacher-who-groomed-and-sexually-a-a5d682",
@@ -22525,14 +22606,18 @@
      "platform": "x",
      "url": "https://x.com/BTP/status/1953155364683153580",
      "embed_url": null,
-     "title": "Video posted by British Transport Police (@BTP) on X, 2025-08-06"
+     "title": "Video posted by British Transport Police (@BTP) on X, 2025-08-06",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video"
     }
    ],
    "stage_tag": "Fresh",
    "image_url": "https://pbs.twimg.com/media/GxrxfKbXsAE9AW7?format=webp&name=large",
    "image_source": "https://x.com/BTP/status/1953155364683153580",
    "image_alt": "Our message to robbery offenders is clear: we will find you, and we will arrest you.",
-   "image_publisher": "British Transport Police (@BTP) on X"
+   "image_publisher": "British Transport Police (@BTP) on X",
+   "has_embed": true
   },
   {
    "id": "2025-08-05-prosecutors-block-sexsomnia-defence-to-see-control-870ec5",
@@ -22753,14 +22838,18 @@
      "platform": "x",
      "url": "https://x.com/BTP/status/1950506730342731959",
      "embed_url": null,
-     "title": "Video posted by British Transport Police (@BTP) on X, 2025-07-30"
+     "title": "Video posted by British Transport Police (@BTP) on X, 2025-07-30",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video"
     }
    ],
    "stage_tag": "Convicted",
    "image_url": "https://pbs.twimg.com/media/GxGXiAPXoAA5VGc?format=webp&name=large",
    "image_source": "https://x.com/BTP/status/1950506730342731959",
    "image_alt": "Watch the moment Christopher Patricks was arrested after launching a violent, racially aggravated knife attack at Victoria Underground Stati",
-   "image_publisher": "British Transport Police (@BTP) on X"
+   "image_publisher": "British Transport Police (@BTP) on X",
+   "has_embed": true
   },
   {
    "id": "2025-07-30-hma-v-felix-winter-897f49",
@@ -24064,14 +24153,18 @@
      "platform": "x",
      "url": "https://x.com/BTP/status/1940070734182650218",
      "embed_url": null,
-     "title": "Video posted by British Transport Police (@BTP) on X, 2025-07-01"
+     "title": "Video posted by British Transport Police (@BTP) on X, 2025-07-01",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video"
     }
    ],
    "stage_tag": "Convicted",
    "image_url": "https://pbs.twimg.com/media/GuyEDH8W4AAXqDU?format=webp&name=large",
    "image_source": "https://x.com/BTP/status/1940070734182650218",
    "image_alt": "Watch the moment our officers pursue a violent robber through Victoria Underground Station 📺🚨 He’ll now be spending the next three years in ",
-   "image_publisher": "British Transport Police (@BTP) on X"
+   "image_publisher": "British Transport Police (@BTP) on X",
+   "has_embed": true
   },
   {
    "id": "2025-07-01-hma-v-xy-1210bf",
@@ -28047,14 +28140,18 @@
      "platform": "x",
      "url": "https://x.com/metpoliceuk/status/1904152585822523482",
      "embed_url": null,
-     "title": "Video posted by Metropolitan Police (@metpoliceuk) on X, 2025-03-24"
+     "title": "Video posted by Metropolitan Police (@metpoliceuk) on X, 2025-03-24",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video"
     }
    ],
    "stage_tag": "Convicted",
    "image_url": "https://pbs.twimg.com/media/Gmzorn3WUAAfXx6?format=webp&name=large",
    "image_source": "https://x.com/metpoliceuk/status/1904152585822523482",
    "image_alt": "A man on an e-bike has been jailed after officers noticed him acting suspiciously on CCTV in Leicester Square.",
-   "image_publisher": "Metropolitan Police (@metpoliceuk) on X"
+   "image_publisher": "Metropolitan Police (@metpoliceuk) on X",
+   "has_embed": true
   },
   {
    "id": "2025-03-21-guilty-killer-murdered-and-dismembered-man-before-76026b",
@@ -29615,14 +29712,18 @@
      "platform": "x",
      "url": "https://x.com/ASPolice/status/1887909758906044843",
      "embed_url": null,
-     "title": "Video posted by Avon and Somerset Police (@ASPolice) on X, 2025-02-07"
+     "title": "Video posted by Avon and Somerset Police (@ASPolice) on X, 2025-02-07",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video"
     }
    ],
    "stage_tag": "Convicted",
    "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1887909536075329536/pu/img/V68GVD_s_EDYFG9r?format=webp&name=large",
    "image_source": "https://x.com/ASPolice/status/1887909758906044843",
    "image_alt": "This is the moment officers discovered one of the occupants of a car they stopped had a firearm tucked in their waistband.",
-   "image_publisher": "Avon and Somerset Police (@ASPolice) on X"
+   "image_publisher": "Avon and Somerset Police (@ASPolice) on X",
+   "has_embed": true
   },
   {
    "id": "2025-02-07-man-jailed-for-life-for-sexual-assaults-on-two-wom-b58669",
@@ -30288,14 +30389,18 @@
      "platform": "x",
      "url": "https://x.com/gmpolice/status/1881357462961295836",
      "embed_url": null,
-     "title": "Video posted by Greater Manchester Police (@gmpolice) on X, 2025-01-20"
+     "title": "Video posted by Greater Manchester Police (@gmpolice) on X, 2025-01-20",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video"
     }
    ],
    "stage_tag": "Convicted",
    "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1881357340982628352/pu/img/fHOowLuJx8Y9IW5a?format=webp&name=large",
    "image_source": "https://x.com/gmpolice/status/1881357462961295836",
    "image_alt": "JAILED | Three men sentenced to over 29 years imprisonment for their part in a shooting in Little Hulton last year Detectives used CCTV to t",
-   "image_publisher": "Greater Manchester Police (@gmpolice) on X"
+   "image_publisher": "Greater Manchester Police (@gmpolice) on X",
+   "has_embed": true
   },
   {
    "id": "2025-01-20-birmingham-man-jailed-for-rape-and-sexual-offences-dc9d5d",
@@ -31832,14 +31937,18 @@
      "platform": "x",
      "url": "https://x.com/MerseyPolice/status/1862121628135469182",
      "embed_url": null,
-     "title": "Video posted by Merseyside Police (@MerseyPolice) on X, 2024-11-28"
+     "title": "Video posted by Merseyside Police (@MerseyPolice) on X, 2024-11-28",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video"
     }
    ],
    "stage_tag": "Convicted",
    "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1862121174827675648/pu/img/lDb6UG7P_GfP619o?format=webp&name=large",
    "image_source": "https://x.com/MerseyPolice/status/1862121628135469182",
    "image_alt": "JAILED | A man has been jailed yesterday, Wednesday 27 November, for his role in violent disorder in Liverpool.",
-   "image_publisher": "Merseyside Police (@MerseyPolice) on X"
+   "image_publisher": "Merseyside Police (@MerseyPolice) on X",
+   "has_embed": true
   },
   {
    "id": "2024-11-27-hma-v-tendayi-darlington-magadu-de0135",
@@ -32148,7 +32257,10 @@
      "platform": "x",
      "url": "https://x.com/metpoliceuk/status/1857506329805398139",
      "embed_url": null,
-     "title": "Video posted by Metropolitan Police (@metpoliceuk) on X, 2024-11-15"
+     "title": "Video posted by Metropolitan Police (@metpoliceuk) on X, 2024-11-15",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video"
     }
    ],
    "prosecution_status": "no_prosecution_known_at_post_date",
@@ -32156,7 +32268,8 @@
    "image_url": "https://pbs.twimg.com/media/GccwKVUWkAA-Sge?format=webp&name=large",
    "image_source": "https://x.com/metpoliceuk/status/1857506329805398139",
    "image_alt": "After witnessing a phone snatch on CCTV, officers were able to follow the perpetrator and connect him to a further three snatches.",
-   "image_publisher": "Metropolitan Police (@metpoliceuk) on X"
+   "image_publisher": "Metropolitan Police (@metpoliceuk) on X",
+   "has_embed": true
   },
   {
    "id": "2024-11-12-hma-v-cameron-wilson-and-mananchaya-wanitthanawet-ed7a7a",
@@ -32218,7 +32331,10 @@
      "platform": "x",
      "url": "https://x.com/ASPolice/status/1855954527037399227",
      "embed_url": null,
-     "title": "Video posted by Avon and Somerset Police (@ASPolice) on X, 2024-11-11"
+     "title": "Video posted by Avon and Somerset Police (@ASPolice) on X, 2024-11-11",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video"
     }
    ],
    "prosecution_status": "no_prosecution_known_at_post_date",
@@ -32226,7 +32342,8 @@
    "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1855954428244742144/pu/img/XEOlX4JY6LLHyEXv?format=webp&name=large",
    "image_source": "https://x.com/ASPolice/status/1855954527037399227",
    "image_alt": "We’re issuing CCTV of a man we want to identify in connection with an assault on a store worker in Bristol.",
-   "image_publisher": "Avon and Somerset Police (@ASPolice) on X"
+   "image_publisher": "Avon and Somerset Police (@ASPolice) on X",
+   "has_embed": true
   },
   {
    "id": "2024-11-08-hma-v-robert-danskin-0485e0",
@@ -32290,7 +32407,10 @@
      "platform": "x",
      "url": "https://x.com/MerseyPolice/status/1854857044710264957",
      "embed_url": null,
-     "title": "Video posted by Merseyside Police (@MerseyPolice) on X, 2024-11-08"
+     "title": "Video posted by Merseyside Police (@MerseyPolice) on X, 2024-11-08",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video"
     }
    ],
    "prosecution_status": "no_prosecution_known_at_post_date",
@@ -32298,7 +32418,8 @@
    "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1854856831975190528/pu/img/m7SvscKPhkUHH4yX?format=webp&name=large",
    "image_source": "https://x.com/MerseyPolice/status/1854857044710264957",
    "image_alt": "CCTV APPEAL | Do you recognise these two men?",
-   "image_publisher": "Merseyside Police (@MerseyPolice) on X"
+   "image_publisher": "Merseyside Police (@MerseyPolice) on X",
+   "has_embed": true
   },
   {
    "id": "2024-11-06-hma-v-thai-mitchell-1d7b38",
@@ -32727,7 +32848,10 @@
      "platform": "x",
      "url": "https://x.com/metpoliceuk/status/1838231618919493836",
      "embed_url": null,
-     "title": "Video posted by Metropolitan Police (@metpoliceuk) on X, 2024-09-23"
+     "title": "Video posted by Metropolitan Police (@metpoliceuk) on X, 2024-09-23",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video"
     }
    ],
    "prosecution_status": "no_prosecution_known_at_post_date",
@@ -32735,7 +32859,8 @@
    "image_url": "https://pbs.twimg.com/amplify_video_thumb/1838230188598910976/img/SQO9rXCqrtzBDtDh?format=webp&name=large",
    "image_source": "https://x.com/metpoliceuk/status/1838231618919493836",
    "image_alt": "We are appealing for information following a fatal stabbing at 6.45pm in Eglinton Road, Woolwich, SE18.",
-   "image_publisher": "Metropolitan Police (@metpoliceuk) on X"
+   "image_publisher": "Metropolitan Police (@metpoliceuk) on X",
+   "has_embed": true
   },
   {
    "id": "2024-09-20-a-20-month-jail-sentence-has-been-given-to-a-man-f-7831a9",
@@ -32769,14 +32894,18 @@
      "platform": "x",
      "url": "https://x.com/ASPolice/status/1837152409056911479",
      "embed_url": null,
-     "title": "Video posted by Avon and Somerset Police (@ASPolice) on X, 2024-09-20"
+     "title": "Video posted by Avon and Somerset Police (@ASPolice) on X, 2024-09-20",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video"
     }
    ],
    "stage_tag": "Convicted",
    "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1837152294426603520/pu/img/HNYdM6rV_mP40lKY?format=webp&name=large",
    "image_source": "https://x.com/ASPolice/status/1837152409056911479",
    "image_alt": "A 20-month jail sentence has been given to a man for violent disorder in Bristol last month.",
-   "image_publisher": "Avon and Somerset Police (@ASPolice) on X"
+   "image_publisher": "Avon and Somerset Police (@ASPolice) on X",
+   "has_embed": true
   },
   {
    "id": "2024-09-19-hma-v-alexander-hunter-c31bab",
@@ -32839,14 +32968,18 @@
      "platform": "x",
      "url": "https://x.com/ASPolice/status/1836052704067547272",
      "embed_url": null,
-     "title": "Video posted by Avon and Somerset Police (@ASPolice) on X, 2024-09-17"
+     "title": "Video posted by Avon and Somerset Police (@ASPolice) on X, 2024-09-17",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video"
     }
    ],
    "stage_tag": "Convicted",
    "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1836052548970536960/pu/img/R3EedL8-0LOZQnH1?format=webp&name=large",
    "image_source": "https://x.com/ASPolice/status/1836052704067547272",
    "image_alt": "Two men have been jailed for offences during disorder in Bristol in August.",
-   "image_publisher": "Avon and Somerset Police (@ASPolice) on X"
+   "image_publisher": "Avon and Somerset Police (@ASPolice) on X",
+   "has_embed": true
   },
   {
    "id": "2024-09-16-hma-v-ian-mcmillan-cowan-f0bf59",
@@ -32940,14 +33073,18 @@
      "platform": "x",
      "url": "https://x.com/MerseyPolice/status/1833884952829587818",
      "embed_url": null,
-     "title": "Video posted by Merseyside Police (@MerseyPolice) on X, 2024-09-11"
+     "title": "Video posted by Merseyside Police (@MerseyPolice) on X, 2024-09-11",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video"
     }
    ],
    "stage_tag": "Convicted",
    "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1833883602477539328/pu/img/ArV0ZRmGWiBimsQU?format=webp&name=large",
    "image_source": "https://x.com/MerseyPolice/status/1833884952829587818",
    "image_alt": "We can confirm that as of today a total of 100 people have been arrested and 45 people have been sentenced to nearly 100 years in prison due",
-   "image_publisher": "Merseyside Police (@MerseyPolice) on X"
+   "image_publisher": "Merseyside Police (@MerseyPolice) on X",
+   "has_embed": true
   },
   {
    "id": "2024-09-11-hma-v-kyle-beveridge-5f8944",
@@ -33187,14 +33324,18 @@
      "platform": "x",
      "url": "https://x.com/metpoliceuk/status/1826559804082430332",
      "embed_url": null,
-     "title": "Video posted by Metropolitan Police (@metpoliceuk) on X, 2024-08-22"
+     "title": "Video posted by Metropolitan Police (@metpoliceuk) on X, 2024-08-22",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video"
     }
    ],
    "stage_tag": "Convicted",
    "image_url": "https://pbs.twimg.com/media/GVlIIEfbgAUEDHB?format=webp&name=large",
    "image_source": "https://x.com/metpoliceuk/status/1826559804082430332",
    "image_alt": "Plain clothes officers tackle prolific phone snatcher in Soho Watch the moment our specialist robbery team intervened and arrested the suspe",
-   "image_publisher": "Metropolitan Police (@metpoliceuk) on X"
+   "image_publisher": "Metropolitan Police (@metpoliceuk) on X",
+   "has_embed": true
   },
   {
    "id": "2024-08-22-a-man-was-arrested-as-he-stepped-off-the-plane-aft-204ca6",
@@ -33227,14 +33368,18 @@
      "platform": "x",
      "url": "https://x.com/MerseyPolice/status/1826650465297182897",
      "embed_url": null,
-     "title": "Video posted by Merseyside Police (@MerseyPolice) on X, 2024-08-22"
+     "title": "Video posted by Merseyside Police (@MerseyPolice) on X, 2024-08-22",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video"
     }
    ],
    "stage_tag": "Convicted",
    "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1826650365598531585/pu/img/GCmG9SKdRUvR1MMY?format=webp&name=large",
    "image_source": "https://x.com/MerseyPolice/status/1826650465297182897",
    "image_alt": "A man was arrested as he stepped off the plane after his holiday for his involvement in the disorder in Southport Thomas Whitehead, 53, of P",
-   "image_publisher": "Merseyside Police (@MerseyPolice) on X"
+   "image_publisher": "Merseyside Police (@MerseyPolice) on X",
+   "has_embed": true
   },
   {
    "id": "2024-08-21-hma-v-christopher-ferguson-6a7920",
@@ -33362,14 +33507,18 @@
      "platform": "x",
      "url": "https://x.com/LancsPolice/status/1824422362009190549",
      "embed_url": null,
-     "title": "Video posted by Lancashire Police (@LancsPolice) on X, 2024-08-16"
+     "title": "Video posted by Lancashire Police (@LancsPolice) on X, 2024-08-16",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video"
     }
    ],
    "stage_tag": "Fresh",
    "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1824422228454264832/pu/img/XOZzFEtuzCbutKMH?format=webp&name=large",
    "image_source": "https://x.com/LancsPolice/status/1824422362009190549",
    "image_alt": "This is the moment Roger Haywood was arrested for his part in the disorder in #Blackpool almost two weeks ago.",
-   "image_publisher": "Lancashire Police (@LancsPolice) on X"
+   "image_publisher": "Lancashire Police (@LancsPolice) on X",
+   "has_embed": true
   },
   {
    "id": "2024-08-16-hma-v-colin-bandeen-6905b8",
@@ -33433,14 +33582,18 @@
      "platform": "x",
      "url": "https://x.com/MerseyPolice/status/1823418401710117197",
      "embed_url": null,
-     "title": "Video posted by Merseyside Police (@MerseyPolice) on X, 2024-08-13"
+     "title": "Video posted by Merseyside Police (@MerseyPolice) on X, 2024-08-13",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video"
     }
    ],
    "stage_tag": "Convicted",
    "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1823418300962893825/pu/img/dKaDBeVL7ZBpHhUg?format=webp&name=large",
    "image_source": "https://x.com/MerseyPolice/status/1823418401710117197",
    "image_alt": "Three men have been jailed today for a combined seven years and eight months for violent disorder in #Merseyside.",
-   "image_publisher": "Merseyside Police (@MerseyPolice) on X"
+   "image_publisher": "Merseyside Police (@MerseyPolice) on X",
+   "has_embed": true
   },
   {
    "id": "2024-08-13-hma-v-salvatore-lupi-152aa1",
@@ -33503,14 +33656,18 @@
      "platform": "x",
      "url": "https://x.com/metpoliceuk/status/1821924596565569824",
      "embed_url": null,
-     "title": "Video posted by Metropolitan Police (@metpoliceuk) on X, 2024-08-09"
+     "title": "Video posted by Metropolitan Police (@metpoliceuk) on X, 2024-08-09",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video"
     }
    ],
    "stage_tag": "Convicted",
    "image_url": "https://pbs.twimg.com/amplify_video_thumb/1821924563669643265/img/QvT8_XpbJ7kp9_7J?format=webp&name=large",
    "image_source": "https://x.com/metpoliceuk/status/1821924596565569824",
    "image_alt": "Ozzie Cush has been jailed for 10 months for assaulting an emergency worker.",
-   "image_publisher": "Metropolitan Police (@metpoliceuk) on X"
+   "image_publisher": "Metropolitan Police (@metpoliceuk) on X",
+   "has_embed": true
   },
   {
    "id": "2024-08-07-hma-v-colin-kennedy-0b1708",
@@ -33634,14 +33791,18 @@
      "platform": "x",
      "url": "https://x.com/MerseyPolice/status/1819418408753979680",
      "embed_url": null,
-     "title": "Video posted by Merseyside Police (@MerseyPolice) on X, 2024-08-02"
+     "title": "Video posted by Merseyside Police (@MerseyPolice) on X, 2024-08-02",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video"
     }
    ],
    "stage_tag": "Fresh",
    "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1819417969073516547/pu/img/gXwe7lI45KiRZBVT?format=webp&name=large",
    "image_source": "https://x.com/MerseyPolice/status/1819418408753979680",
    "image_alt": "This video features footage of the violent disorder on Tuesday evening in Southport, which our officers faced and was witnessed by many memb",
-   "image_publisher": "Merseyside Police (@MerseyPolice) on X"
+   "image_publisher": "Merseyside Police (@MerseyPolice) on X",
+   "has_embed": true
   },
   {
    "id": "2024-07-31-hma-v-ruaridh-levey-c440b6",
@@ -33706,7 +33867,10 @@
      "platform": "x",
      "url": "https://x.com/itvnews/status/1818690813687136425",
      "embed_url": null,
-     "title": "Video posted by ITV News (@itvnews) on X, 2024-07-31"
+     "title": "Video posted by ITV News (@itvnews) on X, 2024-07-31",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video"
     }
    ],
    "prosecution_status": "no_prosecution_known_at_post_date",
@@ -33714,7 +33878,8 @@
    "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1818690464020598784/pu/img/wUq653pDCokMepQ5?format=webp&name=large",
    "image_source": "https://x.com/itvnews/status/1818690813687136425",
    "image_alt": "CCTV obtained by ITV News shows Southport stabbings suspect in the hour before attack, UK Editor @PaulBrandITV reports Read more:",
-   "image_publisher": "ITV News (@itvnews) on X"
+   "image_publisher": "ITV News (@itvnews) on X",
+   "has_embed": true
   },
   {
    "id": "2024-07-31-cctv-captures-two-shoplifters-raiding-a-local-supe-c2a677",
@@ -33747,7 +33912,10 @@
      "platform": "x",
      "url": "https://x.com/metpoliceuk/status/1818606998016962775",
      "embed_url": null,
-     "title": "Video posted by Metropolitan Police (@metpoliceuk) on X, 2024-07-31"
+     "title": "Video posted by Metropolitan Police (@metpoliceuk) on X, 2024-07-31",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video"
     }
    ],
    "prosecution_status": "no_prosecution_known_at_post_date",
@@ -33755,7 +33923,8 @@
    "image_url": "https://pbs.twimg.com/media/GTz9bNkXAAEhVzh?format=webp&name=large",
    "image_source": "https://x.com/metpoliceuk/status/1818606998016962775",
    "image_alt": "CCTV captures two shoplifters raiding a local supermarket in Hanwell.",
-   "image_publisher": "Metropolitan Police (@metpoliceuk) on X"
+   "image_publisher": "Metropolitan Police (@metpoliceuk) on X",
+   "has_embed": true
   },
   {
    "id": "2024-07-25-hma-v-hayley-matthews-799ac7",
@@ -33972,7 +34141,10 @@
      "platform": "x",
      "url": "https://x.com/DerbysPolice/status/1814344796145631333",
      "embed_url": null,
-     "title": "Video posted by Derbyshire Police (@DerbysPolice) on X, 2024-07-19"
+     "title": "Video posted by Derbyshire Police (@DerbysPolice) on X, 2024-07-19",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video"
     }
    ],
    "prosecution_status": "no_prosecution_known_at_post_date",
@@ -33980,7 +34152,8 @@
    "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1814342373515644928/pu/img/z8cWhBZWBRPQ7eqU?format=webp&name=large",
    "image_source": "https://x.com/DerbysPolice/status/1814344796145631333",
    "image_alt": "APPEAL | A further appeal has been launched for CCTV after the sexual assault of a woman in Long Eaton.",
-   "image_publisher": "Derbyshire Police (@DerbysPolice) on X"
+   "image_publisher": "Derbyshire Police (@DerbysPolice) on X",
+   "has_embed": true
   },
   {
    "id": "2024-07-17-hma-v-kevin-campbell-b052dd",
@@ -34043,7 +34216,10 @@
      "platform": "x",
      "url": "https://x.com/metpoliceuk/status/1813568907086618722",
      "embed_url": null,
-     "title": "Video posted by Metropolitan Police (@metpoliceuk) on X, 2024-07-17"
+     "title": "Video posted by Metropolitan Police (@metpoliceuk) on X, 2024-07-17",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video"
     }
    ],
    "prosecution_status": "no_prosecution_known_at_post_date",
@@ -34051,7 +34227,8 @@
    "image_url": "https://pbs.twimg.com/amplify_video_thumb/1813568735107518464/img/tQ6JQZepUjzJCPRO?format=webp&name=large",
    "image_source": "https://x.com/metpoliceuk/status/1813568907086618722",
    "image_alt": "Detectives have released images of a motorcyclist they want to trace after a shooting left a nine-year-old girl critically injured in #Dalst",
-   "image_publisher": "Metropolitan Police (@metpoliceuk) on X"
+   "image_publisher": "Metropolitan Police (@metpoliceuk) on X",
+   "has_embed": true
   },
   {
    "id": "2024-07-16-hma-v-zineelabbine-abbood-4b053b",
@@ -34208,14 +34385,18 @@
      "platform": "x",
      "url": "https://x.com/EssexPoliceUK/status/1808870079343263880",
      "embed_url": null,
-     "title": "Video posted by Essex Police (@EssexPoliceUK) on X, 2024-07-04"
+     "title": "Video posted by Essex Police (@EssexPoliceUK) on X, 2024-07-04",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video"
     }
    ],
    "stage_tag": "Fresh",
    "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1808869894894637056/pu/img/MbmZz6krL-AWG4v1?format=webp&name=large",
    "image_source": "https://x.com/EssexPoliceUK/status/1808870079343263880",
    "image_alt": "This is the moment a dangerous sexual predator who plotted to murder Holly Willoughby, was arrested by Essex Police.",
-   "image_publisher": "Essex Police (@EssexPoliceUK) on X"
+   "image_publisher": "Essex Police (@EssexPoliceUK) on X",
+   "has_embed": true
   },
   {
    "id": "2024-07-03-hma-v-rizwan-afzal-b03939",
@@ -34706,7 +34887,10 @@
      "platform": "x",
      "url": "https://x.com/ASPolice/status/1793686153750548793",
      "embed_url": null,
-     "title": "Video posted by Avon and Somerset Police (@ASPolice) on X, 2024-05-23"
+     "title": "Video posted by Avon and Somerset Police (@ASPolice) on X, 2024-05-23",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video"
     }
    ],
    "stage_tag": "Convicted",
@@ -34714,7 +34898,8 @@
    "image_source": "https://x.com/ASPolice/status/1793686153750548793",
    "image_alt": "This is the moment officers arrested Lee Llewellyn, minutes after he stabbed and killed 32-year-old Martin Hefferman at a house in Bradley S",
    "image_publisher": "Avon and Somerset Police (@ASPolice) on X",
-   "offence_period": "2023-11"
+   "offence_period": "2023-11",
+   "has_embed": true
   },
   {
    "id": "2024-05-23-hma-v-rf-9343a3",
@@ -34811,14 +34996,18 @@
      "platform": "x",
      "url": "https://x.com/WMPolice/status/1793206646128156890",
      "embed_url": null,
-     "title": "Video posted by West Midlands Police (@WMPolice) on X, 2024-05-22"
+     "title": "Video posted by West Midlands Police (@WMPolice) on X, 2024-05-22",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video"
     }
    ],
    "stage_tag": "Convicted",
    "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1793206474367184896/pu/img/Sk50vvQihcps5BwO?format=webp&name=large",
    "image_source": "https://x.com/WMPolice/status/1793206646128156890",
    "image_alt": "OpTarget | New video shows a gunman opening fire as violence flared on a #Birmingham church car park.",
-   "image_publisher": "West Midlands Police (@WMPolice) on X"
+   "image_publisher": "West Midlands Police (@WMPolice) on X",
+   "has_embed": true
   },
   {
    "id": "2024-05-22-hma-v-craig-andrew-mcquillian-9c822e",
@@ -34913,14 +35102,18 @@
      "platform": "x",
      "url": "https://x.com/metpoliceuk/status/1790994470772633709",
      "embed_url": null,
-     "title": "Video posted by Metropolitan Police (@metpoliceuk) on X, 2024-05-16"
+     "title": "Video posted by Metropolitan Police (@metpoliceuk) on X, 2024-05-16",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video"
     }
    ],
    "stage_tag": "Fresh",
    "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1790993141559934977/pu/img/-NVE7g-Ltmm7AKeZ?format=webp&name=large",
    "image_source": "https://x.com/metpoliceuk/status/1790994470772633709",
    "image_alt": "Detectives ensured two violent moped robbers faced justice for threatening victims with machete and stealing watches in central London.",
-   "image_publisher": "Metropolitan Police (@metpoliceuk) on X"
+   "image_publisher": "Metropolitan Police (@metpoliceuk) on X",
+   "has_embed": true
   },
   {
    "id": "2024-05-15-hma-v-james-galt-818e80",
@@ -35105,7 +35298,10 @@
      "platform": "x",
      "url": "https://x.com/ASPolice/status/1785659526022103519",
      "embed_url": null,
-     "title": "Video posted by Avon and Somerset Police (@ASPolice) on X, 2024-05-01"
+     "title": "Video posted by Avon and Somerset Police (@ASPolice) on X, 2024-05-01",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video"
     }
    ],
    "prosecution_status": "no_prosecution_known_at_post_date",
@@ -35113,7 +35309,8 @@
    "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1785659425803403264/pu/img/O_0twHrpcR3oa8Lj?format=webp&name=large",
    "image_source": "https://x.com/ASPolice/status/1785659526022103519",
    "image_alt": "We're continuing to investigate an assault on Bristol Harbourside in which a man suffered serious facial injuries, requiring surgery.",
-   "image_publisher": "Avon and Somerset Police (@ASPolice) on X"
+   "image_publisher": "Avon and Somerset Police (@ASPolice) on X",
+   "has_embed": true
   },
   {
    "id": "2024-04-29-we-re-issuing-cctv-showing-two-men-we-want-to-iden-3940ad",
@@ -35146,7 +35343,10 @@
      "platform": "x",
      "url": "https://x.com/ASPolice/status/1784879799938302047",
      "embed_url": null,
-     "title": "Video posted by Avon and Somerset Police (@ASPolice) on X, 2024-04-29"
+     "title": "Video posted by Avon and Somerset Police (@ASPolice) on X, 2024-04-29",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video"
     }
    ],
    "prosecution_status": "no_prosecution_known_at_post_date",
@@ -35154,7 +35354,8 @@
    "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1784879656388177920/pu/img/4xu2baCWuL5bU7qI?format=webp&name=large",
    "image_source": "https://x.com/ASPolice/status/1784879799938302047",
    "image_alt": "We're issuing CCTV showing two men we want to identify in connection with our investigation into a racially aggravated assault in Canons Roa",
-   "image_publisher": "Avon and Somerset Police (@ASPolice) on X"
+   "image_publisher": "Avon and Somerset Police (@ASPolice) on X",
+   "has_embed": true
   },
   {
    "id": "2024-04-29-hma-v-scott-tullis-0ff80e",
@@ -35981,7 +36182,10 @@
      "platform": "x",
      "url": "https://x.com/ASPolice/status/1769702295074218237",
      "embed_url": null,
-     "title": "Video posted by Avon and Somerset Police (@ASPolice) on X, 2024-03-18"
+     "title": "Video posted by Avon and Somerset Police (@ASPolice) on X, 2024-03-18",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video"
     }
    ],
    "prosecution_status": "no_prosecution_known_at_post_date",
@@ -35989,7 +36193,8 @@
    "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1769702197413961728/pu/img/N5KSLF0AQlHZi0v1?format=webp&name=large",
    "image_source": "https://x.com/ASPolice/status/1769702295074218237",
    "image_alt": "We want to identify the man in this CCTV footage, in relation to an investigation into an attempted robbery at a store in Locking, Weston-su",
-   "image_publisher": "Avon and Somerset Police (@ASPolice) on X"
+   "image_publisher": "Avon and Somerset Police (@ASPolice) on X",
+   "has_embed": true
   },
   {
    "id": "2024-03-15-hma-v-peter-duffy-3482bf",
@@ -36271,14 +36476,18 @@
      "platform": "x",
      "url": "https://x.com/LancsPolice/status/1760717570405966242",
      "embed_url": null,
-     "title": "Video posted by Lancashire Police (@LancsPolice) on X, 2024-02-22"
+     "title": "Video posted by Lancashire Police (@LancsPolice) on X, 2024-02-22",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video"
     }
    ],
    "stage_tag": "Fresh",
    "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1760717471793770496/pu/img/kuJW7N-Bv-9r8-Te?format=webp&name=large",
    "image_source": "https://x.com/LancsPolice/status/1760717570405966242",
    "image_alt": "We have now arrested 4 people as part of our investigation into the fatal shooting of Lenny Scott.",
-   "image_publisher": "Lancashire Police (@LancsPolice) on X"
+   "image_publisher": "Lancashire Police (@LancsPolice) on X",
+   "has_embed": true
   },
   {
    "id": "2024-02-21-hma-v-illir-kasa-347416",
@@ -36400,7 +36609,10 @@
      "platform": "x",
      "url": "https://x.com/metpoliceuk/status/1754474182665003017",
      "embed_url": null,
-     "title": "Video posted by Metropolitan Police (@metpoliceuk) on X, 2024-02-05"
+     "title": "Video posted by Metropolitan Police (@metpoliceuk) on X, 2024-02-05",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video"
     }
    ],
    "prosecution_status": "no_prosecution_known_at_post_date",
@@ -36408,7 +36620,8 @@
    "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1754473740367273984/pu/img/1y40pz7tme1_vtBL?format=webp&name=large",
    "image_source": "https://x.com/metpoliceuk/status/1754474182665003017",
    "image_alt": "Urgent Appeal - Can you help police locate Abdul Ezedi?",
-   "image_publisher": "Metropolitan Police (@metpoliceuk) on X"
+   "image_publisher": "Metropolitan Police (@metpoliceuk) on X",
+   "has_embed": true
   },
   {
    "id": "2024-01-25-hma-v-mohammad-taheen-abrar-chowdhury-0413a9",

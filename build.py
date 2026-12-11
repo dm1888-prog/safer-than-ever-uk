@@ -64,12 +64,18 @@ def page(title, body, depth=0, active='', mode='', main_cls=''):
 <title>{e(title)} | {SITE}</title><meta name="description" content="{e(TAGLINE)}"><meta name="theme-color" content="#FAF9F6">
 <meta property="og:title" content="{e(title)} | {SITE}"><meta property="og:description" content="{e(TAGLINE)}">
 {FONTS}<link rel="stylesheet" href="{up}styles.css"></head><body data-root="{up}" data-mode="{mode}">
-<header class="top"><div class="top-in"><a class="brand" href="{up}index.html">Safer Than Ever <i>UK</i></a><nav class="nav" aria-label="Main">{nav}</nav></div>{TABS if mode else ''}</header>
+<header class="top"><div class="top-in"><a class="brand" href="{up}index.html">Safer Than Ever <i>UK</i></a><nav class="nav" aria-label="Main">{nav}</nav>{SETTINGS}</div>{TABS if mode else ''}</header>
 <main class="{main_cls}">{body}</main>
 <footer><p>Every story links to its public source: police, prosecutors, courts or established newsrooms. Summaries restate the publisher's own standfirst; nothing is estimated. Official figures: ONS, Home Office, Ministry of Justice.</p><p><a href="{up}methodology.html">Method &amp; verification</a> &middot; <a href="{up}stats.html">Statistics</a> &middot; <a href="{SUBMIT}" rel="noopener" target="_blank">Submit a verified source</a></p></footer>
 <script src="{up}app.js" defer></script></body></html>'''
 
 TABS = '' # set in main()
+SETTINGS = ('<button class="setb" id="settings-btn" aria-label="Feed settings" aria-expanded="false" aria-controls="settings"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg></button>'
+            '<div class="setp" id="settings" hidden role="dialog" aria-label="Feed settings"><h2>Feed media</h2>'
+            '<label class="sw"><span>Show photos in feed</span><input type="checkbox" role="switch" id="set-photos" checked></label>'
+            '<label class="sw"><span>Show embedded videos in feed</span><input type="checkbox" role="switch" id="set-videos" checked></label>'
+            '<label class="sw"><span>Clean text-only mode<small>Headlines and summaries only</small></span><input type="checkbox" role="switch" id="set-text"></label>'
+            '<p class="note" style="padding:4px 0 10px">Saved on this device.</p></div>')
 
 def yt_id(u):
     m = re.search(r'(?:youtube\.com/(?:watch\?v=|embed/|shorts/)|youtu\.be/)([\w-]{11})', u or ''); return m and m.group(1)
@@ -103,11 +109,19 @@ def entry(i, depth, show_date=True):
     tier = i['verification_tier']; n = len(i['sources'])
     ph = f'<div class="ph"><img src="{e(i["image_url"])}" alt="{e(i.get("image_alt") or i["title"])}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></div>' if i.get('image_url') else ''
     stamp = f'<p class="stamp">Offence: {ym_label(i["offence_period"])} &rarr; {"Sentenced" if i["stage"] == "Sentenced" else "Convicted"}: {ym_label(i["date"][:7])}</p>' if i.get('offence_period') and i.get('stage_tag') == 'Convicted' else ''
-    vids = ''.join(video(v) for v in i['videos'][:1]) if i['videos'] else ''
+    emb = next((v for v in i['videos'] if v.get('embeddable')), None)
+    vids = ''
+    if emb:
+        t = emb.get('embed_type'); src = emb.get('url', '')
+        if t == 'youtube': src = 'https://www.youtube-nocookie.com/embed/' + (yt_id(emb.get('embed_url') or src) or '')
+        elif t in ('iframe', 'file'): src = emb.get('embed_url') or src
+        vids = f'<div class="vslot vs-{e(t)}" data-type="{e(t)}" data-src="{e(src)}" data-title="{e(emb.get("title") or "Video")}"><span class="vload">Loading video&hellip;</span></div>'
+    elif i['videos']:
+        vids = f'<a class="vidout" href="{e(i["videos"][0]["url"])}" rel="noopener" target="_blank">&#9654;&nbsp; Watch the video at source &#8599;</a>'
     src = ' &middot; '.join(f'<a href="{e(s["url"])}" rel="noopener" target="_blank">{e(s.get("publisher") or "Source")}</a>' for s in i['sources'])
     d = f'<time class="d">{fmt_short(i["date"])}</time>'
-    return f'''<article class="post" id="{e(i["id"])}"><div class="meta"><span class="st st-{e(i.get("stage_tag","Fresh"))}">{e(i.get("stage_tag","Fresh"))}</span><span class="dot{" tier1" if tier == "tier1_official" else ""}">{TIER[tier]}</span><span class="dot">{e(i.get("location") or i["region"])}</span>{d}</div>
-<h3><a href="{link}" style="text-decoration:none">{e(i["title"])}</a></h3>{ph}{vids}<p class="ex">{e(i.get("summary"))}</p>{stamp}
+    return f'''<article class="post{" hasv" if emb else ""}" id="{e(i["id"])}"><div class="meta"><span class="st st-{e(i.get("stage_tag","Fresh"))}">{e(i.get("stage_tag","Fresh"))}</span><span class="dot{" tier1" if tier == "tier1_official" else ""}">{TIER[tier]}</span><span class="dot">{e(i.get("location") or i["region"])}</span>{d}</div>
+<h3><a href="{link}" style="text-decoration:none">{e(i["title"])}</a></h3><p class="ex">{e(i.get("summary"))}</p>{vids}{ph}{stamp}
 <div class="acts"><a href="{link}" style="padding:0 8px;height:36px;display:inline-flex;align-items:center">Open story{f" &middot; {n} sources" if n > 1 else ""}</a><button data-save="{e(i["id"])}" aria-pressed="false" class="r"><span aria-hidden="true">&#9734;</span><span>Save</span></button><button data-share="{e(i["id"])}" data-title="{e(i["title"])}"><span aria-hidden="true">&#8599;</span><span>Share</span></button></div>
 <p class="note">Sources: {src}</p></article>'''
 
@@ -172,7 +186,7 @@ def main():
     for m in months:
         (shard / f'{m}.json').write_text(json.dumps({'month': m, 'count': len(by_month[m]), 'incidents': by_month[m]}, ensure_ascii=False, separators=(',', ':')))
     idx = [{'i': i['id'], 'd': i['date'], 't': i['title'], 'c': i['category'], 'n': i['nation'], 'r': i['region'], 'g': i.get('stage_tag', 'Fresh'), 'v': i['verification_tier'],
-            'x': 1 if i['videos'] else 0, 'l': i.get('location') or '', 'p': ' '.join(s.get('publisher', '') for s in i['sources']), 'k': (i.get('summary') or '')[:160]} for i in inc]
+            'x': 1 if i['videos'] else 0, 'e': 1 if i.get('has_embed') else 0, 'l': i.get('location') or '', 'p': ' '.join(s.get('publisher', '') for s in i['sources']), 'k': (i.get('summary') or '')[:160]} for i in inc]
     (DATA / 'search-index.js').write_text('window.STEUK_INDEX=' + json.dumps(idx, ensure_ascii=False, separators=(',', ':')) + ';')
     g = stats.get('outcomes_gap', {}); ov = g.get('overall_volumes_ye_jun_2026', {})
     chg = round(100 * ov['charged_summonsed'] / ov['total_offences'], 1) if ov else None
@@ -217,7 +231,7 @@ def main():
     tabs0 = TABS
     TABS = tabs0.replace('{VIDTAB}', '<a class="tab" href="videos.html">Videos</a>')
     (ROOT / 'index.html').write_text(page('Latest', shell('feed'), 0, 'feed', mode='feed'))
-    TABS = tabs0.replace('{VIDTAB}', '<a class="tab" href="index.html">All stories</a>').replace('data-tab="latest" aria-pressed="true">Latest', f'data-tab="latest" aria-pressed="true">All videos <span class="n">{sum(1 for i in inc if i["videos"])}</span>')
+    TABS = tabs0.replace('{VIDTAB}', '<a class="tab" href="index.html">All stories</a>').replace('data-tab="latest" aria-pressed="true">Latest', f'data-tab="latest" aria-pressed="true">All videos <span class="n">{sum(1 for i in inc if i.get("has_embed"))}</span>')
     (ROOT / 'videos.html').write_text(page('Videos', shell('videos'), 0, 'videos', mode='videos'))
     TABS = ''
     for k, d in enumerate(days):

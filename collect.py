@@ -370,6 +370,8 @@ def main():
         doc['incidents'].extend(added)
         import dedupe                                   # cluster duplicates, stage tags, Convicted<->Fresh links
         dedupe.process(doc, audit_since=(dt.date.today() - dt.timedelta(days=a.days)).isoformat())
+        import audit_videos                              # embeddable: true/false on every video
+        audit_videos.audit(doc['incidents'])
         if not a.no_photos:
             import enrich_photos                         # og:image / twitter:image / JSON-LD case photos for new stories
             enrich_photos.enrich(doc['incidents'], only_missing=True, max_items=300, budget_s=180)
