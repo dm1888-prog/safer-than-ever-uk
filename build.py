@@ -48,6 +48,8 @@ def wk_label(k):
 
 SUBMIT = 'https://github.com/dm1888-prog/safer-than-ever-uk/issues/new?title=Verified+Source+Submission&body=Source+URL+(police,+court,+newsroom,+or+primary+video):%0A%0ADate+of+incident:%0A%0ALocation:%0A%0ANotes:'
 FONTS = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600;6..72,700&display=swap">'
+# Runs before CSS so the first paint matches the saved theme (System follows prefers-color-scheme).
+THEME_BOOT = '''<script>(function(){var t="system";try{var s=localStorage.getItem("steuk_theme_v1");if(s==="light"||s==="dark"||s==="system")t=s;}catch(e){}var d=t==="dark"||(t==="system"&&matchMedia("(prefers-color-scheme: dark)").matches);var r=document.documentElement;r.setAttribute("data-theme",d?"dark":"light");r.setAttribute("data-theme-choice",t);r.style.colorScheme=d?"dark":"light";r.style.background=d?"#161513":"#FAF9F6";var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",d?"#161513":"#FAF9F6");})();</script>'''
 REGION_LABEL = {'London': 'London (Metropolitan Police / City of London)', 'North West': 'North West (Greater Manchester, Merseyside, Lancashire, Cheshire, Cumbria)',
                 'West Midlands': 'West Midlands (West Midlands Police, West Mercia, Staffordshire, Warwickshire)', 'North East': 'North East (Northumbria, Durham, Cleveland)',
                 'Yorkshire and the Humber': 'Yorkshire & Humber (West/South/North Yorkshire, Humberside)', 'South East': 'South East (Thames Valley, Kent, Sussex, Surrey, Hampshire)',
@@ -62,6 +64,7 @@ def page(title, body, depth=0, active='', mode='', main_cls=''):
     nav = ''.join(f'<a href="{up}{h}"{c}{" aria-current=page" if k == active else ""}>{t}</a>' for k, h, t, c in items) + f'<a href="{SUBMIT}" rel="noopener" target="_blank">Submit</a>'
     return f'''<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>{e(title)} | {SITE}</title><meta name="description" content="{e(TAGLINE)}"><meta name="theme-color" content="#FAF9F6">
+{THEME_BOOT}
 <meta property="og:title" content="{e(title)} | {SITE}"><meta property="og:description" content="{e(TAGLINE)}">
 {FONTS}<link rel="stylesheet" href="{up}styles.css"></head><body data-root="{up}" data-mode="{mode}">
 <header class="top"><div class="top-in"><a class="brand" href="{up}index.html">Safer Than Ever <i>UK</i></a><nav class="nav" aria-label="Main">{nav}</nav>{SETTINGS}</div>{TABS if mode else ''}</header>
@@ -70,8 +73,10 @@ def page(title, body, depth=0, active='', mode='', main_cls=''):
 <script src="{up}app.js" defer></script></body></html>'''
 
 TABS = '' # set in main()
-SETTINGS = ('<button class="setb" id="settings-btn" aria-label="Feed settings" aria-expanded="false" aria-controls="settings"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg></button>'
-            '<div class="setp" id="settings" hidden role="dialog" aria-label="Feed settings"><h2>Feed media</h2>'
+SETTINGS = ('<button class="setb" id="settings-btn" aria-label="Settings" aria-expanded="false" aria-controls="settings"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg></button>'
+            '<div class="setp" id="settings" hidden role="dialog" aria-label="Settings"><h2>Appearance</h2>'
+            '<div class="seg" id="theme-seg" role="group" aria-label="Colour theme"><button type="button" data-theme-choice="system" aria-pressed="true">System</button><button type="button" data-theme-choice="light" aria-pressed="false">Light</button><button type="button" data-theme-choice="dark" aria-pressed="false">Dark</button></div>'
+            '<h2>Feed media</h2>'
             '<label class="sw"><span>Show photos in feed</span><input type="checkbox" role="switch" id="set-photos" checked></label>'
             '<label class="sw"><span>Show embedded videos in feed</span><input type="checkbox" role="switch" id="set-videos" checked></label>'
             '<label class="sw"><span>Clean text-only mode<small>Headlines and summaries only</small></span><input type="checkbox" role="switch" id="set-text"></label>'
@@ -87,9 +92,9 @@ def video(v):
     if em.startswith('https://mnd-assets.mynewsdesk') or em.startswith('https://mnd-assets.mynewsdesk.dev'):
         return f'<figure class="vid"><iframe loading="lazy" src="{e(em)}" title="{t}" allowfullscreen></iframe><figcaption>{t} &middot; <a href="{e(u)}" rel="noopener" target="_blank">source page</a></figcaption></figure>'
     if y:
-        return f'<figure class="vid"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/{y}" title="{t}" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe><figcaption>{t}</figcaption></figure>'
+        return f'<figure class="vid"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/{y}?enablejsapi=1&rel=0" title="{t}" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe><figcaption>{t}</figcaption></figure>'
     if re.search(r'(x|twitter)\.com/[^/]+/status/\d+', u):
-        return f'<blockquote class="twitter-tweet" data-dnt="true"><a href="{e(u)}">{t}</a></blockquote>'
+        return f'<blockquote class="twitter-tweet" data-dnt="true" data-theme="light"><a href="{e(u)}">{t}</a></blockquote>'
     return f'<a class="vidcard" href="{e(u)}" rel="noopener" target="_blank"><span>&#9654;</span> {t}</a>'
 
 def offence_period(i):
@@ -113,7 +118,7 @@ def entry(i, depth, show_date=True):
     vids = ''
     if emb:
         t = emb.get('embed_type'); src = emb.get('url', '')
-        if t == 'youtube': src = 'https://www.youtube-nocookie.com/embed/' + (yt_id(emb.get('embed_url') or src) or '')
+        if t == 'youtube': src = 'https://www.youtube-nocookie.com/embed/' + (yt_id(emb.get('embed_url') or src) or '') + '?enablejsapi=1&rel=0'
         elif t in ('iframe', 'file'): src = emb.get('embed_url') or src
         vids = f'<div class="vslot vs-{e(t)}" data-type="{e(t)}" data-src="{e(src)}" data-title="{e(emb.get("title") or "Video")}"><span class="vload">Loading video&hellip;</span></div>'
     elif i['videos']:
@@ -131,7 +136,7 @@ def svg_chart(series_list, title, unit, milestones=(), w=460, h=230):
     n = max(len(s['points']) for s in series_list)
     vmax = max(p['value'] for p in pts_all) * 1.08; pad_l, pad_b, pad_t = 58, 30, 12
     cw, ch = w - pad_l - 10, h - pad_b - pad_t
-    colors = ['#c0392b', '#1f5f99', '#2d8a4e']
+    series_cls = ['s0', 's1', 's2']
     out = [f'<figure class="chart"><figcaption>{e(title)} <small>({e(unit)})</small></figcaption><svg viewBox="0 0 {w} {h}" role="img" aria-label="{e(title)}">']
     for k in range(5):
         y = pad_t + ch - ch * k / 4; val = vmax * k / 4
@@ -139,14 +144,14 @@ def svg_chart(series_list, title, unit, milestones=(), w=460, h=230):
     for si, s in enumerate(series_list):
         m = len(s['points'])
         xy = [(pad_l + cw * (j / max(m - 1, 1)), pad_t + ch - ch * p['value'] / vmax) for j, p in enumerate(s['points'])]
-        out.append(f'<polyline fill="none" stroke="{colors[si]}" stroke-width="2.5" points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in xy)}"/>')
+        out.append(f'<polyline class="{series_cls[si]}" fill="none" stroke-width="2.5" points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in xy)}"/>')
         for (x, y), p in zip(xy, s['points']):
-            out.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="2.6" fill="{colors[si]}"><title>{e(p["period"])}: {p["value"]:,}</title></circle>')
+            out.append(f'<circle class="{series_cls[si]}" cx="{x:.1f}" cy="{y:.1f}" r="2.6"><title>{e(p["period"])}: {p["value"]:,}</title></circle>')
         first, last = s['points'][0], s['points'][-1]
         out.append(f'<text x="{pad_l}" y="{h-8}" class="ax">{e(first["period"])}</text><text x="{w-10}" y="{h-8}" class="ax" text-anchor="end">{e(last["period"])}</text>')
     out.append('</svg>')
     if len(series_list) > 1:
-        out.append('<p class="legend">' + ' '.join(f'<span style="color:{colors[k]}">&#9632;</span> {e(s["title"])}' for k, s in enumerate(series_list)) + '</p>')
+        out.append('<p class="legend">' + ' '.join(f'<span class="swatch {series_cls[k]}">&#9632;</span> {e(s["title"])}' for k, s in enumerate(series_list)) + '</p>')
     src = '; '.join(sorted({s['source_table'] for s in series_list}))
     last = '; '.join(f'{e(s["title"])}: <b>{s["points"][-1]["value"]:,}</b> ({e(s["points"][-1]["period"])})' for s in series_list)
     out.append(f'<p class="cap">Latest: {last}. Source: {e(src)}.</p></figure>')
@@ -321,7 +326,7 @@ def build_method(stats, inc):
 <li><b>Social media (discovery only):</b> other posts on X or video platforms are used only to find leads; a private individual's post alone is never published.</li></ol>
 <h2 class="sec">Inclusion rules (anti-rumour policy)</h2><ul class="mil"><li>An entry needs a public source URL from an official body or an established newsroom, a date and a place.</li><li>An automated item is kept only when its headline/standfirst names an offence and a case stage (reported to police, arrest, charge, conviction, sentence). Fraud, driving and regulatory cases are excluded.</li>
 <li>Summaries reuse the publisher's own standfirst text; nothing is estimated, extrapolated or written up beyond the source. Sentences are shown only when the source states them.</li><li>Duplicates (same URL, or near-identical headline in the same month) are merged.</li><li>Dates are publication / announcement dates unless the entry states otherwise. Arrested or charged people are presumed innocent unless convicted.</li></ul>
-<h2 class="sec">Video policy</h2><p>Videos are embedded from the original host (YouTube via privacy-enhanced embeds, X posts, publisher pages). No video is downloaded or re-hosted.</p>
+<h2 class="sec">Video policy</h2><p>Videos are embedded from the original host (YouTube via privacy-enhanced embeds, X posts, publisher pages). Playback stops when a video scrolls off screen or its story is closed. No video is downloaded or re-hosted.</p>
 <h2 class="sec">Coverage limits</h2><p>This archive is a sample of publicly reported cases, not a count of crime. The CPS archive covers England and Wales; Scotland comes from the Judiciary of Scotland and BBC Scotland/Daily Record; Northern Ireland from PSNI, BBC NI and Belfast Live. Many single-force police websites block automated access and are not yet included. For volumes, use the <a href="stats.html">official statistics</a>.</p>
 <h2 class="sec">Feeds polled ({len(feeds["feeds"])})</h2><ul class="mil cols">{fl}</ul><h2 class="sec">Tested but not usable</h2><ul class="mil">{sk}</ul>'''
     (ROOT / 'methodology.html').write_text(page('Method', b, 0, 'method'))
