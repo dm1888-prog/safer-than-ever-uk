@@ -1,0 +1,429 @@
+#!/usr/bin/env python3
+"""Safer Than Ever UK - story de-duplication (stdlib only).
+
+Clusters entries that report the same incident / court case and merges each cluster into one story:
+best publication-quality headline, every source link (deduped by URL), highest verification tier,
+merged videos/tags, richest summary.
+
+  python3 dedupe.py              # dedupe data/incidents.json in place (writes shards too) + audit log
+  python3 dedupe.py --dry-run    # print the audit log only
+  python3 dedupe.py --since 2026-12-01 --audit-only
+
+Matching (any rule, all inside a date window):
+  1. same normalised source URL (any window)
+  2. same police reference number (e.g. 5583/07DEC)
+  3. shared distinctive person/case name (e.g. "Charlotte Lane"), |days| <= 30, plus topical overlap
+  4. high TF-IDF similarity of headline+standfirst, |days| <= 14, with no conflicting names
+     and no conflicting place
+Guards: clusters whose distinctive names are disjoint are never merged on text similarity alone.
+"""
+import json, re, math, sys, argparse, datetime as dt
+from collections import Counter, defaultdict
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+DATA = ROOT / 'data'
+TIER_RANK = {'tier1_official': 3, 'tier3_video_evidence': 2, 'tier2_newsroom': 1}
+STAGE_RANK = {'Reported': 0, 'Arrested': 1, 'Charged': 2, 'Convicted': 3, 'Sentenced': 4}
+
+STOP = set('''a an the and or of to in on at for from by with as is was were are be been being it its this that these those after before over
+under into out up down off about than then his her their him he she they them we you i who whom which what when where why how
+not no but if so also more most very can could would should will may might has have had do does did said says say told tells
+court hears heard man woman men women boy girl teen teenager teenage aged year years old one two three four five six seven eight
+nine ten new latest update updates live recap day week news police officers officer judge jury trial case charged jailed
+sentenced guilty admits admit pleads pleaded convicted found accused appears appear appeared crown man's woman's after amid
+during while'''.split())
+SYN = {'gran': 'grandmother', 'grandma': 'grandmother', 'grandmother': 'grandmother', 'granny': 'grandmother',
+       'killing': 'kill', 'killed': 'kill', 'kills': 'kill', 'killer': 'kill', 'murdering': 'murder', 'murdered': 'murder',
+       'stabbing': 'stab', 'stabbed': 'stab', 'stabbings': 'stab', 'raping': 'rape', 'raped': 'rape', 'rapist': 'rape',
+       'kidnapped': 'kidnap', 'kidnapping': 'kidnap', 'abducted': 'abduct', 'abduction': 'abduct', 'mum': 'mother', 'dad': 'father',
+       'shooting': 'shot', 'shot': 'shot', 'arsonists': 'arson', 'arsonist': 'arson'}
+ORG_WORDS = set('''police court crown street road station park avenue close way hill news live service prosecution council prison hospital
+airport university school college centre center square bridge estate hotel constabulary agency office force department gardens
+drive terrace place high magistrates sheriff justice bbc reach evening standard echo mail post press record telegraph group
+cps metropolitan met national crime unit team trust government ministry home secretary mp party club fc united city county
+borough district north south east west northern southern eastern western royal king queen christmas new year week day
+monday tuesday wednesday thursday friday saturday sunday january february march april may june july august september october
+november december live recap update trial murder rape case appeal hma advocate green underground division cross end common heath town village market bay lord at in on of the'''.split())
+TITLES = set('''detective chief inspector sergeant constable superintendent officer pc ds dc dci dsi supt insp sgt mr mrs ms miss dr sir lord
+lady judge justice recorder honour sheriff prosecutor senior specialist head deputy assistant commissioner commander acting lead
+temporary district crown advocate depute kc qc'''.split())
+REF_RX = re.compile(r'\b(\d{3,5}/\d{1,2}(?:JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|OCT|NOV|DEC)\d{0,2})\b', re.I)
+NAME_RX = re.compile(r"\b((?:[A-Z][a-z]+(?:['\-][A-Z]?[a-z]+)?|Mc[A-Z][a-z]+|O'[A-Z][a-z]+)(?:\s+(?:[A-Z][a-z]+(?:['\-][A-Z]?[a-z]+)?|Mc[A-Z][a-z]+|O'[A-Z][a-z]+)){1,3})\b")
+OUTLET_SUFFIX = re.compile(r'\s*(?:[|\-\u2013\u2014:]\s*)(BBC News|BBC|MyLondon|My London|Evening Standard|The Standard|Standard|Sky News|'
+                           r'Manchester Evening News|Liverpool Echo|Daily Record|BirminghamLive|Birmingham Live|Birmingham Mail|WalesOnline|'
+                           r'Wales Online|ChronicleLive|Chronicle Live|YorkshireLive|Yorkshire Live|ExaminerLive|Belfast Live|Bristol Post|'
+                           r'Bristol Live|CornwallLive|Cornwall Live|LeedsLive|Leeds Live|Nottingham Post|Oxford Mail|The Northern Echo|'
+                           r'Northern Echo|Lancashire Telegraph|The Press|York Press|LBC|GOV\.UK|Metropolitan Police|Met Police|CPS|'
+                           r'Crown Prosecution Service|Judiciary of Scotland|Brixton Buzz|Independent|The Independent|Guardian|The Guardian)\s*$', re.I)
+PREFIX = re.compile(r'^\s*(CPS|UPDATE|UPDATED|BREAKING|LIVE|WATCH|VIDEO|EXCLUSIVE|Latest)\s*[:\-|]\s*', re.I)
+LIVEISH = re.compile(r'\b(LIVE|live updates|RECAP|key moments|all we know|what we know|possible .* outcomes|day \d+|as it happened|in full)\b', re.I)
+
+def norm_url(u):
+    u = (u or '').strip()
+    u = re.sub(r'^https?://(www\.)?', '', u, flags=re.I)
+    u = u.split('#')[0].split('?')[0].rstrip('/')
+    return u.lower()
+
+def clean_headline(t):
+    t = re.sub(r'\s+', ' ', (t or '')).strip()
+    for _ in range(2):
+        t = OUTLET_SUFFIX.sub('', t).strip()
+        t = PREFIX.sub('', t).strip()
+    t = t.strip(' -|:')
+    if t and t[0].islower(): t = t[0].upper() + t[1:]
+    return t
+
+def tokens(text):
+    out = []
+    for w in re.findall(r"[a-z0-9][a-z0-9'\-]*", text.lower()):
+        w = w.strip("'-").replace("'s", '')
+        for part in w.split('-'):
+            if part.startswith('great'): continue
+            part = SYN.get(part, part)
+            if len(part) < 3 or part in STOP or part.isdigit() and len(part) < 2: continue
+            if part.endswith('s') and len(part) > 4 and not part.endswith('ss'): part = part[:-1]
+            out.append(part)
+    return out
+
+class Corpus:
+    def __init__(self, incidents):
+        self.lower_freq = Counter(w for i in incidents for w in re.findall(r'\b[a-z]{2,}\b', (i.get('title', '') + ' ' + (i.get('summary') or ''))))
+        gaz = {}
+        try: gaz = json.loads((DATA / 'gazetteer.json').read_text())
+        except Exception: pass
+        self.places = {p.lower() for p in gaz} | {w.lower() for p in gaz for w in p.split()}
+        docs = [set(tokens(self.text(i))) for i in incidents]
+        self.df = Counter(w for d in docs for w in d)
+        self.N = len(incidents)
+    @staticmethod
+    def text(i):
+        return f"{i.get('title', '')} {i.get('title', '')} {i.get('summary') or ''} " + ' '.join(s.get('title', '') for s in i.get('sources', [])[1:])
+    def vec(self, i):
+        tf = Counter(tokens(self.text(i)))
+        v = {w: (1 + math.log(c)) * math.log((self.N + 1) / (self.df.get(w, 0) + 1)) for w, c in tf.items()}
+        n = math.sqrt(sum(x * x for x in v.values())) or 1
+        return {w: x / n for w, x in v.items()}
+    def _ok(self, words):
+        low = [w.lower() for w in words]
+        if len(low) < 2 or any(w in ORG_WORDS or w in TITLES for w in low): return False
+        if low[0] in self.places: return False
+        if self.lower_freq.get(low[0], 0) >= 2: return False                 # common word at sentence start
+        if all(self.lower_freq.get(w, 0) >= 2 for w in low[1:]): return False  # 'Dexter fanatic' style
+        return True
+    def names(self, i):
+        """-> (strong names, weak names, surnames). Weak = preceded by a rank/title (officers, judges, victims who were officers)."""
+        parts = [i.get('title', ''), i.get('summary') or ''] + [s.get('title', '') for s in i.get('sources', [])]
+        txt = ' . '.join(re.sub(r"[\u2019']s\b", '', p) for p in parts)
+        strong, weak, sur = set(), set(), set()
+        for m in NAME_RX.finditer(txt):
+            words = m.group(1).split()
+            pre = txt[max(0, m.start() - 40):m.start()].split()
+            titled = bool(pre) and pre[-1].lower().strip('.,') in TITLES
+            while words and words[0].lower() in TITLES: words, titled = words[1:], True
+            cands = [words] if len(words) == 2 else ([words, words[:2], words[1:]] if len(words) == 3 else [words[-2:], words[:2]] if len(words) >= 4 else [])
+            for w in cands:
+                if self._ok(w):
+                    nm = ' '.join(w[-2:]).lower() if len(w) == 3 else ' '.join(w).lower()
+                    (weak if titled else strong).add(nm); break
+        for m in re.finditer(r"\b(?:Mr|Mrs|Ms|Miss)\.? ([A-Z][a-z]+(?:-[A-Z][a-z]+)?)\b", txt):
+            sur.add(m.group(1).lower())
+        sur |= {n.split()[-1] for n in strong}
+        return strong, weak, sur
+
+def cos(a, b):
+    if len(a) > len(b): a, b = b, a
+    return sum(x * b.get(w, 0) for w, x in a.items())
+
+def days(a, b):
+    return abs((dt.date.fromisoformat(a) - dt.date.fromisoformat(b)).days)
+
+GENERIC_PLACES = {'', 'london', 'scotland', 'wales', 'northern ireland', 'uk-wide / unspecified', 'england', 'south east', 'south west', 'east of england', 'east midlands', 'west midlands', 'north west', 'north east', 'yorkshire and the humber', 'thames valley'}
+def place_key(i):
+    return (i.get('location') or '').split(',')[0].strip().lower()
+
+def headline_score(t, src_pub=''):
+    t2 = clean_headline(t); s = 0.0
+    n = len(t2.split())
+    s += 3 if 7 <= n <= 16 else (1 if 5 <= n <= 18 else -4)
+    if re.match(r'^(update|all we know|what we know|watch|here)', t2, re.I): s -= 3
+    if LIVEISH.search(t2): s -= 6
+    if re.match(r'^HMA v ', t2): s -= 5
+    if re.search(r"['\u2018\u2019\"]", t2): s -= 0.8                         # quote-led tabloid lines
+    if re.search(r'\b(shocking|sickening|horrific|disgusting|evil|thug|monster|brave|chilling|laughing|smiling|gloats?|caged|vile|twisted|beast)\b', t2, re.I): s -= 2.5
+    if re.search(r'\b[A-Z]{4,}\b', t2): s -= 1.5                               # SHOUTY caps
+    if re.search(r'\b(jailed|sentenced|guilty|admits|charged|convicted|murder|manslaughter|abduct|rape|stab)', t2, re.I): s += 1.5
+    if re.search(r'\b(in|at) [A-Z][a-z]+', t2): s += 1                         # names a place
+    if re.search(r'\d', t2): s += 0.3
+    if re.search(r'BBC|Crown Prosecution|Police|Judiciary', src_pub): s += 1.0  # calm, neutral house styles
+    return s
+
+def best_headline(items):
+    cands = []
+    for i in items:
+        cands.append((i.get('title', ''), i['sources'][0].get('publisher', '') if i.get('sources') else ''))
+        for s in i.get('sources', []):
+            cands.append((s.get('title', ''), s.get('publisher', '')))
+    cands = [(clean_headline(t), p) for t, p in cands if t]
+    cands.sort(key=lambda tp: (headline_score(*tp) - (3 if TABLOID.search(tp[0]) else 0), -abs(len(tp[0]) - 80)), reverse=True)
+    return cands[0][0] if cands else items[0].get('title', '')
+
+TABLOID = re.compile(r'\b(brute|thug|monster|evil|sick(ening)?|vile|twisted|beast|shocking|horrific|disgusting|smirk\w*|gloat\w*|caged|fiend|pervert|yob)\b', re.I)
+def best_summary(items):
+    sums = [(i.get('summary') or '').strip() for i in items]
+    sums = [s for s in sums if s]
+    if not sums: return ''
+    def sc(s):
+        n = len(s); tab = -400 if TABLOID.search(s) else 0
+        return tab + (min(n, 600) - (0 if n <= 900 else (n - 900) * 0.5)) + (60 if re.search(r'\b\d{1,3}\b', s) else 0) + (80 if NAME_RX.search(s) else 0)
+    return max(sums, key=sc)
+
+def merge_cluster(items):
+    items = sorted(items, key=lambda i: (('collected_by' not in i), TIER_RANK.get(i.get('verification_tier'), 0), len(i.get('summary') or '')), reverse=True)
+    base = dict(items[0])                                                     # curated > tier > richest
+    curated = [i for i in items if 'collected_by' not in i]
+    dates = sorted(i['date'] for i in items)
+    base['date'] = curated[0]['date'] if curated else dates[-1]
+    base['reported_date'] = min(i.get('reported_date') or i['date'] for i in items)
+    if not curated and len(set(dates)) > 1:
+        base['date_basis'] = 'latest report'; base['first_reported'] = dates[0]
+    base['title'] = curated[0]['title'] if curated else best_headline(items)
+    base['summary'] = curated[0].get('summary') if curated else best_summary(items)
+    base['verification_tier'] = max((i.get('verification_tier', 'tier2_newsroom') for i in items), key=lambda t: TIER_RANK.get(t, 0))
+    st = max(items, key=lambda i: STAGE_RANK.get(i.get('stage'), 0)); base['stage'] = st.get('stage', 'Reported')
+    base['sentence'] = next((i['sentence'] for i in items if i.get('sentence')), None)
+    # most specific location (contains a comma or is not a region name)
+    regions = {'London', 'South East', 'South West', 'East of England', 'East Midlands', 'West Midlands', 'North West', 'North East',
+               'Yorkshire and the Humber', 'Wales', 'Scotland', 'Northern Ireland', 'UK-wide / unspecified', 'England', 'Thames Valley'}
+    locs = [i.get('location') for i in items if i.get('location') and i.get('location') not in regions]
+    if not curated and locs:
+        base['location'] = Counter(locs).most_common(1)[0][0]
+        src = next(i for i in items if i.get('location') == base['location'])
+        base['region'], base['nation'] = src.get('region', base['region']), src.get('nation', base['nation'])
+    if base.get('region') == 'UK-wide / unspecified':
+        o = next((i for i in items if i.get('region') != 'UK-wide / unspecified'), None)
+        if o: base['region'], base['nation'] = o['region'], o['nation']
+    seen, srcs = set(), []
+    for i in sorted(items, key=lambda i: TIER_RANK.get(i.get('verification_tier'), 0), reverse=True):
+        for s in i.get('sources', []):
+            k = norm_url(s.get('url'))
+            if k in seen: continue
+            seen.add(k); s = dict(s); s.setdefault('tier', i.get('verification_tier')); srcs.append(s)
+    base['sources'] = srcs
+    vs, vseen = [], set()
+    for i in items:
+        for v in i.get('videos', []):
+            k = norm_url(v.get('embed_url') or v.get('url'))
+            if k not in vseen: vseen.add(k); vs.append(v)
+    base['videos'] = vs
+    tags = []
+    for i in items:
+        for t in i.get('tags', []) + [i.get('category')]:
+            if t and t not in tags: tags.append(t)
+    base['tags'] = tags
+    for k in ('image_url', 'image_source', 'image_alt'):
+        v = next((i[k] for i in items if i.get(k)), None)
+        if v: base[k] = v
+    for k in ('prosecution_status', 'stage_detail', 'cps_area', 'priority'):
+        v = next((i[k] for i in items if i.get(k)), None)
+        if v is not None: base[k] = v
+    if base['verification_tier'] != 'tier3_video_evidence': base.pop('prosecution_status', None) if base.get('stage') != 'Reported' else None
+    base['merged_ids'] = sorted({x for i in items for x in ([i['id']] + i.get('merged_ids', []))} - {base['id']})
+    if not base['merged_ids']: base.pop('merged_ids')
+    return base
+
+def cluster(incidents, log=None):
+    """Return list of clusters (lists of incidents) plus reason edges."""
+    C = Corpus(incidents)
+    n = len(incidents)
+    vecs = [C.vec(i) for i in incidents]
+    nm3 = [C.names(i) for i in incidents]
+    names = [x[0] for x in nm3]; weak = [x[1] for x in nm3]; surs = [x[2] for x in nm3]
+    name_df = Counter(nm for s in names for nm in s)
+    span = defaultdict(list)
+    for k, st in enumerate(names):
+        for nm in st: span[nm].append(incidents[k]['date'])
+    generic = {nm for nm, ds in span.items() if len(ds) >= 3 and days(min(ds), max(ds)) > 45}
+    names = [st - generic for st in names]; weak = [st - generic for st in weak]
+    OFFICIAL = re.compile(r'Crown Prosecution|Judiciary|Police|Constabulary|PSNI|National Crime Agency', re.I)
+    pub = [(i.get('sources') or [{}])[0].get('publisher', '') for i in incidents]
+    FURTHER = re.compile(r'\b(further|more|another|second|third|fourth|fifth|sixth)\b', re.I)
+    refs = [set(r.upper() for r in REF_RX.findall((i.get('summary') or '') + ' ' + i.get('title', ''))) for i in incidents]
+    urls = [{norm_url(s.get('url')) for s in i.get('sources', [])} for i in incidents]
+    parent = list(range(n)); csur = [set(s) for s in surs]
+    def find(x):
+        while parent[x] != x: parent[x] = parent[parent[x]]; x = parent[x]
+        return x
+    edges = []
+    order = sorted(range(n), key=lambda k: incidents[k]['date'])
+    for a_pos, a in enumerate(order):
+        for b in order[a_pos + 1:]:
+            ia, ib = incidents[a], incidents[b]
+            gap = days(ia['date'], ib['date'])
+            if gap > 30 and not (urls[a] & urls[b]):
+                if gap > 400: break
+                continue
+            reason = None
+            sim = cos(vecs[a], vecs[b])
+            shared = {x for x in names[a] & names[b] if name_df[x] <= 12}
+            pa, pb = place_key(ia), place_key(ib)
+            same_place = pa == pb and pa not in GENERIC_PLACES
+            same_region = ia.get('region') == ib.get('region') and ia.get('region') != 'UK-wide / unspecified'
+            loose_place = same_place or same_region or pa in GENERIC_PLACES or pb in GENERIC_PLACES
+            same_cat = ia['category'] == ib['category'] or ia['category'] in ib.get('tags', []) or ib['category'] in ia.get('tags', [])
+            ra, rb = find(a), find(b)
+            conflict = bool(csur[ra]) and bool(csur[rb]) and not (csur[ra] & csur[rb])   # different people named
+            outcome_a, outcome_b = ia.get('stage') in ('Convicted', 'Sentenced'), ib.get('stage') in ('Convicted', 'Sentenced')
+            if outcome_a != outcome_b and gap > 3 and not (urls[a] & urls[b]):
+                continue                                                    # different case stages days apart -> link, don't merge
+            if urls[a] & urls[b]: reason = 'same URL'
+            elif refs[a] & refs[b]: reason = 'police ref ' + ','.join(refs[a] & refs[b])
+            elif shared and gap <= 30 and (sim >= 0.12 or same_cat):
+                reason = f'name: {", ".join(sorted(shared))} (sim {sim:.2f})'
+            elif conflict:
+                continue
+            elif names[a] and names[b] and not (names[a] & names[b]) and pub[a] == pub[b]:
+                continue                                                    # same desk, different named people
+            elif pub[a] == pub[b] and OFFICIAL.search(pub[a]) and (sim < 0.62 or FURTHER.search(ia['title'] + ' ' + ib['title'])):
+                continue                                                    # official desks publish distinct cases
+            elif (FURTHER.search(ia['title']) or FURTHER.search(ib['title'])) and re.search(r'charged|charges', ia['title'] + ib['title'], re.I) and sim < 0.75:
+                continue
+            elif (weak[a] | names[a]) & (weak[b] | names[b]) and gap <= 3 and sim >= 0.15:
+                reason = f'titled name: {", ".join(sorted((weak[a] | names[a]) & (weak[b] | names[b])))} (sim {sim:.2f})'
+            elif surs[a] & surs[b] and not (names[a] and names[b]) and gap <= 3 and sim >= 0.30 and loose_place:
+                reason = f'surname: {", ".join(sorted(surs[a] & surs[b]))} (sim {sim:.2f})'
+            elif gap <= 14 and sim >= 0.50 and (loose_place or sim >= 0.62):
+                reason = f'text sim {sim:.2f}'
+            elif gap <= 3 and same_cat and same_place and sim >= 0.30:
+                reason = f'same place+offence, sim {sim:.2f}'
+            elif gap <= 3 and same_cat and loose_place and sim >= 0.40:
+                reason = f'same region+offence, sim {sim:.2f}'
+            if reason:
+                if ra != rb:
+                    parent[rb] = ra; csur[ra] |= csur[rb]
+                edges.append((a, b, reason))
+    groups = defaultdict(list)
+    for k in range(n): groups[find(k)].append(k)
+    strong = {(a, b) for a, b, r in edges if r.startswith(('same URL', 'police ref', 'name:', 'titled name'))}
+    strong |= {(b, a) for a, b in strong}
+    out = []
+    for g in groups.values():
+        if len(g) > 2:                                                       # anti-chaining: drop weakly attached members
+            keep = []
+            for k in g:
+                if any((k, o) in strong for o in g if o != k): keep.append(k); continue
+                mean = sum(cos(vecs[k], vecs[o]) for o in g if o != k) / (len(g) - 1)
+                if mean >= 0.24: keep.append(k)
+                else: out.append([k]); edges.append((k, k, f'PRUNED from cluster (mean sim {mean:.2f})'))
+            g = keep
+        if g: out.append(g)
+    groups = {k: g for k, g in enumerate(out)}
+    return [[incidents[k] for k in g] for g in groups.values()], edges, names
+
+def dedupe(incidents, audit=True, audit_since='0000', out=sys.stdout):
+    clusters, edges, names = cluster(incidents)
+    idx = {id(i): k for k, i in enumerate(incidents)}
+    merged = []
+    multi = [c for c in clusters if len(c) > 1]
+    for c in clusters:
+        merged.append(c[0] if len(c) == 1 else merge_cluster(c))
+    if audit:
+        reasons = defaultdict(list)
+        for a, b, r in edges: reasons[a].append((b, r)); reasons[b].append((a, r))
+        sel = sorted([c for c in multi if max(i['date'] for i in c) >= audit_since], key=lambda c: max(i['date'] for i in c), reverse=True)
+        print(f'AUDIT: {len(incidents)} entries -> {len(merged)} stories; {len(multi)} merged clusters ({sum(len(c) for c in multi)} entries); showing {len(sel)} since {audit_since}', file=out)
+        for c in sel:
+            m = merge_cluster(c)
+            print(f'\n== {m["date"]}  "{m["title"]}"  [{len(m["sources"])} sources, {m["verification_tier"]}]', file=out)
+            for i in sorted(c, key=lambda i: i['date']):
+                rs = '; '.join(sorted({r for b, r in reasons[idx[id(i)]]}))[:110]
+                print(f'   - {i["date"]} {i["sources"][0].get("publisher", "")[:22]:<22} | {i["title"][:95]}  <{rs}>', file=out)
+    return merged, multi
+
+# ---------------- stage tags & cross-links ----------------
+LEGAL_APPEAL = re.compile(r"\b(Court of Appeal|appeal (against|bid|over|to have|judges?)|appeal(ed|s)? (his|her|their) (sentence|conviction|jail)|lose[sd]? (bid|appeal)|"
+                          r"jail term (reduced|increased|cut)|sentence (cut|reduced|increased|too lenient|appeal)|unduly lenient|reject(s|ed)? appeal|appealing sentence|bid to have)", re.I)
+STAGE_TAGS = ['Breaking', 'Fresh', 'Charged', 'Convicted', 'Appeal']
+def stage_tag(i, latest):
+    t = i.get('title', '') + ' ' + (i.get('summary') or '')[:200]
+    if LEGAL_APPEAL.search(t): return 'Appeal'
+    st = i.get('stage', 'Reported')
+    if st in ('Convicted', 'Sentenced'): return 'Convicted'
+    if st == 'Charged': return 'Charged'
+    return 'Breaking' if days(i['date'], latest) <= 2 else 'Fresh'
+
+def assign_stage_tags(incidents):
+    latest = max(i['date'] for i in incidents)
+    for i in incidents: i['stage_tag'] = stage_tag(i, latest)
+    return Counter(i['stage_tag'] for i in incidents)
+
+def link_stories(incidents, out=None):
+    """Cross-link Convicted stories to earlier Fresh/Breaking/Charged/Appeal posts about the same case (never merged)."""
+    C = Corpus(incidents)
+    for i in incidents:
+        for k in ('original_fresh_id', 'linked_story_ids', 'later_update_ids'): i.pop(k, None)
+    nm = [C.names(i) for i in incidents]
+    strong = [x[0] | x[1] for x in nm]
+    span = defaultdict(list)
+    for k, st in enumerate(strong):
+        for n in st: span[n].append(incidents[k]['date'])
+    generic = {n for n, ds in span.items() if len(set(ds)) >= 4 and days(min(ds), max(ds)) > 400}
+    strong = [st - generic for st in strong]
+    refs = [set(r.upper() for r in REF_RX.findall((i.get('summary') or '') + ' ' + i.get('title', ''))) for i in incidents]
+    vecs = [C.vec(i) for i in incidents]
+    pairs = []
+    for a, ia in enumerate(incidents):
+        if ia.get('stage_tag') != 'Convicted': continue
+        cands = []
+        for b, ib in enumerate(incidents):
+            if b == a or ib['date'] >= ia['date'] or ib.get('stage_tag') == 'Convicted': continue
+            gap = days(ia['date'], ib['date'])
+            if gap > 1200: continue
+            sim = cos(vecs[a], vecs[b]); why = None
+            if refs[a] & refs[b]: why = 'police ref'
+            elif strong[a] & strong[b] and (sim >= 0.10 or ia['category'] == ib['category']): why = 'name: ' + ', '.join(sorted(strong[a] & strong[b]))
+            elif place_key(ia) == place_key(ib) and place_key(ia) not in GENERIC_PLACES and ia['category'] == ib['category'] and sim >= 0.42:
+                why = f'place+offence sim {sim:.2f}'
+            if why: cands.append((b, why))
+        if not cands: continue
+        order = {'Breaking': 0, 'Fresh': 0, 'Appeal': 1, 'Charged': 2}
+        cands.sort(key=lambda c: (order.get(incidents[c[0]]['stage_tag'], 3), incidents[c[0]]['date']))
+        orig = incidents[cands[0][0]]
+        ia['original_fresh_id'] = orig['id']
+        ia['linked_story_ids'] = [incidents[b]['id'] for b, _ in sorted(cands, key=lambda c: incidents[c[0]]['date'])]
+        for b, why in cands:
+            ib = incidents[b]
+            ib.setdefault('later_update_ids', []).append(ia['id'])
+            ib.setdefault('linked_story_ids', [])
+            if ia['id'] not in ib['linked_story_ids']: ib['linked_story_ids'].append(ia['id'])
+            pairs.append((ia, ib, why))
+    if out:
+        print(f'\nCROSS-LINKS: {len({id(a) for a, _, _ in pairs})} Convicted stories linked to {len({id(b) for _, b, _ in pairs})} earlier reports ({len(pairs)} links)', file=out)
+        for ia, ib, why in sorted(pairs, key=lambda x: x[0]['date'], reverse=True):
+            print(f'   {ia["date"]} CONVICTED "{ia["title"][:70]}"  <-  {ib["date"]} {ib["stage_tag"].upper()} "{ib["title"][:60]}"  <{why}>', file=out)
+    return pairs
+
+def process(doc, audit_since='2026-12-01', out=sys.stdout):
+    """Full pipeline used by collect.py and main(): dedupe -> stage tags -> cross-links."""
+    merged, multi = dedupe(doc['incidents'], audit_since=audit_since, out=out)
+    tags = assign_stage_tags(merged)
+    pairs = link_stories(merged, out=out)
+    doc['incidents'] = merged
+    print(f'\nSTAGE TAGS: {dict(tags)}', file=out)
+    return merged, multi, tags, pairs
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--dry-run', action='store_true'); ap.add_argument('--since', default='2026-12-01', help='audit log window')
+    a = ap.parse_args()
+    doc = json.loads((DATA / 'incidents.json').read_text())
+    before = len(doc['incidents'])
+    merged, multi, tags, pairs = process(doc, audit_since=a.since)
+    print(f'\n{before} -> {len(merged)} entries ({before - len(merged)} duplicates merged into {len(multi)} stories)')
+    if not a.dry_run:
+        sys.path.insert(0, str(ROOT))
+        from collect import save_incidents
+        save_incidents(doc); print('saved', DATA / 'incidents.json')
+
+if __name__ == '__main__':
+    main()

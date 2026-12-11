@@ -46,17 +46,36 @@ def wk_label(k):
     y, w = k.split('-W'); mon = dt.date.fromisocalendar(int(y), int(w), 1)
     return f"Week {int(w)}, {y} ({mon.strftime('%-d %b')} - {(mon + dt.timedelta(6)).strftime('%-d %b %Y')})"
 
-def page(title, body, depth=0, active=''):
+SUBMIT = 'https://github.com/dm1888-prog/safer-than-ever-uk/issues/new?title=Verified+Source+Submission&body=Source+URL+(police,+court,+newsroom,+or+primary+video):%0A%0ADate+of+incident:%0A%0ALocation:%0A%0ANotes:'
+FONTS = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600;6..72,700&display=swap">'
+REGION_LABEL = {'London': 'London (Metropolitan Police / City of London)', 'North West': 'North West (Greater Manchester, Merseyside, Lancashire, Cheshire, Cumbria)',
+                'West Midlands': 'West Midlands (West Midlands Police, West Mercia, Staffordshire, Warwickshire)', 'North East': 'North East (Northumbria, Durham, Cleveland)',
+                'Yorkshire and the Humber': 'Yorkshire & Humber (West/South/North Yorkshire, Humberside)', 'South East': 'South East (Thames Valley, Kent, Sussex, Surrey, Hampshire)',
+                'South West': 'South West (Avon & Somerset, Devon & Cornwall, Dorset, Gloucestershire, Wiltshire)', 'East Midlands': 'East Midlands (Derbyshire, Notts, Leics, Lincs, Northants)',
+                'East of England': 'East of England (Essex, Herts, Beds, Cambs, Norfolk, Suffolk)', 'Wales': 'Wales (South Wales, Gwent, Dyfed-Powys, North Wales)',
+                'Scotland': 'Scotland (Police Scotland)', 'Northern Ireland': 'Northern Ireland (PSNI)', 'UK-wide / unspecified': 'UK-wide / unspecified'}
+MONTHS_RX = r'(January|February|March|April|May|June|July|August|September|October|November|December)'
+
+def page(title, body, depth=0, active='', mode='', main_cls=''):
     up = '../' * depth
-    nav = ''.join(f'<a href="{up}{h}"{" aria-current=page" if k == active else ""}>{t}</a>' for k, h, t in
-                  [('home', 'index.html', 'Front page'), ('months', 'months/index.html', 'Editions'), ('stats', 'stats.html', 'Official stats'), ('method', 'methodology.html', 'Method')])
+    items = [('feed', 'index.html', 'Feed', ''), ('videos', 'videos.html', 'Videos', ''), ('months', 'months/index.html', 'Editions', ''), ('stats', 'stats.html', 'Stats', ''), ('method', 'methodology.html', 'Method', ' class="opt"')]
+    nav = ''.join(f'<a href="{up}{h}"{c}{" aria-current=page" if k == active else ""}>{t}</a>' for k, h, t, c in items) + f'<a href="{SUBMIT}" rel="noopener" target="_blank">Submit</a>'
     return f'''<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>{e(title)} | {SITE}</title><meta name="description" content="{e(TAGLINE)}"><meta name="theme-color" content="#111111">
-<link rel="stylesheet" href="{up}styles.css"></head><body>
-<header class="mast"><a class="brand" href="{up}index.html">{SITE}</a><p class="tag">{e(TAGLINE)}</p><nav class="topnav">{nav}</nav></header>
-<main>{body}</main>
-<footer><p>Every entry links to its public source. Summaries are the publisher's own standfirst or a neutral restatement; nothing is estimated. Official figures: ONS, Home Office, Ministry of Justice. <a href="{up}methodology.html">Method &amp; verification</a>.</p></footer>
+<title>{e(title)} | {SITE}</title><meta name="description" content="{e(TAGLINE)}"><meta name="theme-color" content="#FAF9F6">
+<meta property="og:title" content="{e(title)} | {SITE}"><meta property="og:description" content="{e(TAGLINE)}">
+{FONTS}<link rel="stylesheet" href="{up}styles.css"></head><body data-root="{up}" data-mode="{mode}">
+<header class="top"><div class="top-in"><a class="brand" href="{up}index.html">Safer Than Ever <i>UK</i></a><nav class="nav" aria-label="Main">{nav}</nav>{SETTINGS}</div>{TABS if mode else ''}</header>
+<main class="{main_cls}">{body}</main>
+<footer><p>Every story links to its public source: police, prosecutors, courts or established newsrooms. Summaries restate the publisher's own standfirst; nothing is estimated. Official figures: ONS, Home Office, Ministry of Justice.</p><p><a href="{up}methodology.html">Method &amp; verification</a> &middot; <a href="{up}stats.html">Statistics</a> &middot; <a href="{SUBMIT}" rel="noopener" target="_blank">Submit a verified source</a></p></footer>
 <script src="{up}app.js" defer></script></body></html>'''
+
+TABS = '' # set in main()
+SETTINGS = ('<button class="setb" id="settings-btn" aria-label="Feed settings" aria-expanded="false" aria-controls="settings"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg></button>'
+            '<div class="setp" id="settings" hidden role="dialog" aria-label="Feed settings"><h2>Feed media</h2>'
+            '<label class="sw"><span>Show photos in feed</span><input type="checkbox" role="switch" id="set-photos" checked></label>'
+            '<label class="sw"><span>Show embedded videos in feed</span><input type="checkbox" role="switch" id="set-videos" checked></label>'
+            '<label class="sw"><span>Clean text-only mode<small>Headlines and summaries only</small></span><input type="checkbox" role="switch" id="set-text"></label>'
+            '<p class="note" style="padding:4px 0 10px">Saved on this device.</p></div>')
 
 def yt_id(u):
     m = re.search(r'(?:youtube\.com/(?:watch\?v=|embed/|shorts/)|youtu\.be/)([\w-]{11})', u or ''); return m and m.group(1)
@@ -73,19 +92,38 @@ def video(v):
         return f'<blockquote class="twitter-tweet" data-dnt="true"><a href="{e(u)}">{t}</a></blockquote>'
     return f'<a class="vidcard" href="{e(u)}" rel="noopener" target="_blank"><span>&#9654;</span> {t}</a>'
 
+def offence_period(i):
+    """Only when the verified summary explicitly states an earlier month + year."""
+    if i.get('stage') not in ('Convicted', 'Sentenced'): return None
+    best = None
+    for m in re.finditer(r'\b(?:in|on|between|since|during|from|of)\s+(?:\d{1,2}(?:st|nd|rd|th)?\s+)?' + MONTHS_RX + r',?\s+((?:19|20)\d\d)\b', i.get('summary') or ''):
+        ym = f"{m.group(2)}-{['January','February','March','April','May','June','July','August','September','October','November','December'].index(m.group(1))+1:02d}"
+        if ym < i['date'][:7] and (best is None or ym < best): best = ym
+    return best
+
+def ym_label(ym): return dt.date.fromisoformat(ym + '-01').strftime('%b %Y')
+
 def entry(i, depth, show_date=True):
     up = '../' * depth
+    link = f'{up}index.html#story-{e(i["id"])}'
+    tier = i['verification_tier']; n = len(i['sources'])
+    ph = f'<div class="ph"><img src="{e(i["image_url"])}" alt="{e(i.get("image_alt") or i["title"])}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></div>' if i.get('image_url') else ''
+    stamp = f'<p class="stamp">Offence: {ym_label(i["offence_period"])} &rarr; {"Sentenced" if i["stage"] == "Sentenced" else "Convicted"}: {ym_label(i["date"][:7])}</p>' if i.get('offence_period') and i.get('stage_tag') == 'Convicted' else ''
+    emb = next((v for v in i['videos'] if v.get('embeddable')), None)
+    vids = ''
+    if emb:
+        t = emb.get('embed_type'); src = emb.get('url', '')
+        if t == 'youtube': src = 'https://www.youtube-nocookie.com/embed/' + (yt_id(emb.get('embed_url') or src) or '')
+        elif t in ('iframe', 'file'): src = emb.get('embed_url') or src
+        vids = f'<div class="vslot vs-{e(t)}" data-type="{e(t)}" data-src="{e(src)}" data-title="{e(emb.get("title") or "Video")}"><span class="vload">Loading video&hellip;</span></div>'
+    elif i['videos']:
+        vids = f'<a class="vidout" href="{e(i["videos"][0]["url"])}" rel="noopener" target="_blank">&#9654;&nbsp; Watch the video at source &#8599;</a>'
     src = ' &middot; '.join(f'<a href="{e(s["url"])}" rel="noopener" target="_blank">{e(s.get("publisher") or "Source")}</a>' for s in i['sources'])
-    vids = ''.join(video(v) for v in i['videos'])
-    tier = i['verification_tier']
-    meta = [f'<span class="pill c-{i["category"]}">{CAT[i["category"]]}</span>', f'<span class="pill st">{e(i["stage"])}</span>', f'<span class="pill {tier}">{TIER[tier]}</span>']
-    if i['videos']: meta.append('<span class="pill vid-p">&#9654; Video</span>')
-    d = f'<a class="date" href="{up}days/{i["date"]}.html">{fmt_short(i["date"])}</a> &middot; ' if show_date else ''
-    sent = f'<p class="sent"><b>Outcome:</b> {e(i["sentence"])}</p>' if i.get('sentence') else ''
-    if i.get('prosecution_status'): sent += f'<p class="sent ps"><b>Status:</b> {e(PSTATUS.get(i["prosecution_status"], i["prosecution_status"]))}</p>'
-    return f'''<article class="entry" id="{e(i["id"])}" data-cat="{i["category"]}" data-nation="{e(i["nation"])}" data-region="{e(i["region"])}" data-stage="{i["stage"]}" data-tier="{tier}" data-video="{1 if i["videos"] else 0}">
-<div class="meta">{''.join(meta)}</div><h3>{e(i["title"])}</h3><p class="where">{d}{e(i.get("location") or i["region"])} &middot; {e(i["region"])}, {e(i["nation"])}</p>
-<p>{e(i.get("summary"))}</p>{sent}{vids}<p class="src">Sources: {src}</p></article>'''
+    d = f'<time class="d">{fmt_short(i["date"])}</time>'
+    return f'''<article class="post{" hasv" if emb else ""}" id="{e(i["id"])}"><div class="meta"><span class="st st-{e(i.get("stage_tag","Fresh"))}">{e(i.get("stage_tag","Fresh"))}</span><span class="dot{" tier1" if tier == "tier1_official" else ""}">{TIER[tier]}</span><span class="dot">{e(i.get("location") or i["region"])}</span>{d}</div>
+<h3><a href="{link}" style="text-decoration:none">{e(i["title"])}</a></h3><p class="ex">{e(i.get("summary"))}</p>{vids}{ph}{stamp}
+<div class="acts"><a href="{link}" style="padding:0 8px;height:36px;display:inline-flex;align-items:center">Open story{f" &middot; {n} sources" if n > 1 else ""}</a><button data-save="{e(i["id"])}" aria-pressed="false" class="r"><span aria-hidden="true">&#9734;</span><span>Save</span></button><button data-share="{e(i["id"])}" data-title="{e(i["title"])}"><span aria-hidden="true">&#8599;</span><span>Share</span></button></div>
+<p class="note">Sources: {src}</p></article>'''
 
 def svg_chart(series_list, title, unit, milestones=(), w=460, h=230):
     pts_all = [p for s in series_list for p in s['points']]
@@ -138,25 +176,64 @@ def main():
     for i in inc:
         by_day.setdefault(i['date'], []).append(i); by_week.setdefault(wk(i['date']), []).append(i); by_month.setdefault(i['date'][:7], []).append(i)
     days, months = sorted(by_day, reverse=True), sorted(by_month, reverse=True)
-    # search index (works on file:// and https)
-    idx = [{'i': i['id'], 'd': i['date'], 't': i['title'], 'c': i['category'], 'n': i['nation'], 'r': i['region'], 's': i['stage'], 'v': i['verification_tier'], 'x': 1 if i['videos'] else 0, 'l': i.get('location') or '', 'p': ' '.join(s.get('publisher', '') for s in i['sources'])} for i in inc]
+    for i in inc:
+        i['offence_period'] = offence_period(i)
+        if not i['offence_period']: i.pop('offence_period')
+        i.pop('image_checked', None)
+    # monthly shards (the feed streams these) + compact search index for the whole archive
+    shard = DATA / 'incidents'; shard.mkdir(exist_ok=True)
+    for f in shard.glob('*.json'): f.unlink()
+    for m in months:
+        (shard / f'{m}.json').write_text(json.dumps({'month': m, 'count': len(by_month[m]), 'incidents': by_month[m]}, ensure_ascii=False, separators=(',', ':')))
+    idx = [{'i': i['id'], 'd': i['date'], 't': i['title'], 'c': i['category'], 'n': i['nation'], 'r': i['region'], 'g': i.get('stage_tag', 'Fresh'), 'v': i['verification_tier'],
+            'x': 1 if i['videos'] else 0, 'e': 1 if i.get('has_embed') else 0, 'l': i.get('location') or '', 'p': ' '.join(s.get('publisher', '') for s in i['sources']), 'k': (i.get('summary') or '')[:160]} for i in inc]
     (DATA / 'search-index.js').write_text('window.STEUK_INDEX=' + json.dumps(idx, ensure_ascii=False, separators=(',', ':')) + ';')
-    pr = stats['ons_crime']['police_recorded_crime']; cs = stats['ons_crime']['csew']
-    sr = stats.get('series', {})
-    strip = [('CSEW violence (YE Jun 2026)', f"{cs['violence_with_or_without_injury_incidents']:,}", 'survey estimate'),
-             ('Police-recorded homicide', f"{pr['homicide']:,}", 'YE Jun 2026'),
-             ('Knife / sharp instrument offences', f"{pr['knife_or_sharp_instrument_offences']:,}", 'YE Jun 2026'),
-             ('Charge / summons rate', f"{sr['charge_rate']['points'][-1]['value']}%" if 'charge_rate' in sr else '', 'YE Jun 2026'),
-             ('Prison population', '86,796', 'w/c 7 Dec 2026 (capacity 89,083)')]
-    strip_html = '<section class="strip">' + ''.join(f'<a href="stats.html" class="kpi"><b>{v}</b><span>{e(k)}</span><small>{e(n)}</small></a>' for k, v, n in strip) + '</section>'
+    g = stats.get('outcomes_gap', {}); ov = g.get('overall_volumes_ye_jun_2026', {})
+    chg = round(100 * ov['charged_summonsed'] / ov['total_offences'], 1) if ov else None
+    nos = round(100 * ov['no_suspect_identified'] / ov['total_offences'], 1) if ov else None
+    print(f'outcomes strip: charged {chg}% / no suspect {nos}%')
+    global TABS
+    pr = stats['ons_crime']['police_recorded_crime']; cs = stats['ons_crime']['csew']; sr = stats.get('series', {})
     counts = {}
     for i in inc: counts[i['date'][:4]] = counts.get(i['date'][:4], 0) + 1
-    jump = '<nav class="jump" aria-label="Editions by month">' + ''.join(f'<a href="months/{m}.html">{dt.date.fromisoformat(m+"-01").strftime("%b %Y")} <small>{len(by_month[m])}</small></a>' for m in months) + '</nav>'
-    recent = inc[:60]
-    body = f'''{strip_html}<section class="intro"><h1>The archive</h1><p><b>{len(inc):,}</b> sourced entries from {fmt_short(inc[-1]["date"])} to {fmt_short(inc[0]["date"])} &middot; {sum(1 for i in inc if i["verification_tier"]=="tier1_official"):,} from official bodies &middot; {sum(1 for i in inc if i["videos"])} with video.</p>{jump}</section>
-{filters()}<div id="results" class="results" hidden></div><section id="recent"><h2 class="sec">Latest 60 entries</h2>{''.join(entry(i, 0) for i in recent)}<p class="more"><a href="months/index.html">All monthly editions &rarr;</a></p></section>
-<script src="data/search-index.js" defer></script>'''
-    (ROOT / 'index.html').write_text(page('Front page', body, 0, 'home'))
+    tag_n = {}
+    for i in inc: tag_n[i.get('stage_tag')] = tag_n.get(i.get('stage_tag'), 0) + 1
+    TABS = ('<nav class="tabs" aria-label="Quick views"><button class="tab" data-tab="latest" aria-pressed="true">Latest</button>'
+            f'<button class="tab" data-tab="fresh" aria-pressed="false">Breaking / Fresh <span class="n">{tag_n.get("Breaking",0)+tag_n.get("Fresh",0)}</span></button>'
+            f'<button class="tab" data-tab="convicted" aria-pressed="false">Convicted <span class="n">{tag_n.get("Convicted",0)}</span></button>'
+            '{VIDTAB}<button class="tab" data-tab="saved" aria-pressed="false">Saved <span class="n" id="saved-n"></span></button>'
+            '<button class="tab" id="tab-filters">Region &amp; filters</button></nav>')
+    opt = lambda vals: ''.join(f'<option value="{e(k)}">{e(v)}</option>' for k, v in vals)
+    regions = sorted({i['region'] for i in inc}, key=lambda r: (r == 'UK-wide / unspecified', r))
+    years = sorted({i['date'][:4] for i in inc}, reverse=True)
+    def shell(mode):
+        vid = mode == 'videos'
+        strip = (f'<div class="strip" id="strip" role="note"><span>England &amp; Wales outcomes: <b>{chg}%</b> charged &middot; <b>{nos}%</b> no suspect identified (Home Office, YE Jun 2026) &middot; <a href="stats.html">Full stats &rarr;</a></span><button class="x" aria-label="Dismiss">&times;</button></div>') if chg else ''
+        return f'''<h1 class="sr" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">{"Video stories" if vid else "Latest UK crime and court reports"}</h1>
+<div class="sbar"><input id="q" type="search" placeholder="{"Search video stories" if vid else "Search names, places, offences"}" aria-label="Search the archive" autocomplete="off" enterkeyhint="search"><button class="fbtn" id="fbtn" aria-expanded="false" aria-controls="drawer">Filters<b id="fcount"></b></button></div>
+<div class="drawer" id="drawer" hidden>
+<div class="seg" id="seg" role="group" aria-label="Time period"><button data-t="all" aria-pressed="true">All</button><button data-t="day" aria-pressed="false">Day</button><button data-t="week" aria-pressed="false">Week</button><button data-t="month" aria-pressed="false">Month</button><button data-t="year" aria-pressed="false">Year</button></div>
+<label id="w-day" hidden>Day<input id="f-day" type="date" min="{inc[-1]["date"]}" max="{inc[0]["date"]}"></label>
+<label id="w-week" hidden>Week containing<input id="f-week" type="date" min="{inc[-1]["date"]}" max="{inc[0]["date"]}"></label>
+<label id="w-month" hidden>Month<select id="f-month"><option value="">Choose a month</option>{opt((m, f"{month_name(m)} ({len(by_month[m])})") for m in months)}</select></label>
+<label id="w-year" hidden>Year<select id="f-year"><option value="">Choose a year</option>{opt((y, y) for y in years)}</select></label>
+<label>Region / police force area<select id="f-region"><option value="">All of the UK</option>{opt((r, REGION_LABEL.get(r, r)) for r in regions)}</select></label>
+<p class="note">Outcome context (England &amp; Wales only, not per force): {chg}% of recorded offences charged/summonsed; {nos}% closed with no suspect identified. Source: Home Office Crime Outcomes, YE June 2026.</p>
+<div class="g2"><label>Stage<select id="f-stage"><option value="">All stages</option><option value="Breaking">Breaking</option><option value="BF">Breaking + Fresh</option><option value="Fresh">Fresh</option><option value="Charged">Charged</option><option value="Convicted">Convicted</option><option value="Appeal">Appeal</option></select></label>
+<label>Verification<select id="f-tier"><option value="">All tiers</option>{opt(TIER.items())}</select></label></div>
+<label>Category<select id="f-cat"><option value="">All categories</option>{opt(CAT.items())}</select></label>
+<div class="drow">{"" if vid else '<label class="chk"><input id="f-video" type="checkbox"> Video only</label>'}<button class="lnk" id="clear" type="button">Clear all</button></div></div>
+{strip}<div class="status" id="status" aria-live="polite"></div>
+<div class="datepill" id="datepill" aria-hidden="true"><span></span></div>
+<div id="feed" class="feed"></div><div id="sentinel"></div>
+<div class="modal" id="story" hidden role="dialog" aria-modal="true" aria-labelledby="story-title"><div class="bd"></div><div class="sheet"></div></div>
+<script src="data/search-index.js"></script>'''
+    tabs0 = TABS
+    TABS = tabs0.replace('{VIDTAB}', '<a class="tab" href="videos.html">Videos</a>')
+    (ROOT / 'index.html').write_text(page('Latest', shell('feed'), 0, 'feed', mode='feed'))
+    TABS = tabs0.replace('{VIDTAB}', '<a class="tab" href="index.html">All stories</a>').replace('data-tab="latest" aria-pressed="true">Latest', f'data-tab="latest" aria-pressed="true">All videos <span class="n">{sum(1 for i in inc if i.get("has_embed"))}</span>')
+    (ROOT / 'videos.html').write_text(page('Videos', shell('videos'), 0, 'videos', mode='videos'))
+    TABS = ''
     for k, d in enumerate(days):
         nav = '<nav class="pn">' + (f'<a href="{days[k+1]}.html">&larr; {fmt_short(days[k+1])}</a>' if k + 1 < len(days) else '<span></span>') + f'<a href="../weeks/{wk(d)}.html">Week</a><a href="../months/{d[:7]}.html">Month</a>' + (f'<a href="{days[k-1]}.html">{fmt_short(days[k-1])} &rarr;</a>' if k else '<span></span>') + '</nav>'
         b = f'<h1 class="ed">{fmt(d)}</h1><p class="sub">Daily edition &middot; {len(by_day[d])} entr{"y" if len(by_day[d])==1 else "ies"}</p>{nav}' + ''.join(entry(i, 1, False) for i in by_day[d]) + nav
@@ -173,7 +250,7 @@ def main():
         items = by_month[m]; cc = {}
         for i in items: cc[i['category']] = cc.get(i['category'], 0) + 1
         nav = '<nav class="pn">' + (f'<a href="{months[k+1]}.html">&larr; {month_name(months[k+1])}</a>' if k + 1 < len(months) else '<span></span>') + '<a href="index.html">All months</a>' + (f'<a href="{months[k-1]}.html">{month_name(months[k-1])} &rarr;</a>' if k else '<span></span>') + '</nav>'
-        summ = '<p class="cats">' + ' '.join(f'<span class="pill c-{c}">{CAT[c]} {n}</span>' for c, n in sorted(cc.items(), key=lambda x: -x[1])) + '</p>'
+        summ = '<p class="cats">' + ' '.join(f'<span>{CAT[c]} <b class="num">{n}</b></span>' for c, n in sorted(cc.items(), key=lambda x: -x[1])) + '</p>'
         grp = {}
         for i in items: grp.setdefault(i['date'], []).append(i)
         b = f'<h1 class="ed">{month_name(m)}</h1><p class="sub">Monthly edition &middot; {len(items)} entries &middot; {sum(1 for i in items if i["videos"])} with video</p>{summ}{ctx}{nav}' + ''.join(f'<h2 class="sec"><a href="../days/{d}.html">{fmt(d)}</a></h2>' + ''.join(entry(i, 1, False) for i in grp[d]) for d in sorted(grp, reverse=True)) + nav
@@ -183,6 +260,7 @@ def main():
     mi += '<h2 class="sec">Weekly editions</h2><ul class="mlist">' + ''.join(f'<li><a href="../weeks/{w}.html">{wk_label(w)}</a> <small>{len(by_week[w])}</small></li>' for w in wks) + '</ul>'
     (ROOT / 'months' / 'index.html').write_text(page('Editions', mi, 1, 'months'))
     build_stats(stats); build_method(stats, inc)
+    doc['incidents'] = inc; doc['count'] = len(inc); (DATA / 'incidents.json').write_text(json.dumps(doc, ensure_ascii=False, indent=1))
     check_links()
     print(f'OK: {len(inc)} entries, {len(days)} day pages, {len(wks)} week pages, {len(months)} month pages')
 

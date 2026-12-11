@@ -354,7 +354,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--dry-run', action='store_true'); ap.add_argument('--rebuild', action='store_true')
     ap.add_argument('--days', type=int, default=14); ap.add_argument('--backfill', choices=['cps', 'judiciary-scot'])
-    ap.add_argument('--since', default='2024-01-01')
+    ap.add_argument('--since', default='2024-01-01'); ap.add_argument('--no-photos', action='store_true')
     a = ap.parse_args()
     doc = load_incidents(); ded = Deduper(doc['incidents'])
     if a.backfill == 'cps':
@@ -367,7 +367,15 @@ def main():
     for i in added[:15]:
         print(' ', i['date'], i['category'], i['region'], '|', i['title'][:90])
     if not a.dry_run and added:
-        doc['incidents'].extend(added); save_incidents(doc)
+        doc['incidents'].extend(added)
+        import dedupe                                   # cluster duplicates, stage tags, Convicted<->Fresh links
+        dedupe.process(doc, audit_since=(dt.date.today() - dt.timedelta(days=a.days)).isoformat())
+        import audit_videos                              # embeddable: true/false on every video
+        audit_videos.audit(doc['incidents'])
+        if not a.no_photos:
+            import enrich_photos                         # og:image / twitter:image / JSON-LD case photos for new stories
+            enrich_photos.enrich(doc['incidents'], only_missing=True, max_items=300, budget_s=180)
+        save_incidents(doc)
         print('saved ->', DATA / 'incidents.json', f"({len(doc['incidents'])} total)")
     if a.rebuild and not a.dry_run:
         subprocess.run([sys.executable, str(ROOT / 'build.py')], check=True)
