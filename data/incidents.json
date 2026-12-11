@@ -1,0 +1,508 @@
+{
+  "schema_version": "1.0",
+  "generated": "2026-12-11",
+  "sort": "newest first by date, then reported_date",
+  "incidents": [
+    {
+      "id": "2026-12-11-snaresbrook-mobile-armoury",
+      "date": "2026-12-11",
+      "date_basis": "sentencing",
+      "reported_date": "2026-12-11",
+      "location": "Snaresbrook Crown Court (defendants from Romford)",
+      "region": "London",
+      "nation": "England",
+      "category": "Firearms and drugs",
+      "title": "Man and stepson jailed over 'mobile armoury' converting imitation firearms",
+      "summary": "Hizekiah Roberts, 50, and John Parker, 30, of Romford, who converted imitation firearms into working weapons from a Ford Transit van and were involved in drug production and dealing, were each jailed for 14 years and six months at Snaresbrook Crown Court. Both pleaded guilty after their trial began to firearms and drugs conspiracy offences.",
+      "stage": "Sentenced",
+      "sentence": "14 years and 6 months' imprisonment each",
+      "sources": [
+        {
+          "title": "Man and stepson jailed over 'mobile armoury' run from van",
+          "publisher": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/crwy4k4q4dego",
+          "published_date": "2026-12-11"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "2026-12-10-poole-armed-robbery",
+      "date": "2026-12-10",
+      "date_basis": "report date (sentencing date not stated)",
+      "reported_date": "2026-12-10",
+      "location": "Winchester Crown Court (offences in Poole, Corfe Mullen, Lytchett Minster and Ringwood)",
+      "region": "South West",
+      "nation": "England",
+      "category": "Robbery",
+      "title": "Three men jailed after Poole shop worker repels armed raider",
+      "summary": "Three men from Poole were jailed at Winchester Crown Court after a masked raid at a Premier shop in Sea View Road, Poole, on 30 July, during which Matthew Baker, 39, brandished an imitation firearm and was fought off by a shop worker. The men were involved in further offences that evening and earlier raids. All three pleaded guilty to attempted robbery and making off without payment, with further guilty pleas.",
+      "stage": "Sentenced (guilty pleas)",
+      "sentence": "Baker: 11 years 3 months plus 4-year extended sentence; Freddie Gooderson: 8 years 3 months plus 3-year extension; Robert Neck: 3 years 9 months",
+      "sources": [
+        {
+          "title": "Men jailed after shop worker repels armed raider",
+          "publisher": "BBC News",
+          "url": "https://www.bbc.com/news/articles/cknv49mpr2ero",
+          "published_date": "2026-12-10"
+        }
+      ],
+      "videos": [
+        {
+          "platform": "news",
+          "url": "https://www.bbc.com/news/articles/cknv49mpr2ero",
+          "embed_url": null,
+          "title": "BBC News: 'Watch: A shop worker fought off masked robbers' (video on article page)"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-newcastle-wansell-life",
+      "date": "2026-12-10",
+      "date_basis": "sentencing (article date)",
+      "reported_date": "2026-12-10",
+      "location": "Newcastle Crown Court",
+      "region": "North East",
+      "nation": "England",
+      "category": "Sexual offences",
+      "title": "Life sentence for Newcastle man who filmed himself raping and abusing children",
+      "summary": "Ian Wansell, 39, admitted offences including child rape and sexual assault after police seized his phone in March and found videos he had recorded. He had previous convictions from 2013 for making and possessing indecent images of children. Newcastle Crown Court gave him a life sentence with a minimum term of 12 years and 206 days, and ordered him to sign the sex offenders register for life.",
+      "stage": "Sentenced (guilty pleas)",
+      "sentence": "Life imprisonment, minimum term 12 years and 206 days; sex offenders register for life",
+      "sources": [
+        {
+          "title": "Life sentence for 'vile' paedophile who filmed rape",
+          "publisher": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cme87k2978keo",
+          "published_date": "2026-12-10"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "2026-12-10-glasgow-kippen-murder",
+      "date": "2026-12-10",
+      "date_basis": "sentencing",
+      "reported_date": "2026-12-10",
+      "location": "High Court in Glasgow (offence in Uddingston, October 2024)",
+      "region": "Scotland",
+      "nation": "Scotland",
+      "category": "Murder / homicide",
+      "title": "Life sentence for murder of David Graham in Uddingston",
+      "summary": "At the High Court in Glasgow, Lord Harrower sentenced Liam Kippen, found guilty by a jury of murdering David Graham, to life imprisonment with the punishment part set at 22 years. The sentencing statement describes Kippen striking Mr Graham on the neck with a machete in Generalsgate, Uddingston, on 6 October 2024. Hue McBean and James Cairney were each sentenced to two years' imprisonment for attempting to defeat the ends of justice.",
+      "stage": "Sentenced (convicted after trial)",
+      "sentence": "Life imprisonment, punishment part 22 years (Kippen); 2 years each (McBean and Cairney)",
+      "sources": [
+        {
+          "title": "HMA v Liam Kippen, Hue McBean and James Cairney - sentencing statement",
+          "publisher": "Judiciary of Scotland",
+          "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2026/12/10/hma-v-liam-kippen--hue-mcbean-and-james-cairney",
+          "published_date": "2026-12-10"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "2026-12-10-edinburgh-nicoll-sexual-offences",
+      "date": "2026-12-10",
+      "date_basis": "sentencing",
+      "reported_date": "2026-12-10",
+      "location": "High Court in Edinburgh",
+      "region": "Scotland",
+      "nation": "Scotland",
+      "category": "Sexual offences",
+      "title": "Extended 16-year sentence for man convicted of rape and sexual assault of girls",
+      "summary": "At the High Court in Edinburgh, Lord Stuart imposed an extended sentence of 16 years on Kevin Nicoll, who was found guilty on 28 October 2026 of nine charges including two of rape and charges of sexually assaulting girls. He will spend nine years in custody and a further seven years under supervision in the community.",
+      "stage": "Sentenced (convicted after trial)",
+      "sentence": "Extended sentence of 16 years (9 years custody, 7 years supervision)",
+      "sources": [
+        {
+          "title": "HMA v Kevin Nicoll - sentencing statement",
+          "publisher": "Judiciary of Scotland",
+          "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2026/12/10/hma-v-kevin-nicoll",
+          "published_date": "2026-12-10"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "2026-12-09-tonyrefail-stabbing",
+      "date": "2026-12-09",
+      "date_basis": "sentencing",
+      "reported_date": "2026-12-10",
+      "location": "Cardiff Crown Court (offence in Tonyrefail, July 2025)",
+      "region": "Wales",
+      "nation": "Wales",
+      "category": "Knife crime",
+      "title": "Two men jailed following stabbing in Tonyrefail",
+      "summary": "Damian Beach, 26, of Pontypridd, and Paul Beach, 46, of Porth, were sentenced at Cardiff Crown Court on Wednesday 9 December 2026 over a stabbing on Caer Gwerlas, Tonyrefail, in July 2025, in which the victim suffered multiple stab wounds. Damian pleaded guilty to wounding/inflicting GBH without intent and affray; Paul pleaded guilty to wounding with intent (section 18), affray and possession of a knife in a public place.",
+      "stage": "Sentenced (guilty pleas)",
+      "sentence": "Damian Beach: 2 years 3 months; Paul Beach: 4 years 6 months",
+      "sources": [
+        {
+          "title": "Two men jailed following stabbing in Tonyrefail",
+          "publisher": "South Wales Police",
+          "url": "https://www.south-wales.police.uk/news/south-wales/news/2026/december/two-men-jailed-following-stabbing-in-tonyrefail/",
+          "published_date": "2026-12-10"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "2026-12-09-denmead-attempted-abduction",
+      "date": "2026-12-09",
+      "date_basis": "incident",
+      "reported_date": "2026-12-10",
+      "location": "Creech Wood, Denmead, near Portsmouth",
+      "region": "South East",
+      "nation": "England",
+      "category": "Attempted abduction",
+      "title": "Man sought after attempted abduction of one-year-old in Creech Wood, Denmead",
+      "summary": "Hampshire and Isle of Wight Constabulary said that at about 13:00 on Wednesday 9 December 2026, a woman walking in Creech Wood, Denmead, with three young children was approached by an unknown man with an off-lead brown dog. He reportedly tried to take a one-year-old girl from the woman and assaulted her after she told him to get off, then left when another dog walker came into view. Police described the suspect and appealed for witnesses, the intervening dog walker, a woman who spoke to the victim afterwards, and dashcam footage. Reference 44260601890.",
+      "stage": "Reported; under investigation; witness appeal",
+      "sentence": null,
+      "sources": [
+        {
+          "title": "Witness appeal after attempted abduction in Creech Wood",
+          "publisher": "Hampshire and Isle of Wight Constabulary",
+          "url": "https://www.hampshire.police.uk/news/hampshire/news/appeals/2026/december/witness-appeal-after-attempted-abduction-in-creech-wood/",
+          "published_date": "2026-12-10"
+        },
+        {
+          "title": "Two potential witnesses sought in Denmead attempted abduction investigation",
+          "publisher": "Hampshire and Isle of Wight Constabulary",
+          "url": "https://www.hampshire.police.uk/news/hampshire/news/appeals/2026/december/two-potential-witnesses-sought-in-denmead-attempted-abduction-investigation/",
+          "published_date": "2026-12-11"
+        },
+        {
+          "title": "Man attempts to abduct one-year-old from childminder",
+          "publisher": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c3grekgen7lwo",
+          "published_date": "2026-12-10"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "2026-12-09-omagh-sexual-assault",
+      "date": "2026-12-09",
+      "date_basis": "sentencing (PSNI publication date)",
+      "reported_date": "2026-12-09",
+      "location": "Dungannon Crown Court (Omagh area)",
+      "region": "Northern Ireland",
+      "nation": "Northern Ireland",
+      "category": "Sexual offences",
+      "title": "Omagh man, 69, sentenced for serious sexual assault",
+      "summary": "David Dowdalls, 69, was sentenced at Dungannon Crown Court for sexual assault by penetration. The PSNI said the victim reported in May 2022 that she awoke to being penetrated without consent. He received two years and three months, half on remand and half on licence, and will be on the Sexual Offender Register and subject to a Sexual Offences Prevention Order for 10 years.",
+      "stage": "Sentenced",
+      "sentence": "2 years 3 months (half in custody, half on licence); 10-year Sexual Offender Register and SOPO",
+      "sources": [
+        {
+          "title": "69 year old Omagh man sentenced for serious sexual assault",
+          "publisher": "PSNI",
+          "url": "https://www.psni.police.uk/latest-news/69-year-old-omagh-man-sentenced-serious-sexual-assault",
+          "published_date": "2026-12-09"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "2026-12-09-middlesbrough-racist-stabbing",
+      "date": "2026-12-09",
+      "date_basis": "report date (sentencing date not stated)",
+      "reported_date": "2026-12-09",
+      "location": "Teesside Crown Court (offence in Middlesbrough, June 2026)",
+      "region": "North East",
+      "nation": "England",
+      "category": "Knife crime",
+      "title": "Paroled killer jailed for racist stabbing of Middlesbrough taxi driver",
+      "summary": "Ian Hewitt, 57, who was on licence from a life sentence for manslaughter imposed in 2001, stabbed a taxi driver four or five times through his car window in Middlesbrough at about 01:20 on 13 June 2026, causing injuries including a punctured lung. Messages found on his phone showed the attack was motivated by racial hostility. He admitted intentional wounding and possessing a knife and was jailed for nine years at Teesside Crown Court.",
+      "stage": "Sentenced (guilty pleas)",
+      "sentence": "9 years' imprisonment",
+      "sources": [
+        {
+          "title": "Paroled killer stabbed taxi driver in racist attack",
+          "publisher": "BBC News",
+          "url": "https://www.bbc.com/news/articles/cmjeqpg17kl7o",
+          "published_date": "2026-12-09"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "2026-12-07-telford-bonfire-stabbing",
+      "date": "2026-12-07",
+      "date_basis": "sentencing",
+      "reported_date": "2026-12-09",
+      "location": "Stafford Crown Court (offence at Donnington Bonfire, Telford, November 2025)",
+      "region": "West Midlands",
+      "nation": "England",
+      "category": "Knife crime",
+      "title": "Man jailed for stabbing at Telford bonfire",
+      "summary": "Abubakar Saleem, 22, of Wellington, was jailed at Stafford Crown Court on Monday 7 December 2026 after pleading guilty to GBH with intent. On 8 November 2025 at the Donnington Bonfire he put on a balaclava and repeatedly stabbed a man he did not know; he was initially charged with attempted murder, later changed to GBH with intent. No motive was established.",
+      "stage": "Sentenced (guilty plea)",
+      "sentence": "4 years 11 months' custody; 7-year restraining order",
+      "sources": [
+        {
+          "title": "Man jailed for stabbing at Telford bonfire",
+          "publisher": "West Mercia Police",
+          "url": "https://www.westmercia.police.uk/news/west-mercia/news/2026/december/man-jailed-for-stabbing-at-telford-bonfire/",
+          "published_date": "2026-12-09"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "2026-12-07-streatham-attempted-abduction",
+      "date": "2026-12-07",
+      "date_basis": "incident",
+      "reported_date": "2026-12-09",
+      "location": "Leigham Court Road, Streatham, Lambeth",
+      "region": "London",
+      "nation": "England",
+      "category": "Attempted abduction",
+      "title": "Man allegedly tries to abduct three-year-old girl walking with her mother in Streatham",
+      "summary": "At about 17:50 on Monday 7 December 2026, on Leigham Court Road in Streatham, a man in dark clothing approached a mother walking home with her three-year-old daughter and a baby in a buggy, and reportedly grabbed the girl. The mother pulled her daughter away; the man then kicked the mother and, according to the mother and LBC, the child, before walking away towards Streatham High Road. The Metropolitan Police said no arrests had been made and enquiries were ongoing, and later released CCTV and issued an urgent appeal. Police said the girl was physically unharmed. Police reference 5583/07DEC (also given as 5583/07DEC26).",
+      "stage": "Reported; under investigation; no arrests",
+      "sentence": null,
+      "priority": true,
+      "sources": [
+        {
+          "title": "Police issue urgent CCTV appeal after man allegedly tries to abduct three-year-old girl in south London",
+          "publisher": "LBC",
+          "url": "https://www.lbc.co.uk/article/streatham-child-abduction-watch-5HjdpJc_2/",
+          "published_date": "2026-12-11"
+        },
+        {
+          "title": "Shocking moment man 'tries to abduct' girl, 3, walking with mum on busy south London street",
+          "publisher": "Evening Standard",
+          "url": "https://www.standard.co.uk/news/crime/attempted-abduction-video-child-south-london-streatham-b1308699.html",
+          "published_date": "2026-12-11"
+        },
+        {
+          "title": "Met Police issues urgent witness appeal after attempted abduction of a three-year-old girl in Leigham Court Road, Streatham",
+          "publisher": "Brixton Buzz",
+          "url": "https://www.brixtonbuzz.com/2026/12/met-police-issues-urgent-witness-appeal-after-attempted-abduction-of-a-three-year-old-girl-in-leigham-court-road-streatham/",
+          "published_date": "2026-12-09"
+        }
+      ],
+      "videos": [
+        {
+          "platform": "x",
+          "url": "https://x.com/LBC/status/2131362110848549310",
+          "embed_url": null,
+          "title": "LBC on X: CCTV footage of the moment a man attempted to abduct a three-year-old girl in Streatham (11 Dec 2026)"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/LBC/status/2131306344489595064",
+          "embed_url": null,
+          "title": "LBC on X: Watch the shocking moment a man tries to abduct three-year-old girl (11 Dec 2026)"
+        },
+        {
+          "platform": "news",
+          "url": "https://www.lbc.co.uk/article/streatham-child-abduction-watch-5HjdpJc_2/",
+          "embed_url": null,
+          "title": "LBC article containing the CCTV footage"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-cheshire-drinkwater",
+      "date": "2026-12-07",
+      "date_basis": "sentencing",
+      "reported_date": "2026-12-08",
+      "location": "Chester Crown Court (offences in Northwich and Winsford)",
+      "region": "North West",
+      "nation": "England",
+      "category": "Sexual offences",
+      "title": "Sandbach man jailed for 12 years for rape and sexual abuse of a child",
+      "summary": "Thomas Drinkwater, 33, of Sandbach, was sentenced to 12 years at Chester Crown Court on Monday 7 December 2026. He had been found guilty of one count of causing/inciting a girl to engage in sexual activity and five counts of rape, relating to abuse of a child in 2007 and 2008 reported by the victim in 2021. He must sign the Sex Offender Register indefinitely and is subject to a restraining order.",
+      "stage": "Sentenced (convicted after trial)",
+      "sentence": "12 years' imprisonment; Sex Offender Register indefinitely; restraining order",
+      "sources": [
+        {
+          "title": "Man jailed for rape and sexual abuse",
+          "publisher": "Cheshire Constabulary",
+          "url": "https://www.cheshire.police.uk/news/cheshire/news/articles/2026/12/man-jailed-for-rape-and-sexual-abuse/",
+          "published_date": "2026-12-08"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "2026-12-05-falmouth-disorder",
+      "date": "2026-12-05",
+      "date_basis": "incident",
+      "reported_date": "2026-12-11",
+      "location": "Market Street, Falmouth",
+      "region": "South West",
+      "nation": "England",
+      "category": "Public disorder",
+      "title": "Two arrested after 'large-scale disorder' in Falmouth town centre",
+      "summary": "Devon and Cornwall Police were called at about 22:05 on Saturday 5 December 2026 to a report of large-scale disorder in Market Street, Falmouth, where footage showed a crowd around a street fight. A woman in her 30s was arrested on suspicion of assault occasioning actual bodily harm, assault of an emergency worker and possession of a Class B drug, and a man in his 30s on suspicion of two assaults occasioning actual bodily harm. Both were released on police bail; two victims sustained minor injuries.",
+      "stage": "Arrested; released on police bail",
+      "sentence": null,
+      "sources": [
+        {
+          "title": "Chaotic scenes in video of 'large disorder' in Falmouth town centre as arrests made",
+          "publisher": "Cornwall Live",
+          "url": "https://www.cornwalllive.com/news/cornwall-news/chaotic-scenes-video-large-disorder-11273413",
+          "published_date": "2026-12-11"
+        }
+      ],
+      "videos": [
+        {
+          "platform": "news",
+          "url": "https://www.cornwalllive.com/news/cornwall-news/chaotic-scenes-video-large-disorder-11273413",
+          "embed_url": null,
+          "title": "Cornwall Live: video of the disorder in Falmouth (hosted on the article page)"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-wolverhampton-benjamin-day",
+      "date": "2026-12-04",
+      "date_basis": "sentencing",
+      "reported_date": "2026-12-04",
+      "location": "Wolverhampton Crown Court (offence in Tividale)",
+      "region": "West Midlands",
+      "nation": "England",
+      "category": "Murder / homicide",
+      "title": "Forensics student jailed for life for murder of Maria Saceanu",
+      "summary": "Benjamin Day, 20, of Redditch, admitted murdering 24-year-old Maria Saceanu, whom he lured to an Airbnb in Tividale that he had prepared with plastic sheeting, modelled on the TV series Dexter. He changed his plea to guilty on the second day of his trial in October. On 4 December 2026 he was sentenced to custody for life with a minimum term of 25 years and eight months, reduced to 24 years and 264 days for time on remand.",
+      "stage": "Sentenced (guilty plea)",
+      "sentence": "Custody for life, minimum term 25 years 8 months (24 years 264 days after remand credit)",
+      "sources": [
+        {
+          "title": "Man jailed for murdering woman, 24, in attack copying Dexter TV show",
+          "publisher": "BBC News",
+          "url": "https://www.bbc.com/news/articles/c98r7mne5pxyo",
+          "published_date": "2026-12-04"
+        },
+        {
+          "title": "R v Benjamin Day - sentencing remarks, Wolverhampton Crown Court, 4 December 2026",
+          "publisher": "Judiciary of England and Wales",
+          "url": "https://www.judiciary.uk/wp-content/uploads/2026/12/R-v-Benjamin-Day.pdf",
+          "published_date": "2026-12-04"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "2026-12-04-stockton-robbery-spree",
+      "date": "2026-12-04",
+      "date_basis": "sentencing (article date)",
+      "reported_date": "2026-12-04",
+      "location": "Teesside Crown Court (offences in Stockton, September 2026)",
+      "region": "North East",
+      "nation": "England",
+      "category": "Robbery",
+      "title": "Robber who stabbed shopkeeper during Stockton spree jailed for 10 years",
+      "summary": "Jack Wells, 24, carried out a three-day series of armed robberies of shops, takeaways and a Post Office in Stockton between 7 and 9 September 2026, carrying weapons including a knife, screwdriver and claw hammer, hours after being released on bail by magistrates. A woman who tried to stop him was slashed three times on the arm. He admitted 15 counts including robbery, unlawful wounding and attempting to inflict GBH, and was jailed for 10 years at Teesside Crown Court.",
+      "stage": "Sentenced (guilty pleas)",
+      "sentence": "10 years' imprisonment",
+      "sources": [
+        {
+          "title": "Robber stabbed 'brave' shopkeeper in spree",
+          "publisher": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm5y15vgnz09o",
+          "published_date": "2026-12-04"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "2026-12-03-skegness-officer-stabbing",
+      "date": "2026-12-03",
+      "date_basis": "court appearance (report date)",
+      "reported_date": "2026-12-03",
+      "location": "South Parade, Skegness; Lincoln Magistrates' Court",
+      "region": "East Midlands",
+      "nation": "England",
+      "category": "Knife crime",
+      "title": "Man in court over stabbing of Lincolnshire Police officer in Skegness",
+      "summary": "Otis Bloodworth, 47, of South Parade, Skegness, was charged with attempted murder, grievous bodily harm, two counts of threats to kill and assaulting an emergency worker after two officers were sent to a disturbance at a property on South Parade on Monday (30 November 2026, inferred from the 3 December report). The wounded officer suffered possible life-changing injuries and a woman known to the suspect was also seriously injured. He was remanded in custody and due at Lincoln Crown Court on 23 December.",
+      "stage": "Charged; remanded in custody",
+      "sentence": null,
+      "sources": [
+        {
+          "title": "Man in court over police officer stabbing",
+          "publisher": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cvj6lw5p04gyo",
+          "published_date": "2026-12-03"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "2026-12-03-chelsea-crypto-robbery",
+      "date": "2026-12-03",
+      "date_basis": "sentencing",
+      "reported_date": "2026-12-03",
+      "location": "Southwark Crown Court (offence in Sloane Square, Chelsea)",
+      "region": "London",
+      "nation": "England",
+      "category": "Robbery",
+      "title": "Man jailed over £1m violent cryptocurrency robbery at Chelsea home",
+      "summary": "Richard Hennesey, 28, of Chiswick, admitted robbery and false imprisonment over an attack at a flat in Sloane Square on 31 March 2026, in which the victim was tied up, punched and threatened with a knife while cryptocurrency worth about £1m was transferred from his account. Sentencing him at Southwark Crown Court on Thursday 3 December, the judge described a carefully planned robbery; the cryptocurrency has not been recovered.",
+      "stage": "Sentenced (guilty pleas)",
+      "sentence": "9 years 9 months' imprisonment",
+      "sources": [
+        {
+          "title": "Man jailed over £1m violent crypto robbery",
+          "publisher": "BBC News",
+          "url": "https://www.bbc.com/news/articles/c5gm3422gwe4o",
+          "published_date": "2026-12-03"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "2026-12-03-chandlers-ford-halloween-charges",
+      "date": "2026-12-03",
+      "date_basis": "charges (report date)",
+      "reported_date": "2026-12-03",
+      "location": "Park Road, Chandler's Ford; Southampton Magistrates' Court",
+      "region": "South East",
+      "nation": "England",
+      "category": "Public disorder",
+      "title": "Four teenage boys charged with violent disorder over Chandler's Ford Halloween party stabbings",
+      "summary": "Five boys aged 16 and 17 were injured when an uninvited group allegedly entered a supervised Halloween party in Park Road, Chandler's Ford, at about 22:30 on 31 October 2026. On 3 December, Hampshire Police said three 16-year-olds and a 17-year-old from Southampton had been charged with violent disorder; all four appeared at Southampton Magistrates' Court and are due back on 10 February. Earlier, a 16-year-old was charged with attempted murder and another with wounding with intent, with a provisional trial date in May 2027.",
+      "stage": "Charged; awaiting court",
+      "sentence": null,
+      "sources": [
+        {
+          "title": "Four charged over Halloween party stabbings",
+          "publisher": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c37021wzngpjo",
+          "published_date": "2026-12-03"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "2026-12-01-carrickfergus-domestic-abuse",
+      "date": "2026-12-01",
+      "date_basis": "sentencing",
+      "reported_date": "2026-12-01",
+      "location": "Laganside Crown Court, Belfast (defendant from Carrickfergus)",
+      "region": "Northern Ireland",
+      "nation": "Northern Ireland",
+      "category": "Domestic abuse / assault",
+      "title": "Carrickfergus man sentenced for domestic abuse offence and assault",
+      "summary": "Lee McKeown, 34, of Carrickfergus, was sentenced at Laganside Crown Court on 1 December 2026 for a domestic abuse offence and common assault, receiving 30 months, half in prison and half on licence. The PSNI said that on various dates between August and September 2025 he subjected his former partner to incidents causing physical and psychological harm.",
+      "stage": "Sentenced",
+      "sentence": "30 months (half in prison, half on licence)",
+      "sources": [
+        {
+          "title": "Carrickfergus man sentenced for domestic abuse offence and assault",
+          "publisher": "PSNI",
+          "url": "https://www.psni.police.uk/latest-news/carrickfergus-man-sentenced-domestic-abuse-offence-and-assault",
+          "published_date": "2026-12-01"
+        }
+      ],
+      "videos": []
+    }
+  ]
+}
