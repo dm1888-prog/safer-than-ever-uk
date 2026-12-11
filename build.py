@@ -8,7 +8,8 @@ SITE = 'Safer Than Ever UK'
 TAGLINE = 'A dated, sourced archive of reported UK crime and court outcomes, set beside the official statistics.'
 CAT = {'attempted_abduction': 'Attempted abduction', 'murder_homicide': 'Murder / homicide', 'knife_crime': 'Knife crime',
        'firearms_drugs': 'Firearms & drugs', 'sexual_offences': 'Sexual offences', 'domestic_abuse': 'Domestic abuse',
-       'robbery': 'Robbery', 'public_disorder': 'Public disorder', 'violent_assault': 'Violent assault', 'other_serious': 'Other serious'}
+       'robbery': 'Robbery', 'public_disorder': 'Public disorder', 'violent_assault': 'Violent assault',
+       'theft': 'Theft', 'road_safety': 'Road safety', 'other_serious': 'Other serious'}
 LEGACY = {'Attempted abduction': 'attempted_abduction', 'Murder / homicide': 'murder_homicide', 'Knife crime': 'knife_crime',
           'Firearms and drugs': 'firearms_drugs', 'Sexual offences': 'sexual_offences', 'Domestic abuse / assault': 'domestic_abuse',
           'Robbery': 'robbery', 'Public disorder': 'public_disorder'}
@@ -35,6 +36,10 @@ def norm(i):
     for s in i.get('sources', []):
         if not str(s.get('url', '')).startswith('https://'): errors.append(f"{i['id']}: non-https source")
     i.setdefault('videos', [])
+    if any(v.get('embeddable') for v in i['videos']):
+        i['has_embed'] = True
+    else:
+        i.pop('has_embed', None)
     return i
 
 def fmt(d): return dt.date.fromisoformat(d).strftime('%A %-d %B %Y')
@@ -47,6 +52,7 @@ def wk_label(k):
     return f"Week {int(w)}, {y} ({mon.strftime('%-d %b')} - {(mon + dt.timedelta(6)).strftime('%-d %b %Y')})"
 
 SUBMIT = 'https://github.com/dm1888-prog/safer-than-ever-uk/issues/new?title=Verified+Source+Submission&body=Source+URL+(police,+court,+newsroom,+or+primary+video):%0A%0ADate+of+incident:%0A%0ALocation:%0A%0ANotes:'
+VID_N = 0
 FONTS = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600;6..72,700&display=swap">'
 # Runs before CSS so the first paint matches the saved theme (System follows prefers-color-scheme).
 THEME_BOOT = '''<script>(function(){var t="system";try{var s=localStorage.getItem("steuk_theme_v1");if(s==="light"||s==="dark"||s==="system")t=s;}catch(e){}var d=t==="dark"||(t==="system"&&matchMedia("(prefers-color-scheme: dark)").matches);var r=document.documentElement;r.setAttribute("data-theme",d?"dark":"light");r.setAttribute("data-theme-choice",t);r.style.colorScheme=d?"dark":"light";r.style.background=d?"#161513":"#FAF9F6";var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",d?"#161513":"#FAF9F6");})();</script>'''
@@ -60,7 +66,8 @@ MONTHS_RX = r'(January|February|March|April|May|June|July|August|September|Octob
 
 def page(title, body, depth=0, active='', mode='', main_cls=''):
     up = '../' * depth
-    items = [('feed', 'index.html', 'Feed', ''), ('videos', 'videos.html', 'Videos', ''), ('months', 'months/index.html', 'Editions', ''), ('stats', 'stats.html', 'Stats', ''), ('method', 'methodology.html', 'Method', ' class="opt"')]
+    vlabel = f'Videos<span class="n">{VID_N}</span>' if VID_N else 'Videos'
+    items = [('feed', 'index.html', 'Feed', ''), ('videos', 'videos.html', vlabel, ''), ('months', 'months/index.html', 'Editions', ''), ('stats', 'stats.html', 'Stats', ''), ('method', 'methodology.html', 'Method', ' class="opt"')]
     nav = ''.join(f'<a href="{up}{h}"{c}{" aria-current=page" if k == active else ""}>{t}</a>' for k, h, t, c in items) + f'<a href="{SUBMIT}" rel="noopener" target="_blank">Submit</a>'
     return f'''<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>{e(title)} | {SITE}</title><meta name="description" content="{e(TAGLINE)}"><meta name="theme-color" content="#FAF9F6">
@@ -108,10 +115,19 @@ def offence_period(i):
 
 def ym_label(ym): return dt.date.fromisoformat(ym + '-01').strftime('%b %Y')
 
+def tier_label(i):
+    if i.get('videos_only'): return 'Tier 3 social video'
+    return TIER[i['verification_tier']]
+
+def tier_cls(i):
+    if i.get('videos_only'): return ' tier3'
+    if i.get('verification_tier') == 'tier1_official': return ' tier1'
+    return ''
+
 def entry(i, depth, show_date=True):
     up = '../' * depth
     link = f'{up}index.html#story-{e(i["id"])}'
-    tier = i['verification_tier']; n = len(i['sources'])
+    n = len(i['sources'])
     ph = f'<div class="ph"><img src="{e(i["image_url"])}" alt="{e(i.get("image_alt") or i["title"])}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></div>' if i.get('image_url') else ''
     stamp = f'<p class="stamp">Offence: {ym_label(i["offence_period"])} &rarr; {"Sentenced" if i["stage"] == "Sentenced" else "Convicted"}: {ym_label(i["date"][:7])}</p>' if i.get('offence_period') and i.get('stage_tag') == 'Convicted' else ''
     emb = next((v for v in i['videos'] if v.get('embeddable')), None)
@@ -125,7 +141,8 @@ def entry(i, depth, show_date=True):
         vids = f'<a class="vidout" href="{e(i["videos"][0]["url"])}" rel="noopener" target="_blank">&#9654;&nbsp; Watch the video at source &#8599;</a>'
     src = ' &middot; '.join(f'<a href="{e(s["url"])}" rel="noopener" target="_blank">{e(s.get("publisher") or "Source")}</a>' for s in i['sources'])
     d = f'<time class="d">{fmt_short(i["date"])}</time>'
-    return f'''<article class="post{" hasv" if emb else ""}" id="{e(i["id"])}"><div class="meta"><span class="st st-{e(i.get("stage_tag","Fresh"))}">{e(i.get("stage_tag","Fresh"))}</span><span class="dot{" tier1" if tier == "tier1_official" else ""}">{TIER[tier]}</span><span class="dot">{e(i.get("location") or i["region"])}</span>{d}</div>
+    social = '<p class="social-tag">Tier 3 social video</p>' if i.get('videos_only') else ''
+    return f'''<article class="post{" hasv" if emb else ""}" id="{e(i["id"])}"><div class="meta"><span class="st st-{e(i.get("stage_tag","Fresh"))}">{e(i.get("stage_tag","Fresh"))}</span><span class="dot{tier_cls(i)}">{e(tier_label(i))}</span><span class="dot">{e(i.get("location") or i["region"])}</span>{d}</div>{social}
 <h3><a href="{link}" style="text-decoration:none">{e(i["title"])}</a></h3><p class="ex">{e(i.get("summary"))}</p>{vids}{ph}{stamp}
 <div class="acts"><a href="{link}" style="padding:0 8px;height:36px;display:inline-flex;align-items:center">Open story{f" &middot; {n} sources" if n > 1 else ""}</a><button data-save="{e(i["id"])}" aria-pressed="false" class="r"><span aria-hidden="true">&#9734;</span><span>Save</span></button><button data-share="{e(i["id"])}" data-title="{e(i["title"])}"><span aria-hidden="true">&#8599;</span><span>Share</span></button></div>
 <p class="note">Sources: {src}</p></article>'''
@@ -191,7 +208,8 @@ def main():
     for m in months:
         (shard / f'{m}.json').write_text(json.dumps({'month': m, 'count': len(by_month[m]), 'incidents': by_month[m]}, ensure_ascii=False, separators=(',', ':')))
     idx = [{'i': i['id'], 'd': i['date'], 't': i['title'], 'c': i['category'], 'n': i['nation'], 'r': i['region'], 'g': i.get('stage_tag', 'Fresh'), 'v': i['verification_tier'],
-            'x': 1 if i['videos'] else 0, 'e': 1 if i.get('has_embed') else 0, 'l': i.get('location') or '', 'p': ' '.join(s.get('publisher', '') for s in i['sources']), 'k': (i.get('summary') or '')[:160]} for i in inc]
+            'x': 1 if i['videos'] else 0, 'e': 1 if i.get('has_embed') else 0, 'o': 1 if i.get('videos_only') else 0, 'a': i.get('posted_at') or '',
+            'l': i.get('location') or '', 'p': ' '.join(s.get('publisher', '') for s in i['sources']), 'k': (i.get('summary') or '')[:160]} for i in inc]
     (DATA / 'search-index.js').write_text('window.STEUK_INDEX=' + json.dumps(idx, ensure_ascii=False, separators=(',', ':')) + ';')
     g = stats.get('outcomes_gap', {}); ov = g.get('overall_volumes_ye_jun_2026', {})
     chg = round(100 * ov['charged_summonsed'] / ov['total_offences'], 1) if ov else None
@@ -201,18 +219,31 @@ def main():
     pr = stats['ons_crime']['police_recorded_crime']; cs = stats['ons_crime']['csew']; sr = stats.get('series', {})
     counts = {}
     for i in inc: counts[i['date'][:4]] = counts.get(i['date'][:4], 0) + 1
-    tag_n = {}
-    for i in inc: tag_n[i.get('stage_tag')] = tag_n.get(i.get('stage_tag'), 0) + 1
-    TABS = ('<nav class="tabs" aria-label="Quick views"><button class="tab" data-tab="latest" aria-pressed="true">Latest</button>'
-            f'<button class="tab" data-tab="fresh" aria-pressed="false">Breaking / Fresh <span class="n">{tag_n.get("Breaking",0)+tag_n.get("Fresh",0)}</span></button>'
-            f'<button class="tab" data-tab="convicted" aria-pressed="false">Convicted <span class="n">{tag_n.get("Convicted",0)}</span></button>'
-            '{VIDTAB}<button class="tab" data-tab="saved" aria-pressed="false">Saved <span class="n" id="saved-n"></span></button>'
-            '<button class="tab" id="tab-filters">Region &amp; filters</button></nav>')
+    def tag_counts(items):
+        n = {}
+        for i in items:
+            g = i.get('stage_tag'); n[g] = n.get(g, 0) + 1
+        return n
+    def tabs_nav(tag_n, latest_label, mid_link):
+        return ('<nav class="tabs" aria-label="Quick views">'
+                f'<button class="tab" data-tab="latest" aria-pressed="true">{latest_label}</button>'
+                f'<button class="tab" data-tab="fresh" aria-pressed="false">Breaking / Fresh <span class="n">{tag_n.get("Breaking", 0) + tag_n.get("Fresh", 0)}</span></button>'
+                f'<button class="tab" data-tab="convicted" aria-pressed="false">Convicted <span class="n">{tag_n.get("Convicted", 0)}</span></button>'
+                f'{mid_link}<button class="tab" data-tab="saved" aria-pressed="false">Saved <span class="n" id="saved-n"></span></button>'
+                '<button class="tab" id="tab-filters">Region &amp; filters</button></nav>')
+    feed_items = [i for i in inc if not i.get('videos_only')]
+    vid_items = [i for i in inc if i.get('has_embed')]
+    feed_month, vid_month = {}, {}
+    for i in feed_items: feed_month[i['date'][:7]] = feed_month.get(i['date'][:7], 0) + 1
+    for i in vid_items: vid_month[i['date'][:7]] = vid_month.get(i['date'][:7], 0) + 1
+    global VID_N
+    VID_N = len(vid_items)
     opt = lambda vals: ''.join(f'<option value="{e(k)}">{e(v)}</option>' for k, v in vals)
     regions = sorted({i['region'] for i in inc}, key=lambda r: (r == 'UK-wide / unspecified', r))
     years = sorted({i['date'][:4] for i in inc}, reverse=True)
     def shell(mode):
         vid = mode == 'videos'
+        mc = vid_month if vid else feed_month
         strip = (f'<div class="strip" id="strip" role="note"><span>England &amp; Wales outcomes: <b>{chg}%</b> charged &middot; <b>{nos}%</b> no suspect identified (Home Office, YE Jun 2026) &middot; <a href="stats.html">Full stats &rarr;</a></span><button class="x" aria-label="Dismiss">&times;</button></div>') if chg else ''
         return f'''<h1 class="sr" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">{"Video stories" if vid else "Latest UK crime and court reports"}</h1>
 <div class="sbar"><input id="q" type="search" placeholder="{"Search video stories" if vid else "Search names, places, offences"}" aria-label="Search the archive" autocomplete="off" enterkeyhint="search"><button class="fbtn" id="fbtn" aria-expanded="false" aria-controls="drawer">Filters<b id="fcount"></b></button></div>
@@ -220,7 +251,7 @@ def main():
 <div class="seg" id="seg" role="group" aria-label="Time period"><button data-t="all" aria-pressed="true">All</button><button data-t="day" aria-pressed="false">Day</button><button data-t="week" aria-pressed="false">Week</button><button data-t="month" aria-pressed="false">Month</button><button data-t="year" aria-pressed="false">Year</button></div>
 <label id="w-day" hidden>Day<input id="f-day" type="date" min="{inc[-1]["date"]}" max="{inc[0]["date"]}"></label>
 <label id="w-week" hidden>Week containing<input id="f-week" type="date" min="{inc[-1]["date"]}" max="{inc[0]["date"]}"></label>
-<label id="w-month" hidden>Month<select id="f-month"><option value="">Choose a month</option>{opt((m, f"{month_name(m)} ({len(by_month[m])})") for m in months)}</select></label>
+<label id="w-month" hidden>Month<select id="f-month"><option value="">Choose a month</option>{opt((m, f"{month_name(m)} ({mc[m]})") for m in months if m in mc)}</select></label>
 <label id="w-year" hidden>Year<select id="f-year"><option value="">Choose a year</option>{opt((y, y) for y in years)}</select></label>
 <label>Region / police force area<select id="f-region"><option value="">All of the UK</option>{opt((r, REGION_LABEL.get(r, r)) for r in regions)}</select></label>
 <p class="note">Outcome context (England &amp; Wales only, not per force): {chg}% of recorded offences charged/summonsed; {nos}% closed with no suspect identified. Source: Home Office Crime Outcomes, YE June 2026.</p>
@@ -233,10 +264,9 @@ def main():
 <div id="feed" class="feed"></div><div id="sentinel"></div>
 <div class="modal" id="story" hidden role="dialog" aria-modal="true" aria-labelledby="story-title"><div class="bd"></div><div class="sheet"></div></div>
 <script src="data/search-index.js"></script>'''
-    tabs0 = TABS
-    TABS = tabs0.replace('{VIDTAB}', '<a class="tab" href="videos.html">Videos</a>')
+    TABS = tabs_nav(tag_counts(feed_items), 'Latest', f'<a class="tab" href="videos.html">Videos <span class="n">{VID_N}</span></a>')
     (ROOT / 'index.html').write_text(page('Latest', shell('feed'), 0, 'feed', mode='feed'))
-    TABS = tabs0.replace('{VIDTAB}', '<a class="tab" href="index.html">All stories</a>').replace('data-tab="latest" aria-pressed="true">Latest', f'data-tab="latest" aria-pressed="true">All videos <span class="n">{sum(1 for i in inc if i.get("has_embed"))}</span>')
+    TABS = tabs_nav(tag_counts(vid_items), f'All videos <span class="n">{VID_N}</span>', '<a class="tab" href="index.html">All stories</a>')
     (ROOT / 'videos.html').write_text(page('Videos', shell('videos'), 0, 'videos', mode='videos'))
     TABS = ''
     for k, d in enumerate(days):
@@ -322,11 +352,11 @@ def build_method(stats, inc):
     b = f'''<h1 class="ed">Method &amp; verification</h1>
 <h2 class="sec">Three-layer ingestion</h2><ol class="mil"><li><b>Official primary sources (Tier 1):</b> Crown Prosecution Service news archive, Judiciary of Scotland sentencing statements, Courts and Tribunals Judiciary sentencing remarks, National Crime Agency, police forces with open feeds (PSNI, Avon and Somerset).</li>
 <li><b>Established newsrooms (Tier 2):</b> BBC News (UK, England, London, Scotland, Wales, Northern Ireland), Sky News, Evening Standard, Reach plc regional court desks and Newsquest crime desks, all reporting police statements or court proceedings.</li>
-<li><b>Video evidence (Tier 3):</b> authentic footage of a real UK incident (CCTV, bodycam, dashcam or bystander video) published by a police force or an established newsroom, even where no arrest, charge or prosecution is known. These entries carry a status such as <i>no arrest or charge known when the footage was published</i>. Anonymous uploads, unverified reposts and anything that could be AI-generated or staged are excluded.</li>
-<li><b>Social media (discovery only):</b> other posts on X or video platforms are used only to find leads; a private individual's post alone is never published.</li></ol>
-<h2 class="sec">Inclusion rules (anti-rumour policy)</h2><ul class="mil"><li>An entry needs a public source URL from an official body or an established newsroom, a date and a place.</li><li>An automated item is kept only when its headline/standfirst names an offence and a case stage (reported to police, arrest, charge, conviction, sentence). Fraud, driving and regulatory cases are excluded.</li>
+<li><b>Video evidence (Tier 3):</b> authentic footage of a real UK incident (CCTV, bodycam, dashcam or bystander video) published by a police force or an established newsroom, even where no arrest, charge or prosecution is known. These entries carry a status such as <i>no arrest or charge known when the footage was published</i>.</li>
+<li><b>X social video (Tier 3 social video):</b> authentic UK safety, crime and disorder videos from X are published directly in the <a href="videos.html">Videos</a> section with the post headline, the embedded video and the X source link. Each is labelled Tier 3 social video. A matching news-outlet story is not required. Standalone clips are marked so they do not crowd the main news feed. Anonymous uploads, unverified reposts and anything that could be AI-generated or staged are excluded.</li></ol>
+<h2 class="sec">Inclusion rules (anti-rumour policy)</h2><ul class="mil"><li>A news or court entry needs a public source URL from an official body or an established newsroom, a date and a place. A Tier 3 social video may cite the X post itself as its source.</li><li>An automated news item is kept only when its headline/standfirst names an offence and a case stage (reported to police, arrest, charge, conviction, sentence). Fraud, driving and regulatory cases are excluded from the automated news feeds.</li>
 <li>Summaries reuse the publisher's own standfirst text; nothing is estimated, extrapolated or written up beyond the source. Sentences are shown only when the source states them.</li><li>Duplicates (same URL, or near-identical headline in the same month) are merged.</li><li>Dates are publication / announcement dates unless the entry states otherwise. Arrested or charged people are presumed innocent unless convicted.</li></ul>
-<h2 class="sec">Video policy</h2><p>Videos are embedded from the original host (YouTube via privacy-enhanced embeds, X posts, publisher pages). Playback stops when a video scrolls off screen or its story is closed. No video is downloaded or re-hosted.</p>
+<h2 class="sec">Video policy</h2><p>Videos are embedded from the original host (YouTube via privacy-enhanced embeds, X posts, publisher pages). The Videos section lists every embeddable clip, newest first, including Tier 3 social videos that have no separate news-outlet story. Playback stops when a video scrolls off screen or its story is closed, and X embeds follow the light or dark theme. No video is downloaded or re-hosted.</p>
 <h2 class="sec">Coverage limits</h2><p>This archive is a sample of publicly reported cases, not a count of crime. The CPS archive covers England and Wales; Scotland comes from the Judiciary of Scotland and BBC Scotland/Daily Record; Northern Ireland from PSNI, BBC NI and Belfast Live. Many single-force police websites block automated access and are not yet included. For volumes, use the <a href="stats.html">official statistics</a>.</p>
 <h2 class="sec">Feeds polled ({len(feeds["feeds"])})</h2><ul class="mil cols">{fl}</ul><h2 class="sec">Tested but not usable</h2><ul class="mil">{sk}</ul>'''
     (ROOT / 'methodology.html').write_text(page('Method', b, 0, 'method'))

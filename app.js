@@ -1,9 +1,11 @@
 // Safer Than Ever UK - endless chronological feed, story sheet, filters, saves, share. No frameworks.
 (function () {
   'use strict';
-  var CAT = {attempted_abduction:'Attempted abduction',murder_homicide:'Murder / homicide',knife_crime:'Knife crime',firearms_drugs:'Firearms & drugs',sexual_offences:'Sexual offences',domestic_abuse:'Domestic abuse',robbery:'Robbery',public_disorder:'Public disorder',violent_assault:'Violent assault',other_serious:'Other serious'};
-  var TIER = {tier1_official:'Tier 1 Official',tier2_newsroom:'Tier 2 Press',tier3_video_evidence:'Tier 3 Video'};
-  var PSTATUS = {no_prosecution_known_at_post_date:'No arrest or charge known when the footage was published'};
+  var CAT = {attempted_abduction:'Attempted abduction',murder_homicide:'Murder / homicide',knife_crime:'Knife crime',firearms_drugs:'Firearms & drugs',sexual_offences:'Sexual offences',domestic_abuse:'Domestic abuse',robbery:'Robbery',public_disorder:'Public disorder',violent_assault:'Violent assault',theft:'Theft',road_safety:'Road safety',other_serious:'Other serious'};
+  var TIER = {tier1_official:'Tier 1 Official',tier2_newsroom:'Tier 2 Press',tier3_video_evidence:'Tier 3 Video Evidence'};
+  var PSTATUS = {no_prosecution_known_at_post_date:'No arrest or charge known when the footage was published',no_known_prosecution:'No known prosecution',unprosecuted_video:'Unprosecuted (video only)'};
+  function tierName(s) { return s.videos_only ? 'Tier 3 social video' : (TIER[s.verification_tier] || ''); }
+  function tierMark(s) { var cls = s.videos_only ? 'tier3' : (s.verification_tier === 'tier1_official' ? 'tier1' : ''); return '<span class="' + cls + '">' + esc(tierName(s)) + '</span>'; }
   var MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
   var DAYS = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
   var MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
@@ -257,7 +259,8 @@
 
   function weekRange(v) { if (!v) return null; var d = pd(v), dow = (d.getUTCDay() + 6) % 7; var a = new Date(d.getTime() - dow * 864e5); return [iso(a), iso(new Date(a.getTime() + 6 * 864e5))]; }
   function match(x) {
-    if (MODE === 'videos' && !x.e) return false;
+    if (MODE === 'videos') { if (!x.e) return false; }
+    else if (x.o) return false;
     if (st.video && !x.x) return false;
     if (st.tab === 'fresh' && x.g !== 'Breaking' && x.g !== 'Fresh') return false;
     if (st.tab === 'convicted' && x.g !== 'Convicted') return false;
@@ -307,10 +310,11 @@
   function postHTML(s) {
     var n = (s.sources || []).length, sv = isSaved(s.id), prim = (s.sources || [])[0] || {}, emb = embedOf(s);
     var linkVid = !emb && (s.videos || []).length ? (s.videos[0]) : null;
-    var head = '<div class="ph-head"><span class="mono-b" aria-hidden="true">' + mono(prim.publisher) + '</span><span class="who"><b>' + esc(prim.publisher || 'Source') + '</b><span class="sub2"><span class="' + (s.verification_tier === 'tier1_official' ? 'tier1' : '') + '">' + esc(TIER[s.verification_tier] || '') + '</span> &middot; ' + esc(s.location || s.region) + ' &middot; <time datetime="' + s.date + '" title="' + esc(fmtLong(s.date)) + '">' + esc(rel(s.date)) + '</time></span></span>' + stagePill(s.stage_tag || 'Fresh') + '</div>';
+    var head = '<div class="ph-head"><span class="mono-b" aria-hidden="true">' + mono(prim.publisher) + '</span><span class="who"><b>' + esc(prim.publisher || 'Source') + '</b><span class="sub2">' + tierMark(s) + ' &middot; ' + esc(s.location || s.region) + ' &middot; <time datetime="' + s.date + '" title="' + esc(fmtLong(s.date)) + '">' + esc(rel(s.date)) + '</time></span></span>' + stagePill(s.stage_tag || 'Fresh') + '</div>';
+    var social = s.videos_only ? '<p class="social-tag">Tier 3 social video</p>' : '';
     var media = (emb ? vslot(emb) : '') + photo(s);
     var vids = MODE === 'videos';
-    return '<article class="post' + (emb ? ' hasv' : '') + '" data-id="' + esc(s.id) + '" tabindex="0" aria-label="' + esc(s.title) + '">' + head +
+    return '<article class="post' + (emb ? ' hasv' : '') + '" data-id="' + esc(s.id) + '" tabindex="0" aria-label="' + esc(s.title) + '">' + head + social +
       '<h3>' + esc(s.title) + '</h3><p class="ex">' + esc(s.summary) + '</p>' + media + stamp(s) + threads(s) +
       (linkVid ? '<a class="vidout" href="' + esc(linkVid.url) + '" rel="noopener" target="_blank">&#9654;&nbsp; Watch the video at ' + esc(hostOf(linkVid.url)) + ' &#8599;</a>' : '') +
       (vids ? '<div class="srcs-on"><span class="lbl">Sources</span>' + srcList(s, true) + '</div>' : '') +
@@ -350,7 +354,14 @@
     });
   }
   function reset() {
-    gen++; loading = false; list = I.filter(match); pos = 0; lastDay = ''; feed.innerHTML = '';
+    gen++; loading = false; list = I.filter(match);
+    if (MODE === 'videos') list.sort(function (a, b) {
+      if (a.d !== b.d) return a.d < b.d ? 1 : -1;
+      var ka = a.a || '', kb = b.a || '';
+      if (ka !== kb) return ka < kb ? 1 : -1;
+      return a._k - b._k;
+    });
+    pos = 0; lastDay = ''; feed.innerHTML = '';
     var active = activeCount();
     statusEl.innerHTML = '<span><span class="num">' + list.length.toLocaleString('en-GB') + '</span> ' + (MODE === 'videos' ? 'video stor' : 'stor') + (list.length === 1 ? 'y' : 'ies') + (active || st.tab !== 'latest' ? ' match' : ' &middot; newest first') + '</span>' + (active ? '<button class="lnk" id="clear2">Clear filters</button>' : '');
     var c2 = $('#clear2'); if (c2) c2.onclick = clearAll;
@@ -405,7 +416,7 @@
       var showT = x.title && x.title !== s.title;
       return '<li><a href="' + esc(x.url) + '" rel="noopener" target="_blank"><span style="flex:1"><b>' + esc(x.publisher || host) + (k === 0 ? '<em>Primary</em>' : '') + (x.tier === 'tier1_official' ? '<em>Official</em>' : '') + '</b>' + (showT ? '<span>' + esc(x.title) + '</span>' : '') + '<span class="mono" style="font-size:12px">' + esc(host) + (x.published_date ? ' &middot; ' + esc(fmtShort(x.published_date)) : '') + '</span></span><span class="ext" aria-hidden="true">&#8599;</span></a></li>';
     }).join('');
-    var facts = [['Date', fmtLong(s.date) + (s.date_basis && s.date_basis !== 'publication' ? ' (' + s.date_basis + ')' : '')], ['Location', [s.location, s.region, s.nation].filter(function (v, k, a) { return v && a.indexOf(v) === k; }).join(', ')], ['Category', CAT[s.category] || s.category], ['Stage', s.stage_tag + (s.stage && s.stage !== s.stage_tag ? ' (' + s.stage + ')' : '')], ['Verification', TIER[s.verification_tier]]];
+    var facts = [['Date', fmtLong(s.date) + (s.date_basis && s.date_basis !== 'publication' ? ' (' + s.date_basis + ')' : '')], ['Location', [s.location, s.region, s.nation].filter(function (v, k, a) { return v && a.indexOf(v) === k; }).join(', ')], ['Category', CAT[s.category] || s.category], ['Stage', s.stage_tag + (s.stage && s.stage !== s.stage_tag ? ' (' + s.stage + ')' : '')], ['Verification', tierName(s)]];
     if (s.sentence) facts.push(['Outcome', s.sentence]);
     if (s.prosecution_status) facts.push(['Status', PSTATUS[s.prosecution_status] || s.prosecution_status]);
     if (s.first_reported && s.first_reported !== s.date) facts.push(['First reported', fmtShort(s.first_reported)]);
@@ -415,7 +426,8 @@
     (s.linked_story_ids || []).forEach(function (id) { if (id !== s.original_fresh_id && (s.later_update_ids || []).indexOf(id) === -1) links += linkBtn(id, 'Related report'); });
     var sv = isSaved(s.id);
     return '<div class="grab" aria-hidden="true"></div><div class="sbar2"><button data-save="' + esc(s.id) + '" aria-pressed="' + sv + '"><span aria-hidden="true">' + (sv ? '&#9733;' : '&#9734;') + '</span> <span>' + (sv ? 'Saved' : 'Save') + '</span></button><button data-share="' + esc(s.id) + '" data-title="' + esc(s.title) + '"><span aria-hidden="true">&#8599;</span> <span>Share</span></button><button class="cls" id="close" aria-label="Close story">&times;</button></div>' +
-      '<div class="sd"><div class="meta">' + stagePill(s.stage_tag) + '<span class="dot' + (s.verification_tier === 'tier1_official' ? ' tier1' : '') + '">' + esc(TIER[s.verification_tier]) + '</span><span class="dot">' + esc(CAT[s.category]) + '</span><time class="d">' + esc(fmtShort(s.date)) + '</time></div>' +
+      '<div class="sd"><div class="meta">' + stagePill(s.stage_tag) + '<span class="dot' + (s.videos_only ? ' tier3' : (s.verification_tier === 'tier1_official' ? ' tier1' : '')) + '">' + esc(tierName(s)) + '</span><span class="dot">' + esc(CAT[s.category] || s.category) + '</span><time class="d">' + esc(fmtShort(s.date)) + '</time></div>' +
+      (s.videos_only ? '<p class="social-tag">Tier 3 social video</p>' : '') +
       '<h2 id="story-title">' + esc(s.title) + '</h2>' + (s.image_url ? photo(s) + '<p class="cap">Photo: ' + esc(s.image_publisher || 'source publisher') + ', from the linked source article</p>' : '') +
       stamp(s) + (links ? '<div>' + links + '</div>' : '') +
       '<dl class="facts">' + facts.map(function (f) { return '<dt>' + esc(f[0]) + '</dt><dd>' + esc(f[1]) + '</dd>'; }).join('') + '</dl>' +
