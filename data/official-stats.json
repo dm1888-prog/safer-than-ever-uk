@@ -1,156 +1,2187 @@
 {
-  "schema_version": "1.0",
-  "compiled": "2026-12-11",
-  "note": "All figures verified on 11 December 2026 against the official releases and their downloadable tables listed in each section. Figures are as published; rounding follows the source.",
-  "ons_crime": {
-    "release_title": "Crime in England and Wales: year ending June 2026",
-    "publisher": "Office for National Statistics (police recorded crime data supplied by the Home Office)",
-    "release_date": "2026-10-22",
-    "next_release": "2027-01-28",
-    "source_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/crimeandjustice/bulletins/crimeinenglandandwales/yearendingjune2026",
-    "appendix_tables_url": "https://www.ons.gov.uk/file?uri=%2Fpeoplepopulationandcommunity%2Fcrimeandjustice%2Fdatasets%2Fcrimeinenglandandwalesappendixtables%2Fyearendingjune2026%2Fappendixtablesyejun2026.xlsx",
-    "period": "Year ending June 2026",
-    "coverage": "England and Wales",
-    "csew": {
-      "description": "Crime Survey for England and Wales (CSEW): face-to-face household survey of people aged 16+; unaffected by changes in police reporting or recording.",
-      "headline_crime_incidents": 9701000,
-      "headline_crime_previous_year": 9273000,
-      "headline_crime_change": "No statistically significant change",
-      "headline_crime_includes": "theft, robbery, criminal damage, fraud, computer misuse, violence with or without injury",
-      "headline_crime_excluding_fraud_and_computer_misuse": 4350000,
-      "headline_crime_vs_ye_march_2017": "14% lower than YE March 2017 (11.2 million)",
-      "violence_with_or_without_injury_incidents": 939000,
-      "violence_previous_year": 1134000,
-      "violence_change": "No statistically significant change vs previous year; 36% lower than a decade ago (1.5 million, YE March 2016); 79% below YE December 1995 peak (4.5 million)",
-      "robbery_incidents": 54000,
-      "theft_incidents": 2702000,
-      "criminal_damage_incidents": 656000,
-      "fraud_incidents": 4534000,
-      "fraud_change": "+11% (from 4.1 million)",
-      "computer_misuse_incidents": 817000,
-      "computer_misuse_change": "+23% (from 663,000)",
-      "prevalence_ye_march_2026": {
-        "domestic_abuse_pct_16_plus": 9.6,
-        "domestic_abuse_previous_pct": 7.8,
-        "sexual_victimisation_pct_16_plus": 2.1,
-        "stalking_pct_16_plus": 3.9,
-        "harassment_pct_16_plus": 10,
-        "note": "ONS notes changes to the CSEW questionnaire and its implementation at the start of the survey year have likely affected domestic abuse estimates and the scale of the increase seen for YE March 2026."
-      }
-    },
-    "police_recorded_crime": {
-      "description": "Crimes reported to and recorded by police forces in England and Wales (Home Office data), published by ONS.",
-      "total_excluding_fraud_and_computer_misuse": 5246650,
-      "total_excluding_fraud_change": "-0.7% vs YE June 2025 (5,285,258)",
-      "total_including_fraud_and_computer_misuse": 7084375,
-      "total_including_fraud_change": "+7.5% vs YE June 2025 (6,589,904)",
-      "homicide": 512,
-      "homicide_change": "-1% (from 519)",
-      "homicide_rate_per_million": 8.3,
-      "homicide_by_knife_or_sharp_instrument": 179,
-      "homicide_by_knife_change": "-9%",
-      "knife_or_sharp_instrument_offences": 48615,
-      "knife_change": "-6% (from 51,567); 12% lower than YE March 2020 (55,170)",
-      "firearm_offences": 5065,
-      "firearm_change": "-8% (from 5,477)",
-      "violence_against_the_person": 1968215,
-      "violence_against_the_person_change": "+1.3% (from 1,942,863)",
-      "violence_with_injury": 508721,
-      "violence_with_injury_change": "-1.4%",
-      "violence_without_injury": 834095,
-      "violence_without_injury_change": "+1.8%",
-      "robbery": 88282,
-      "robbery_change": "+10% overall, mainly because of improvements to recording practices for robbery of business property; robbery of personal property fell 7% (to 57,193)",
-      "sexual_offences": 218994,
-      "sexual_offences_change": "+3.9% (from 210,827)",
-      "rape": 74484,
-      "child_abduction": 1144,
-      "kidnapping_and_false_imprisonment": 8009,
-      "possession_of_weapons": 63732,
-      "public_order_offences": 449490,
-      "shoplifting": 519516,
-      "shoplifting_change": "-2% (from 530,336)"
-    },
-    "recording_practice_context": [
-      "ONS: the CSEW is unaffected by police reporting or recording changes and is the preferred source for long-term trends in violence, theft, criminal damage, fraud and computer misuse.",
-      "ONS: police recorded crime is not always a good indicator of general trends because of changes in how it is recorded over time; changes in recording practices have affected reliability, particularly for violent crime, making police figures better indicators of police activity than crime trends. Police data are preferred for homicide, weapons offences and robbery.",
-      "ONS: increases in police recorded crime over the last 10 years have been largely influenced by improvements in recording standards.",
-      "Knife figures use the NDQIS methodology; by March 2026, 41 police forces had switched to NDQIS.",
-      "The rise in police recorded fraud and computer misuse (+40.9%) drives the difference between totals including and excluding fraud."
-    ]
+ "schema_version": "1.0",
+ "compiled": "2026-12-11",
+ "note": "All figures verified on 11 December 2026 against the official releases and their downloadable tables listed in each section. Figures are as published; rounding follows the source.",
+ "ons_crime": {
+  "release_title": "Crime in England and Wales: year ending June 2026",
+  "publisher": "Office for National Statistics (police recorded crime data supplied by the Home Office)",
+  "release_date": "2026-10-22",
+  "next_release": "2027-01-28",
+  "source_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/crimeandjustice/bulletins/crimeinenglandandwales/yearendingjune2026",
+  "appendix_tables_url": "https://www.ons.gov.uk/file?uri=%2Fpeoplepopulationandcommunity%2Fcrimeandjustice%2Fdatasets%2Fcrimeinenglandandwalesappendixtables%2Fyearendingjune2026%2Fappendixtablesyejun2026.xlsx",
+  "period": "Year ending June 2026",
+  "coverage": "England and Wales",
+  "csew": {
+   "description": "Crime Survey for England and Wales (CSEW): face-to-face household survey of people aged 16+; unaffected by changes in police reporting or recording.",
+   "headline_crime_incidents": 9701000,
+   "headline_crime_previous_year": 9273000,
+   "headline_crime_change": "No statistically significant change",
+   "headline_crime_includes": "theft, robbery, criminal damage, fraud, computer misuse, violence with or without injury",
+   "headline_crime_excluding_fraud_and_computer_misuse": 4350000,
+   "headline_crime_vs_ye_march_2017": "14% lower than YE March 2017 (11.2 million)",
+   "violence_with_or_without_injury_incidents": 939000,
+   "violence_previous_year": 1134000,
+   "violence_change": "No statistically significant change vs previous year; 36% lower than a decade ago (1.5 million, YE March 2016); 79% below YE December 1995 peak (4.5 million)",
+   "robbery_incidents": 54000,
+   "theft_incidents": 2702000,
+   "criminal_damage_incidents": 656000,
+   "fraud_incidents": 4534000,
+   "fraud_change": "+11% (from 4.1 million)",
+   "computer_misuse_incidents": 817000,
+   "computer_misuse_change": "+23% (from 663,000)",
+   "prevalence_ye_march_2026": {
+    "domestic_abuse_pct_16_plus": 9.6,
+    "domestic_abuse_previous_pct": 7.8,
+    "sexual_victimisation_pct_16_plus": 2.1,
+    "stalking_pct_16_plus": 3.9,
+    "harassment_pct_16_plus": 10,
+    "note": "ONS notes changes to the CSEW questionnaire and its implementation at the start of the survey year have likely affected domestic abuse estimates and the scale of the increase seen for YE March 2026."
+   }
   },
-  "home_office_crime_outcomes": {
-    "release_title": "Crime outcomes year to June 2026: data tables",
-    "publisher": "Home Office",
-    "release_date": "2026-10-22",
-    "source_url": "https://www.gov.uk/government/statistics/crime-outcomes-year-to-june-2026-data-tables",
-    "data_file_url": "https://assets.publishing.service.gov.uk/media/6ad8af8d6bae3f806ae89f3e/outcomes-jun26-tables-221026.ods",
-    "period": "Year ending June 2026",
-    "coverage": "England and Wales (excludes fraud)",
-    "total_offences_recorded": 5246650,
-    "charged_summonsed": 458285,
-    "charged_summonsed_pct": 8.7,
-    "charged_summonsed_previous_year": 402692,
-    "charged_summonsed_previous_year_pct": 7.6,
-    "out_of_court_formal": 42654,
-    "out_of_court_informal_community_resolutions_etc": 180088,
-    "evidential_difficulties_victim_does_not_support_action": 1259825,
-    "evidential_difficulties_victim_does_not_support_action_pct": 24,
-    "investigation_complete_no_suspect_identified": 1970745,
-    "investigation_complete_no_suspect_identified_pct": 37.6,
-    "offences_not_yet_assigned_outcome": 421918,
-    "note": "Outcomes assigned to offences recorded in the period, as first published. Charge/summons is outcome type 1."
+  "police_recorded_crime": {
+   "description": "Crimes reported to and recorded by police forces in England and Wales (Home Office data), published by ONS.",
+   "total_excluding_fraud_and_computer_misuse": 5246650,
+   "total_excluding_fraud_change": "-0.7% vs YE June 2025 (5,285,258)",
+   "total_including_fraud_and_computer_misuse": 7084375,
+   "total_including_fraud_change": "+7.5% vs YE June 2025 (6,589,904)",
+   "homicide": 512,
+   "homicide_change": "-1% (from 519)",
+   "homicide_rate_per_million": 8.3,
+   "homicide_by_knife_or_sharp_instrument": 179,
+   "homicide_by_knife_change": "-9%",
+   "knife_or_sharp_instrument_offences": 48615,
+   "knife_change": "-6% (from 51,567); 12% lower than YE March 2020 (55,170)",
+   "firearm_offences": 5065,
+   "firearm_change": "-8% (from 5,477)",
+   "violence_against_the_person": 1968215,
+   "violence_against_the_person_change": "+1.3% (from 1,942,863)",
+   "violence_with_injury": 508721,
+   "violence_with_injury_change": "-1.4%",
+   "violence_without_injury": 834095,
+   "violence_without_injury_change": "+1.8%",
+   "robbery": 88282,
+   "robbery_change": "+10% overall, mainly because of improvements to recording practices for robbery of business property; robbery of personal property fell 7% (to 57,193)",
+   "sexual_offences": 218994,
+   "sexual_offences_change": "+3.9% (from 210,827)",
+   "rape": 74484,
+   "child_abduction": 1144,
+   "kidnapping_and_false_imprisonment": 8009,
+   "possession_of_weapons": 63732,
+   "public_order_offences": 449490,
+   "shoplifting": 519516,
+   "shoplifting_change": "-2% (from 530,336)"
   },
-  "moj_prison_population": {
-    "release_title": "Prison population: weekly estate figures 2026 - Population bulletin: weekly 7 December 2026",
-    "publisher": "Ministry of Justice / HM Prison and Probation Service",
-    "release_date": "2026-12-07",
-    "source_url": "https://www.gov.uk/government/publications/prison-population-weekly-estate-figures-2026",
-    "data_file_url": "https://assets.publishing.service.gov.uk/media/6b1689f2b9dd7b9767123fee/prison-pop-7-dec-2026.ods",
-    "as_of": "2026-12-07",
-    "coverage": "England and Wales",
-    "population_total": 86796,
-    "population_adult_male": 83059,
-    "population_female": 3484,
-    "population_ycs": 253,
-    "useable_operational_capacity": 89083,
-    "headroom": 2287,
-    "operating_margin": 1490,
-    "home_detention_curfew_caseload": 2172,
-    "previous_week": {
-      "as_of": "2026-11-30",
-      "population_total": 86753,
-      "useable_operational_capacity": 89030,
-      "headroom": 2277
-    },
-    "twelve_months_ago": {
-      "as_of": "2025-12-08",
-      "population_total": 87056,
-      "useable_operational_capacity": 89388,
-      "headroom": 2332
-    }
+  "recording_practice_context": [
+   "ONS: the CSEW is unaffected by police reporting or recording changes and is the preferred source for long-term trends in violence, theft, criminal damage, fraud and computer misuse.",
+   "ONS: police recorded crime is not always a good indicator of general trends because of changes in how it is recorded over time; changes in recording practices have affected reliability, particularly for violent crime, making police figures better indicators of police activity than crime trends. Police data are preferred for homicide, weapons offences and robbery.",
+   "ONS: increases in police recorded crime over the last 10 years have been largely influenced by improvements in recording standards.",
+   "Knife figures use the NDQIS methodology; by March 2026, 41 police forces had switched to NDQIS.",
+   "The rise in police recorded fraud and computer misuse (+40.9%) drives the difference between totals including and excluding fraud."
+  ]
+ },
+ "home_office_crime_outcomes": {
+  "release_title": "Crime outcomes year to June 2026: data tables",
+  "publisher": "Home Office",
+  "release_date": "2026-10-22",
+  "source_url": "https://www.gov.uk/government/statistics/crime-outcomes-year-to-june-2026-data-tables",
+  "data_file_url": "https://assets.publishing.service.gov.uk/media/6ad8af8d6bae3f806ae89f3e/outcomes-jun26-tables-221026.ods",
+  "period": "Year ending June 2026",
+  "coverage": "England and Wales (excludes fraud)",
+  "total_offences_recorded": 5246650,
+  "charged_summonsed": 458285,
+  "charged_summonsed_pct": 8.7,
+  "charged_summonsed_previous_year": 402692,
+  "charged_summonsed_previous_year_pct": 7.6,
+  "out_of_court_formal": 42654,
+  "out_of_court_informal_community_resolutions_etc": 180088,
+  "evidential_difficulties_victim_does_not_support_action": 1259825,
+  "evidential_difficulties_victim_does_not_support_action_pct": 24,
+  "investigation_complete_no_suspect_identified": 1970745,
+  "investigation_complete_no_suspect_identified_pct": 37.6,
+  "offences_not_yet_assigned_outcome": 421918,
+  "note": "Outcomes assigned to offences recorded in the period, as first published. Charge/summons is outcome type 1."
+ },
+ "moj_prison_population": {
+  "release_title": "Prison population: weekly estate figures 2026 - Population bulletin: weekly 7 December 2026",
+  "publisher": "Ministry of Justice / HM Prison and Probation Service",
+  "release_date": "2026-12-07",
+  "source_url": "https://www.gov.uk/government/publications/prison-population-weekly-estate-figures-2026",
+  "data_file_url": "https://assets.publishing.service.gov.uk/media/6b1689f2b9dd7b9767123fee/prison-pop-7-dec-2026.ods",
+  "as_of": "2026-12-07",
+  "coverage": "England and Wales",
+  "population_total": 86796,
+  "population_adult_male": 83059,
+  "population_female": 3484,
+  "population_ycs": 253,
+  "useable_operational_capacity": 89083,
+  "headroom": 2287,
+  "operating_margin": 1490,
+  "home_detention_curfew_caseload": 2172,
+  "previous_week": {
+   "as_of": "2026-11-30",
+   "population_total": 86753,
+   "useable_operational_capacity": 89030,
+   "headroom": 2277
   },
-  "moj_sentencing": {
-    "release_title": "Criminal Justice Statistics quarterly: June 2026",
-    "publisher": "Ministry of Justice",
-    "release_date": "2026-10-22",
-    "source_url": "https://www.gov.uk/government/statistics/criminal-justice-statistics-quarterly-june-2026/criminal-justice-statistics-quarterly-june-2026-html",
-    "period": "12 months ending June 2026",
-    "coverage": "England and Wales",
-    "individuals_formally_dealt_with_by_cjs": 1590000,
-    "offenders_sentenced": 1198167,
-    "offenders_sentenced_previous_year": 1200604,
-    "immediate_custody": 86689,
-    "immediate_custody_previous_year": 84595,
-    "immediate_custody_note": "Highest level since year ending June 2018",
-    "suspended_sentences": 55206,
-    "community_sentences": 76957,
-    "fines": 923587,
-    "custody_rate_all_offences_pct": 7.2,
-    "average_custodial_sentence_length_months": 20.5,
-    "average_custodial_sentence_length_previous_year_months": 19.9,
-    "charged_summonsed_outcomes_recorded_in_period": 568071,
-    "charged_summonsed_note": "MoJ figure counts charge/summons outcomes recorded in the 12 months (all offences basis, +17% on previous year); it differs from the Home Office figure above, which counts outcomes assigned to offences recorded in the period excluding fraud.",
-    "out_of_court_resolutions": 230684
+  "twelve_months_ago": {
+   "as_of": "2025-12-08",
+   "population_total": 87056,
+   "useable_operational_capacity": 89388,
+   "headroom": 2332
   }
+ },
+ "moj_sentencing": {
+  "release_title": "Criminal Justice Statistics quarterly: June 2026",
+  "publisher": "Ministry of Justice",
+  "release_date": "2026-10-22",
+  "source_url": "https://www.gov.uk/government/statistics/criminal-justice-statistics-quarterly-june-2026/criminal-justice-statistics-quarterly-june-2026-html",
+  "period": "12 months ending June 2026",
+  "coverage": "England and Wales",
+  "individuals_formally_dealt_with_by_cjs": 1590000,
+  "offenders_sentenced": 1198167,
+  "offenders_sentenced_previous_year": 1200604,
+  "immediate_custody": 86689,
+  "immediate_custody_previous_year": 84595,
+  "immediate_custody_note": "Highest level since year ending June 2018",
+  "suspended_sentences": 55206,
+  "community_sentences": 76957,
+  "fines": 923587,
+  "custody_rate_all_offences_pct": 7.2,
+  "average_custodial_sentence_length_months": 20.5,
+  "average_custodial_sentence_length_previous_year_months": 19.9,
+  "charged_summonsed_outcomes_recorded_in_period": 568071,
+  "charged_summonsed_note": "MoJ figure counts charge/summons outcomes recorded in the 12 months (all offences basis, +17% on previous year); it differs from the Home Office figure above, which counts outcomes assigned to offences recorded in the period excluding fraud.",
+  "out_of_court_resolutions": 230684
+ },
+ "series": {
+  "csew_headline_excl_fraud": {
+   "title": "CSEW headline crime (excluding fraud & computer misuse)",
+   "row_label": "ALL CSEW HEADLINE CRIME EXCLUDING FRAUD AND COMPUTER MISUSE [note 8]",
+   "unit": "thousands of incidents",
+   "source_table": "ONS Crime in England and Wales appendix tables, YE June 2026 (Table A1a)",
+   "points": [
+    {
+     "period": "Jan 1981 to Dec 1981",
+     "value": 11303.0
+    },
+    {
+     "period": "Jan 1983 to Dec 1983",
+     "value": 12128.0
+    },
+    {
+     "period": "Jan 1987 to Dec 1987",
+     "value": 13647.0
+    },
+    {
+     "period": "Jan 1991 to Dec 1991",
+     "value": 15564.0
+    },
+    {
+     "period": "Jan 1993 to Dec 1993",
+     "value": 18835.0
+    },
+    {
+     "period": "Jan 1995 to Dec 1995",
+     "value": 19786.0
+    },
+    {
+     "period": "Jan 1997 to Dec 1997",
+     "value": 17168.0
+    },
+    {
+     "period": "Jan 1999 to Dec 1999",
+     "value": 15247.0
+    },
+    {
+     "period": "Apr 2001 to Mar 2002",
+     "value": 12771.0
+    },
+    {
+     "period": "Apr 2002 to Mar 2003",
+     "value": 12390.0
+    },
+    {
+     "period": "Apr 2003 to Mar 2004",
+     "value": 11609.0
+    },
+    {
+     "period": "Apr 2004 to Mar 2005",
+     "value": 10778.0
+    },
+    {
+     "period": "Apr 2005 to Mar 2006",
+     "value": 10863.0
+    },
+    {
+     "period": "Apr 2006 to Mar 2007",
+     "value": 11182.0
+    },
+    {
+     "period": "Apr 2007 to Mar 2008",
+     "value": 10040.0
+    },
+    {
+     "period": "Apr 2008 to Mar 2009",
+     "value": 10432.0
+    },
+    {
+     "period": "Apr 2009 to Mar 2010",
+     "value": 9544.0
+    },
+    {
+     "period": "Apr 2010 to Mar 2011",
+     "value": 9711.0
+    },
+    {
+     "period": "Apr 2011 to Mar 2012",
+     "value": 9593.0
+    },
+    {
+     "period": "Apr 2012 to Mar 2013 [note 6]",
+     "value": 8757.0
+    },
+    {
+     "period": "Apr 2013 to Mar 2014",
+     "value": 7554.0
+    },
+    {
+     "period": "Apr 2014 to Mar 2015",
+     "value": 7177.0
+    },
+    {
+     "period": "Apr 2015 to Mar 2016",
+     "value": 6529.0
+    },
+    {
+     "period": "Apr 2016 to Mar 2017",
+     "value": 6057.0
+    },
+    {
+     "period": "Apr 2017 to Mar 2018",
+     "value": 6247.0
+    },
+    {
+     "period": "Apr 2018 to Mar 2019",
+     "value": 6431.0
+    },
+    {
+     "period": "Apr 2019 to Mar 2020 [note 7]",
+     "value": 5661.0
+    },
+    {
+     "period": "Apr 2022 to Mar 2023",
+     "value": 4385.0
+    },
+    {
+     "period": "Apr 2023 to Mar 2024",
+     "value": 4589.0
+    },
+    {
+     "period": "Apr 2024 to Mar 2025",
+     "value": 4595.0
+    },
+    {
+     "period": "Apr 2025 to Mar 2026",
+     "value": 4333.0
+    },
+    {
+     "period": "Jul 2024 to Jun 2025",
+     "value": 4538.0
+    },
+    {
+     "period": "Jul 2025 to Jun 2026",
+     "value": 4350.0
+    }
+   ]
+  },
+  "csew_violence": {
+   "title": "CSEW violence (with or without injury)",
+   "row_label": "VIOLENCE",
+   "unit": "thousands of incidents",
+   "source_table": "ONS Crime in England and Wales appendix tables, YE June 2026 (Table A1a)",
+   "points": [
+    {
+     "period": "Jan 1981 to Dec 1981",
+     "value": 2063.0
+    },
+    {
+     "period": "Jan 1983 to Dec 1983",
+     "value": 2014.0
+    },
+    {
+     "period": "Jan 1987 to Dec 1987",
+     "value": 2265.0
+    },
+    {
+     "period": "Jan 1991 to Dec 1991",
+     "value": 2900.0
+    },
+    {
+     "period": "Jan 1993 to Dec 1993",
+     "value": 3768.0
+    },
+    {
+     "period": "Jan 1995 to Dec 1995",
+     "value": 4464.0
+    },
+    {
+     "period": "Jan 1997 to Dec 1997",
+     "value": 3746.0
+    },
+    {
+     "period": "Jan 1999 to Dec 1999",
+     "value": 3375.0
+    },
+    {
+     "period": "Apr 2001 to Mar 2002",
+     "value": 2551.0
+    },
+    {
+     "period": "Apr 2002 to Mar 2003",
+     "value": 2579.0
+    },
+    {
+     "period": "Apr 2003 to Mar 2004",
+     "value": 2355.0
+    },
+    {
+     "period": "Apr 2004 to Mar 2005",
+     "value": 2191.0
+    },
+    {
+     "period": "Apr 2005 to Mar 2006",
+     "value": 2221.0
+    },
+    {
+     "period": "Apr 2006 to Mar 2007",
+     "value": 2287.0
+    },
+    {
+     "period": "Apr 2007 to Mar 2008",
+     "value": 1975.0
+    },
+    {
+     "period": "Apr 2008 to Mar 2009",
+     "value": 1889.0
+    },
+    {
+     "period": "Apr 2009 to Mar 2010",
+     "value": 1841.0
+    },
+    {
+     "period": "Apr 2010 to Mar 2011",
+     "value": 2126.0
+    },
+    {
+     "period": "Apr 2011 to Mar 2012",
+     "value": 1956.0
+    },
+    {
+     "period": "Apr 2012 to Mar 2013 [note 6]",
+     "value": 1936.0
+    },
+    {
+     "period": "Apr 2013 to Mar 2014",
+     "value": 1562.0
+    },
+    {
+     "period": "Apr 2014 to Mar 2015",
+     "value": 1726.0
+    },
+    {
+     "period": "Apr 2015 to Mar 2016",
+     "value": 1468.0
+    },
+    {
+     "period": "Apr 2016 to Mar 2017",
+     "value": 1432.0
+    },
+    {
+     "period": "Apr 2017 to Mar 2018",
+     "value": 1426.0
+    },
+    {
+     "period": "Apr 2018 to Mar 2019",
+     "value": 1344.0
+    },
+    {
+     "period": "Apr 2019 to Mar 2020 [note 7]",
+     "value": 1239.0
+    },
+    {
+     "period": "Apr 2022 to Mar 2023",
+     "value": 998.0
+    },
+    {
+     "period": "Apr 2023 to Mar 2024",
+     "value": 1125.0
+    },
+    {
+     "period": "Apr 2024 to Mar 2025",
+     "value": 1103.0
+    },
+    {
+     "period": "Apr 2025 to Mar 2026",
+     "value": 989.0
+    },
+    {
+     "period": "Jul 2024 to Jun 2025",
+     "value": 1134.0
+    },
+    {
+     "period": "Jul 2025 to Jun 2026",
+     "value": 939.0
+    }
+   ]
+  },
+  "csew_robbery": {
+   "title": "CSEW robbery",
+   "row_label": "ROBBERY",
+   "unit": "thousands of incidents",
+   "source_table": "ONS Crime in England and Wales appendix tables, YE June 2026 (Table A1a)",
+   "points": [
+    {
+     "period": "Jan 1981 to Dec 1981",
+     "value": 164.0
+    },
+    {
+     "period": "Jan 1983 to Dec 1983",
+     "value": 145.0
+    },
+    {
+     "period": "Jan 1987 to Dec 1987",
+     "value": 178.0
+    },
+    {
+     "period": "Jan 1991 to Dec 1991",
+     "value": 195.0
+    },
+    {
+     "period": "Jan 1993 to Dec 1993",
+     "value": 254.0
+    },
+    {
+     "period": "Jan 1995 to Dec 1995",
+     "value": 322.0
+    },
+    {
+     "period": "Jan 1997 to Dec 1997",
+     "value": 338.0
+    },
+    {
+     "period": "Jan 1999 to Dec 1999",
+     "value": 394.0
+    },
+    {
+     "period": "Apr 2001 to Mar 2002",
+     "value": 340.0
+    },
+    {
+     "period": "Apr 2002 to Mar 2003",
+     "value": 290.0
+    },
+    {
+     "period": "Apr 2003 to Mar 2004",
+     "value": 269.0
+    },
+    {
+     "period": "Apr 2004 to Mar 2005",
+     "value": 245.0
+    },
+    {
+     "period": "Apr 2005 to Mar 2006",
+     "value": 301.0
+    },
+    {
+     "period": "Apr 2006 to Mar 2007",
+     "value": 318.0
+    },
+    {
+     "period": "Apr 2007 to Mar 2008",
+     "value": 304.0
+    },
+    {
+     "period": "Apr 2008 to Mar 2009",
+     "value": 264.0
+    },
+    {
+     "period": "Apr 2009 to Mar 2010",
+     "value": 319.0
+    },
+    {
+     "period": "Apr 2010 to Mar 2011",
+     "value": 239.0
+    },
+    {
+     "period": "Apr 2011 to Mar 2012",
+     "value": 244.0
+    },
+    {
+     "period": "Apr 2012 to Mar 2013 [note 6]",
+     "value": 199.0
+    },
+    {
+     "period": "Apr 2013 to Mar 2014",
+     "value": 166.0
+    },
+    {
+     "period": "Apr 2014 to Mar 2015",
+     "value": 88.0
+    },
+    {
+     "period": "Apr 2015 to Mar 2016",
+     "value": 153.0
+    },
+    {
+     "period": "Apr 2016 to Mar 2017",
+     "value": 129.0
+    },
+    {
+     "period": "Apr 2017 to Mar 2018",
+     "value": 160.0
+    },
+    {
+     "period": "Apr 2018 to Mar 2019",
+     "value": 192.0
+    },
+    {
+     "period": "Apr 2019 to Mar 2020 [note 7]",
+     "value": 127.0
+    },
+    {
+     "period": "Apr 2022 to Mar 2023",
+     "value": 72.0
+    },
+    {
+     "period": "Apr 2023 to Mar 2024",
+     "value": 113.0
+    },
+    {
+     "period": "Apr 2024 to Mar 2025",
+     "value": 83.0
+    },
+    {
+     "period": "Apr 2025 to Mar 2026",
+     "value": 71.0
+    },
+    {
+     "period": "Jul 2024 to Jun 2025",
+     "value": 65.0
+    },
+    {
+     "period": "Jul 2025 to Jun 2026",
+     "value": 54.0
+    }
+   ]
+  },
+  "prc_homicide": {
+   "title": "Police recorded homicide",
+   "row_label": "Homicide [notes 3, 4, 5, 6, 7, 8]",
+   "unit": "offences",
+   "source_table": "ONS Crime in England and Wales appendix tables, YE June 2026 (Table A5a)",
+   "points": [
+    {
+     "period": "Apr 2002 to Mar 2003",
+     "value": 1047.0
+    },
+    {
+     "period": "Apr 2003 to Mar 2004",
+     "value": 904.0
+    },
+    {
+     "period": "Apr 2004 to Mar 2005",
+     "value": 868.0
+    },
+    {
+     "period": "Apr 2005 to Mar 2006",
+     "value": 764.0
+    },
+    {
+     "period": "Apr 2006 to Mar 2007",
+     "value": 758.0
+    },
+    {
+     "period": "Apr 2007 to Mar 2008",
+     "value": 775.0
+    },
+    {
+     "period": "Apr 2008 to Mar 2009",
+     "value": 664.0
+    },
+    {
+     "period": "Apr 2009 to Mar 2010",
+     "value": 620.0
+    },
+    {
+     "period": "Apr 2010 to Mar 2011",
+     "value": 639.0
+    },
+    {
+     "period": "Apr 2011 to Mar 2012",
+     "value": 553.0
+    },
+    {
+     "period": "Apr 2012 to Mar 2013",
+     "value": 558.0
+    },
+    {
+     "period": "Apr 2013 to Mar 2014",
+     "value": 533.0
+    },
+    {
+     "period": "Apr 2014 to Mar 2015",
+     "value": 539.0
+    },
+    {
+     "period": "Apr 2015 to Mar 2016",
+     "value": 577.0
+    },
+    {
+     "period": "Apr 2016 to Mar 2017",
+     "value": 709.0
+    },
+    {
+     "period": "Apr 2017 to Mar 2018",
+     "value": 714.0
+    },
+    {
+     "period": "Apr 2018 to Mar 2019",
+     "value": 674.0
+    },
+    {
+     "period": "Apr 2019 to Mar 2020",
+     "value": 711.0
+    },
+    {
+     "period": "Apr 2020 to Mar 2021",
+     "value": 573.0
+    },
+    {
+     "period": "Apr 2021 to Mar 2022",
+     "value": 690.0
+    },
+    {
+     "period": "Apr 2022 to Mar 2023",
+     "value": 581.0
+    },
+    {
+     "period": "Apr 2023 to Mar 2024",
+     "value": 564.0
+    },
+    {
+     "period": "Apr 2024 to Mar 2025",
+     "value": 544.0
+    },
+    {
+     "period": "Apr 2025 to Mar 2026",
+     "value": 492.0
+    },
+    {
+     "period": "Jul 2024 to Jun 2025",
+     "value": 519.0
+    },
+    {
+     "period": "Jul 2025 to Jun 2026",
+     "value": 512.0
+    }
+   ]
+  },
+  "prc_violence_against_person": {
+   "title": "Police recorded violence against the person",
+   "row_label": "TOTAL VIOLENCE AGAINST THE PERSON",
+   "unit": "offences",
+   "source_table": "ONS Crime in England and Wales appendix tables, YE June 2026 (Table A5a)",
+   "points": [
+    {
+     "period": "Apr 2002 to Mar 2003",
+     "value": 708742.0
+    },
+    {
+     "period": "Apr 2003 to Mar 2004",
+     "value": 799247.0
+    },
+    {
+     "period": "Apr 2004 to Mar 2005",
+     "value": 845673.0
+    },
+    {
+     "period": "Apr 2005 to Mar 2006",
+     "value": 838674.0
+    },
+    {
+     "period": "Apr 2006 to Mar 2007",
+     "value": 814865.0
+    },
+    {
+     "period": "Apr 2007 to Mar 2008",
+     "value": 748779.0
+    },
+    {
+     "period": "Apr 2008 to Mar 2009",
+     "value": 709008.0
+    },
+    {
+     "period": "Apr 2009 to Mar 2010",
+     "value": 699011.0
+    },
+    {
+     "period": "Apr 2010 to Mar 2011",
+     "value": 665486.0
+    },
+    {
+     "period": "Apr 2011 to Mar 2012",
+     "value": 626720.0
+    },
+    {
+     "period": "Apr 2012 to Mar 2013",
+     "value": 601141.0
+    },
+    {
+     "period": "Apr 2013 to Mar 2014",
+     "value": 634625.0
+    },
+    {
+     "period": "Apr 2014 to Mar 2015",
+     "value": 778198.0
+    },
+    {
+     "period": "Apr 2015 to Mar 2016",
+     "value": 991624.0
+    },
+    {
+     "period": "Apr 2016 to Mar 2017",
+     "value": 1158105.0
+    },
+    {
+     "period": "Apr 2017 to Mar 2018",
+     "value": 1397692.0
+    },
+    {
+     "period": "Apr 2018 to Mar 2019",
+     "value": 1673430.0
+    },
+    {
+     "period": "Apr 2019 to Mar 2020",
+     "value": 1764458.0
+    },
+    {
+     "period": "Apr 2020 to Mar 2021",
+     "value": 1775861.0
+    },
+    {
+     "period": "Apr 2021 to Mar 2022",
+     "value": 2095534.0
+    },
+    {
+     "period": "Apr 2022 to Mar 2023",
+     "value": 2108706.0
+    },
+    {
+     "period": "Apr 2023 to Mar 2024",
+     "value": 2014274.0
+    },
+    {
+     "period": "Apr 2024 to Mar 2025",
+     "value": 1938343.0
+    },
+    {
+     "period": "Apr 2025 to Mar 2026",
+     "value": 1960962.0
+    },
+    {
+     "period": "Jul 2024 to Jun 2025",
+     "value": 1942863.0
+    },
+    {
+     "period": "Jul 2025 to Jun 2026",
+     "value": 1968215.0
+    }
+   ]
+  },
+  "prc_sexual_offences": {
+   "title": "Police recorded sexual offences",
+   "row_label": "TOTAL SEXUAL OFFENCES [note 28]",
+   "unit": "offences",
+   "source_table": "ONS Crime in England and Wales appendix tables, YE June 2026 (Table A5a)",
+   "points": [
+    {
+     "period": "Apr 2002 to Mar 2003",
+     "value": 56652.0
+    },
+    {
+     "period": "Apr 2003 to Mar 2004",
+     "value": 60412.0
+    },
+    {
+     "period": "Apr 2004 to Mar 2005",
+     "value": 60924.0
+    },
+    {
+     "period": "Apr 2005 to Mar 2006",
+     "value": 60287.0
+    },
+    {
+     "period": "Apr 2006 to Mar 2007",
+     "value": 56042.0
+    },
+    {
+     "period": "Apr 2007 to Mar 2008",
+     "value": 52166.0
+    },
+    {
+     "period": "Apr 2008 to Mar 2009",
+     "value": 50185.0
+    },
+    {
+     "period": "Apr 2009 to Mar 2010",
+     "value": 53006.0
+    },
+    {
+     "period": "Apr 2010 to Mar 2011",
+     "value": 53940.0
+    },
+    {
+     "period": "Apr 2011 to Mar 2012",
+     "value": 52760.0
+    },
+    {
+     "period": "Apr 2012 to Mar 2013",
+     "value": 53599.0
+    },
+    {
+     "period": "Apr 2013 to Mar 2014",
+     "value": 64232.0
+    },
+    {
+     "period": "Apr 2014 to Mar 2015",
+     "value": 88576.0
+    },
+    {
+     "period": "Apr 2015 to Mar 2016",
+     "value": 107325.0
+    },
+    {
+     "period": "Apr 2016 to Mar 2017",
+     "value": 123058.0
+    },
+    {
+     "period": "Apr 2017 to Mar 2018",
+     "value": 152846.0
+    },
+    {
+     "period": "Apr 2018 to Mar 2019",
+     "value": 164396.0
+    },
+    {
+     "period": "Apr 2019 to Mar 2020",
+     "value": 163358.0
+    },
+    {
+     "period": "Apr 2020 to Mar 2021",
+     "value": 147749.0
+    },
+    {
+     "period": "Apr 2021 to Mar 2022",
+     "value": 193117.0
+    },
+    {
+     "period": "Apr 2022 to Mar 2023",
+     "value": 194624.0
+    },
+    {
+     "period": "Apr 2023 to Mar 2024",
+     "value": 188759.0
+    },
+    {
+     "period": "Apr 2024 to Mar 2025",
+     "value": 209225.0
+    },
+    {
+     "period": "Apr 2025 to Mar 2026",
+     "value": 217271.0
+    },
+    {
+     "period": "Jul 2024 to Jun 2025",
+     "value": 210827.0
+    },
+    {
+     "period": "Jul 2025 to Jun 2026",
+     "value": 218994.0
+    }
+   ]
+  },
+  "prc_rape": {
+   "title": "Police recorded rape",
+   "row_label": "Rape",
+   "unit": "offences",
+   "source_table": "ONS Crime in England and Wales appendix tables, YE June 2026 (Table A5a)",
+   "points": [
+    {
+     "period": "Apr 2002 to Mar 2003",
+     "value": 12295.0
+    },
+    {
+     "period": "Apr 2003 to Mar 2004",
+     "value": 13272.0
+    },
+    {
+     "period": "Apr 2004 to Mar 2005",
+     "value": 14013.0
+    },
+    {
+     "period": "Apr 2005 to Mar 2006",
+     "value": 14443.0
+    },
+    {
+     "period": "Apr 2006 to Mar 2007",
+     "value": 13774.0
+    },
+    {
+     "period": "Apr 2007 to Mar 2008",
+     "value": 12673.0
+    },
+    {
+     "period": "Apr 2008 to Mar 2009",
+     "value": 13096.0
+    },
+    {
+     "period": "Apr 2009 to Mar 2010",
+     "value": 15074.0
+    },
+    {
+     "period": "Apr 2010 to Mar 2011",
+     "value": 15892.0
+    },
+    {
+     "period": "Apr 2011 to Mar 2012",
+     "value": 16038.0
+    },
+    {
+     "period": "Apr 2012 to Mar 2013",
+     "value": 16374.0
+    },
+    {
+     "period": "Apr 2013 to Mar 2014",
+     "value": 20751.0
+    },
+    {
+     "period": "Apr 2014 to Mar 2015",
+     "value": 29420.0
+    },
+    {
+     "period": "Apr 2015 to Mar 2016",
+     "value": 36365.0
+    },
+    {
+     "period": "Apr 2016 to Mar 2017",
+     "value": 42036.0
+    },
+    {
+     "period": "Apr 2017 to Mar 2018",
+     "value": 54918.0
+    },
+    {
+     "period": "Apr 2018 to Mar 2019",
+     "value": 60015.0
+    },
+    {
+     "period": "Apr 2019 to Mar 2020",
+     "value": 59252.0
+    },
+    {
+     "period": "Apr 2020 to Mar 2021",
+     "value": 55717.0
+    },
+    {
+     "period": "Apr 2021 to Mar 2022",
+     "value": 69935.0
+    },
+    {
+     "period": "Apr 2022 to Mar 2023",
+     "value": 68923.0
+    },
+    {
+     "period": "Apr 2023 to Mar 2024",
+     "value": 67903.0
+    },
+    {
+     "period": "Apr 2024 to Mar 2025",
+     "value": 71695.0
+    },
+    {
+     "period": "Apr 2025 to Mar 2026",
+     "value": 74697.0
+    },
+    {
+     "period": "Jul 2024 to Jun 2025",
+     "value": 72844.0
+    },
+    {
+     "period": "Jul 2025 to Jun 2026",
+     "value": 74484.0
+    }
+   ]
+  },
+  "prc_robbery": {
+   "title": "Police recorded robbery",
+   "row_label": "TOTAL ROBBERY ",
+   "unit": "offences",
+   "source_table": "ONS Crime in England and Wales appendix tables, YE June 2026 (Table A5a)",
+   "points": [
+    {
+     "period": "Apr 2002 to Mar 2003",
+     "value": 110271.0
+    },
+    {
+     "period": "Apr 2003 to Mar 2004",
+     "value": 103736.0
+    },
+    {
+     "period": "Apr 2004 to Mar 2005",
+     "value": 91010.0
+    },
+    {
+     "period": "Apr 2005 to Mar 2006",
+     "value": 98198.0
+    },
+    {
+     "period": "Apr 2006 to Mar 2007",
+     "value": 101376.0
+    },
+    {
+     "period": "Apr 2007 to Mar 2008",
+     "value": 84773.0
+    },
+    {
+     "period": "Apr 2008 to Mar 2009",
+     "value": 80130.0
+    },
+    {
+     "period": "Apr 2009 to Mar 2010",
+     "value": 75105.0
+    },
+    {
+     "period": "Apr 2010 to Mar 2011",
+     "value": 76189.0
+    },
+    {
+     "period": "Apr 2011 to Mar 2012",
+     "value": 74688.0
+    },
+    {
+     "period": "Apr 2012 to Mar 2013",
+     "value": 65155.0
+    },
+    {
+     "period": "Apr 2013 to Mar 2014",
+     "value": 57828.0
+    },
+    {
+     "period": "Apr 2014 to Mar 2015",
+     "value": 50154.0
+    },
+    {
+     "period": "Apr 2015 to Mar 2016",
+     "value": 51234.0
+    },
+    {
+     "period": "Apr 2016 to Mar 2017",
+     "value": 59418.0
+    },
+    {
+     "period": "Apr 2017 to Mar 2018",
+     "value": 77252.0
+    },
+    {
+     "period": "Apr 2018 to Mar 2019",
+     "value": 85967.0
+    },
+    {
+     "period": "Apr 2019 to Mar 2020",
+     "value": 90333.0
+    },
+    {
+     "period": "Apr 2020 to Mar 2021",
+     "value": 59648.0
+    },
+    {
+     "period": "Apr 2021 to Mar 2022",
+     "value": 66252.0
+    },
+    {
+     "period": "Apr 2022 to Mar 2023",
+     "value": 75020.0
+    },
+    {
+     "period": "Apr 2023 to Mar 2024",
+     "value": 81039.0
+    },
+    {
+     "period": "Apr 2024 to Mar 2025",
+     "value": 79302.0
+    },
+    {
+     "period": "Apr 2025 to Mar 2026",
+     "value": 87357.0
+    },
+    {
+     "period": "Jul 2024 to Jun 2025",
+     "value": 80469.0
+    },
+    {
+     "period": "Jul 2025 to Jun 2026",
+     "value": 88282.0
+    }
+   ]
+  },
+  "prc_child_abduction": {
+   "title": "Police recorded child abduction",
+   "row_label": "Child abduction",
+   "unit": "offences",
+   "source_table": "ONS Crime in England and Wales appendix tables, YE June 2026 (Table A5a)",
+   "points": [
+    {
+     "period": "Apr 2002 to Mar 2003",
+     "value": 846.0
+    },
+    {
+     "period": "Apr 2003 to Mar 2004",
+     "value": 930.0
+    },
+    {
+     "period": "Apr 2004 to Mar 2005",
+     "value": 1035.0
+    },
+    {
+     "period": "Apr 2005 to Mar 2006",
+     "value": 919.0
+    },
+    {
+     "period": "Apr 2006 to Mar 2007",
+     "value": 696.0
+    },
+    {
+     "period": "Apr 2007 to Mar 2008",
+     "value": 595.0
+    },
+    {
+     "period": "Apr 2008 to Mar 2009",
+     "value": 567.0
+    },
+    {
+     "period": "Apr 2009 to Mar 2010",
+     "value": 560.0
+    },
+    {
+     "period": "Apr 2010 to Mar 2011",
+     "value": 548.0
+    },
+    {
+     "period": "Apr 2011 to Mar 2012",
+     "value": 532.0
+    },
+    {
+     "period": "Apr 2012 to Mar 2013",
+     "value": 513.0
+    },
+    {
+     "period": "Apr 2013 to Mar 2014",
+     "value": 565.0
+    },
+    {
+     "period": "Apr 2014 to Mar 2015",
+     "value": 817.0
+    },
+    {
+     "period": "Apr 2015 to Mar 2016",
+     "value": 1046.0
+    },
+    {
+     "period": "Apr 2016 to Mar 2017",
+     "value": 1141.0
+    },
+    {
+     "period": "Apr 2017 to Mar 2018",
+     "value": 1197.0
+    },
+    {
+     "period": "Apr 2018 to Mar 2019",
+     "value": 1271.0
+    },
+    {
+     "period": "Apr 2019 to Mar 2020",
+     "value": 1115.0
+    },
+    {
+     "period": "Apr 2020 to Mar 2021",
+     "value": 960.0
+    },
+    {
+     "period": "Apr 2021 to Mar 2022",
+     "value": 1012.0
+    },
+    {
+     "period": "Apr 2022 to Mar 2023",
+     "value": 1111.0
+    },
+    {
+     "period": "Apr 2023 to Mar 2024",
+     "value": 1124.0
+    },
+    {
+     "period": "Apr 2024 to Mar 2025",
+     "value": 1112.0
+    },
+    {
+     "period": "Apr 2025 to Mar 2026",
+     "value": 1166.0
+    },
+    {
+     "period": "Jul 2024 to Jun 2025",
+     "value": 1146.0
+    },
+    {
+     "period": "Jul 2025 to Jun 2026",
+     "value": 1144.0
+    }
+   ]
+  },
+  "prc_kidnapping": {
+   "title": "Police recorded kidnapping & false imprisonment",
+   "row_label": "Kidnapping and false imprisonment",
+   "unit": "offences",
+   "source_table": "ONS Crime in England and Wales appendix tables, YE June 2026 (Table A5a)",
+   "points": [
+    {
+     "period": "Apr 2002 to Mar 2003",
+     "value": 3198.0
+    },
+    {
+     "period": "Apr 2003 to Mar 2004",
+     "value": 3141.0
+    },
+    {
+     "period": "Apr 2004 to Mar 2005",
+     "value": 2814.0
+    },
+    {
+     "period": "Apr 2005 to Mar 2006",
+     "value": 2799.0
+    },
+    {
+     "period": "Apr 2006 to Mar 2007",
+     "value": 2367.0
+    },
+    {
+     "period": "Apr 2007 to Mar 2008",
+     "value": 1991.0
+    },
+    {
+     "period": "Apr 2008 to Mar 2009",
+     "value": 2035.0
+    },
+    {
+     "period": "Apr 2009 to Mar 2010",
+     "value": 1860.0
+    },
+    {
+     "period": "Apr 2010 to Mar 2011",
+     "value": 1717.0
+    },
+    {
+     "period": "Apr 2011 to Mar 2012",
+     "value": 1516.0
+    },
+    {
+     "period": "Apr 2012 to Mar 2013",
+     "value": 1388.0
+    },
+    {
+     "period": "Apr 2013 to Mar 2014",
+     "value": 1728.0
+    },
+    {
+     "period": "Apr 2014 to Mar 2015",
+     "value": 2189.0
+    },
+    {
+     "period": "Apr 2015 to Mar 2016",
+     "value": 3022.0
+    },
+    {
+     "period": "Apr 2016 to Mar 2017",
+     "value": 3834.0
+    },
+    {
+     "period": "Apr 2017 to Mar 2018",
+     "value": 4559.0
+    },
+    {
+     "period": "Apr 2018 to Mar 2019",
+     "value": 5249.0
+    },
+    {
+     "period": "Apr 2019 to Mar 2020",
+     "value": 5764.0
+    },
+    {
+     "period": "Apr 2020 to Mar 2021",
+     "value": 5682.0
+    },
+    {
+     "period": "Apr 2021 to Mar 2022",
+     "value": 6858.0
+    },
+    {
+     "period": "Apr 2022 to Mar 2023",
+     "value": 7377.0
+    },
+    {
+     "period": "Apr 2023 to Mar 2024",
+     "value": 7265.0
+    },
+    {
+     "period": "Apr 2024 to Mar 2025",
+     "value": 7655.0
+    },
+    {
+     "period": "Apr 2025 to Mar 2026",
+     "value": 7983.0
+    },
+    {
+     "period": "Jul 2024 to Jun 2025",
+     "value": 7908.0
+    },
+    {
+     "period": "Jul 2025 to Jun 2026",
+     "value": 8009.0
+    }
+   ]
+  },
+  "prc_possession_of_weapons": {
+   "title": "Police recorded possession of weapons offences",
+   "row_label": "TOTAL POSSESSION OF WEAPONS OFFENCES",
+   "unit": "offences",
+   "source_table": "ONS Crime in England and Wales appendix tables, YE June 2026 (Table A5a)",
+   "points": [
+    {
+     "period": "Apr 2002 to Mar 2003",
+     "value": 36379.0
+    },
+    {
+     "period": "Apr 2003 to Mar 2004",
+     "value": 39021.0
+    },
+    {
+     "period": "Apr 2004 to Mar 2005",
+     "value": 40605.0
+    },
+    {
+     "period": "Apr 2005 to Mar 2006",
+     "value": 39711.0
+    },
+    {
+     "period": "Apr 2006 to Mar 2007",
+     "value": 38937.0
+    },
+    {
+     "period": "Apr 2007 to Mar 2008",
+     "value": 37079.0
+    },
+    {
+     "period": "Apr 2008 to Mar 2009",
+     "value": 35662.0
+    },
+    {
+     "period": "Apr 2009 to Mar 2010",
+     "value": 28758.0
+    },
+    {
+     "period": "Apr 2010 to Mar 2011",
+     "value": 26327.0
+    },
+    {
+     "period": "Apr 2011 to Mar 2012",
+     "value": 23688.0
+    },
+    {
+     "period": "Apr 2012 to Mar 2013",
+     "value": 19910.0
+    },
+    {
+     "period": "Apr 2013 to Mar 2014",
+     "value": 20623.0
+    },
+    {
+     "period": "Apr 2014 to Mar 2015",
+     "value": 21890.0
+    },
+    {
+     "period": "Apr 2015 to Mar 2016",
+     "value": 25835.0
+    },
+    {
+     "period": "Apr 2016 to Mar 2017",
+     "value": 31316.0
+    },
+    {
+     "period": "Apr 2017 to Mar 2018",
+     "value": 39056.0
+    },
+    {
+     "period": "Apr 2018 to Mar 2019",
+     "value": 46491.0
+    },
+    {
+     "period": "Apr 2019 to Mar 2020",
+     "value": 47695.0
+    },
+    {
+     "period": "Apr 2020 to Mar 2021",
+     "value": 44706.0
+    },
+    {
+     "period": "Apr 2021 to Mar 2022",
+     "value": 49019.0
+    },
+    {
+     "period": "Apr 2022 to Mar 2023",
+     "value": 57640.0
+    },
+    {
+     "period": "Apr 2023 to Mar 2024",
+     "value": 58336.0
+    },
+    {
+     "period": "Apr 2024 to Mar 2025",
+     "value": 57783.0
+    },
+    {
+     "period": "Apr 2025 to Mar 2026",
+     "value": 62601.0
+    },
+    {
+     "period": "Jul 2024 to Jun 2025",
+     "value": 58861.0
+    },
+    {
+     "period": "Jul 2025 to Jun 2026",
+     "value": 63732.0
+    }
+   ]
+  },
+  "prc_public_order": {
+   "title": "Police recorded public order offences",
+   "row_label": "TOTAL PUBLIC ORDER OFFENCES",
+   "unit": "offences",
+   "source_table": "ONS Crime in England and Wales appendix tables, YE June 2026 (Table A5a)",
+   "points": [
+    {
+     "period": "Apr 2002 to Mar 2003",
+     "value": 129517.0
+    },
+    {
+     "period": "Apr 2003 to Mar 2004",
+     "value": 158178.0
+    },
+    {
+     "period": "Apr 2004 to Mar 2005",
+     "value": 191872.0
+    },
+    {
+     "period": "Apr 2005 to Mar 2006",
+     "value": 222581.0
+    },
+    {
+     "period": "Apr 2006 to Mar 2007",
+     "value": 236661.0
+    },
+    {
+     "period": "Apr 2007 to Mar 2008",
+     "value": 218380.0
+    },
+    {
+     "period": "Apr 2008 to Mar 2009",
+     "value": 204289.0
+    },
+    {
+     "period": "Apr 2009 to Mar 2010",
+     "value": 188254.0
+    },
+    {
+     "period": "Apr 2010 to Mar 2011",
+     "value": 173081.0
+    },
+    {
+     "period": "Apr 2011 to Mar 2012",
+     "value": 150858.0
+    },
+    {
+     "period": "Apr 2012 to Mar 2013",
+     "value": 132205.0
+    },
+    {
+     "period": "Apr 2013 to Mar 2014",
+     "value": 134400.0
+    },
+    {
+     "period": "Apr 2014 to Mar 2015",
+     "value": 159217.0
+    },
+    {
+     "period": "Apr 2015 to Mar 2016",
+     "value": 205249.0
+    },
+    {
+     "period": "Apr 2016 to Mar 2017",
+     "value": 284570.0
+    },
+    {
+     "period": "Apr 2017 to Mar 2018",
+     "value": 386643.0
+    },
+    {
+     "period": "Apr 2018 to Mar 2019",
+     "value": 449349.0
+    },
+    {
+     "period": "Apr 2019 to Mar 2020",
+     "value": 460784.0
+    },
+    {
+     "period": "Apr 2020 to Mar 2021",
+     "value": 483274.0
+    },
+    {
+     "period": "Apr 2021 to Mar 2022",
+     "value": 599095.0
+    },
+    {
+     "period": "Apr 2022 to Mar 2023",
+     "value": 590292.0
+    },
+    {
+     "period": "Apr 2023 to Mar 2024",
+     "value": 486587.0
+    },
+    {
+     "period": "Apr 2024 to Mar 2025",
+     "value": 453328.0
+    },
+    {
+     "period": "Apr 2025 to Mar 2026",
+     "value": 449302.0
+    },
+    {
+     "period": "Jul 2024 to Jun 2025",
+     "value": 452537.0
+    },
+    {
+     "period": "Jul 2025 to Jun 2026",
+     "value": 449490.0
+    }
+   ]
+  },
+  "prc_firearms": {
+   "title": "Offences involving firearms (excl. air weapons)",
+   "row_label": "All firearms",
+   "unit": "offences",
+   "source_table": "ONS Crime in England and Wales appendix tables, YE June 2026 (Table B4)",
+   "points": [
+    {
+     "period": "Apr 2002 to Mar 2003",
+     "value": 10248.0
+    },
+    {
+     "period": "Apr 2003 to Mar 2004",
+     "value": 10338.0
+    },
+    {
+     "period": "Apr 2004 to Mar 2005",
+     "value": 11069.0
+    },
+    {
+     "period": "Apr 2005 to Mar 2006",
+     "value": 11088.0
+    },
+    {
+     "period": "Apr 2006 to Mar 2007",
+     "value": 9645.0
+    },
+    {
+     "period": "Apr 2007 to Mar 2008",
+     "value": 9865.0
+    },
+    {
+     "period": "Apr 2008 to Mar 2009",
+     "value": 8199.0
+    },
+    {
+     "period": "Apr 2009 to Mar 2010",
+     "value": 8082.0
+    },
+    {
+     "period": "Apr 2010 to Mar 2011",
+     "value": 7040.0
+    },
+    {
+     "period": "Apr 2011 to Mar 2012",
+     "value": 6022.0
+    },
+    {
+     "period": "Apr 2012 to Mar 2013",
+     "value": 5158.0
+    },
+    {
+     "period": "Apr 2013 to Mar 2014",
+     "value": 4856.0
+    },
+    {
+     "period": "Apr 2014 to Mar 2015",
+     "value": 4911.0
+    },
+    {
+     "period": "Apr 2015 to Mar 2016",
+     "value": 5182.0
+    },
+    {
+     "period": "Apr 2016 to Mar 2017",
+     "value": 6375.0
+    },
+    {
+     "period": "Apr 2017 to Mar 2018",
+     "value": 6530.0
+    },
+    {
+     "period": "Apr 2018 to Mar 2019",
+     "value": 6881.0
+    },
+    {
+     "period": "Apr 2019 to Mar 2020",
+     "value": 6665.0
+    },
+    {
+     "period": "Apr 2020 to Mar 2021",
+     "value": 5744.0
+    },
+    {
+     "period": "Apr 2021 to Mar 2022",
+     "value": 5771.0
+    },
+    {
+     "period": "Apr 2022 to Mar 2023",
+     "value": 6060.0
+    },
+    {
+     "period": "Apr 2022 to Mar 2024",
+     "value": 6451.0
+    },
+    {
+     "period": "Jul 2024 to Jun 2025",
+     "value": 5477.0
+    },
+    {
+     "period": "Jul 2025 to Jun 2026",
+     "value": 5065.0
+    }
+   ]
+  },
+  "charge_rate": {
+   "title": "Charge/summons rate (all recorded offences)",
+   "row_label": "Charged/Summonsed",
+   "unit": "% of offences",
+   "source_table": "Home Office Crime Outcomes, year to June 2026 (Table_1_3)",
+   "points": [
+    {
+     "period": "Year ending Mar 2015",
+     "value": 15.5
+    },
+    {
+     "period": "Year ending Jun 2015",
+     "value": 14.8
+    },
+    {
+     "period": "Year ending Sep 2015",
+     "value": 14.0
+    },
+    {
+     "period": "Year ending Dec 2015",
+     "value": 13.3
+    },
+    {
+     "period": "Year ending Mar 2016",
+     "value": 13.1
+    },
+    {
+     "period": "Year ending Jun 2016",
+     "value": 12.5
+    },
+    {
+     "period": "Year ending Sep 2016",
+     "value": 11.8
+    },
+    {
+     "period": "Year ending Dec 2016",
+     "value": 11.4
+    },
+    {
+     "period": "Year ending Mar 2017",
+     "value": 11.2
+    },
+    {
+     "period": "Year ending Jun 2017",
+     "value": 10.1
+    },
+    {
+     "period": "Year ending Sep 2017",
+     "value": 9.5
+    },
+    {
+     "period": "Year ending Dec 2017",
+     "value": 9.1
+    },
+    {
+     "period": "Year ending Mar 2018",
+     "value": 9.1
+    },
+    {
+     "period": "Year ending Jun 2018",
+     "value": 8.7
+    },
+    {
+     "period": "Year ending Sep 2018",
+     "value": 8.4
+    },
+    {
+     "period": "Year ending Dec 2018",
+     "value": 8.2
+    },
+    {
+     "period": "Year ending Mar 2019",
+     "value": 7.8
+    },
+    {
+     "period": "Year ending Jun 2019",
+     "value": 7.4
+    },
+    {
+     "period": "Year ending Sep 2019 [note 12]",
+     "value": 7.3
+    },
+    {
+     "period": "Year ending Dec 2019 [note 12]",
+     "value": 7.1
+    },
+    {
+     "period": "Year ending Mar 2020 [note 12]",
+     "value": 7.0
+    },
+    {
+     "period": "Year ending Jun 2020 [note 12]",
+     "value": 7.4
+    },
+    {
+     "period": "Year ending Sep 2020 [note 12]",
+     "value": 7.3
+    },
+    {
+     "period": "Year ending Dec 2020 [note 12]",
+     "value": 7.5
+    },
+    {
+     "period": "Year ending Mar 2021 [note 12]",
+     "value": 7.3
+    },
+    {
+     "period": "Year ending Jun 2021 [note 12]",
+     "value": 6.5
+    },
+    {
+     "period": "Year ending Sep 2021 [note 12]",
+     "value": 6.0
+    },
+    {
+     "period": "Year ending Dec 2021 [note 12]",
+     "value": 5.8
+    },
+    {
+     "period": "Year ending Mar 2022",
+     "value": 5.6
+    },
+    {
+     "period": "Year ending Jun 2022",
+     "value": 5.4
+    },
+    {
+     "period": "Year ending Sep 2022",
+     "value": 5.5
+    },
+    {
+     "period": "Year ending Dec 2022 [note 11]",
+     "value": 5.6
+    },
+    {
+     "period": "Year ending Mar 2023 [note 11]",
+     "value": 5.7
+    },
+    {
+     "period": "Year ending Jun 2023 [note 11]",
+     "value": 5.7
+    },
+    {
+     "period": "Year ending Sep 2023 [note 11]",
+     "value": 5.9
+    },
+    {
+     "period": "Year ending Dec 2023 [note 11]",
+     "value": 6.2
+    },
+    {
+     "period": "Year ending Mar 2024 [note 11]",
+     "value": 6.4
+    },
+    {
+     "period": "Year ending Jun 2024",
+     "value": 6.7
+    },
+    {
+     "period": "Year ending Sep 2024",
+     "value": 6.8
+    },
+    {
+     "period": "Year ending Dec 2024",
+     "value": 6.9
+    },
+    {
+     "period": "Year ending Mar 2025",
+     "value": 7.3
+    },
+    {
+     "period": "Year ending Jun 2025",
+     "value": 7.6
+    },
+    {
+     "period": "Year ending Sep 2025",
+     "value": 7.8
+    },
+    {
+     "period": "Year ending Dec 2025",
+     "value": 8.2
+    },
+    {
+     "period": "Year ending Mar 2026",
+     "value": 8.5
+    },
+    {
+     "period": "Year ending Jun 2026",
+     "value": 8.7
+    }
+   ]
+  },
+  "mojsentenced_immediate_custody": {
+   "title": "Offenders sentenced to immediate custody (12 months ending June)",
+   "row_label": "Immediate custody [note 12]",
+   "unit": "offenders",
+   "source_table": "MoJ Criminal Justice Statistics quarterly, June 2026 (Q5_1)",
+   "points": [
+    {
+     "period": "2016",
+     "value": 90832.0
+    },
+    {
+     "period": "2017",
+     "value": 90400.0
+    },
+    {
+     "period": "2018",
+     "value": 87104.0
+    },
+    {
+     "period": "2019",
+     "value": 80353.0
+    },
+    {
+     "period": "2020",
+     "value": 67229.0
+    },
+    {
+     "period": "2021",
+     "value": 63234.0
+    },
+    {
+     "period": "2022",
+     "value": 65328.0
+    },
+    {
+     "period": "2023",
+     "value": 67477.0
+    },
+    {
+     "period": "2024",
+     "value": 76444.0
+    },
+    {
+     "period": "2025",
+     "value": 84595.0
+    },
+    {
+     "period": "2026",
+     "value": 86689.0
+    }
+   ]
+  },
+  "moj_sentenced_total": {
+   "title": "All offenders sentenced (12 months ending June)",
+   "row_label": "Sentenced total",
+   "unit": "offenders",
+   "source_table": "MoJ Criminal Justice Statistics quarterly, June 2026 (Q5_1)",
+   "points": [
+    {
+     "period": "2016",
+     "value": 1259399.0
+    },
+    {
+     "period": "2017",
+     "value": 1231214.0
+    },
+    {
+     "period": "2018",
+     "value": 1205957.0
+    },
+    {
+     "period": "2019",
+     "value": 1190575.0
+    },
+    {
+     "period": "2020",
+     "value": 979108.0
+    },
+    {
+     "period": "2021",
+     "value": 909935.0
+    },
+    {
+     "period": "2022",
+     "value": 1003210.0
+    },
+    {
+     "period": "2023",
+     "value": 1083567.0
+    },
+    {
+     "period": "2024",
+     "value": 1150214.0
+    },
+    {
+     "period": "2025",
+     "value": 1200604.0
+    },
+    {
+     "period": "2026",
+     "value": 1198167.0
+    }
+   ]
+  },
+  "moj_avg_custodial_months": {
+   "title": "Average custodial sentence length, indictable offences (12 months ending June)",
+   "row_label": "Indictable offences total",
+   "unit": "months",
+   "source_table": "MoJ Criminal Justice Statistics quarterly, June 2026 (Q5_2c)",
+   "points": [
+    {
+     "period": "2016",
+     "value": 19.2
+    },
+    {
+     "period": "2017",
+     "value": 19.6
+    },
+    {
+     "period": "2018",
+     "value": 20.6
+    },
+    {
+     "period": "2019",
+     "value": 20.8
+    },
+    {
+     "period": "2020",
+     "value": 19.9
+    },
+    {
+     "period": "2021",
+     "value": 20.5
+    },
+    {
+     "period": "2022",
+     "value": 23.8
+    },
+    {
+     "period": "2023",
+     "value": 22.7
+    },
+    {
+     "period": "2024",
+     "value": 22.7
+    },
+    {
+     "period": "2025",
+     "value": 22.0
+    },
+    {
+     "period": "2026",
+     "value": 22.8
+    }
+   ]
+  }
+ },
+ "milestones": [
+  {
+   "date": "2002-04",
+   "label": "National Crime Recording Standard (NCRS) introduced in England and Wales; police recorded crime before and after April 2002 is not directly comparable (ONS)."
+  },
+  {
+   "date": "2014-11",
+   "label": "HMIC crime-data integrity inspection and UK Statistics Authority de-designation of police recorded crime as National Statistics (Jan 2014) led to improved recording compliance, inflating recorded violence and sexual offences from 2014/15 onward (ONS)."
+  },
+  {
+   "date": "2020-03",
+   "label": "CSEW face-to-face interviews suspended during COVID-19 (March 2020 - 2022); survey years 2020/21-2021/22 are absent from the CSEW trend table (ONS)."
+  },
+  {
+   "date": "2025-04",
+   "label": "ONS notes changes to the CSEW questionnaire from April 2025 affected domestic-abuse estimates for YE March 2026 (ONS)."
+  }
+ ],
+ "prison_trend": {
+  "note": "Only the latest two weekly MoJ estate figures were captured in this run; a longer weekly series can be appended from the MoJ weekly estate publications.",
+  "points": [
+   {
+    "week": "2026-11-30",
+    "population": 86753
+   },
+   {
+    "week": "2026-12-07",
+    "population": 86796,
+    "useable_operational_capacity": 89083
+   }
+  ]
+ },
+ "outcomes_gap": {
+  "title": "Solved vs unsolved: outcomes assigned to offences recorded in the year ending June 2026",
+  "source": "Home Office, Crime outcomes in England and Wales, year to June 2026 - data tables, Tables 1.1 and 1.2",
+  "source_url": "https://www.gov.uk/government/statistics/crime-outcomes-year-to-june-2026-data-tables",
+  "note": "Percentages are of offences recorded in the year ending June 2026, by outcome assigned at the time the data were extracted; some offences had not yet been assigned an outcome. \"Investigation complete - no suspect identified\" is Home Office outcome 18.",
+  "by_offence_group": [
+   {
+    "offence_group": "Victim based offences",
+    "charged_summonsed_pct": 7.5,
+    "no_suspect_identified_pct": 40.6,
+    "evidential_difficulties_suspect_identified_pct": 13.2,
+    "evidential_difficulties_victim_not_supporting_pct": 25.3,
+    "not_yet_assigned_pct": 7.6
+   },
+   {
+    "offence_group": "Violence against the person",
+    "charged_summonsed_pct": 6.5,
+    "no_suspect_identified_pct": 15.4,
+    "evidential_difficulties_suspect_identified_pct": 20.0,
+    "evidential_difficulties_victim_not_supporting_pct": 40.7,
+    "not_yet_assigned_pct": 8.7
+   },
+   {
+    "offence_group": "Sexual offences",
+    "charged_summonsed_pct": 4.8,
+    "no_suspect_identified_pct": 15.1,
+    "evidential_difficulties_suspect_identified_pct": 15.4,
+    "evidential_difficulties_victim_not_supporting_pct": 32.1,
+    "not_yet_assigned_pct": 26.1
+   },
+   {
+    "offence_group": "of which: Rape Offences",
+    "charged_summonsed_pct": 3.4,
+    "no_suspect_identified_pct": 8.8,
+    "evidential_difficulties_suspect_identified_pct": 11.2,
+    "evidential_difficulties_victim_not_supporting_pct": 40.7,
+    "not_yet_assigned_pct": 34.1
+   },
+   {
+    "offence_group": "Robbery",
+    "charged_summonsed_pct": 10.5,
+    "no_suspect_identified_pct": 49.2,
+    "evidential_difficulties_suspect_identified_pct": 8.7,
+    "evidential_difficulties_victim_not_supporting_pct": 19.1,
+    "not_yet_assigned_pct": 11.5
+   },
+   {
+    "offence_group": "Theft offences",
+    "charged_summonsed_pct": 9.5,
+    "no_suspect_identified_pct": 68.6,
+    "evidential_difficulties_suspect_identified_pct": 6.1,
+    "evidential_difficulties_victim_not_supporting_pct": 8.5,
+    "not_yet_assigned_pct": 4.6
+   },
+   {
+    "offence_group": "of which: Residential Burglary",
+    "charged_summonsed_pct": 5.0,
+    "no_suspect_identified_pct": 72.4,
+    "evidential_difficulties_suspect_identified_pct": 7.2,
+    "evidential_difficulties_victim_not_supporting_pct": 8.0,
+    "not_yet_assigned_pct": 6.5
+   },
+   {
+    "offence_group": "of which: Shoplifting",
+    "charged_summonsed_pct": 24.2,
+    "no_suspect_identified_pct": 51.4,
+    "evidential_difficulties_suspect_identified_pct": 6.2,
+    "evidential_difficulties_victim_not_supporting_pct": 7.3,
+    "not_yet_assigned_pct": 4.9
+   },
+   {
+    "offence_group": "Criminal damage and arson",
+    "charged_summonsed_pct": 5.2,
+    "no_suspect_identified_pct": 58.7,
+    "evidential_difficulties_suspect_identified_pct": 9.1,
+    "evidential_difficulties_victim_not_supporting_pct": 17.4,
+    "not_yet_assigned_pct": 4.4
+   },
+   {
+    "offence_group": "Drug offences",
+    "charged_summonsed_pct": 21.3,
+    "no_suspect_identified_pct": 9.3,
+    "evidential_difficulties_suspect_identified_pct": 13.3,
+    "evidential_difficulties_victim_not_supporting_pct": 0.4,
+    "not_yet_assigned_pct": 12.1
+   },
+   {
+    "offence_group": "Possession of weapons offences",
+    "charged_summonsed_pct": 31.5,
+    "no_suspect_identified_pct": 10.4,
+    "evidential_difficulties_suspect_identified_pct": 20.3,
+    "evidential_difficulties_victim_not_supporting_pct": 12.7,
+    "not_yet_assigned_pct": 12.4
+   },
+   {
+    "offence_group": "Public order offences",
+    "charged_summonsed_pct": 10.0,
+    "no_suspect_identified_pct": 32.2,
+    "evidential_difficulties_suspect_identified_pct": 18.4,
+    "evidential_difficulties_victim_not_supporting_pct": 26.6,
+    "not_yet_assigned_pct": 7.0
+   },
+   {
+    "offence_group": "Total year to June 2026",
+    "charged_summonsed_pct": 8.7,
+    "no_suspect_identified_pct": 37.6,
+    "evidential_difficulties_suspect_identified_pct": 13.8,
+    "evidential_difficulties_victim_not_supporting_pct": 24.0,
+    "not_yet_assigned_pct": 8.0
+   }
+  ],
+  "overall_volumes_ye_jun_2026": {
+   "charged_summonsed": 458285,
+   "no_suspect_identified": 1970745,
+   "total_offences": 5246650
+  }
+ }
 }

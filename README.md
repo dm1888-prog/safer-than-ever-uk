@@ -25,14 +25,7 @@ safer-than-ever-uk/
 python3 build.py
 ```
 
-Append new objects to `data/incidents.json` → `incidents` (unique `id`), then run `build.py`. The build validates ids/dates/sources, re-sorts newest first, regenerates `days/` and `weeks/`, and fails on duplicate ids. No dependencies beyond Python 3 standard library. All links are relative, so the folder works opened locally (`file://`), on GitHub Pages (root or project sub-path such as `/safer-than-ever-uk/`) or any static host.
-
-## Publishing on GitHub Pages
-
-Static files, including `.nojekyll`, live at the repository root, so either Pages source works:
-
-- **GitHub Actions.** `.github/workflows/pages.yml` deploys the repository root on every push to `main` and on `workflow_dispatch`, using `actions/checkout@v4`, `actions/configure-pages@v5`, `actions/upload-pages-artifact@v3` and `actions/deploy-pages@v4`. In the repository settings, set Pages → Build and deployment → Source to **GitHub Actions**.
-- **Branch root.** Set Source to **Deploy from a branch**, branch `main`, folder `/ (root)`. `.nojekyll` tells GitHub not to run Jekyll, so `days/`, `weeks/` and `data/` are served as-is.
+Append new objects to `data/incidents.json` → `incidents` (unique `id`), then run `build.py`. The build validates ids/dates/sources, re-sorts newest first, regenerates `days/` and `weeks/`, and fails on duplicate ids. No dependencies beyond Python 3 standard library. All links are relative, so the folder works opened locally (`file://`), on GitHub Pages (root or project sub-path) or any static host.
 
 ## `data/incidents.json` schema
 
@@ -56,3 +49,16 @@ Top level: `schema_version`, `generated`, `sort`, `incidents[]`.
 ## `data/official-stats.json` schema
 
 Top level sections: `ons_crime` (with `csew` and `police_recorded_crime` side by side, plus `recording_practice_context`), `home_office_crime_outcomes`, `moj_prison_population`, `moj_sentencing`. Each section has `release_title`, `publisher`, `release_date`, `source_url` and verified key metrics.
+
+## v2 (11 Dec 2026): collector, backfill, tiers, trends
+
+- `collect.py` polls every enabled source in `data/feeds.json` (RSS/Atom + the Met newsroom HTML), classifies, geotags (`data/gazetteer.json`), tiers and de-duplicates.
+  - `python3 collect.py [--days 14] [--dry-run] [--rebuild]`
+  - `python3 collect.py --backfill cps --since 2024-01-01` (CPS news archive, crime-type filtered)
+  - `python3 collect.py --backfill judiciary-scot --since 2024-01-01` (Judiciary of Scotland sentencing statements)
+- Storage: `data/incidents.json` (combined, newest first) + monthly shards `data/incidents/YYYY-MM.json`; `data/search-index.js` is generated for instant search.
+- Verification tiers: `tier1_official` (police/CPS/judiciary/NCA), `tier2_newsroom` (BBC, Sky, Standard, Reach, Newsquest), `tier3_video_evidence` (police/newsroom-published footage with no charge known at publication; see `prosecution_status`).
+- `data/official-stats.json`: `series` (multi-year ONS/Home Office/MoJ series read from `_sources/`), `milestones`, `outcomes_gap` (charge vs no-suspect rates by offence group), `prison_trend`.
+- Pages: `index.html`, `days/`, `weeks/`, `months/` (+ `months/index.html`), `stats.html` (inline SVG charts, solved-vs-unsolved table), `methodology.html`.
+- `feeds.json` -> `skipped_feeds` lists sources that returned 403/404 (BTP, Met/most single-force police.uk sites, GB News, Police Scotland, LBC).
+- X / Tier 3 ingest: see `tools/x_video_ingest.md`.

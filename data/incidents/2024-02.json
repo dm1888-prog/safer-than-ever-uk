@@ -1,0 +1,197 @@
+{
+ "month": "2024-02",
+ "count": 6,
+ "incidents": [
+  {
+   "id": "2024-02-28-hma-v-iain-packer-d37607",
+   "date": "2024-02-28",
+   "date_basis": "sentencing statement",
+   "reported_date": "2024-02-28",
+   "location": "Glasgow",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "murder_homicide",
+   "tags": [
+    "murder_homicide",
+    "sexual_offences",
+    "domestic_abuse",
+    "robbery",
+    "public_disorder",
+    "violent_assault",
+    "other_serious"
+   ],
+   "title": "HMA v Iain Packer",
+   "summary": "At the High Court in Glasgow, Lord Beckett sentenced Iain Packer to life imprisonment with a punishment part of 36 years after the offender was convicted of the murder of Emma Caldwell and 32 other serious offences. On sentencing Lord Beckett made the following remarks in court: \"Mr Packer, you have been found guilty of the murder of Emma Caldwell and a large number of other very serious crimes.",
+   "stage": "Sentenced",
+   "sentence": "life imprisonment",
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Iain Packer",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2024/02/28/hma-v-iain-packer",
+     "published_date": "2024-02-28"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2024-02-22-we-have-now-arrested-4-people-as-part-of-our-inves-c1952a",
+   "date": "2024-02-22",
+   "date_basis": "post date",
+   "reported_date": "2024-02-22",
+   "location": "North West",
+   "region": "North West",
+   "nation": "England",
+   "category": "firearms_drugs",
+   "tags": [
+    "firearms_drugs"
+   ],
+   "title": "We have now arrested 4 people as part of our investigation into the fatal shooting of Lenny Scott.",
+   "summary": "We have now arrested 4 people as part of our investigation into the fatal shooting of Lenny Scott. It happened outside a gym on Peel Road in Skelmersdale on 8th February. We continue to appeal for info, CCTV and dashcam footage Find out how you can help 👉",
+   "stage": "Arrested",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "x-video-search",
+   "sources": [
+    {
+     "title": "We have now arrested 4 people as part of our investigation into the fatal shooting of Lenny Scott.",
+     "publisher": "Lancashire Police (@LancsPolice) on X",
+     "url": "https://x.com/LancsPolice/status/1760717570405966242",
+     "published_date": "2024-02-22"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "x",
+     "url": "https://x.com/LancsPolice/status/1760717570405966242",
+     "embed_url": null,
+     "title": "Video posted by Lancashire Police (@LancsPolice) on X, 2024-02-22"
+    }
+   ]
+  },
+  {
+   "id": "2024-02-21-hma-v-illir-kasa-347416",
+   "date": "2024-02-21",
+   "date_basis": "sentencing statement",
+   "reported_date": "2024-02-21",
+   "location": "Stirling",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "firearms_drugs",
+   "tags": [
+    "firearms_drugs"
+   ],
+   "title": "HMA v Illir Kasa",
+   "summary": "At the High Court in Stirling today, Judge Craig sentenced Illir Kasa to 8 years in prison. Kasa had been found guilty of charges relating to the production of cannabis with an aggravation relating to his involvement in serious organised crime.",
+   "stage": "Sentenced",
+   "sentence": "8 years",
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Illir Kasa",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2024/02/21/hma-v-illir-kasa",
+     "published_date": "2024-02-21"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2024-02-16-hma-v-michael-beaton-dylan-john-dunlop-4b24d9",
+   "date": "2024-02-16",
+   "date_basis": "sentencing statement",
+   "reported_date": "2024-02-16",
+   "location": "Edinburgh",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "firearms_drugs",
+   "tags": [
+    "firearms_drugs",
+    "violent_assault"
+   ],
+   "title": "HMA v Michael Beaton & Dylan John Dunlop",
+   "summary": "At the High Court in Edinburgh today, Lord Ericht jailed Michael Beaton and Dylan John Dunlop for their involvement in dealing class A drugs. The conviction included a serious organised crime aggravation.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Michael Beaton & Dylan John Dunlop",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2024/02/16/hma-v-michael-beaton---dylan-john-dunlop",
+     "published_date": "2024-02-16"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2024-02-09-hma-v-martin-black-ff0060",
+   "date": "2024-02-09",
+   "date_basis": "sentencing statement",
+   "reported_date": "2024-02-09",
+   "location": "Glasgow",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "firearms_drugs",
+   "tags": [
+    "firearms_drugs",
+    "violent_assault"
+   ],
+   "title": "HMA v Martin Black",
+   "summary": "On 9 February 2024 at a Preliminary Hearing at the High Court of Justiciary at Glasgow Martin Black pled guilty to contraventions of sections 5(1)(a), 1(1)(b), and 21(1) and 21(4) of the Firearms Act 1968 and to two contraventions of section 2(1) of the Air Weapons and Licensing Act 2015. Lord Doherty sentenced him to 9 years’ imprisonment.",
+   "stage": "Sentenced",
+   "sentence": "9 years",
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Martin Black",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2024/02/09/hma-v-martin-black",
+     "published_date": "2024-02-09"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2024-02-05-urgent-appeal-can-you-help-police-locate-abdul-eze-2cf35d",
+   "date": "2024-02-05",
+   "date_basis": "post date",
+   "reported_date": "2024-02-05",
+   "location": "Clapham",
+   "region": "London",
+   "nation": "England",
+   "category": "violent_assault",
+   "tags": [
+    "violent_assault"
+   ],
+   "title": "Urgent Appeal - Can you help police locate Abdul Ezedi?",
+   "summary": "Urgent Appeal - Can you help police locate Abdul Ezedi? £20,000 Reward. Abdul Ezedi is wanted in connection with an attack in Clapham which left a woman critically injured. Last confirmed sighting 9.33pm Wednesday 31 January exiting Tower Hill Underground Station, having",
+   "stage": "Reported",
+   "sentence": null,
+   "verification_tier": "tier3_video_evidence",
+   "collected_by": "x-video-search",
+   "sources": [
+    {
+     "title": "Urgent Appeal - Can you help police locate Abdul Ezedi?",
+     "publisher": "Metropolitan Police (@metpoliceuk) on X",
+     "url": "https://x.com/metpoliceuk/status/1754474182665003017",
+     "published_date": "2024-02-05"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "x",
+     "url": "https://x.com/metpoliceuk/status/1754474182665003017",
+     "embed_url": null,
+     "title": "Video posted by Metropolitan Police (@metpoliceuk) on X, 2024-02-05"
+    }
+   ],
+   "prosecution_status": "no_prosecution_known_at_post_date"
+  }
+ ]
+}

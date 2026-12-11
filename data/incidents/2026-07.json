@@ -1,0 +1,1171 @@
+{
+ "month": "2026-07",
+ "count": 39,
+ "incidents": [
+  {
+   "id": "2026-07-31-man-convicted-and-sentenced-for-killing-ex-s-partn-9e0b47",
+   "date": "2026-07-31",
+   "date_basis": "CPS announcement",
+   "reported_date": "2026-07-31",
+   "location": "Dorset",
+   "region": "South West",
+   "nation": "England",
+   "category": "murder_homicide",
+   "tags": [
+    "murder_homicide",
+    "knife_crime",
+    "domestic_abuse",
+    "violent_assault"
+   ],
+   "title": "Man convicted and sentenced for killing ex's partner with samurai sword",
+   "summary": "A man from Dorset has been convicted and sentenced for the murder of Craig Hurcombe, who was killed with a samurai-style sword in a premeditated attack in Somerset in January 2026.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Man convicted and sentenced for killing ex's partner with samurai sword",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/south-west/news/man-convicted-and-sentenced-killing-exs-partner-samurai-sword",
+     "published_date": "2026-07-31"
+    }
+   ],
+   "videos": [],
+   "cps_area": "South West"
+  },
+  {
+   "id": "2026-07-31-hma-v-john-gray-c24ef4",
+   "date": "2026-07-31",
+   "date_basis": "sentencing statement",
+   "reported_date": "2026-07-31",
+   "location": "Glasgow",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "firearms_drugs",
+   "tags": [
+    "firearms_drugs",
+    "public_disorder",
+    "violent_assault",
+    "other_serious"
+   ],
+   "title": "HMA v John Gray",
+   "summary": "At the High Court in Glasgow, Lord Cubie sentenced John Gray to five years and ten months imprisonment, after the offender pled guilty to his involvement in serious organised crime.",
+   "stage": "Sentenced",
+   "sentence": "five years and ten months imprisonment",
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v John Gray",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2026/07/31/hma-v-john-gray",
+     "published_date": "2026-07-31"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2026-07-29-teen-hitman-guilty-of-uk-murder-plot-3e9c53",
+   "date": "2026-07-29",
+   "date_basis": "CPS announcement",
+   "reported_date": "2026-07-29",
+   "location": "UK-wide / unspecified",
+   "region": "UK-wide / unspecified",
+   "nation": "England and Wales",
+   "category": "murder_homicide",
+   "tags": [
+    "murder_homicide"
+   ],
+   "title": "Teen ‘hitman’ guilty of UK murder plot",
+   "summary": "***UPDATE: On 16 October 2026 Johannes Natland was sentenced to 20 years detention.***A Norwegian teenager has been convicted of plotting a murder after travelling to the UK to carry out a contract killing for a Swedish crime group with links to the Iranian state. Johannes Natland, 19,…",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Teen ‘hitman’ guilty of UK murder plot",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/national-news/news/teen-hitman-guilty-uk-murder-plot",
+     "published_date": "2026-07-29"
+    }
+   ],
+   "videos": [],
+   "cps_area": "National"
+  },
+  {
+   "id": "2026-07-29-organised-crime-gang-jailed-after-shots-fired-in-r-58af57",
+   "date": "2026-07-29",
+   "date_basis": "CPS announcement",
+   "reported_date": "2026-07-29",
+   "location": "Liverpool",
+   "region": "North West",
+   "nation": "England",
+   "category": "firearms_drugs",
+   "tags": [
+    "firearms_drugs",
+    "violent_assault"
+   ],
+   "title": "Organised crime gang jailed after shots fired in residential street",
+   "summary": "Four men have been given a combined total of more than 34 years' imprisonment at Liverpool Crown Court following a serious organised crime investigation involving firearms, drugs and violence in the Kirkdale area of Liverpool",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Organised crime gang jailed after shots fired in residential street",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/mersey-cheshire/news/organised-crime-gang-jailed-after-shots-fired-residential-street",
+     "published_date": "2026-07-29"
+    }
+   ],
+   "videos": [],
+   "cps_area": "Mersey-Cheshire"
+  },
+  {
+   "id": "2026-07-28-man-guilty-of-murder-after-the-remains-of-two-bodi-86a16e",
+   "date": "2026-07-28",
+   "date_basis": "CPS announcement",
+   "reported_date": "2026-07-28",
+   "location": "St Austell",
+   "region": "South West",
+   "nation": "England",
+   "category": "murder_homicide",
+   "tags": [
+    "murder_homicide"
+   ],
+   "title": "Man guilty of murder after the remains of two bodies discovered in woodland",
+   "summary": "A man has been found guilty of the murder of two men whose remains were found in woodland near St Austell in 2025.",
+   "stage": "Convicted",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Man guilty of murder after the remains of two bodies discovered in woodland",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/national-news-south-west/news/man-guilty-murder-after-remains-two-bodies-discovered-woodland",
+     "published_date": "2026-07-28"
+    }
+   ],
+   "videos": [],
+   "cps_area": "South West"
+  },
+  {
+   "id": "2026-07-27-hma-v-ian-mcintyre-kieran-doherty-calum-mckelvie-j-871d1a",
+   "date": "2026-07-27",
+   "date_basis": "sentencing statement",
+   "reported_date": "2026-07-27",
+   "location": "Glasgow",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "firearms_drugs",
+   "tags": [
+    "firearms_drugs",
+    "other_serious"
+   ],
+   "title": "HMA v Ian McIntyre, Kieran Doherty, Calum McKelvie, Jack Sanderson and Martin James Tracey",
+   "summary": "At the High Court in Glasgow, Lord Arthurson sentenced five men each to 4 years and 6 months imprisonment. Ian McIntyre, Kieran Doherty, Calum McKelvie, Jack Sanderson and Martin James Tracey pled guilty to charges in their involvement of serious organised crime.",
+   "stage": "Sentenced",
+   "sentence": "4 years and 6 months imprisonment",
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Ian McIntyre, Kieran Doherty, Calum McKelvie, Jack Sanderson and Martin James Tracey",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2026/07/27/hma-v-ian-mcintyre--kieran-doherty--calum-mckelvie--jack-sanderson-and-martin-james-tracey",
+     "published_date": "2026-07-27"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2026-07-27-hma-v-ewa-nosalska-f76aa1",
+   "date": "2026-07-27",
+   "date_basis": "sentencing statement",
+   "reported_date": "2026-07-27",
+   "location": "Glasgow",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "knife_crime",
+   "tags": [
+    "knife_crime",
+    "sexual_offences",
+    "domestic_abuse",
+    "public_disorder",
+    "violent_assault"
+   ],
+   "title": "HMA v Ewa Nosalska",
+   "summary": "At the High Court in Glasgow, Judge Watson sentenced Ewa Nosalska to 21 months imprisonment, after the offender pled guilty to sexual assault.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Ewa Nosalska",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2026/07/27/hma-v-ewa-nosalska",
+     "published_date": "2026-07-27"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2026-07-27-hma-v-aaron-strachan-1846f6",
+   "date": "2026-07-27",
+   "date_basis": "sentencing statement",
+   "reported_date": "2026-07-27",
+   "location": "Edinburgh",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "knife_crime",
+   "tags": [
+    "knife_crime",
+    "sexual_offences",
+    "domestic_abuse",
+    "violent_assault"
+   ],
+   "title": "HMA v Aaron Strachan",
+   "summary": "At the High Court in Edinburgh, Judge O'Grady imposed an Order for Lifelong Restriction on Aaron Strachan, after the offender pled guilty to charges including rape and assault.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Aaron Strachan",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2026/07/27/hma-v-aaron-strachan",
+     "published_date": "2026-07-27"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2026-07-24-singer-chris-brown-convicted-of-using-unlawful-vio-89335f",
+   "date": "2026-07-24",
+   "date_basis": "CPS announcement",
+   "reported_date": "2026-07-24",
+   "location": "London",
+   "region": "London",
+   "nation": "England",
+   "category": "public_disorder",
+   "tags": [
+    "public_disorder",
+    "violent_assault"
+   ],
+   "title": "Singer Chris Brown convicted of using unlawful violence following attack in London nightclub",
+   "summary": "US singer Chris Brown and his vocal coach have pleaded guilty to affray following a violent attack at a London nightclub in the early hours of 19 February 2023.",
+   "stage": "Convicted",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Singer Chris Brown convicted of using unlawful violence following attack in London nightclub",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/national-news-london-south/news/singer-chris-brown-convicted-using-unlawful-violence-following",
+     "published_date": "2026-07-24"
+    }
+   ],
+   "videos": [],
+   "cps_area": "London South"
+  },
+  {
+   "id": "2026-07-24-former-police-inspector-jailed-for-sexually-abusin-109d77",
+   "date": "2026-07-24",
+   "date_basis": "CPS announcement",
+   "reported_date": "2026-07-24",
+   "location": "South West",
+   "region": "South West",
+   "nation": "England",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences"
+   ],
+   "title": "Former police inspector jailed for sexually abusing men during unlawful strip searches",
+   "summary": "A former police inspector who abused his position of authority to sexually abuse young men in police custody has been jailed for 10 years.",
+   "stage": "Sentenced",
+   "sentence": "for 10 years",
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Former police inspector jailed for sexually abusing men during unlawful strip searches",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/wessex/news/former-police-inspector-jailed-sexually-abusing-men-during-unlawful-strip-searches",
+     "published_date": "2026-07-24"
+    }
+   ],
+   "videos": [],
+   "cps_area": "Wessex"
+  },
+  {
+   "id": "2026-07-23-terror-plotter-who-planned-attack-on-uk-target-jai-297d50",
+   "date": "2026-07-23",
+   "date_basis": "CPS announcement",
+   "reported_date": "2026-07-23",
+   "location": "UK-wide / unspecified",
+   "region": "UK-wide / unspecified",
+   "nation": "England and Wales",
+   "category": "violent_assault",
+   "tags": [
+    "violent_assault",
+    "other_serious"
+   ],
+   "title": "Terror plotter who planned attack on UK target jailed",
+   "summary": "An associate of the Heaton Park Synagogue attacker has been jailed for life today, after planning his own attack on a UK defence target.",
+   "stage": "Sentenced",
+   "sentence": "for life",
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Terror plotter who planned attack on UK target jailed",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/national-news/news/terror-plotter-who-planned-attack-uk-target-jailed",
+     "published_date": "2026-07-23"
+    }
+   ],
+   "videos": [],
+   "cps_area": "National"
+  },
+  {
+   "id": "2026-07-23-number-of-rape-suspects-charged-reaches-20-year-hi-7071c4",
+   "date": "2026-07-23",
+   "date_basis": "CPS announcement",
+   "reported_date": "2026-07-23",
+   "location": "UK-wide / unspecified",
+   "region": "UK-wide / unspecified",
+   "nation": "England and Wales",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences"
+   ],
+   "title": "Number of rape suspects charged reaches 20-year high, new data reveals",
+   "summary": "The Crown Prosecution Service (CPS) has charged more rape-flagged suspects than at any point in the last two decades, with increases in cases referred by police, charged by prosecutors and completed in the courts, new data shows.",
+   "stage": "Charged",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Number of rape suspects charged reaches 20-year high, new data reveals",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/national-news/news/number-rape-suspects-charged-reaches-20-year-high-new-data-reveals",
+     "published_date": "2026-07-23"
+    }
+   ],
+   "videos": [],
+   "cps_area": "National"
+  },
+  {
+   "id": "2026-07-23-hma-v-iain-robertson-bff530",
+   "date": "2026-07-23",
+   "date_basis": "sentencing statement",
+   "reported_date": "2026-07-23",
+   "location": "Edinburgh",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "knife_crime",
+   "tags": [
+    "knife_crime",
+    "sexual_offences",
+    "domestic_abuse",
+    "violent_assault"
+   ],
+   "title": "HMA v Iain Robertson",
+   "summary": "At the High Court in Edinburgh, Lady Drummond imposed a 12 years extended sentence on Iain Robertson after the offender was convicted of offences against three different women including Rape, Sexual Assault and Domestic Abuse. The Custodial Term was set at 9 years with a 3 years extension period to be served in the community.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Iain Robertson",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2026/07/23/hma-v-iain-robertson",
+     "published_date": "2026-07-23"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2026-07-22-four-men-convicted-for-sexually-exploiting-a-child-5915f1",
+   "date": "2026-07-22",
+   "date_basis": "CPS announcement",
+   "reported_date": "2026-07-22",
+   "location": "Bradford",
+   "region": "Yorkshire and the Humber",
+   "nation": "England",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences"
+   ],
+   "title": "Four men convicted for sexually exploiting a child in Bradford",
+   "summary": "Four Bradford men have been found guilty of their role in the sexual exploitation of a vulnerable girl in Bradford more than 20 years ago.",
+   "stage": "Convicted",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Four men convicted for sexually exploiting a child in Bradford",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/national-news/news/four-men-convicted-sexually-exploiting-child-bradford",
+     "published_date": "2026-07-22"
+    }
+   ],
+   "videos": [],
+   "cps_area": "National"
+  },
+  {
+   "id": "2026-07-21-hma-v-cole-turley-jay-stewart-and-ab-710ae2",
+   "date": "2026-07-21",
+   "date_basis": "sentencing statement",
+   "reported_date": "2026-07-21",
+   "location": "Glasgow",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "murder_homicide",
+   "tags": [
+    "murder_homicide",
+    "knife_crime",
+    "violent_assault"
+   ],
+   "title": "HMA v Cole Turley, Jay Stewart and AB",
+   "summary": "At the High Court in Glasgow, Lord Scott imposed detention for life on Cole Turley, Jay Stewart and AB for the murder of Kayden Moy. Turley and Stewart must serve a minimum term of 16 years.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Cole Turley, Jay Stewart and AB",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2026/07/21/hma-v-cole-turley--jay-stewart-and-ab",
+     "published_date": "2026-07-21"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2026-07-20-cps-charges-man-with-murder-following-death-of-ann-d73190",
+   "date": "2026-07-20",
+   "date_basis": "CPS announcement",
+   "reported_date": "2026-07-20",
+   "location": "South West",
+   "region": "South West",
+   "nation": "England",
+   "category": "murder_homicide",
+   "tags": [
+    "murder_homicide"
+   ],
+   "title": "CPS charges man with murder following death of Ann Widdecombe",
+   "summary": "The Crown Prosecution Service has authorised a murder charge against Joshua Kerry, 28, following the death of Ann Widdecombe.",
+   "stage": "Charged",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "CPS charges man with murder following death of Ann Widdecombe",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/national-news-south-west/news/charges-man-murder-following-death-ann-widdecombe",
+     "published_date": "2026-07-20"
+    }
+   ],
+   "videos": [],
+   "cps_area": "South West"
+  },
+  {
+   "id": "2026-07-19-cps-decides-to-prosecute-tate-brothers-with-additi-0bd07d",
+   "date": "2026-07-19",
+   "date_basis": "CPS announcement",
+   "reported_date": "2026-07-19",
+   "location": "UK-wide / unspecified",
+   "region": "UK-wide / unspecified",
+   "nation": "England and Wales",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences",
+    "other_serious"
+   ],
+   "title": "CPS decides to prosecute Tate brothers with additional sexual offences",
+   "summary": "The CPS has requested the extradition of Andrew and Tristan Tate from the US after they were arrested and charged with further allegations of sexual offences and trafficking for sexual exploitation.",
+   "stage": "Charged",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "CPS decides to prosecute Tate brothers with additional sexual offences",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/national-news/news/cps-decides-prosecute-tate-brothers-additional-sexual-offences",
+     "published_date": "2026-07-19"
+    }
+   ],
+   "videos": [],
+   "cps_area": "National"
+  },
+  {
+   "id": "2026-07-17-man-convicted-in-connection-to-uxbridge-stabbings-216421",
+   "date": "2026-07-17",
+   "date_basis": "CPS announcement",
+   "reported_date": "2026-07-17",
+   "location": "Southwark",
+   "region": "London",
+   "nation": "England",
+   "category": "knife_crime",
+   "tags": [
+    "knife_crime",
+    "violent_assault"
+   ],
+   "title": "Man convicted in connection to Uxbridge stabbings",
+   "summary": "A man has been convicted in connection with a triple stabbing in Uxbridge which resulted in the death of a 49-year-old dog walker and the injury of two others. Dawood Safi, 28, was found guilty by a jury at Southwark Crown Court on 16 July 2026 of one count of attempted murder after attacking…",
+   "stage": "Convicted",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Man convicted in connection to Uxbridge stabbings",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/london-north/news/man-convicted-connection-uxbridge-stabbings",
+     "published_date": "2026-07-17"
+    }
+   ],
+   "videos": [],
+   "cps_area": "London North"
+  },
+  {
+   "id": "2026-07-17-hma-v-connor-manners-2e2770",
+   "date": "2026-07-17",
+   "date_basis": "sentencing statement",
+   "reported_date": "2026-07-17",
+   "location": "Edinburgh",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "murder_homicide",
+   "tags": [
+    "murder_homicide",
+    "knife_crime",
+    "violent_assault"
+   ],
+   "title": "HMA v Connor Manners",
+   "summary": "At the High Court in Edinburgh, Lord Renucci imposed a life sentence on Connor Manners, after the offender pled guilty to the murder of Gary Nicol. He will spend a minimum of 20 years behind bars before being considered for parole.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Connor Manners",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2026/07/17/hma-v-connor-manners",
+     "published_date": "2026-07-17"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2026-07-17-hma-v-christopher-malcolm-6c36ac",
+   "date": "2026-07-17",
+   "date_basis": "sentencing statement",
+   "reported_date": "2026-07-17",
+   "location": "Edinburgh",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "knife_crime",
+   "tags": [
+    "knife_crime",
+    "sexual_offences",
+    "domestic_abuse",
+    "violent_assault"
+   ],
+   "title": "HMA v Christopher Malcolm",
+   "summary": "At the High Court in Edinburgh, Judge Stirling imposed an extended sentence of 19 years on Christopher Malcolm. The offender was convicted of multiple counts of rape, assault and abuse.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Christopher Malcolm",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2026/07/17/hma-v-christopher-malcolm",
+     "published_date": "2026-07-17"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2026-07-17-henry-nowak-killer-s-mother-jailed-after-removing-dedd0d",
+   "date": "2026-07-17",
+   "date_basis": "CPS announcement",
+   "reported_date": "2026-07-17",
+   "location": "Southampton",
+   "region": "South East",
+   "nation": "England",
+   "category": "murder_homicide",
+   "tags": [
+    "murder_homicide"
+   ],
+   "title": "Henry Nowak killer’s mother jailed after removing murder weapon",
+   "summary": "A woman who removed the weapon used by her son to murder Southampton student Henry Nowak has been sentenced.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Henry Nowak killer’s mother jailed after removing murder weapon",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/wessex/news/henry-nowak-killers-mother-jailed-after-removing-murder-weapon",
+     "published_date": "2026-07-17"
+    }
+   ],
+   "videos": [],
+   "cps_area": "Wessex"
+  },
+  {
+   "id": "2026-07-16-violent-robbers-jailed-after-brutal-attack-on-stud-d4bd6e",
+   "date": "2026-07-16",
+   "date_basis": "CPS announcement",
+   "reported_date": "2026-07-16",
+   "location": "Southampton",
+   "region": "South East",
+   "nation": "England",
+   "category": "robbery",
+   "tags": [
+    "robbery",
+    "violent_assault"
+   ],
+   "title": "Violent robbers jailed after brutal attack on students in Southampton",
+   "summary": "Two violent robbers have been jailed for 17 years and 15 years after a brutal attack in a student property.",
+   "stage": "Sentenced",
+   "sentence": "for 17 years",
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Violent robbers jailed after brutal attack on students in Southampton",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/wessex/news/violent-robbers-jailed-after-brutal-attack-students-southampton",
+     "published_date": "2026-07-16"
+    }
+   ],
+   "videos": [],
+   "cps_area": "Wessex"
+  },
+  {
+   "id": "2026-07-15-hma-v-john-peter-martin-mcnamara-5d19c3",
+   "date": "2026-07-15",
+   "date_basis": "sentencing statement",
+   "reported_date": "2026-07-15",
+   "location": "Glasgow",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "murder_homicide",
+   "tags": [
+    "murder_homicide",
+    "firearms_drugs",
+    "robbery",
+    "violent_assault"
+   ],
+   "title": "HMA v John Peter Martin McNamara",
+   "summary": "At the High Court in Glasgow Lord Arthurson sentenced John Peter Martin McNamara to life imprisonment with a punishment part of 17 years after the offender was convicted of murder. On sentencing Lord Arthurson made the following remarks in court: \" John Peter Martin McNamara, you have today been convicted by a jury of the brutal murder of Mr James Donaldson, who died at the Queen Elizabeth University Hospital, Glasgow, on 29 May 2020.",
+   "stage": "Sentenced",
+   "sentence": "life imprisonment",
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v John Peter Martin McNamara",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2026/07/15/hma-v-john-peter-martin-mcnamara",
+     "published_date": "2026-07-15"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2026-07-15-hma-v-david-macdonald-ad8003",
+   "date": "2026-07-15",
+   "date_basis": "sentencing statement",
+   "reported_date": "2026-07-15",
+   "location": "Edinburgh",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "firearms_drugs",
+   "tags": [
+    "firearms_drugs",
+    "sexual_offences",
+    "domestic_abuse",
+    "violent_assault"
+   ],
+   "title": "HMA v David MacDonald",
+   "summary": "At the High Court in Edinburgh, Judge Welsh KC imposed an extended sentence of 16 years on David MacDonald. The offender was found guilty of multiple charges, including rape, domestic abuse and attempted murder.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v David MacDonald",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2026/07/15/hma-v-david-macdonald",
+     "published_date": "2026-07-15"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2026-07-15-eight-men-charged-over-rape-and-child-sexual-abuse-d26d28",
+   "date": "2026-07-15",
+   "date_basis": "CPS announcement",
+   "reported_date": "2026-07-15",
+   "location": "South Wales",
+   "region": "Wales",
+   "nation": "Wales",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences"
+   ],
+   "title": "Eight men charged over rape and child sexual abuse offences in South Wales",
+   "summary": "The Crown Prosecution Service has authorised Gwent Police to charge eight men in connection with the sexual exploitation of children.Shafaq Mohammed, 58, Syed Mohammed Ashan Taqvi, 65, Mohammed Sheikh Abdul Hannan, 54, Kevin Lawrence, 54, Sheikh Mohammed Tahir Ullah, 73, Aminur Rahman…",
+   "stage": "Charged",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Eight men charged over rape and child sexual abuse offences in South Wales",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/national-news-cymruwales/news/eight-men-charged-over-rape-and-child-sexual-abuse-offences-south",
+     "published_date": "2026-07-15"
+    }
+   ],
+   "videos": [],
+   "cps_area": "Cymru/Wales"
+  },
+  {
+   "id": "2026-07-10-two-men-sentenced-for-exploitation-of-teenage-girl-40af6b",
+   "date": "2026-07-10",
+   "date_basis": "CPS announcement",
+   "reported_date": "2026-07-10",
+   "location": "Newport",
+   "region": "Wales",
+   "nation": "Wales",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences"
+   ],
+   "title": "Two men sentenced for exploitation of teenage girl",
+   "summary": "Two men have been sentenced at Newport Crown Court for exploiting a vulnerable 14-year-old girl in care. One of the men was also sentenced for rape.",
+   "stage": "Sentenced",
+   "sentence": "for exploiting a vulnerable 14-year",
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Two men sentenced for exploitation of teenage girl",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/cymruwales/news/two-men-sentenced-exploitation-teenage-girl",
+     "published_date": "2026-07-10"
+    }
+   ],
+   "videos": [],
+   "cps_area": "Cymru/Wales"
+  },
+  {
+   "id": "2026-07-10-prosecutors-authorise-charges-in-bedford-triple-mu-ec992b",
+   "date": "2026-07-10",
+   "date_basis": "CPS announcement",
+   "reported_date": "2026-07-10",
+   "location": "Bedford",
+   "region": "East of England",
+   "nation": "England",
+   "category": "murder_homicide",
+   "tags": [
+    "murder_homicide"
+   ],
+   "title": "Prosecutors authorise charges in Bedford triple murder case",
+   "summary": "Emma Davies, Chief Crown Prosecutor from the Crown Prosecution Service, said: “The Crown Prosecution Service has authorised three charges of murder against Ndodana Mkhanyisi Tshuma following the deaths of his wife and two daughters.",
+   "stage": "Charged",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Prosecutors authorise charges in Bedford triple murder case",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/national-news-thames-and-chiltern/news/prosecutors-authorise-charges-bedford-triple-murder-case",
+     "published_date": "2026-07-10"
+    }
+   ],
+   "videos": [],
+   "cps_area": "Thames and Chiltern"
+  },
+  {
+   "id": "2026-07-10-police-officer-jailed-for-rape-after-prosecutors-u-1c5635",
+   "date": "2026-07-10",
+   "date_basis": "CPS announcement",
+   "reported_date": "2026-07-10",
+   "location": "Southwark",
+   "region": "London",
+   "nation": "England",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences"
+   ],
+   "title": "Police officer jailed for rape after prosecutors use previous trial evidence to expose pattern of behaviour",
+   "summary": "A former police officer has been sentenced after being convicted of rape, following a prosecution that used evidence from a previous trial to demonstrate his repeated predatory behaviour.Rupert Edwards, 33, was sentenced to seven years imprisonment at Southwark Crown Court after he was found guilty…",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Police officer jailed for rape after prosecutors use previous trial evidence to expose pattern of behaviour",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/london-south/news/police-officer-jailed-rape-after-prosecutors-use-previous-trial-evidence-expose",
+     "published_date": "2026-07-10"
+    }
+   ],
+   "videos": [],
+   "cps_area": "London South"
+  },
+  {
+   "id": "2026-07-10-hma-v-kenny-dalgleish-506b7a",
+   "date": "2026-07-10",
+   "date_basis": "sentencing statement",
+   "reported_date": "2026-07-10",
+   "location": "Glasgow",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "knife_crime",
+   "tags": [
+    "knife_crime",
+    "sexual_offences",
+    "domestic_abuse",
+    "violent_assault"
+   ],
+   "title": "HMA v Kenny Dalgleish",
+   "summary": "At the High Court in Glasgow, Lord Harrower imposed an 14 years extended sentence on Kenny Dalgleish after the offender was found guilty of eleven charges involving physical, emotional and sexual abuse against two women over many years. On sentencing Lord Harrower made the following remarks in court: \"Kenny Dalgleish, you have been found guilty of eleven charges.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Kenny Dalgleish",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2026/07/10/hma-v-kenny-dalgleish",
+     "published_date": "2026-07-10"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2026-07-07-organised-crime-group-sentenced-for-talbot-green-m-ba04c4",
+   "date": "2026-07-07",
+   "date_basis": "CPS announcement",
+   "reported_date": "2026-07-07",
+   "location": "Cardiff",
+   "region": "Wales",
+   "nation": "Wales",
+   "category": "murder_homicide",
+   "tags": [
+    "murder_homicide",
+    "firearms_drugs"
+   ],
+   "title": "Organised Crime Group sentenced for Talbot Green murder",
+   "summary": "A drugs gang who fatally shot a woman at a house in Talbot Green have been sentenced at Cardiff Crown Court.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Organised Crime Group sentenced for Talbot Green murder",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/cymruwales/news/organised-crime-group-sentenced-talbot-green-murder",
+     "published_date": "2026-07-07"
+    }
+   ],
+   "videos": [],
+   "cps_area": "Cymru/Wales"
+  },
+  {
+   "id": "2026-07-03-updated-two-sentenced-over-targeted-knife-attack-o-01bbb0",
+   "date": "2026-07-03",
+   "date_basis": "CPS announcement",
+   "reported_date": "2026-07-03",
+   "location": "Wimbledon",
+   "region": "London",
+   "nation": "England",
+   "category": "knife_crime",
+   "tags": [
+    "knife_crime",
+    "violent_assault"
+   ],
+   "title": "UPDATED: Two sentenced over targeted knife attack on Iran International journalist",
+   "summary": "George Stana, 25, and Nandito Badea, 21, were sentenced after a trial in which jurors heard how a journalist was attacked as he walked from his home to his car in Wimbledon on 29 March 2024.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "UPDATED: Two sentenced over targeted knife attack on Iran International journalist",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/national-news/news/updated-two-sentenced-over-targeted-knife-attack-iran-international-journalist",
+     "published_date": "2026-07-03"
+    }
+   ],
+   "videos": [],
+   "cps_area": "National"
+  },
+  {
+   "id": "2026-07-03-two-men-jailed-for-life-for-rhamero-west-murder-d3fa20",
+   "date": "2026-07-03",
+   "date_basis": "CPS announcement",
+   "reported_date": "2026-07-03",
+   "location": "North West",
+   "region": "North West",
+   "nation": "England",
+   "category": "murder_homicide",
+   "tags": [
+    "murder_homicide"
+   ],
+   "title": "Two men jailed for life for Rhamero West murder",
+   "summary": "Two men have been jailed for life after being convicted of the murder of Rhamero West on 30 June 2026.",
+   "stage": "Sentenced",
+   "sentence": "for life",
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Two men jailed for life for Rhamero West murder",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/north-west/news/two-men-jailed-life-rhamero-west-murder",
+     "published_date": "2026-07-03"
+    }
+   ],
+   "videos": [],
+   "cps_area": "North West"
+  },
+  {
+   "id": "2026-07-03-man-who-raped-two-14-year-old-girls-in-bolton-foun-2fa642",
+   "date": "2026-07-03",
+   "date_basis": "CPS announcement",
+   "reported_date": "2026-07-03",
+   "location": "Bolton",
+   "region": "North West",
+   "nation": "England",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences"
+   ],
+   "title": "Man who raped two 14-year-old girls in Bolton found guilty",
+   "summary": "A man has been found guilty of raping two 14-year-old girls in a Bolton flat.Sultani Bakatash, 29, was convicted of two counts of rape following a trial at Bolton Crown Court.Jo Service, for the Crown Prosecution Service said: “In this deeply concerning case, Sultani Bakatash subjected two teenage…",
+   "stage": "Convicted",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Man who raped two 14-year-old girls in Bolton found guilty",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/north-west/news/man-who-raped-two-14-year-old-girls-bolton-found-guilty",
+     "published_date": "2026-07-03"
+    }
+   ],
+   "videos": [],
+   "cps_area": "North West"
+  },
+  {
+   "id": "2026-07-03-man-sentenced-to-life-imprisonment-for-murder-of-s-36d56e",
+   "date": "2026-07-03",
+   "date_basis": "CPS announcement",
+   "reported_date": "2026-07-03",
+   "location": "Cardiff",
+   "region": "Wales",
+   "nation": "Wales",
+   "category": "murder_homicide",
+   "tags": [
+    "murder_homicide"
+   ],
+   "title": "Man sentenced to life imprisonment for murder of Shelley Davies in Cardiff",
+   "summary": "A man who used his car to run over a woman in the road has been sentenced for her murder at Cardiff Crown Court.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Man sentenced to life imprisonment for murder of Shelley Davies in Cardiff",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/cymruwales/news/man-sentenced-life-imprisonment-murder-shelley-davies-cardiff",
+     "published_date": "2026-07-03"
+    }
+   ],
+   "videos": [],
+   "cps_area": "Cymru/Wales"
+  },
+  {
+   "id": "2026-07-03-intruders-jailed-for-manslaughter-of-associate-in-3fb9a7",
+   "date": "2026-07-03",
+   "date_basis": "CPS announcement",
+   "reported_date": "2026-07-03",
+   "location": "Nottinghamshire",
+   "region": "East Midlands",
+   "nation": "England",
+   "category": "murder_homicide",
+   "tags": [
+    "murder_homicide",
+    "robbery"
+   ],
+   "title": "Intruders jailed for manslaughter of associate in failed burglary",
+   "summary": "Two burglars have been convicted of manslaughter for the death of a fellow-intruder after a botched raid on a static caravan in Nottinghamshire.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Intruders jailed for manslaughter of associate in failed burglary",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/east-midlands/news/intruders-jailed-manslaughter-associate-failed-burglary",
+     "published_date": "2026-07-03"
+    }
+   ],
+   "videos": [],
+   "cps_area": "East Midlands"
+  },
+  {
+   "id": "2026-07-03-former-teacher-jailed-for-sexual-abuse-from-more-t-0eeea9",
+   "date": "2026-07-03",
+   "date_basis": "CPS announcement",
+   "reported_date": "2026-07-03",
+   "location": "Kent",
+   "region": "South East",
+   "nation": "England",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences"
+   ],
+   "title": "Former teacher jailed for sexual abuse from more than 40 years ago",
+   "summary": "A former teacher at Junior King’s School in Kent has been imprisoned for sexually abusing a school pupil more than 40 years ago. Dennis Fletcher was a resident boarding master between 1978 and 1997 and had already pleaded guilty to sexually abusing another boy during the same time at the…",
+   "stage": "Sentenced",
+   "sentence": "for sexual abuse from more than 40 years",
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Former teacher jailed for sexual abuse from more than 40 years ago",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/national-news-south-east/news/former-teacher-jailed-sexual-abuse-more-40-years-ago",
+     "published_date": "2026-07-03"
+    }
+   ],
+   "videos": [],
+   "cps_area": "South East"
+  },
+  {
+   "id": "2026-07-03-convicted-murderer-who-kidnapped-a-15-year-old-gir-021abd",
+   "date": "2026-07-03",
+   "date_basis": "CPS announcement",
+   "reported_date": "2026-07-03",
+   "location": "North West",
+   "region": "North West",
+   "nation": "England",
+   "category": "attempted_abduction",
+   "tags": [
+    "attempted_abduction",
+    "murder_homicide",
+    "sexual_offences",
+    "violent_assault"
+   ],
+   "title": "Convicted murderer who kidnapped a 15-year-old girl at knifepoint pleads guilty",
+   "summary": "A convicted murderer who kidnapped a girl at knifepoint and sexually assaulted her has pleaded guilty.",
+   "stage": "Convicted",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Convicted murderer who kidnapped a 15-year-old girl at knifepoint pleads guilty",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/north-west/news/convicted-murderer-who-kidnapped-15-year-old-girl-knifepoint-pleads-guilty",
+     "published_date": "2026-07-03"
+    }
+   ],
+   "videos": [],
+   "cps_area": "North West"
+  },
+  {
+   "id": "2026-07-02-paul-gadd-charged-in-connection-to-non-recent-sexu-803fd5",
+   "date": "2026-07-02",
+   "date_basis": "CPS announcement",
+   "reported_date": "2026-07-02",
+   "location": "London",
+   "region": "London",
+   "nation": "England",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences",
+    "violent_assault"
+   ],
+   "title": "Paul Gadd charged in connection to non-recent sexual offences",
+   "summary": "The Crown Prosecution Service has today announced that Paul Gadd, 82, has been charged with unlawful sexual intercourse with a girl under 13 and three counts of indecent assault on a girl under 14.This is in connection to alleged sexual offences against a child dating back to 1978.Bethan David,…",
+   "stage": "Charged",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Paul Gadd charged in connection to non-recent sexual offences",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/london-south/news/paul-gadd-charged-connection-non-recent-sexual-offences",
+     "published_date": "2026-07-02"
+    }
+   ],
+   "videos": [],
+   "cps_area": "London South"
+  },
+  {
+   "id": "2026-07-01-hma-v-olaksandr-dupik-07f642",
+   "date": "2026-07-01",
+   "date_basis": "sentencing statement",
+   "reported_date": "2026-07-01",
+   "location": "Edinburgh",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences"
+   ],
+   "title": "HMA v Olaksandr Dupik",
+   "summary": "At the High Court in Edinburgh, Lady Drummond sentenced Olaksandr Dupik to four years imprisonment after the offender pled guilty to attempted rape. On sentencing Lady Drummond made the following remarks in court: \"You pled guilty to a charge of attempted rape that you committed on 23 November 2025.",
+   "stage": "Sentenced",
+   "sentence": "four years imprisonment",
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Olaksandr Dupik",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2026/07/01/hma-v-olaksandr-dupik",
+     "published_date": "2026-07-01"
+    }
+   ],
+   "videos": []
+  }
+ ]
+}

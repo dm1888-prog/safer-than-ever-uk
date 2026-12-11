@@ -1,0 +1,634 @@
+{
+ "month": "2024-07",
+ "count": 20,
+ "incidents": [
+  {
+   "id": "2024-07-31-hma-v-ruaridh-levey-c440b6",
+   "date": "2024-07-31",
+   "date_basis": "sentencing statement",
+   "reported_date": "2024-07-31",
+   "location": "Glasgow",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "murder_homicide",
+   "tags": [
+    "murder_homicide",
+    "knife_crime",
+    "violent_assault"
+   ],
+   "title": "HMA v Ruaridh Levey",
+   "summary": "At the High Court in Glasgow today, Lord Ericht sentenced Ruaridh Levey to life imprisonment after the offender was convicted of murder. The punishment part, the time which the offender must spend in custody before being considered for parole, was set at 18 years.",
+   "stage": "Sentenced",
+   "sentence": "life imprisonment",
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Ruaridh Levey",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2024/07/31/hma-v-ruaridh-levey",
+     "published_date": "2024-07-31"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2024-07-31-cctv-obtained-by-itv-news-shows-southport-stabbing-2d7247",
+   "date": "2024-07-31",
+   "date_basis": "post date",
+   "reported_date": "2024-07-31",
+   "location": "Southport",
+   "region": "North West",
+   "nation": "England",
+   "category": "knife_crime",
+   "tags": [
+    "knife_crime",
+    "violent_assault"
+   ],
+   "title": "CCTV obtained by ITV News shows Southport stabbings suspect in the hour before attack, UK Editor @PaulBrandITV reports Read more:",
+   "summary": "CCTV obtained by ITV News shows Southport stabbings suspect in the hour before attack, UK Editor @PaulBrandITV reports Read more:",
+   "stage": "Reported",
+   "sentence": null,
+   "verification_tier": "tier3_video_evidence",
+   "collected_by": "x-video-search",
+   "sources": [
+    {
+     "title": "CCTV obtained by ITV News shows Southport stabbings suspect in the hour before attack, UK Editor @PaulBrandITV reports Read more:",
+     "publisher": "ITV News (@itvnews) on X",
+     "url": "https://x.com/itvnews/status/1818690813687136425",
+     "published_date": "2024-07-31"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "x",
+     "url": "https://x.com/itvnews/status/1818690813687136425",
+     "embed_url": null,
+     "title": "Video posted by ITV News (@itvnews) on X, 2024-07-31"
+    }
+   ],
+   "prosecution_status": "no_prosecution_known_at_post_date"
+  },
+  {
+   "id": "2024-07-31-cctv-captures-two-shoplifters-raiding-a-local-supe-c2a677",
+   "date": "2024-07-31",
+   "date_basis": "post date",
+   "reported_date": "2024-07-31",
+   "location": "London",
+   "region": "London",
+   "nation": "England",
+   "category": "violent_assault",
+   "tags": [
+    "violent_assault"
+   ],
+   "title": "CCTV captures two shoplifters raiding a local supermarket in Hanwell.",
+   "summary": "CCTV captures two shoplifters raiding a local supermarket in Hanwell. Local officers apprehended the suspects and ensured they faced justice. The team’s hard work led to convictions for 23 offences of theft, and an assault. #CommunityCrimeFighting",
+   "stage": "Reported",
+   "sentence": null,
+   "verification_tier": "tier3_video_evidence",
+   "collected_by": "x-video-search",
+   "sources": [
+    {
+     "title": "CCTV captures two shoplifters raiding a local supermarket in Hanwell.",
+     "publisher": "Metropolitan Police (@metpoliceuk) on X",
+     "url": "https://x.com/metpoliceuk/status/1818606998016962775",
+     "published_date": "2024-07-31"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "x",
+     "url": "https://x.com/metpoliceuk/status/1818606998016962775",
+     "embed_url": null,
+     "title": "Video posted by Metropolitan Police (@metpoliceuk) on X, 2024-07-31"
+    }
+   ],
+   "prosecution_status": "no_prosecution_known_at_post_date"
+  },
+  {
+   "id": "2024-07-25-hma-v-hayley-matthews-799ac7",
+   "date": "2024-07-25",
+   "date_basis": "sentencing statement",
+   "reported_date": "2024-07-25",
+   "location": "Edinburgh",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "domestic_abuse",
+   "tags": [
+    "domestic_abuse"
+   ],
+   "title": "HMA v Hayley Matthews",
+   "summary": "At Edinburgh Sheriff Court today, Sheriff Alison Stirling imprisoned Hayley Matthews for 2 years and 3 months. The offender had previously pled guilty to embezzling £120,000 over a 3 year period.",
+   "stage": "Sentenced",
+   "sentence": "for 2 years",
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Hayley Matthews",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2024/07/25/hma-v-hayley-matthews",
+     "published_date": "2024-07-25"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2024-07-25-hma-v-barry-thomas-marshall-9d64c9",
+   "date": "2024-07-25",
+   "date_basis": "sentencing statement",
+   "reported_date": "2024-07-25",
+   "location": "Barry",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "murder_homicide",
+   "tags": [
+    "murder_homicide",
+    "knife_crime",
+    "robbery",
+    "violent_assault"
+   ],
+   "title": "HMA v Barry Thomas Marshall",
+   "summary": "At the High Court in Edinburgh today, Lady Poole sentenced Barry Thomas Marshall to 10 years’ imprisonment after the offender was convicted of attempted murder and robbery. On sentencing, Lady Poole told Marshall: “Barry Thomas Marshall, you were convicted by the jury of attempted murder and robbery, together with your co-accused Marion Hawkins.",
+   "stage": "Sentenced",
+   "sentence": "10 years",
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Barry Thomas Marshall",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2024/07/25/hma-v-barry-thomas-marshall",
+     "published_date": "2024-07-25"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2024-07-25-hma-v-barry-allan-shankly-d1b8e6",
+   "date": "2024-07-25",
+   "date_basis": "sentencing statement",
+   "reported_date": "2024-07-25",
+   "location": "Barry",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "domestic_abuse",
+   "tags": [
+    "domestic_abuse",
+    "violent_assault"
+   ],
+   "title": "HMA v Barry Allan Shankly",
+   "summary": "At the High Court in Glasgow, Judge Kevin McCallum KC imposed an extended 14 year sentence, with a 13 year custodial term and 1 year extension, on Barry Shankly. The offender had been found guilty after a trial of pushing his victim over a banister and falling to her severe injury, permanent impairment and to the danger of her life, as well as other domestic abuse charges.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Barry Allan Shankly",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2024/07/25/hma-v-barry-allan-shankly",
+     "published_date": "2024-07-25"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2024-07-24-hma-v-owen-kevin-orr-703cf0",
+   "date": "2024-07-24",
+   "date_basis": "sentencing statement",
+   "reported_date": "2024-07-24",
+   "location": "Edinburgh",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences",
+    "domestic_abuse",
+    "violent_assault"
+   ],
+   "title": "HMA v Owen Kevin Orr",
+   "summary": "On 29 May 2024 at the High Court of Justiciary at Edinburgh Owen Kevin Orr was convicted after trial of raping four women and other abusive behaviour concerning those women and a further woman. At the High Court of Justiciary at Edinburgh on 24 July 2024 Lord Doherty sentenced him to an extended sentence of 15 years’ imprisonment with a custodial term of 11 years and an extension period of 4 years.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Owen Kevin Orr",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2024/07/24/hma-v-owen-kevin-orr",
+     "published_date": "2024-07-24"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2024-07-23-hma-v-kurtis-james-taylor-eb5ee8",
+   "date": "2024-07-23",
+   "date_basis": "sentencing statement",
+   "reported_date": "2024-07-23",
+   "location": "Glasgow",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "firearms_drugs",
+   "tags": [
+    "firearms_drugs",
+    "other_serious"
+   ],
+   "title": "HMA v Kurtis James Taylor",
+   "summary": "At the High Court in Glasgow today, Judge Brown sentenced Kurtis Taylor to 6 years imprisonment. The offender had previously pled guilty to being involved in the supply of drugs.",
+   "stage": "Sentenced",
+   "sentence": "6 years imprisonment",
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Kurtis James Taylor",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2024/07/23/hma-v-kurtis-james-taylor",
+     "published_date": "2024-07-23"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2024-07-19-hma-v-alastair-nicolson-752299",
+   "date": "2024-07-19",
+   "date_basis": "sentencing statement",
+   "reported_date": "2024-07-19",
+   "location": "Edinburgh",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "firearms_drugs",
+   "tags": [
+    "firearms_drugs",
+    "sexual_offences",
+    "violent_assault"
+   ],
+   "title": "HMA v Alastair Nicolson",
+   "summary": "At the High Court in Edinburgh Lord Weir sentenced Alastair Nicholson to 14 years imprisonment after the offender was found guilty 9 charges including assault and rape; assault to injury and assault to injury and danger of life. On sentencing Lord Weir made the following remarks in court: \" You were found guilty after trial of a total of 9 charges involving four different complainers.",
+   "stage": "Sentenced",
+   "sentence": "14 years imprisonment",
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Alastair Nicolson",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2024/07/19/hma-v-alastair-nicolson",
+     "published_date": "2024-07-19"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2024-07-19-appeal-a-further-appeal-has-been-launched-for-cctv-6b0d1c",
+   "date": "2024-07-19",
+   "date_basis": "post date",
+   "reported_date": "2024-07-19",
+   "location": "UK-wide / unspecified",
+   "region": "UK-wide / unspecified",
+   "nation": "United Kingdom",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences",
+    "violent_assault"
+   ],
+   "title": "APPEAL | A further appeal has been launched for CCTV after the sexual assault of a woman in Long Eaton.",
+   "summary": "#APPEAL | A further appeal has been launched for CCTV after the sexual assault of a woman in Long Eaton. Extra patrols continue this weekend and detectives are working round the clock to find the man responsible....",
+   "stage": "Reported",
+   "sentence": null,
+   "verification_tier": "tier3_video_evidence",
+   "collected_by": "x-video-search",
+   "sources": [
+    {
+     "title": "APPEAL | A further appeal has been launched for CCTV after the sexual assault of a woman in Long Eaton.",
+     "publisher": "Derbyshire Police (@DerbysPolice) on X",
+     "url": "https://x.com/DerbysPolice/status/1814344796145631333",
+     "published_date": "2024-07-19"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "x",
+     "url": "https://x.com/DerbysPolice/status/1814344796145631333",
+     "embed_url": null,
+     "title": "Video posted by Derbyshire Police (@DerbysPolice) on X, 2024-07-19"
+    }
+   ],
+   "prosecution_status": "no_prosecution_known_at_post_date"
+  },
+  {
+   "id": "2024-07-17-hma-v-kevin-campbell-b052dd",
+   "date": "2024-07-17",
+   "date_basis": "sentencing statement",
+   "reported_date": "2024-07-17",
+   "location": "Glasgow",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "murder_homicide",
+   "tags": [
+    "murder_homicide",
+    "violent_assault"
+   ],
+   "title": "HMA v Kevin Campbell",
+   "summary": "At the High Court in Glasgow, Lord Arthurson sentenced Kevin Campbell to life imprisonment for the murder of Mairi Doherty. The punishment part of the sentence, the time which must be spent in prison before parole is considered, was set at 17 years.",
+   "stage": "Sentenced",
+   "sentence": "life imprisonment",
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Kevin Campbell",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2024/07/17/hma-v-kevin-campbell",
+     "published_date": "2024-07-17"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2024-07-17-detectives-have-released-images-of-a-motorcyclist-5cf73a",
+   "date": "2024-07-17",
+   "date_basis": "post date",
+   "reported_date": "2024-07-17",
+   "location": "Hackney",
+   "region": "London",
+   "nation": "England",
+   "category": "firearms_drugs",
+   "tags": [
+    "firearms_drugs"
+   ],
+   "title": "Detectives have released images of a motorcyclist they want to trace after a shooting left a nine-year-old girl critically injured in #Dalst",
+   "summary": "Detectives have released images of a motorcyclist they want to trace after a shooting left a nine-year-old girl critically injured in #Dalston. In this video appeal Detective Chief Superintendent James Conway, lead for policing in #Hackney, reads an appeal from her family.",
+   "stage": "Reported",
+   "sentence": null,
+   "verification_tier": "tier3_video_evidence",
+   "collected_by": "x-video-search",
+   "sources": [
+    {
+     "title": "Detectives have released images of a motorcyclist they want to trace after a shooting left a nine-year-old girl critically injured in #Dalst",
+     "publisher": "Metropolitan Police (@metpoliceuk) on X",
+     "url": "https://x.com/metpoliceuk/status/1813568907086618722",
+     "published_date": "2024-07-17"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "x",
+     "url": "https://x.com/metpoliceuk/status/1813568907086618722",
+     "embed_url": null,
+     "title": "Video posted by Metropolitan Police (@metpoliceuk) on X, 2024-07-17"
+    }
+   ],
+   "prosecution_status": "no_prosecution_known_at_post_date"
+  },
+  {
+   "id": "2024-07-16-hma-v-zineelabbine-abbood-4b053b",
+   "date": "2024-07-16",
+   "date_basis": "sentencing statement",
+   "reported_date": "2024-07-16",
+   "location": "Glasgow",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences",
+    "violent_assault"
+   ],
+   "title": "HMA v Zineelabbine Abbood",
+   "summary": "At the High Court in Glasgow, Judge Welsh KC sentenced Zineelabbine Abbood to 5 years' imprisonment after the offender was convicted of rape. Abbood was also placed on the sex offenders register indefinitely.",
+   "stage": "Sentenced",
+   "sentence": "5 years",
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Zineelabbine Abbood",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2024/07/16/hma-v-zineelabbine-abbood",
+     "published_date": "2024-07-16"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2024-07-16-hma-v-cameron-downing-4c544b",
+   "date": "2024-07-16",
+   "date_basis": "sentencing statement",
+   "reported_date": "2024-07-16",
+   "location": "Edinburgh",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences",
+    "domestic_abuse",
+    "violent_assault"
+   ],
+   "title": "HMA v Cameron Downing",
+   "summary": "At the High Court in Edinburgh, Judge Stirling imposed an extended sentence of 9 years on Cameron Downing after the offender was convicted of 10 charges including assault, sexual assault and domestic abuse. The sentence comprises a custodial term of six years and a 3-year extension period in the community.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Cameron Downing",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2024/07/16/hma-v-cameron-downing",
+     "published_date": "2024-07-16"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2024-07-10-hma-v-christopher-harkins-260b14",
+   "date": "2024-07-10",
+   "date_basis": "sentencing statement",
+   "reported_date": "2024-07-10",
+   "location": "Kilmarnock",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences",
+    "violent_assault"
+   ],
+   "title": "HMA v Christopher Harkins",
+   "summary": "At the High Court in Kilmarnock Judge Alistair Watson sentenced Christopher Harkins to 12 years in prison after the offender was convicted of 19 offences including rape, assault, physical abuse and fraud. On sentencing Judge Watson made the following remarks in court: \"Christopher Harkins you have committed 19 separate criminal offences directed towards 10 different victims over a period of almost 6 years in which you defrauded 9 of those victims of sums of money exceeding £214,000, almost none of which has ever been repaid to any of them.",
+   "stage": "Sentenced",
+   "sentence": "12 years",
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Christopher Harkins",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2024/07/10/hma-v-christopher-harkins",
+     "published_date": "2024-07-10"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2024-07-08-hma-v-beni-mubiala-2b5f06",
+   "date": "2024-07-08",
+   "date_basis": "sentencing statement",
+   "reported_date": "2024-07-08",
+   "location": "Glasgow",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences",
+    "violent_assault"
+   ],
+   "title": "HMA v Beni Mubiala",
+   "summary": "At the High Court in Glasgow Judge Kevin McCallum KC imposed an extended sentence of 11 years on Beni Mubiala after the offender pled guilty to two charges of rape. The extended sentence comprises of a custodial term of 9 years and an extension period of 2 years.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Beni Mubiala",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2024/07/08/hma-v-beni-mubiala",
+     "published_date": "2024-07-08"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2024-07-04-this-is-the-moment-a-dangerous-sexual-predator-who-d464e0",
+   "date": "2024-07-04",
+   "date_basis": "post date",
+   "reported_date": "2024-07-04",
+   "location": "Essex",
+   "region": "East of England",
+   "nation": "England",
+   "category": "attempted_abduction",
+   "tags": [
+    "attempted_abduction",
+    "murder_homicide",
+    "sexual_offences",
+    "violent_assault"
+   ],
+   "title": "This is the moment a dangerous sexual predator who plotted to murder Holly Willoughby, was arrested by Essex Police.",
+   "summary": "This is the moment a dangerous sexual predator who plotted to murder Holly Willoughby, was arrested by Essex Police. Gavin Plumb, 37, had been plotting an attack on the television presenter since 2021, planning how he would carry out his plan &amp; even purchasing a kidnap kit.",
+   "stage": "Arrested",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "x-video-search",
+   "sources": [
+    {
+     "title": "This is the moment a dangerous sexual predator who plotted to murder Holly Willoughby, was arrested by Essex Police.",
+     "publisher": "Essex Police (@EssexPoliceUK) on X",
+     "url": "https://x.com/EssexPoliceUK/status/1808870079343263880",
+     "published_date": "2024-07-04"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "x",
+     "url": "https://x.com/EssexPoliceUK/status/1808870079343263880",
+     "embed_url": null,
+     "title": "Video posted by Essex Police (@EssexPoliceUK) on X, 2024-07-04"
+    }
+   ]
+  },
+  {
+   "id": "2024-07-03-hma-v-rizwan-afzal-b03939",
+   "date": "2024-07-03",
+   "date_basis": "sentencing statement",
+   "reported_date": "2024-07-03",
+   "location": "Dundee",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "violent_assault",
+   "tags": [
+    "violent_assault"
+   ],
+   "title": "HMA v Rizwan Afzal",
+   "summary": "At the High Court in Dundee, Lady Drummond sentenced Rizwan Afzal to 3 years imprisonment after the offender pled guilty to causing death by dangerous driving. He was also disqualified from holding or obtaining a driving licence for a period of 8 years.",
+   "stage": "Sentenced",
+   "sentence": "3 years imprisonment",
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Rizwan Afzal",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2024/07/03/hma-v-rizwan-afzal",
+     "published_date": "2024-07-03"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2024-07-03-hma-v-mark-james-connor-stewart-john-muircroft-c3d378",
+   "date": "2024-07-03",
+   "date_basis": "sentencing statement",
+   "reported_date": "2024-07-03",
+   "location": "Glasgow",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "murder_homicide",
+   "tags": [
+    "murder_homicide",
+    "knife_crime",
+    "firearms_drugs",
+    "robbery",
+    "violent_assault"
+   ],
+   "title": "HMA v Mark James Connor & Stewart John Muircroft",
+   "summary": "At the High Court in Glasgow today, Lord Arthurson sentenced Mark Connor and Stewart Muircroft to life imprisonment for the murder of Alan West. Both must serve a minimum period of 20 years in prison before being considered for release.",
+   "stage": "Sentenced",
+   "sentence": "life imprisonment",
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Mark James Connor & Stewart John Muircroft",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2024/07/03/hma-v-mark-james-connor---stewart-john-muircroft",
+     "published_date": "2024-07-03"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2024-07-01-hma-v-robert-greig-kieran-crawford-jamie-fullerton-4fc4f2",
+   "date": "2024-07-01",
+   "date_basis": "sentencing statement",
+   "reported_date": "2024-07-01",
+   "location": "Glasgow",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "murder_homicide",
+   "tags": [
+    "murder_homicide",
+    "firearms_drugs",
+    "domestic_abuse",
+    "violent_assault"
+   ],
+   "title": "HMA v Robert Greig, Kieran Crawford, Jamie Fullerton, Laughlin Duffy & Dylan Marshall",
+   "summary": "At the High Court in Glasgow today, Lord Arthurson imprisoned Robert Greig for 7 years & 6 months after he pled guilty to culpable homicide. Kieran Crawford, Jamie Fullerton, Laughlin Duffy and Dylan Marshall all pled guilty to charges of assault to severe injury.",
+   "stage": "Sentenced",
+   "sentence": "for 7 years",
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Robert Greig, Kieran Crawford, Jamie Fullerton, Laughlin Duffy & Dylan Marshall",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2024/07/01/hma-v-robert-greig--kieran-crawford--jamie-fullerton--laughlin-duffy---dylan-marshall",
+     "published_date": "2024-07-01"
+    }
+   ],
+   "videos": []
+  }
+ ]
+}

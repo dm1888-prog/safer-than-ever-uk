@@ -1,0 +1,1255 @@
+{
+ "month": "2025-12",
+ "count": 42,
+ "incidents": [
+  {
+   "id": "2025-12-30-we-re-releasing-cctv-footage-of-six-teenagers-we-w-5233cd",
+   "date": "2025-12-30",
+   "date_basis": "post date",
+   "reported_date": "2025-12-30",
+   "location": "South West",
+   "region": "South West",
+   "nation": "England",
+   "category": "violent_assault",
+   "tags": [
+    "violent_assault"
+   ],
+   "title": "We're releasing CCTV footage of six teenagers we want to speak to in connection with an assault in Frome earlier this month.",
+   "summary": "We're releasing CCTV footage of six teenagers we want to speak to in connection with an assault in Frome earlier this month. It happened at 5pm on Friday 12 December in Cork Street. If you recognise anyone, call 101 using reference 5225349422.",
+   "stage": "Reported",
+   "sentence": null,
+   "verification_tier": "tier3_video_evidence",
+   "collected_by": "x-video-search",
+   "sources": [
+    {
+     "title": "We're releasing CCTV footage of six teenagers we want to speak to in connection with an assault in Frome earlier this month.",
+     "publisher": "Avon and Somerset Police (@ASPolice) on X",
+     "url": "https://x.com/ASPolice/status/2005989362962423888",
+     "published_date": "2025-12-30"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "x",
+     "url": "https://x.com/ASPolice/status/2005989362962423888",
+     "embed_url": null,
+     "title": "Video posted by Avon and Somerset Police (@ASPolice) on X, 2025-12-30"
+    }
+   ],
+   "prosecution_status": "no_prosecution_known_at_post_date"
+  },
+  {
+   "id": "2025-12-29-rise-in-coercive-control-charges-marks-a-decade-of-70c736",
+   "date": "2025-12-29",
+   "date_basis": "CPS announcement",
+   "reported_date": "2025-12-29",
+   "location": "UK-wide / unspecified",
+   "region": "UK-wide / unspecified",
+   "nation": "England and Wales",
+   "category": "domestic_abuse",
+   "tags": [
+    "domestic_abuse"
+   ],
+   "title": "Rise in coercive control charges marks a decade of progress",
+   "summary": "Ten years after coercive control became a criminal offence, charges for this hidden form of domestic abuse continue to rise – signalling a decade of real progress in recognising psychological harm and holding perpetrators to account.This milestone reflects how far the criminal justice system has…",
+   "stage": "Charged",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Rise in coercive control charges marks a decade of progress",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/cps/news/rise-coercive-control-charges-marks-decade-progress",
+     "published_date": "2025-12-29"
+    }
+   ],
+   "videos": [],
+   "cps_area": "National"
+  },
+  {
+   "id": "2025-12-23-rise-in-strangulation-charges-highlights-cps-commi-e8f840",
+   "date": "2025-12-23",
+   "date_basis": "CPS announcement",
+   "reported_date": "2025-12-23",
+   "location": "UK-wide / unspecified",
+   "region": "UK-wide / unspecified",
+   "nation": "England and Wales",
+   "category": "domestic_abuse",
+   "tags": [
+    "domestic_abuse"
+   ],
+   "title": "Rise in strangulation charges highlights CPS commitment to tackling domestic abuse",
+   "summary": "Charges for strangulation and suffocation have surged since the offence was introduced three years ago, according to CPS data. Latest CPS figures reveal that charges rose from 1,483 in 2022–23 to 8,545 in 2024–25 – nearly a sixfold increase. In the first quarter of 2025–26 alone, 2,656…",
+   "stage": "Charged",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Rise in strangulation charges highlights CPS commitment to tackling domestic abuse",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/cps/news/rise-strangulation-charges-highlights-cps-commitment-tackling-domestic-abuse",
+     "published_date": "2025-12-23"
+    }
+   ],
+   "videos": [],
+   "cps_area": "National"
+  },
+  {
+   "id": "2025-12-23-ringleader-of-20-million-drugs-gang-jailed-for-14-9432e2",
+   "date": "2025-12-23",
+   "date_basis": "CPS announcement",
+   "reported_date": "2025-12-23",
+   "location": "Essex",
+   "region": "East of England",
+   "nation": "England",
+   "category": "firearms_drugs",
+   "tags": [
+    "firearms_drugs"
+   ],
+   "title": "Ringleader of £20 million drugs gang jailed for 14 years",
+   "summary": "The head of a sophisticated drugs network responsible for distributing over 165 kilograms of cocaine across the southeast of England has been jailed for 14 years after being extradited from Thailand.Ben Ransome, 29, of Wickford, Essex, was sentenced today at Basildon Crown Court after pleading…",
+   "stage": "Sentenced",
+   "sentence": "for 14 years",
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Ringleader of £20 million drugs gang jailed for 14 years",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/cps/news/ringleader-ps20-million-drugs-gang-jailed-14-years",
+     "published_date": "2025-12-23"
+    }
+   ],
+   "videos": [],
+   "cps_area": "National"
+  },
+  {
+   "id": "2025-12-23-hma-v-rapuala-ahmadze-388067",
+   "date": "2025-12-23",
+   "date_basis": "sentencing statement",
+   "reported_date": "2025-12-23",
+   "location": "Edinburgh",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences",
+    "violent_assault"
+   ],
+   "title": "HMA v Rapuala Ahmadze",
+   "summary": "At the High Court in Edinburgh, Judge Welsh KC imposed a 9-year prison term on Rapuala Ahmadze. Following a trial, the offender was found guilty of several charges including rape.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Rapuala Ahmadze",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2025/12/23/hma-v-rapuala-ahmadze",
+     "published_date": "2025-12-23"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2025-12-23-cps-authorises-further-charges-against-russell-bra-cf018a",
+   "date": "2025-12-23",
+   "date_basis": "CPS announcement",
+   "reported_date": "2025-12-23",
+   "location": "London",
+   "region": "London",
+   "nation": "England",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences",
+    "violent_assault"
+   ],
+   "title": "CPS authorises further charges against Russell Brand",
+   "summary": "Lionel Idan, Chief Crown Prosecutor for the CPS, said: “Today the Crown Prosecution Service has authorised two further charges of rape and sexual assault against Russell Brand.\"Mr Brand is already charged with two counts of rape, one count of indecent assault, and two counts of sexual assault in…",
+   "stage": "Charged",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "CPS authorises further charges against Russell Brand",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/london-south/news/cps-authorises-further-charges-against-russell-brand",
+     "published_date": "2025-12-23"
+    }
+   ],
+   "videos": [],
+   "cps_area": "London South"
+  },
+  {
+   "id": "2025-12-22-two-men-jailed-for-raping-teen-girls-in-rotherham-631fff",
+   "date": "2025-12-22",
+   "date_basis": "CPS announcement",
+   "reported_date": "2025-12-22",
+   "location": "Rotherham",
+   "region": "Yorkshire and the Humber",
+   "nation": "England",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences"
+   ],
+   "title": "Two men jailed for raping teen girls in Rotherham",
+   "summary": "Two men have been jailed today for raping teenage girls in Rotherham more than two decades ago.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Two men jailed for raping teen girls in Rotherham",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/cps/news/two-men-jailed-raping-teen-girls-rotherham",
+     "published_date": "2025-12-22"
+    }
+   ],
+   "videos": [],
+   "cps_area": "National"
+  },
+  {
+   "id": "2025-12-22-teen-who-boasted-we-just-done-a-murder-in-a-rap-vi-86a046",
+   "date": "2025-12-22",
+   "date_basis": "CPS announcement",
+   "reported_date": "2025-12-22",
+   "location": "North West",
+   "region": "North West",
+   "nation": "England",
+   "category": "murder_homicide",
+   "tags": [
+    "murder_homicide"
+   ],
+   "title": "Teen who boasted ‘we just done a murder’ in a rap video convicted of killing Ibrahima Seck",
+   "summary": "A 14-year-old who boasted in a rap video ‘we just done a murder’ has been convicted of murdering Ibrahima Seck following a trial.He had previously pleaded guilty to manslaughter after hearing the strength of the prosecution case, but the Crown Prosecution Service were determined that he would face…",
+   "stage": "Convicted",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Teen who boasted ‘we just done a murder’ in a rap video convicted of killing Ibrahima Seck",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/north-west/news/teen-who-boasted-we-just-done-murder-rap-video-convicted-killing-ibrahima-seck",
+     "published_date": "2025-12-22"
+    }
+   ],
+   "videos": [],
+   "cps_area": "North West"
+  },
+  {
+   "id": "2025-12-22-six-men-charged-with-more-than-60-sexual-offences-23bf33",
+   "date": "2025-12-22",
+   "date_basis": "CPS announcement",
+   "reported_date": "2025-12-22",
+   "location": "Wiltshire",
+   "region": "South West",
+   "nation": "England",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences"
+   ],
+   "title": "Six men charged with more than 60 sexual offences against woman over a 13-year period",
+   "summary": "This is a joint Wiltshire Police/CPS press release Six men have been charged with more than 60 sexual offences against one woman over a 13-year period.Philip Young, 49, formerly from Swindon but now living in Enfield, has been charged with 56 sexual offences, including multiple counts of…",
+   "stage": "Charged",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Six men charged with more than 60 sexual offences against woman over a 13-year period",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/wessex/news/six-men-charged-more-60-sexual-offences-against-woman-over-13-year-period",
+     "published_date": "2025-12-22"
+    }
+   ],
+   "videos": [],
+   "cps_area": "Wessex"
+  },
+  {
+   "id": "2025-12-19-two-jailed-for-conspiracy-to-murder-364991",
+   "date": "2025-12-19",
+   "date_basis": "CPS announcement",
+   "reported_date": "2025-12-19",
+   "location": "Wales",
+   "region": "Wales",
+   "nation": "Wales",
+   "category": "murder_homicide",
+   "tags": [
+    "murder_homicide"
+   ],
+   "title": "Two jailed for conspiracy to murder",
+   "summary": "A woman and her lover have been jailed for conspiring to murder her husband.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Two jailed for conspiracy to murder",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/cymruwales/news/two-jailed-conspiracy-murder",
+     "published_date": "2025-12-19"
+    }
+   ],
+   "videos": [],
+   "cps_area": "Cymru/Wales"
+  },
+  {
+   "id": "2025-12-19-two-gang-members-receive-a-combined-total-29-years-233b87",
+   "date": "2025-12-19",
+   "date_basis": "post date",
+   "reported_date": "2025-12-19",
+   "location": "London",
+   "region": "London",
+   "nation": "England",
+   "category": "firearms_drugs",
+   "tags": [
+    "firearms_drugs"
+   ],
+   "title": "Two gang members receive a combined total 29+ years behind bars, after a shooting in at a rival gang.",
+   "summary": "Two gang members receive a combined total 29+ years behind bars, after a shooting in at a rival gang. Officers quickly identified both men through CCTV, clothing, and forensic work confirming their involvement in the shooting and related firearms offences.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "x-video-search",
+   "sources": [
+    {
+     "title": "Two gang members receive a combined total 29+ years behind bars, after a shooting in at a rival gang.",
+     "publisher": "Metropolitan Police (@metpoliceuk) on X",
+     "url": "https://x.com/metpoliceuk/status/2002014436530237724",
+     "published_date": "2025-12-19"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "x",
+     "url": "https://x.com/metpoliceuk/status/2002014436530237724",
+     "embed_url": null,
+     "title": "Video posted by Metropolitan Police (@metpoliceuk) on X, 2025-12-19"
+    }
+   ]
+  },
+  {
+   "id": "2025-12-19-gorseinon-man-jailed-for-attempted-murder-8337bf",
+   "date": "2025-12-19",
+   "date_basis": "CPS announcement",
+   "reported_date": "2025-12-19",
+   "location": "Swansea",
+   "region": "Wales",
+   "nation": "Wales",
+   "category": "knife_crime",
+   "tags": [
+    "knife_crime",
+    "violent_assault"
+   ],
+   "title": "Gorseinon man jailed for attempted murder",
+   "summary": "A twenty-year-old man who stabbed another man outside a pub in Gorseinon has been jailed at Swansea Crown Court.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Gorseinon man jailed for attempted murder",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/cymruwales/news/gorseinon-man-jailed-attempted-murder",
+     "published_date": "2025-12-19"
+    }
+   ],
+   "videos": [],
+   "cps_area": "Cymru/Wales"
+  },
+  {
+   "id": "2025-12-18-hma-v-liam-mcdonald-dylan-haldane-a6f3b8",
+   "date": "2025-12-18",
+   "date_basis": "sentencing statement",
+   "reported_date": "2025-12-18",
+   "location": "Edinburgh",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "knife_crime",
+   "tags": [
+    "knife_crime",
+    "firearms_drugs",
+    "violent_assault"
+   ],
+   "title": "HMA v Liam McDonald & Dylan Haldane",
+   "summary": "At the High Court in Edinburgh, Judge Norman McFadyen KC sentenced Liam McDonald to an extended sentence of 17 years and Dylan Haldane to an extended sentence of 16 years for the attempted murder of a shopkeeper in Ladymuir Crescent, Glasgow on 13 August 2023 and related offences. On sentencing, Judge McFadyen said “Liam McDonald and Dylan Haldane, you have been found guilty of the attempted murder of a shopkeeper who was outside his shop in a residential street in Glasgow on a summer evening as people, including a mother with two children, one a baby, were going about their normal activities.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Liam McDonald & Dylan Haldane",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2025/12/18/hma-v-liam-mcdonald---dylan-haldane",
+     "published_date": "2025-12-18"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2025-12-18-health-care-worker-jailed-for-sexually-assaulting-e725f9",
+   "date": "2025-12-18",
+   "date_basis": "CPS announcement",
+   "reported_date": "2025-12-18",
+   "location": "Merthyr",
+   "region": "Wales",
+   "nation": "Wales",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences",
+    "violent_assault"
+   ],
+   "title": "Health care worker jailed for sexually assaulting patients",
+   "summary": "A health care worker who sexually assaulted two patients during medical examinations has been jailed at Merthyr Tydfil Crown Court.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Health care worker jailed for sexually assaulting patients",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/cymruwales/news/health-care-worker-jailed-sexually-assaulting-patients",
+     "published_date": "2025-12-18"
+    }
+   ],
+   "videos": [],
+   "cps_area": "Cymru/Wales"
+  },
+  {
+   "id": "2025-12-17-hma-v-sohail-ahmed-d2e403",
+   "date": "2025-12-17",
+   "date_basis": "sentencing statement",
+   "reported_date": "2025-12-17",
+   "location": "Glasgow",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "attempted_abduction",
+   "tags": [
+    "attempted_abduction",
+    "sexual_offences",
+    "violent_assault"
+   ],
+   "title": "HMA v Sohail Ahmed",
+   "summary": "At the High Court in Glasgow, Lord Harrower imposed an order for lifelong restriction on Sohail Ahmed, after the offender was convicted of , indecent communication, abduction and rape and, abduction, rape and administering a substance for sexual purposes. The punishment part was set at 9 years.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Sohail Ahmed",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2025/12/17/hma-v-sohail-ahmed",
+     "published_date": "2025-12-17"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2025-12-17-hma-v-grant-hunter-emma-mcvie-gary-robertson-33cfc2",
+   "date": "2025-12-17",
+   "date_basis": "sentencing statement",
+   "reported_date": "2025-12-17",
+   "location": "Glasgow",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "murder_homicide",
+   "tags": [
+    "murder_homicide",
+    "firearms_drugs",
+    "violent_assault"
+   ],
+   "title": "HMA v Grant Hunter, Emma McVie & Gary Robertson",
+   "summary": "At the High Court in Glasgow, Lord Mulholland imposed a life sentence on Grant Hunter for the murder of Marc Webley. Hunter must serve a minimum of 26 years in prison before becoming eligible for parole.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Grant Hunter, Emma McVie & Gary Robertson",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2025/12/17/hma-v-grant-hunter--emma-mcvie---gary-robertson",
+     "published_date": "2025-12-17"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2025-12-17-former-teacher-convicted-of-further-sexual-assault-444889",
+   "date": "2025-12-17",
+   "date_basis": "CPS announcement",
+   "reported_date": "2025-12-17",
+   "location": "Surrey",
+   "region": "South East",
+   "nation": "England",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences",
+    "violent_assault"
+   ],
+   "title": "Former teacher convicted of further sexual assaults on a child",
+   "summary": "A former teacher at a school in Surrey, previously convicted of sexually abusing two pupils, has been found guilty of a series of further sexual assaults on a third pupil.",
+   "stage": "Convicted",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Former teacher convicted of further sexual assaults on a child",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/south-east/news/former-teacher-convicted-further-sexual-assaults-child",
+     "published_date": "2025-12-17"
+    }
+   ],
+   "videos": [],
+   "cps_area": "South East"
+  },
+  {
+   "id": "2025-12-16-hma-v-david-epke-4fd15d",
+   "date": "2025-12-16",
+   "date_basis": "sentencing statement",
+   "reported_date": "2025-12-16",
+   "location": "Edinburgh",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences",
+    "violent_assault"
+   ],
+   "title": "HMA v David Epke",
+   "summary": "At the High Court in Edinburgh Judge Norman McFadyen KC sentenced David Epke, aged 23, to an order for lifelong restriction for offences of rape, two charges of sexual assault and breaches of bail curfews. On sentencing, Judge McFadyen said: “You have been found guilty of serious sexual offences committed against three young women over a period of just over nine months in 2022 and 2023: the sexual assault of a young woman who was asleep and intoxicated, the rape of another young woman, who was also asleep and intoxicated, less than three months later and then, in April 2023, when you were on b",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v David Epke",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2025/12/16/hma-v-david-epke",
+     "published_date": "2025-12-16"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2025-12-12-husband-convicted-of-murder-in-double-jeopardy-cas-d64b9a",
+   "date": "2025-12-12",
+   "date_basis": "CPS announcement",
+   "reported_date": "2025-12-12",
+   "location": "South East",
+   "region": "South East",
+   "nation": "England",
+   "category": "murder_homicide",
+   "tags": [
+    "murder_homicide"
+   ],
+   "title": "Husband convicted of murder in double jeopardy case",
+   "summary": "A husband, who manipulated a young child into helping him to kill his wife, has been found guilty of murder, having previously been acquitted of the crime in 2017. New and compelling evidence from a child witness, who was under 10-years-old at the time of the murder, led to a successful…",
+   "stage": "Convicted",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Husband convicted of murder in double jeopardy case",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/south-east/news/husband-convicted-murder-double-jeopardy-case",
+     "published_date": "2025-12-12"
+    }
+   ],
+   "videos": [],
+   "cps_area": "South East"
+  },
+  {
+   "id": "2025-12-11-pf-v-kevin-booth-6355ff",
+   "date": "2025-12-11",
+   "date_basis": "sentencing statement",
+   "reported_date": "2025-12-11",
+   "location": "Scotland",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences"
+   ],
+   "title": "PF v Kevin Booth",
+   "summary": "At Wick Sheriff Court, Temporary Sheriff Principal MacDonald imposed a Community Payback Order which includes 2-years supervision on Kevin Booth. The offender was found guilty following a trial of a sexual offence by communicating indecently with another person.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "PF v Kevin Booth",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2025/12/11/pf-v-kevin-booth",
+     "published_date": "2025-12-11"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2025-12-11-man-who-celebrated-after-fatal-wetherspoons-attack-56199a",
+   "date": "2025-12-11",
+   "date_basis": "CPS announcement",
+   "reported_date": "2025-12-11",
+   "location": "London",
+   "region": "London",
+   "nation": "England",
+   "category": "violent_assault",
+   "tags": [
+    "violent_assault"
+   ],
+   "title": "Man who celebrated after fatal Wetherspoons attack is sentenced as prosecutors disprove ‘self-defence’ claim",
+   "summary": "A callous man who punched the air in celebration after fatally attacking a man outside a Wetherspoons in London has been sentenced to 10 and a half years in jail today – highlighting the dangers associated with excessive alcohol consumption.Paul Tallant, 43, of Eltham, London, was previously…",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Man who celebrated after fatal Wetherspoons attack is sentenced as prosecutors disprove ‘self-defence’ claim",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/london-north/news/man-who-celebrated-after-fatal-wetherspoons-attack-sentenced-prosecutors",
+     "published_date": "2025-12-11"
+    }
+   ],
+   "videos": [],
+   "cps_area": "London North"
+  },
+  {
+   "id": "2025-12-10-two-men-jailed-for-horrific-online-sexual-exploita-19264d",
+   "date": "2025-12-10",
+   "date_basis": "CPS announcement",
+   "reported_date": "2025-12-10",
+   "location": "London",
+   "region": "London",
+   "nation": "England",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences",
+    "violent_assault"
+   ],
+   "title": "Two men jailed for horrific online sexual exploitation of children in legal first as CPS tackles Violence Against Women and Girls",
+   "summary": "Two men who committed unspeakable acts of violence against vulnerable children have been jailed as the CPS continues to crack down on Violence Against Women and Girls (VAWG).Charlie Johnson, 24, and Prince Singh, 23, encouraged their victims to self-harm before illegally sharing …",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Two men jailed for horrific online sexual exploitation of children in legal first as CPS tackles Violence Against Women and Girls",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/london-south/news/two-men-jailed-horrific-online-sexual-exploitation-children-legal-first-cps",
+     "published_date": "2025-12-10"
+    }
+   ],
+   "videos": [],
+   "cps_area": "London South"
+  },
+  {
+   "id": "2025-12-09-hma-v-craig-allan-murray-f1a2f1",
+   "date": "2025-12-09",
+   "date_basis": "sentencing statement",
+   "reported_date": "2025-12-09",
+   "location": "Glasgow",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "knife_crime",
+   "tags": [
+    "knife_crime",
+    "robbery",
+    "public_disorder",
+    "violent_assault"
+   ],
+   "title": "HMA v Craig Allan Murray",
+   "summary": "At the High Court in Glasgow, Lord Arthurson imposed an extended sentence of 16 years on Craig Allan Murray after the offender pled guilty to assault to injury and robbery; a charge of theft; and a charge of attempted extortion by way of threats of setting fire to domestic property and of assault. The Custodial part was set at 7 years with an extension period of 9 years.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Craig Allan Murray",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2025/12/09/hma-v-craig-allan-murray",
+     "published_date": "2025-12-09"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2025-12-09-hma-v-barry-murray-scott-henderson-brian-miller-an-90d106",
+   "date": "2025-12-09",
+   "date_basis": "sentencing statement",
+   "reported_date": "2025-12-09",
+   "location": "Barry",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "murder_homicide",
+   "tags": [
+    "murder_homicide",
+    "violent_assault"
+   ],
+   "title": "HMA v Barry Murray, Scott Henderson, Brian Miller and Carri Stewart",
+   "summary": "At the High Court in Glasgow Lady Haldane sentenced Barry Murray, Scott Henderson, Brian Miller and Carri Stewart to life imprisonment with a punishment part of 20 years after they were convicted of murder. On sentencing Lady Haldane made the following remarks in court: \"I propose to deal firstly with charge 2, the most serious charge on this indictment.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Barry Murray, Scott Henderson, Brian Miller and Carri Stewart",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2025/12/09/hma-v-barry-murray--scott-henderson--brian-miller-and-carri-stewart",
+     "published_date": "2025-12-09"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2025-12-09-hma-v-arran-reid-8708ab",
+   "date": "2025-12-09",
+   "date_basis": "sentencing statement",
+   "reported_date": "2025-12-09",
+   "location": "Edinburgh",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "attempted_abduction",
+   "tags": [
+    "attempted_abduction",
+    "knife_crime",
+    "firearms_drugs",
+    "violent_assault"
+   ],
+   "title": "HMA v Arran Reid",
+   "summary": "At the High Court in Edinburgh, Lord Scott imposed a prison sentence of 8 years and 4 months on Arran Reid. The accused pled guilty to assault to severe injury, permanent disfigurement and the danger of life and a separate charge of discharging a firearm.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Arran Reid",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2025/12/09/hma-v-arran-reid",
+     "published_date": "2025-12-09"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2025-12-09-hma-v-aaron-david-hunter-0017be",
+   "date": "2025-12-09",
+   "date_basis": "sentencing statement",
+   "reported_date": "2025-12-09",
+   "location": "Kilmarnock",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences",
+    "domestic_abuse",
+    "violent_assault"
+   ],
+   "title": "HMA v Aaron David Hunter",
+   "summary": "At the High Court in Kilmarnock, Lord Harrower imposed a prison term of 7 years and 6 months on Aaron David Hunter. The offender was found guilty following a trial of charges of rape and sexual assault.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Aaron David Hunter",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2025/12/09/hma-v-aaron-david-hunter",
+     "published_date": "2025-12-09"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2025-12-09-estranged-partner-and-accomplice-convicted-over-de-425d8d",
+   "date": "2025-12-09",
+   "date_basis": "CPS announcement",
+   "reported_date": "2025-12-09",
+   "location": "Bradford",
+   "region": "Yorkshire and the Humber",
+   "nation": "England",
+   "category": "murder_homicide",
+   "tags": [
+    "murder_homicide",
+    "domestic_abuse"
+   ],
+   "title": "Estranged partner and accomplice convicted over deadly house fire that killed mother and her three children",
+   "summary": "A jealous ex-boyfriend who plotted a deadly house fire that killed a mother and her three young children has been convicted of murder, following a successful CPS prosecution.Sharaz Ali, 40 of Bradford was found guilty today of murdering Bryonie Gawith and her three children following a 4 week trial…",
+   "stage": "Convicted",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Estranged partner and accomplice convicted over deadly house fire that killed mother and her three children",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/yorkshire-and-humberside/news/estranged-partner-and-accomplice-convicted-over-deadly-house-fire",
+     "published_date": "2025-12-09"
+    }
+   ],
+   "videos": [],
+   "cps_area": "Yorkshire and Humberside"
+  },
+  {
+   "id": "2025-12-08-two-teenagers-sentenced-for-rape-in-leamington-spa-227015",
+   "date": "2025-12-08",
+   "date_basis": "CPS announcement",
+   "reported_date": "2025-12-08",
+   "location": "Leamington",
+   "region": "West Midlands",
+   "nation": "England",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences"
+   ],
+   "title": "Two teenagers sentenced for rape in Leamington Spa",
+   "summary": "Two 17-year-old asylum seekers have been convicted of the rape of a 15-year-old girl in Leamington Spa.Israr Niazal and Jan Jahanzeb both admitted rape and were sentenced at Warwick Crown Court today (8 December 2025). Jahanzeb was detained for 10 years and eight months, while Niazal was detained…",
+   "stage": "Sentenced",
+   "sentence": "for 10 years",
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Two teenagers sentenced for rape in Leamington Spa",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/west-midlands/news/two-teenagers-sentenced-rape-leamington-spa",
+     "published_date": "2025-12-08"
+    }
+   ],
+   "videos": [],
+   "cps_area": "West Midlands"
+  },
+  {
+   "id": "2025-12-08-two-men-jailed-for-58-years-for-sexually-abusing-f-25274d",
+   "date": "2025-12-08",
+   "date_basis": "CPS announcement",
+   "reported_date": "2025-12-08",
+   "location": "Bury",
+   "region": "North West",
+   "nation": "England",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences"
+   ],
+   "title": "Two men jailed for 58 years for sexually abusing five girls in Bury",
+   "summary": "Two men have been jailed today (Monday 8th December 2025) for committing a series of sexual offences against five teenage girls more than 25 years ago.The Crown Prosecution Service’s dedicated Organised Child Sexual Abuse Unit prosecuted Imtiaz Ali, 53, and Manzorr Hussain, 54, following an…",
+   "stage": "Sentenced",
+   "sentence": "for 58 years",
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Two men jailed for 58 years for sexually abusing five girls in Bury",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/cps/news/two-men-jailed-58-years-sexually-abusing-five-girls-bury",
+     "published_date": "2025-12-08"
+    }
+   ],
+   "videos": [],
+   "cps_area": "National"
+  },
+  {
+   "id": "2025-12-05-small-boats-convicted-terrorist-who-returned-to-br-4a01bd",
+   "date": "2025-12-05",
+   "date_basis": "CPS announcement",
+   "reported_date": "2025-12-05",
+   "location": "South East",
+   "region": "South East",
+   "nation": "England",
+   "category": "other_serious",
+   "tags": [
+    "other_serious"
+   ],
+   "title": "Small boats: Convicted terrorist who returned to Britain jailed for illegal entry",
+   "summary": "An Iraqi man who had been extradited to Italy and convicted of terrorist offences there, has been jailed for two years and three months today for returning to the UK illegally in a small boat.",
+   "stage": "Sentenced",
+   "sentence": "for two years",
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Small boats: Convicted terrorist who returned to Britain jailed for illegal entry",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/south-east/news/small-boats-convicted-terrorist-who-returned-britain-jailed-illegal-entry",
+     "published_date": "2025-12-05"
+    }
+   ],
+   "videos": [],
+   "cps_area": "South East"
+  },
+  {
+   "id": "2025-12-05-man-pleads-guilty-to-stalking-liverpool-fc-women-s-34a32b",
+   "date": "2025-12-05",
+   "date_basis": "CPS announcement",
+   "reported_date": "2025-12-05",
+   "location": "Liverpool",
+   "region": "North West",
+   "nation": "England",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences",
+    "domestic_abuse"
+   ],
+   "title": "Man pleads guilty to stalking Liverpool FC women's team player",
+   "summary": "A man has pleaded guilty to stalking Liverpool FC women’s team player Marie Hobinger with inappropriate and sexualised messages.",
+   "stage": "Convicted",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Man pleads guilty to stalking Liverpool FC women's team player",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/mersey-cheshire/news/man-pleads-guilty-stalking-liverpool-fc-womens-team-player",
+     "published_date": "2025-12-05"
+    }
+   ],
+   "videos": [],
+   "cps_area": "Mersey-Cheshire"
+  },
+  {
+   "id": "2025-12-05-hma-v-tandy-swinton-92825d",
+   "date": "2025-12-05",
+   "date_basis": "sentencing statement",
+   "reported_date": "2025-12-05",
+   "location": "Edinburgh",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "murder_homicide",
+   "tags": [
+    "murder_homicide",
+    "robbery",
+    "violent_assault",
+    "other_serious"
+   ],
+   "title": "HMA v Tandy Swinton",
+   "summary": "At the High Court in Edinburgh, Lord Harrower imposed an extended sentence on Tandy Swinton after the offender was convicted of Culpable homicide and attempted robbery. The custodial part was set at 81 months with a extension period of three years where they will be supervised in the community and subject to licence conditions.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Tandy Swinton",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2025/12/05/hma-v-tandy-swinton",
+     "published_date": "2025-12-05"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2025-12-05-hma-v-rodney-shaw-993c20",
+   "date": "2025-12-05",
+   "date_basis": "sentencing statement",
+   "reported_date": "2025-12-05",
+   "location": "Aberdeen",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "murder_homicide",
+   "tags": [
+    "murder_homicide",
+    "violent_assault"
+   ],
+   "title": "HMA v Rodney Shaw",
+   "summary": "At the High Court in Aberdeen Judge Andrew Miller imposed a community payback order on Rodney Shaw after the offender was found guilty following a trial of culpable homicide. Mr Shaw will be required to complete 300 hours of unpaid work within a period of 12 months.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Rodney Shaw",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2025/12/05/hma-v-rodney-shaw",
+     "published_date": "2025-12-05"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2025-12-05-hma-v-christopher-parry-e34ce0",
+   "date": "2025-12-05",
+   "date_basis": "sentencing statement",
+   "reported_date": "2025-12-05",
+   "location": "Edinburgh",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "knife_crime",
+   "tags": [
+    "knife_crime",
+    "violent_assault"
+   ],
+   "title": "HMA v Christopher Parry",
+   "summary": "At the High Court in Edinburgh, Lady Drummond sentenced Christopher Parry to 4 years Imprisonment, after the offender pled guilty to assault to injury and danger of life of a man, and assault to severe injury or injury to three other people and to driving whilst over the limit. On sentencing , Lady Drummond made the following remarks in court: \"Mr Parry you pled guilty at the first opportunity to these three offences on the indictment.",
+   "stage": "Sentenced",
+   "sentence": "4 years",
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Christopher Parry",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2025/12/05/hma-v-christopher-parry",
+     "published_date": "2025-12-05"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2025-12-05-cps-announces-charges-against-former-doctor-for-mu-44dded",
+   "date": "2025-12-05",
+   "date_basis": "CPS announcement",
+   "reported_date": "2025-12-05",
+   "location": "Birmingham",
+   "region": "West Midlands",
+   "nation": "England",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences",
+    "violent_assault"
+   ],
+   "title": "CPS announces charges against former doctor for multiple sexual offences against patients",
+   "summary": "The Crown Prosecution Service has today announced charges against a former doctor for alleged sexual assaults carried out against 38 victims who were patients in his care.Nathaniel Spencer, 38, of Quinton, Birmingham has been charged today (5 December 2025) with 15 counts of sexual assault, 17…",
+   "stage": "Charged",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "CPS announces charges against former doctor for multiple sexual offences against patients",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/west-midlands/news/announces-charges-against-former-doctor-multiple-sexual-offences-against",
+     "published_date": "2025-12-05"
+    }
+   ],
+   "videos": [],
+   "cps_area": "West Midlands"
+  },
+  {
+   "id": "2025-12-04-no-way-out-new-prosecution-statement-confronts-the-8ace62",
+   "date": "2025-12-04",
+   "date_basis": "CPS announcement",
+   "reported_date": "2025-12-04",
+   "location": "UK-wide / unspecified",
+   "region": "UK-wide / unspecified",
+   "nation": "England and Wales",
+   "category": "domestic_abuse",
+   "tags": [
+    "domestic_abuse"
+   ],
+   "title": "“No way out”: NEW prosecution statement confronts the silent struggle faced by male victims as one shares his story",
+   "summary": "Adam (not his real name) was in a 16-year-long relationship with his wife and abuser before she was convicted of controlling or coercive behaviour in summer 2025.He is one of thousands of male victims of crime last year who has survived not only domestic abuse but also overcome the societal stigma…",
+   "stage": "Convicted",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "“No way out”: NEW prosecution statement confronts the silent struggle faced by male victims as one shares his story",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/cps/news/no-way-out-new-prosecution-statement-confronts-silent-struggle-faced-male-victims-one",
+     "published_date": "2025-12-04"
+    }
+   ],
+   "videos": [],
+   "cps_area": "National"
+  },
+  {
+   "id": "2025-12-04-man-who-sent-antisemitic-abuse-to-jewish-mp-s-offi-7a613c",
+   "date": "2025-12-04",
+   "date_basis": "CPS announcement",
+   "reported_date": "2025-12-04",
+   "location": "Leeds",
+   "region": "Yorkshire and the Humber",
+   "nation": "England",
+   "category": "murder_homicide",
+   "tags": [
+    "murder_homicide"
+   ],
+   "title": "Man who sent antisemitic abuse to Jewish MP’s office jailed",
+   "summary": "A man who repeatedly sent abusive messages which included references to ‘killing Jews’ to a prominent Jewish MP’s constituency office has been sentenced at Leeds Magistrates’ Court today.Kevin Smith, 61 and of Leeds, sent around 300 text messages and three voicemails of an abusive nature to Alex…",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Man who sent antisemitic abuse to Jewish MP’s office jailed",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/yorkshire-and-humberside/news/man-who-sent-antisemitic-abuse-jewish-mps-office-jailed",
+     "published_date": "2025-12-04"
+    }
+   ],
+   "videos": [],
+   "cps_area": "Yorkshire and Humberside"
+  },
+  {
+   "id": "2025-12-04-hma-v-ab-8c3f66",
+   "date": "2025-12-04",
+   "date_basis": "sentencing statement",
+   "reported_date": "2025-12-04",
+   "location": "Edinburgh",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences",
+    "violent_assault"
+   ],
+   "title": "HMA v AB",
+   "summary": "At the High Court in Edinburgh, Lord Harrower sentenced AB to 18 months’ imprisonment. The offender was found guilty of wilfully illtreating and indecent communications with a child under the age of 13.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v AB",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2025/12/04/hma-v-ab",
+     "published_date": "2025-12-04"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2025-12-04-cps-announces-charges-against-jihad-al-shamie-asso-cbbf2e",
+   "date": "2025-12-04",
+   "date_basis": "CPS announcement",
+   "reported_date": "2025-12-04",
+   "location": "Manchester",
+   "region": "North West",
+   "nation": "England",
+   "category": "violent_assault",
+   "tags": [
+    "violent_assault",
+    "other_serious"
+   ],
+   "title": "CPS announces charges against Jihad Al-Shamie associate for assisting in the preparation of acts of terrorism and disseminating terrorist publications online",
+   "summary": "The Crown Prosecution Service has today announced Mohammad Bashir, 31, has been charged with four terrorism offences – following allegations that he assisted the Manchester Synagogue attacker Jihad Al-Shamie, who went on to attack the Manchester Synagogue, with the earlier hostile reconnaissance of the UK defence location.",
+   "stage": "Charged",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "CPS announces charges against Jihad Al-Shamie associate for assisting in the preparation of acts of terrorism and disseminating terrorist publications online",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/cps/news/cps-announces-charges-against-jihad-al-shamie-associate-assisting-preparation-acts",
+     "published_date": "2025-12-04"
+    }
+   ],
+   "videos": [],
+   "cps_area": "National"
+  },
+  {
+   "id": "2025-12-03-nursery-worker-pleads-guilty-to-sexually-abusing-g-e9b186",
+   "date": "2025-12-03",
+   "date_basis": "CPS announcement",
+   "reported_date": "2025-12-03",
+   "location": "London",
+   "region": "London",
+   "nation": "England",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences",
+    "violent_assault"
+   ],
+   "title": "Nursery worker pleads guilty to sexually abusing girls",
+   "summary": "A 45-year-old man has pleaded guilty to sexually assaulting four young girls he was looking after at a nursery in London. All the victims were aged three or four.",
+   "stage": "Convicted",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Nursery worker pleads guilty to sexually abusing girls",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/cps/news/nursery-worker-pleads-guilty-sexually-abusing-girls",
+     "published_date": "2025-12-03"
+    }
+   ],
+   "videos": [],
+   "cps_area": "National"
+  },
+  {
+   "id": "2025-12-03-man-jailed-for-raping-a-woman-he-said-he-would-get-ede840",
+   "date": "2025-12-03",
+   "date_basis": "CPS announcement",
+   "reported_date": "2025-12-03",
+   "location": "North West",
+   "region": "North West",
+   "nation": "England",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences"
+   ],
+   "title": "Man jailed for raping a woman he said he would get home safely",
+   "summary": "A man who raped a woman after pledging to get her home safely when she became separated from her friends has been given a 16-year sentence.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Man jailed for raping a woman he said he would get home safely",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/mersey-cheshire/news/man-jailed-raping-woman-he-said-he-would-get-home-safely",
+     "published_date": "2025-12-03"
+    }
+   ],
+   "videos": [],
+   "cps_area": "Mersey-Cheshire"
+  },
+  {
+   "id": "2025-12-03-hma-v-patricia-baxter-b15fa1",
+   "date": "2025-12-03",
+   "date_basis": "sentencing statement",
+   "reported_date": "2025-12-03",
+   "location": "Glasgow",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "violent_assault",
+   "tags": [
+    "violent_assault"
+   ],
+   "title": "HMA v Patricia Baxter",
+   "summary": "At the High Court in Glasgow, Lord Colbeck imposed a Probation Order on Patricia Baxter after the offender was convicted of cruelly and unnaturally treating 18 separate young girls and of causing each of them unnecessary suffering and injury to their health. The Probation Order includes a 12 month Restriction of Liberty Order, a 3 years Supervision Order and required to pay compensation to each of the victims.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Patricia Baxter",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2025/12/03/hma-v-patricia-baxter",
+     "published_date": "2025-12-03"
+    }
+   ],
+   "videos": []
+  }
+ ]
+}

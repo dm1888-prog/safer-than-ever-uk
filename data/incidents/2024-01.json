@@ -1,0 +1,364 @@
+{
+ "month": "2024-01",
+ "count": 12,
+ "incidents": [
+  {
+   "id": "2024-01-25-hma-v-mohammad-taheen-abrar-chowdhury-0413a9",
+   "date": "2024-01-25",
+   "date_basis": "sentencing statement",
+   "reported_date": "2024-01-25",
+   "location": "Kilmarnock",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences",
+    "violent_assault"
+   ],
+   "title": "HMA v Mohammad Taheen Abrar Chowdhury",
+   "summary": "At the High Court in Kilmarnock today, Judge Alistair Watson sentenced Mohammad Taheen Abrar Chowdhury to 54 months detention. A jury had earlier found the offender guilty of charges of rape, attempted rape, abusive behaviour, assault and vandalism.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Mohammad Taheen Abrar Chowdhury",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2024/01/25/hma-v-mohammad-taheen-abrar-chowdhury",
+     "published_date": "2024-01-25"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2024-01-23-hma-v-ryan-grant-steehouder-4b5b4b",
+   "date": "2024-01-23",
+   "date_basis": "sentencing statement",
+   "reported_date": "2024-01-23",
+   "location": "Edinburgh",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences",
+    "domestic_abuse",
+    "violent_assault"
+   ],
+   "title": "HMA v Ryan Grant Steehouder",
+   "summary": "On 28 November 2023 at the High Court of Justiciary at Edinburgh Ryan Grant Steehouder was convicted after trial of rape and 3 further offences. On 23 January 2024 at the High Court of Justiciary at Edinburgh Lord Doherty sentenced him to 6 years imprisonment, with a further 2 year extension period on licence in the community.",
+   "stage": "Sentenced",
+   "sentence": "6 years imprisonment",
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Ryan Grant Steehouder",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2024/01/23/hma-v-ryan-grant-steehouder",
+     "published_date": "2024-01-23"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2024-01-23-hma-v-craig-morrison-182f9b",
+   "date": "2024-01-23",
+   "date_basis": "sentencing statement",
+   "reported_date": "2024-01-23",
+   "location": "Edinburgh",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences",
+    "domestic_abuse",
+    "violent_assault",
+    "other_serious"
+   ],
+   "title": "HMA v Craig Morrison",
+   "summary": "At the High Court in Edinburgh today, Lady Wise sentenced Craig Morrison to 10 years and 6 months in prison and added his name to the Sex Offenders Register indefinitely. Morrison had been found guilty rape, assault and threatening behaviour.",
+   "stage": "Sentenced",
+   "sentence": "10 years and 6 months",
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Craig Morrison",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2024/01/23/hma-v-craig-morrison",
+     "published_date": "2024-01-23"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2024-01-22-hma-v-sam-atkins-416723",
+   "date": "2024-01-22",
+   "date_basis": "sentencing statement",
+   "reported_date": "2024-01-22",
+   "location": "Glasgow",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "murder_homicide",
+   "tags": [
+    "murder_homicide",
+    "knife_crime",
+    "domestic_abuse",
+    "violent_assault"
+   ],
+   "title": "HMA v Sam Atkins",
+   "summary": "At the High Court in Glasgow today, Lord Clark sentenced Sam Atkins to life imprisonment with a minimum period of 18 years. Atkins had previously admitted charges of murder and assault.",
+   "stage": "Sentenced",
+   "sentence": "life imprisonment",
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Sam Atkins",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2024/01/22/hma-v-sam-atkins",
+     "published_date": "2024-01-22"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2024-01-18-hma-v-sarah-mcdermott-margaret-hughes-and-eileen-i-861988",
+   "date": "2024-01-18",
+   "date_basis": "sentencing statement",
+   "reported_date": "2024-01-18",
+   "location": "Airdrie",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences",
+    "violent_assault"
+   ],
+   "title": "HMA v Sarah McDermott, Margaret Hughes and Eileen Igoe",
+   "summary": "At Airdrie Sheriff Court today, Sheriff Scott Pattison sentenced each of the accused, Sarah McDermott, Margaret Hughes and Eileen Igoe to 3 years in prison. All three had been found guilty of historic charges of child cruelty whilst in a position of trust.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Sarah McDermott, Margaret Hughes and Eileen Igoe",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2024/01/18/hma-v-sarah-mcdermott--margaret-hughes-and-eileen-igoe",
+     "published_date": "2024-01-18"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2024-01-15-hma-v-robert-o-brien-and-andrew-kelly-91e387",
+   "date": "2024-01-15",
+   "date_basis": "sentencing statement",
+   "reported_date": "2024-01-15",
+   "location": "Glasgow",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "murder_homicide",
+   "tags": [
+    "murder_homicide",
+    "violent_assault",
+    "other_serious"
+   ],
+   "title": "HMA v Robert O'Brien and Andrew Kelly",
+   "summary": "At the High Court in Glasgow, Lord Braid sentenced Robert O'Brien and Andrew Kelly to life imprisonment after they were convicted of murder. The punishment part, the minimum time they must spend in prison before being eligible for parole, was set at 22 years for Robert O'Brien and 18 years for Andrew Kelly.",
+   "stage": "Sentenced",
+   "sentence": "life imprisonment",
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Robert O'Brien and Andrew Kelly",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2024/01/15/hma-v-robert-obrien-and-andrew-kelly",
+     "published_date": "2024-01-15"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2024-01-12-hma-v-mark-thompson-3d8a0a",
+   "date": "2024-01-12",
+   "date_basis": "sentencing statement",
+   "reported_date": "2024-01-12",
+   "location": "Edinburgh",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences"
+   ],
+   "title": "HMA v Mark Thompson",
+   "summary": "At the High Court in Edinburgh Lady Poole sentenced Mark Thompson to 8 years imprisonment after the offender was convicted of sexually abusing three boys over a period of 15 years. On sentencing Lady Poole made the following remarks in court: \" Mark Thompson, you were convicted by the jury at the High Court in Edinburgh of sexually abusing three male victims on various occasions over time periods totalling around about 15 years.",
+   "stage": "Sentenced",
+   "sentence": "8 years imprisonment",
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Mark Thompson",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2024/01/12/hma-v-mark-thompson",
+     "published_date": "2024-01-12"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2024-01-12-hma-v-james-henderson-2a81ef",
+   "date": "2024-01-12",
+   "date_basis": "sentencing statement",
+   "reported_date": "2024-01-12",
+   "location": "Edinburgh",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences",
+    "violent_assault"
+   ],
+   "title": "HMA v James Henderson",
+   "summary": "At the High Court in Edinburgh, Lady Haldane sentenced James Henderson to an extended sentence of 18 years after he was found guilty of three charges of rape and a further charge of attempted rape. The sentence includes a 14 year custodial period and a 4 year extension at licence in the community.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v James Henderson",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2024/01/12/hma-v-james-henderson",
+     "published_date": "2024-01-12"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2024-01-11-hma-v-keith-john-stevenson-37768e",
+   "date": "2024-01-11",
+   "date_basis": "sentencing statement",
+   "reported_date": "2024-01-11",
+   "location": "Edinburgh",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "murder_homicide",
+   "tags": [
+    "murder_homicide",
+    "knife_crime",
+    "sexual_offences",
+    "violent_assault"
+   ],
+   "title": "HMA v Keith John Stevenson",
+   "summary": "At the High Court in Edinburgh today, Lord Arthurson sentenced Keith John Stevenson to 12 years in prison for attempted murder. On sentencing Lord Arthurson told Stevenson: “Keith John Stevenson, this morning at a trial diet prior to the empanelling in court of the balloted jurors you tendered a plea of guilty to a charge of assault to severe injury, permanent disfigurement and danger of life and attempted murder.",
+   "stage": "Sentenced",
+   "sentence": "12 years",
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Keith John Stevenson",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2024/01/11/hma-v-keith-john-stevenson",
+     "published_date": "2024-01-11"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2024-01-10-hma-v-kenneth-quinn-3c6ba8",
+   "date": "2024-01-10",
+   "date_basis": "sentencing statement",
+   "reported_date": "2024-01-10",
+   "location": "Kilmarnock",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences",
+    "domestic_abuse",
+    "violent_assault"
+   ],
+   "title": "HMA v Kenneth Quinn",
+   "summary": "At the High Court in Kilmarnock, Lady Stacey sentenced Kenneth Quinn to 15 years imprisonment after the accused was convicted of multiple charges including assault, rape, assault to severe injury and permanent disfigurement as well as threatening and abusive behaviour. On sentencing Lady Stacey made the following remarks in court: \"You have been convicted by the jury of all of the charges on the indictment with no deletions made by them.",
+   "stage": "Sentenced",
+   "sentence": "15 years imprisonment",
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Kenneth Quinn",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2024/01/10/hma-v-kenneth-quinn",
+     "published_date": "2024-01-10"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2024-01-10-hma-v-craig-kenneth-elwood-ad9d2a",
+   "date": "2024-01-10",
+   "date_basis": "sentencing statement",
+   "reported_date": "2024-01-10",
+   "location": "Edinburgh",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "knife_crime",
+   "tags": [
+    "knife_crime",
+    "robbery",
+    "violent_assault"
+   ],
+   "title": "HMA v Craig Kenneth Elwood",
+   "summary": "At Edinburgh Sheriff Court, Sheriff Iain Nicol imposed an extended sentence of 6 years on Craig Kenneth Elwood after the offender pled guilty to assault to injury and robbery and assault to severe injury. On sentencing Sheriff Iain Nicol made the following remarks in court: \" Mr Elwood, the first stage of a sentencing exercise is for me to consider the seriousness of the offences which you have committed, both in terms of the level of fault on your part and in terms of the harm caused or potential harm.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Craig Kenneth Elwood",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2024/01/10/hma-v-craig-kenneth-elwood",
+     "published_date": "2024-01-10"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2024-01-08-hma-v-dean-ferguson-c377c3",
+   "date": "2024-01-08",
+   "date_basis": "sentencing statement",
+   "reported_date": "2024-01-08",
+   "location": "Glasgow",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "murder_homicide",
+   "tags": [
+    "murder_homicide",
+    "knife_crime",
+    "violent_assault"
+   ],
+   "title": "HMA v Dean Ferguson",
+   "summary": "At the High Court in Glasgow today, Lord Clark sentenced Dean Ferguson to 6 years and 4 months in prison. The offender had previously pled guilty to the culpable homicide of Billy Jo Bates.",
+   "stage": "Sentenced",
+   "sentence": "6 years and 4 months",
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Dean Ferguson",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2024/01/08/hma-v-dean-ferguson",
+     "published_date": "2024-01-08"
+    }
+   ],
+   "videos": []
+  }
+ ]
+}
