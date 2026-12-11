@@ -62,3 +62,10 @@ Top level sections: `ons_crime` (with `csew` and `police_recorded_crime` side by
 - Pages: `index.html`, `days/`, `weeks/`, `months/` (+ `months/index.html`), `stats.html` (inline SVG charts, solved-vs-unsolved table), `methodology.html`.
 - `feeds.json` -> `skipped_feeds` lists sources that returned 403/404 (BTP, Met/most single-force police.uk sites, GB News, Police Scotland, LBC).
 - X / Tier 3 ingest: see `tools/x_video_ingest.md`.
+
+## v3 (11 Dec 2026): deduplicated stories, photos, stage tags, social feed
+
+- `dedupe.py` clusters articles about the same incident/case (same URL, police ref, shared person/case name within 30 days, or high TF-IDF similarity within 14 days with place/offence guards; official desks and different named people never merge on text alone; a later conviction is never merged into an earlier fresh report). Each story keeps the best clean headline, every source (deduped by URL, with tier), highest tier, all videos/tags and the most informative neutral standfirst. It also sets `stage_tag` (Breaking / Fresh / Charged / Convicted / Appeal) and cross-links Convicted stories to earlier reports (`original_fresh_id`, `linked_story_ids`, `later_update_ids`). `python3 dedupe.py [--dry-run] [--since YYYY-MM-DD]` prints an audit log (`dedupe_audit.log`).
+- `enrich_photos.py` reads og:image / twitter:image / JSON-LD images from each story's own source pages (https only), filters logos/crests/stock/default cards and strips any image repeated across more than 2 stories. Fields: `image_url`, `image_source`, `image_alt`, `image_publisher`.
+- `collect.py` runs dedupe + stage tags + cross-links + photo enrichment on every run (`--no-photos` to skip).
+- `index.html` is an endless reverse-chronological feed streaming `data/incidents/YYYY-MM.json`; `videos.html` is the same feed limited to stories with video. Story sheet at `#story-<id>`; filters for day/week/month/year, region/force area, stage, tier, category; saves are kept in localStorage. Needs http(s) (GitHub Pages or `python3 -m http.server`); the feed does not load from file://.

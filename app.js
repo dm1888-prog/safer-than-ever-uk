@@ -1,36 +1,258 @@
-// Safer Than Ever UK: instant search + filters over the full archive index, lazy X embeds. No frameworks.
+// Safer Than Ever UK - endless chronological feed, story sheet, filters, saves, share. No frameworks.
 (function () {
+  'use strict';
   var CAT = {attempted_abduction:'Attempted abduction',murder_homicide:'Murder / homicide',knife_crime:'Knife crime',firearms_drugs:'Firearms & drugs',sexual_offences:'Sexual offences',domestic_abuse:'Domestic abuse',robbery:'Robbery',public_disorder:'Public disorder',violent_assault:'Violent assault',other_serious:'Other serious'};
-  var TIER = {tier1_official:'Tier 1 Official',tier2_newsroom:'Tier 2 Press',tier3_video_evidence:'Tier 3 Video Evidence'};
-  var $ = function (id) { return document.getElementById(id); };
-  var form = $('filters');
-  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
-  if (form) {
-    var ids = ['f-q','f-cat','f-nation','f-region','f-stage','f-tier','f-video'], res = $('results'), recent = $('recent'), count = $('f-count'), timer;
-    function apply() {
-      var I = window.STEUK_INDEX || [];
-      var q = $('f-q').value.trim().toLowerCase(), c = $('f-cat').value, n = $('f-nation').value, r = $('f-region').value, s = $('f-stage').value, t = $('f-tier').value, v = $('f-video').checked;
-      if (!q && !c && !n && !r && !s && !t && !v) { res.hidden = true; recent.hidden = false; count.textContent = I.length + ' entries in the archive'; return; }
-      var words = q.split(/\s+/).filter(Boolean);
-      var hits = I.filter(function (x) {
-        if ((c && x.c !== c) || (n && x.n !== n) || (r && x.r !== r) || (s && x.s !== s) || (t && x.v !== t) || (v && !x.x)) return false;
-        if (!words.length) return true;
-        var hay = (x.t + ' ' + x.l + ' ' + x.r + ' ' + x.n + ' ' + x.p + ' ' + CAT[x.c]).toLowerCase();
-        return words.every(function (w) { return hay.indexOf(w) !== -1; });
-      });
-      count.textContent = hits.length + ' matching entries' + (hits.length > 200 ? ' (showing newest 200)' : '');
-      res.innerHTML = hits.slice(0, 200).map(function (x) {
-        return '<a class="hit" href="days/' + x.d + '.html#' + encodeURIComponent(x.i) + '"><span class="hd">' + x.d + ' &middot; ' + esc(x.r) + '</span><b>' + esc(x.t) + '</b><span class="hm"><span class="pill c-' + x.c + '">' + CAT[x.c] + '</span> <span class="pill st">' + x.s + '</span> <span class="pill ' + x.v + '">' + TIER[x.v] + '</span>' + (x.x ? ' <span class="pill vid-p">&#9654; Video</span>' : '') + '</span></a>';
-      }).join('');
-      res.hidden = false; recent.hidden = true;
+  var TIER = {tier1_official:'Tier 1 Official',tier2_newsroom:'Tier 2 Press',tier3_video_evidence:'Tier 3 Video'};
+  var PSTATUS = {no_prosecution_known_at_post_date:'No arrest or charge known when the footage was published'};
+  var MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  var DAYS = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  var MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+  var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
+  function pd(d) { var p = d.split('-'); return new Date(Date.UTC(+p[0], +p[1] - 1, +p[2], 12)); }
+  function fmtLong(d) { var x = pd(d); return DAYS[x.getUTCDay()] + ', ' + x.getUTCDate() + ' ' + MONTHS[x.getUTCMonth()] + ' ' + x.getUTCFullYear(); }
+  function fmtShort(d) { var x = pd(d); return x.getUTCDate() + ' ' + MON[x.getUTCMonth()] + ' ' + x.getUTCFullYear(); }
+  function fmtYM(ym) { var p = ym.split('-'); return MON[+p[1] - 1] + ' ' + p[0]; }
+  function iso(x) { return x.toISOString().slice(0, 10); }
+  var toastT;
+  function toast(msg) { var t = $('#toast'); if (!t) { t = document.createElement('div'); t.id = 'toast'; t.className = 'toast'; t.setAttribute('role', 'status'); document.body.appendChild(t); } t.textContent = msg; t.classList.add('on'); clearTimeout(toastT); toastT = setTimeout(function () { t.classList.remove('on'); }, 1600); }
+
+  // ---------- saved (localStorage) ----------
+  var SAVED_KEY = 'steuk_saved_v1';
+  function savedList() { try { return JSON.parse(localStorage.getItem(SAVED_KEY) || '[]'); } catch (e) { return []; } }
+  function isSaved(id) { return savedList().indexOf(id) !== -1; }
+  function toggleSave(id) { var s = savedList(), k = s.indexOf(id); if (k === -1) s.unshift(id); else s.splice(k, 1); try { localStorage.setItem(SAVED_KEY, JSON.stringify(s)); } catch (e) {} $$('[data-save="' + id + '"]').forEach(function (b) { b.setAttribute('aria-pressed', k === -1 ? 'true' : 'false'); b.lastChild.textContent = k === -1 ? 'Saved' : 'Save'; }); var n = $('#saved-n'); if (n) n.textContent = s.length || ''; toast(k === -1 ? 'Saved to this device' : 'Removed from saved'); }
+
+  // ---------- share ----------
+  var ROOT = (document.body.getAttribute('data-root') || '');
+  function permalink(id) { var base = new URL(ROOT + 'index.html', location.href); base.hash = 'story-' + id; return base.href; }
+  function share(id, title, btn) {
+    var url = permalink(id);
+    if (navigator.share && /iPhone|iPad|Android|Mobile/i.test(navigator.userAgent)) { navigator.share({ title: title, url: url }).catch(function () {}); return; }
+    var done = function () { if (btn) { var o = btn.lastChild.textContent; btn.lastChild.textContent = 'Copied'; setTimeout(function () { btn.lastChild.textContent = o; }, 1500); } toast('Link copied'); };
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(url).then(done, function () { prompt('Copy link', url); });
+    else { prompt('Copy link', url); }
+  }
+  document.addEventListener('click', function (ev) {
+    var s = ev.target.closest('[data-share]'); if (s) { ev.preventDefault(); ev.stopPropagation(); share(s.getAttribute('data-share'), s.getAttribute('data-title') || document.title, s); return; }
+    var v = ev.target.closest('[data-save]'); if (v) { ev.preventDefault(); ev.stopPropagation(); toggleSave(v.getAttribute('data-save')); return; }
+  });
+
+  // ---------- header: auto-hide on scroll down, reveal on scroll up; tap brand -> top ----------
+  var top = $('.top'), lastY = window.scrollY, ticking = false;
+  function onScroll() {
+    var y = window.scrollY;
+    if (top && !document.body.classList.contains('locked')) {
+      if (y > lastY + 6 && y > 140) top.classList.add('hide'); else if (y < lastY - 6 || y < 60) top.classList.remove('hide');
+      document.documentElement.style.setProperty('--stick', (top.classList.contains('hide') ? 0 : top.offsetHeight) + 'px');
     }
-    ids.forEach(function (id) { var el = $(id); el.addEventListener('input', function () { clearTimeout(timer); timer = setTimeout(apply, 120); }); el.addEventListener('change', apply); });
-    form.addEventListener('reset', function () { setTimeout(apply, 0); });
-    if (window.STEUK_INDEX) apply(); else window.addEventListener('load', apply);
+    lastY = y; updatePill(); ticking = false;
   }
-  var posts = document.querySelectorAll('blockquote.twitter-tweet');
-  if (posts.length && location.protocol !== 'file:') {
-    var loaded = false, load = function () { if (loaded) return; loaded = true; var s = document.createElement('script'); s.src = 'https://platform.x.com/widgets.js'; s.async = true; document.body.appendChild(s); };
-    if ('IntersectionObserver' in window) { var io = new IntersectionObserver(function (es) { if (es.some(function (x) { return x.isIntersecting; })) { load(); io.disconnect(); } }, { rootMargin: '400px' }); posts.forEach(function (p) { io.observe(p); }); } else load();
+  window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });
+  var brand = $('.brand');
+  if (brand && $('#feed')) brand.addEventListener('click', function (e) { if (window.scrollY > 10) { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }); } });
+
+  // ---------- X embeds ----------
+  var xLoaded = false;
+  function loadX(root) {
+    if (location.protocol === 'file:' || !root.querySelector('blockquote.twitter-tweet')) return;
+    if (window.twttr && window.twttr.widgets) { window.twttr.widgets.load(root); return; }
+    if (xLoaded) return; xLoaded = true;
+    var s = document.createElement('script'); s.src = 'https://platform.x.com/widgets.js'; s.async = true; document.body.appendChild(s);
   }
+  if (!$('#feed')) { loadX(document); return; }
+
+  // ================= FEED =================
+  var MODE = document.body.getAttribute('data-mode') || 'feed';
+  var I = window.STEUK_INDEX || [], BY = {}; I.forEach(function (x, k) { BY[x.i] = x; x._k = k; });
+  var SHARDS = {}, STORE = {};
+  function loadShard(m) {
+    if (!SHARDS[m]) SHARDS[m] = fetch(ROOT + 'data/incidents/' + m + '.json').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (j) { j.incidents.forEach(function (x) { STORE[x.id] = x; }); return j; })
+      .catch(function (e) { delete SHARDS[m]; throw e; });
+    return SHARDS[m];
+  }
+  function getStory(id) { var x = BY[id]; if (!x) return Promise.resolve(null); return loadShard(x.d.slice(0, 7)).then(function () { return STORE[id] || null; }); }
+
+  var feed = $('#feed'), sentinel = $('#sentinel'), statusEl = $('#status');
+  var st = { q: '', time: 'all', day: '', week: '', month: '', year: '', region: '', stage: '', tier: '', cat: '', video: MODE === 'videos', tab: 'latest' };
+  var params = new URLSearchParams(location.search);
+  ['q', 'day', 'week', 'month', 'year', 'region', 'stage', 'tier', 'cat', 'tab'].forEach(function (k) { if (params.get(k)) st[k] = params.get(k); });
+  if (st.day) st.time = 'day'; else if (st.week) st.time = 'week'; else if (st.month) st.time = 'month'; else if (st.year) st.time = 'year';
+
+  function weekRange(v) { if (!v) return null; var d = pd(v), dow = (d.getUTCDay() + 6) % 7; var a = new Date(d.getTime() - dow * 864e5); return [iso(a), iso(new Date(a.getTime() + 6 * 864e5))]; }
+  function match(x) {
+    if (st.video && !x.x) return false;
+    if (st.tab === 'fresh' && x.g !== 'Breaking' && x.g !== 'Fresh') return false;
+    if (st.tab === 'convicted' && x.g !== 'Convicted') return false;
+    if (st.tab === 'saved' && savedList().indexOf(x.i) === -1) return false;
+    if (st.stage && (st.stage === 'BF' ? (x.g !== 'Breaking' && x.g !== 'Fresh') : x.g !== st.stage)) return false;
+    if (st.tier && x.v !== st.tier) return false;
+    if (st.cat && x.c !== st.cat) return false;
+    if (st.region && x.r !== st.region) return false;
+    if (st.time === 'day' && st.day && x.d !== st.day) return false;
+    if (st.time === 'week' && st.week) { var w = weekRange(st.week); if (x.d < w[0] || x.d > w[1]) return false; }
+    if (st.time === 'month' && st.month && x.d.slice(0, 7) !== st.month) return false;
+    if (st.time === 'year' && st.year && x.d.slice(0, 4) !== st.year) return false;
+    if (st.q) { var hay = x._h || (x._h = (x.t + ' ' + x.l + ' ' + x.r + ' ' + x.n + ' ' + x.p + ' ' + x.k + ' ' + (CAT[x.c] || '') + ' ' + x.g + ' ' + x.d).toLowerCase()); var ws = st.q.toLowerCase().split(/\s+/); for (var k = 0; k < ws.length; k++) if (ws[k] && hay.indexOf(ws[k]) === -1) return false; }
+    return true;
+  }
+
+  // ---------- rendering ----------
+  function stagePill(g) { return '<span class="st st-' + esc(g) + '">' + esc(g) + '</span>'; }
+  function videoHTML(v) {
+    var u = v.url || '', t = esc(v.title || 'Video'), em = v.embed_url || '';
+    var y = /(?:youtube\.com\/(?:watch\?v=|embed\/|shorts\/)|youtu\.be\/)([\w-]{11})/.exec(em || u);
+    if (/^https:\/\/mnd-assets\.mynewsdesk/.test(em)) return '<figure class="vid"><iframe loading="lazy" src="' + esc(em) + '" title="' + t + '" allowfullscreen></iframe><figcaption>' + t + '</figcaption></figure>';
+    if (y) return '<figure class="vid"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/' + y[1] + '" title="' + t + '" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe><figcaption>' + t + '</figcaption></figure>';
+    if (/(x|twitter)\.com\/[^\/]+\/status\/\d+/.test(u)) return '<blockquote class="twitter-tweet" data-dnt="true" data-theme="light"><a href="' + esc(u) + '">' + t + '</a></blockquote>';
+    return '<a class="vidcard" href="' + esc(u) + '" rel="noopener" target="_blank">&#9654;&nbsp; ' + t + '</a>';
+  }
+  function photo(s) { return s.image_url ? '<div class="ph"><img src="' + esc(s.image_url) + '" alt="' + esc(s.image_alt || s.title) + '" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></div>' : ''; }
+  function stamp(s) { return (s.stage_tag === 'Convicted' && s.offence_period) ? '<p class="stamp">Offence: ' + esc(fmtYM(s.offence_period)) + ' &rarr; ' + (s.stage === 'Sentenced' ? 'Sentenced' : 'Convicted') + ': ' + esc(fmtYM(s.date.slice(0, 7))) + '</p>' : ''; }
+  function threads(s) {
+    var h = '';
+    if (s.original_fresh_id && BY[s.original_fresh_id]) { var o = BY[s.original_fresh_id]; h += '<a class="thread" href="#story-' + esc(o.i) + '">&#8627; Originally reported ' + (o.g === 'Charged' ? 'as a charge' : 'fresh') + ' on <b>' + esc(fmtShort(o.d)) + '</b> &mdash; ' + esc(o.t) + '</a>'; }
+    (s.later_update_ids || []).slice(0, 1).forEach(function (id) { var o = BY[id]; if (o) h += '<a class="thread" href="#story-' + esc(o.i) + '">&#8618; Later update: <b>Convicted ' + esc(fmtShort(o.d)) + '</b> &mdash; ' + esc(o.t) + '</a>'; });
+    return h;
+  }
+  function postHTML(s) {
+    var n = (s.sources || []).length, sv = isSaved(s.id);
+    var media = (MODE === 'videos' && s.videos && s.videos.length) ? videoHTML(s.videos[0]) : photo(s);
+    return '<article class="post" data-id="' + esc(s.id) + '" tabindex="0" aria-label="' + esc(s.title) + '">' +
+      '<div class="meta">' + stagePill(s.stage_tag || 'Fresh') + '<span class="dot' + (s.verification_tier === 'tier1_official' ? ' tier1' : '') + '">' + esc(TIER[s.verification_tier] || '') + '</span><span class="dot">' + esc(s.location || s.region) + '</span><time class="d" datetime="' + s.date + '">' + esc(fmtShort(s.date)) + '</time></div>' +
+      '<h3>' + esc(s.title) + '</h3>' + media + '<p class="ex">' + esc(s.summary) + '</p>' + stamp(s) + threads(s) +
+      '<div class="acts">' + (n > 1 ? '<span>+' + (n - 1) + ' source' + (n > 2 ? 's' : '') + '</span>' : '<span>' + esc((s.sources[0] || {}).publisher || '1 source') + '</span>') +
+      (s.videos && s.videos.length ? '<span>&#9654; Video</span>' : '') +
+      '<button class="sv r" data-save="' + esc(s.id) + '" aria-pressed="' + sv + '" aria-label="Save story"><span aria-hidden="true">' + (sv ? '&#9733;' : '&#9734;') + '</span><span>' + (sv ? 'Saved' : 'Save') + '</span></button>' +
+      '<button data-share="' + esc(s.id) + '" data-title="' + esc(s.title) + '" aria-label="Share story"><span aria-hidden="true">&#8599;</span><span>Share</span></button></div></article>';
+  }
+
+  var list = [], pos = 0, lastDay = '', loading = false, gen = 0, PAGE = 12;
+  function skel(n) { var h = ''; for (var k = 0; k < n; k++) h += '<div class="skel" aria-hidden="true"><i style="width:40%"></i><i></i><i></i>' + (k === 0 ? '<i></i>' : '') + '</div>'; return h; }
+  function dayCount(d) { var c = 0; for (var k = 0; k < list.length; k++) { if (list[k].d === d) c++; else if (list[k].d < d) break; } return c; }
+  function more() {
+    if (loading || pos >= list.length) return;
+    loading = true; var my = gen, slice = list.slice(pos, pos + PAGE);
+    sentinel.innerHTML = skel(2);
+    var months = {}; slice.forEach(function (x) { months[x.d.slice(0, 7)] = 1; });
+    Promise.all(Object.keys(months).map(loadShard)).then(function () {
+      if (my !== gen) return;
+      var html = '';
+      slice.forEach(function (x) {
+        var s = STORE[x.i]; if (!s) return;
+        if (x.d !== lastDay) { lastDay = x.d; var c = dayCount(x.d); html += '<h2 class="dh" data-d="' + x.d + '"><span>' + esc(fmtLong(x.d)) + '</span><a href="' + ROOT + 'days/' + x.d + '.html">' + c + ' stor' + (c === 1 ? 'y' : 'ies') + '</a></h2>'; }
+        html += postHTML(s);
+      });
+      var frag = document.createElement('div'); frag.innerHTML = html;
+      while (frag.firstChild) feed.appendChild(frag.firstChild);
+      pos += slice.length; loading = false;
+      if (MODE === 'videos') loadX(feed);
+      sentinel.innerHTML = pos >= list.length ? '<p class="end">' + (list.length ? 'You have reached the start of the archive for this view.' : '') + '</p>' : skel(1);
+      if (pos < list.length && sentinel.getBoundingClientRect().top < innerHeight + 900) more();
+    }).catch(function () {
+      loading = false;
+      sentinel.innerHTML = '<p class="end">Stories could not be loaded' + (location.protocol === 'file:' ? ' from a local file. Open the site over http(s).' : '. <button class="lnk" id="retry">Retry</button>') + '</p>';
+      var r = $('#retry'); if (r) r.onclick = more;
+    });
+  }
+  function reset() {
+    gen++; loading = false; list = I.filter(match); pos = 0; lastDay = ''; feed.innerHTML = '';
+    var active = activeCount();
+    statusEl.innerHTML = '<span><span class="num">' + list.length.toLocaleString('en-GB') + '</span> ' + (MODE === 'videos' ? 'video stor' : 'stor') + (list.length === 1 ? 'y' : 'ies') + (active || st.tab !== 'latest' ? ' match' : ' &middot; newest first') + '</span>' + (active ? '<button class="lnk" id="clear2">Clear filters</button>' : '');
+    var c2 = $('#clear2'); if (c2) c2.onclick = clearAll;
+    var fb = $('#fcount'); if (fb) fb.textContent = active ? active : '';
+    if (!list.length) { sentinel.innerHTML = '<p class="empty">' + (st.tab === 'saved' ? 'Nothing saved yet. Tap Save on any story to keep it here.' : 'No stories match these filters.') + '</p>'; return; }
+    sentinel.innerHTML = skel(3); more();
+  }
+  function activeCount() { var n = 0; if (st.q) n++; if (st.time !== 'all' && (st[st.time])) n++; ['region', 'stage', 'tier', 'cat'].forEach(function (k) { if (st[k]) n++; }); if (st.video && MODE !== 'videos') n++; return n; }
+  if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { if (es[0].isIntersecting) more(); }, { rootMargin: '1200px 0px' }).observe(sentinel);
+  else window.addEventListener('scroll', function () { if (sentinel.getBoundingClientRect().top < innerHeight + 1200) more(); });
+
+  // ---------- sticky date pill ----------
+  var pill = $('#datepill');
+  function updatePill() {
+    if (!pill) return; var hs = feed.querySelectorAll('.dh'), cur = null, lim = (parseInt(getComputedStyle(document.documentElement).getPropertyValue('--stick')) || 94) + 30;
+    for (var k = 0; k < hs.length; k++) { if (hs[k].getBoundingClientRect().top < lim) cur = hs[k]; else break; }
+    if (cur && window.scrollY > 300) { pill.firstChild.textContent = fmtLong(cur.getAttribute('data-d')); pill.classList.add('on'); } else pill.classList.remove('on');
+  }
+
+  // ---------- controls ----------
+  var q = $('#q'), tmr;
+  if (q) { q.value = st.q; q.addEventListener('input', function () { clearTimeout(tmr); tmr = setTimeout(function () { st.q = q.value.trim(); reset(); }, 160); }); }
+  var fbtn = $('#fbtn'), drawer = $('#drawer');
+  if (fbtn) fbtn.addEventListener('click', function () { var o = drawer.hidden; drawer.hidden = !o; fbtn.setAttribute('aria-expanded', String(o)); });
+  function setTime(t) { st.time = t; $$('#seg button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-t') === t)); }); ['day', 'week', 'month', 'year'].forEach(function (k) { var w = $('#w-' + k); if (w) w.hidden = k !== t; }); }
+  $$('#seg button').forEach(function (b) { b.addEventListener('click', function () { setTime(b.getAttribute('data-t')); reset(); }); });
+  function bind(id, key, isChk) { var el = $('#' + id); if (!el) return; if (isChk) el.checked = !!st[key]; else el.value = st[key] || ''; el.addEventListener('change', function () { st[key] = isChk ? el.checked : el.value; reset(); }); }
+  bind('f-day', 'day'); bind('f-week', 'week'); bind('f-month', 'month'); bind('f-year', 'year'); bind('f-region', 'region'); bind('f-stage', 'stage'); bind('f-tier', 'tier'); bind('f-cat', 'cat'); if (MODE !== 'videos') bind('f-video', 'video', true);
+  setTime(st.time);
+  function clearAll() { st.q = ''; if (q) q.value = ''; ['day', 'week', 'month', 'year', 'region', 'stage', 'tier', 'cat'].forEach(function (k) { st[k] = ''; var el = $('#f-' + k); if (el) el.value = ''; }); if (MODE !== 'videos') { st.video = false; var v = $('#f-video'); if (v) v.checked = false; } setTime('all'); reset(); }
+  var cl = $('#clear'); if (cl) cl.addEventListener('click', clearAll);
+  function setTab(t) { st.tab = t; $$('.tabs [data-tab]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-tab') === t)); }); }
+  $$('.tabs [data-tab]').forEach(function (b) { b.addEventListener('click', function () { setTab(b.getAttribute('data-tab')); reset(); window.scrollTo({ top: 0 }); }); });
+  var fq = $('#tab-filters'); if (fq) fq.addEventListener('click', function () { if (drawer.hidden) fbtn.click(); window.scrollTo({ top: 0, behavior: 'smooth' }); setTimeout(function () { var r = $('#f-region'); if (r) r.focus(); }, 250); });
+  var sn = $('#saved-n'); if (sn) sn.textContent = savedList().length || '';
+  setTab(st.tab);
+  var strip = $('#strip'); if (strip) { try { if (localStorage.getItem('steuk_strip_off')) strip.hidden = true; } catch (e) {} var sx = $('.x', strip); if (sx) sx.onclick = function () { strip.hidden = true; try { localStorage.setItem('steuk_strip_off', '1'); } catch (e) {} }; }
+
+  // ---------- story sheet ----------
+  var modal = $('#story'), sheet = $('.sheet', modal), scrollY0 = 0, openedHere = false, lastFocus = null;
+  function lock() { if (document.body.classList.contains('locked')) return; scrollY0 = window.scrollY; document.body.style.top = (-scrollY0) + 'px'; document.body.classList.add('locked'); }
+  function unlock() { if (!document.body.classList.contains('locked')) return; document.body.classList.remove('locked'); document.body.style.top = ''; window.scrollTo(0, scrollY0); }
+  function linkBtn(id, label) { var o = BY[id]; if (!o) return ''; return '<a class="lk" href="#story-' + esc(id) + '"><small>' + esc(label) + ' &middot; ' + esc(fmtShort(o.d)) + ' &middot; ' + esc(o.g) + '</small>' + esc(o.t) + ' &rarr;</a>'; }
+  function sheetHTML(s) {
+    var srcs = (s.sources || []).map(function (x, k) {
+      var host = ''; try { host = new URL(x.url).hostname.replace(/^www\./, ''); } catch (e) {}
+      var showT = x.title && x.title !== s.title;
+      return '<li><a href="' + esc(x.url) + '" rel="noopener" target="_blank"><span style="flex:1"><b>' + esc(x.publisher || host) + (k === 0 ? '<em>Primary</em>' : '') + (x.tier === 'tier1_official' ? '<em>Official</em>' : '') + '</b>' + (showT ? '<span>' + esc(x.title) + '</span>' : '') + '<span class="mono" style="font-size:12px">' + esc(host) + (x.published_date ? ' &middot; ' + esc(fmtShort(x.published_date)) : '') + '</span></span><span class="ext" aria-hidden="true">&#8599;</span></a></li>';
+    }).join('');
+    var facts = [['Date', fmtLong(s.date) + (s.date_basis && s.date_basis !== 'publication' ? ' (' + s.date_basis + ')' : '')], ['Location', [s.location, s.region, s.nation].filter(function (v, k, a) { return v && a.indexOf(v) === k; }).join(', ')], ['Category', CAT[s.category] || s.category], ['Stage', s.stage_tag + (s.stage && s.stage !== s.stage_tag ? ' (' + s.stage + ')' : '')], ['Verification', TIER[s.verification_tier]]];
+    if (s.sentence) facts.push(['Outcome', s.sentence]);
+    if (s.prosecution_status) facts.push(['Status', PSTATUS[s.prosecution_status] || s.prosecution_status]);
+    if (s.first_reported && s.first_reported !== s.date) facts.push(['First reported', fmtShort(s.first_reported)]);
+    var links = '';
+    if (s.original_fresh_id) links += linkBtn(s.original_fresh_id, 'Original fresh report');
+    (s.later_update_ids || []).forEach(function (id) { links += linkBtn(id, 'Later update: Convicted'); });
+    (s.linked_story_ids || []).forEach(function (id) { if (id !== s.original_fresh_id && (s.later_update_ids || []).indexOf(id) === -1) links += linkBtn(id, 'Related report'); });
+    var sv = isSaved(s.id);
+    return '<div class="grab" aria-hidden="true"></div><div class="sbar2"><button data-save="' + esc(s.id) + '" aria-pressed="' + sv + '"><span aria-hidden="true">' + (sv ? '&#9733;' : '&#9734;') + '</span> <span>' + (sv ? 'Saved' : 'Save') + '</span></button><button data-share="' + esc(s.id) + '" data-title="' + esc(s.title) + '"><span aria-hidden="true">&#8599;</span> <span>Share</span></button><button class="cls" id="close" aria-label="Close story">&times;</button></div>' +
+      '<div class="sd"><div class="meta">' + stagePill(s.stage_tag) + '<span class="dot' + (s.verification_tier === 'tier1_official' ? ' tier1' : '') + '">' + esc(TIER[s.verification_tier]) + '</span><span class="dot">' + esc(CAT[s.category]) + '</span><time class="d">' + esc(fmtShort(s.date)) + '</time></div>' +
+      '<h2 id="story-title">' + esc(s.title) + '</h2>' + (s.image_url ? photo(s) + '<p class="cap">Photo: ' + esc(s.image_publisher || 'source publisher') + ', from the linked source article</p>' : '') +
+      stamp(s) + (links ? '<div>' + links + '</div>' : '') +
+      '<dl class="facts">' + facts.map(function (f) { return '<dt>' + esc(f[0]) + '</dt><dd>' + esc(f[1]) + '</dd>'; }).join('') + '</dl>' +
+      '<div class="body"><p>' + esc(s.summary) + '</p></div>' +
+      ((s.videos || []).length ? '<h4>Video</h4>' + s.videos.map(videoHTML).join('') : '') +
+      '<h4>Sources (' + (s.sources || []).length + ')</h4><ul class="srcs">' + srcs + '</ul>' +
+      '<p class="note" style="margin-top:14px">Summaries restate the publisher\'s own standfirst. People charged are presumed innocent unless convicted.</p></div>';
+  }
+  function openStory(id) {
+    getStory(id).then(function (s) {
+      if (!s) { closeSheet(); return; }
+      if (modal.hidden) lastFocus = document.activeElement;
+      sheet.innerHTML = sheetHTML(s); sheet.scrollTop = 0; lock(); modal.hidden = false;
+      document.title = s.title + ' | Safer Than Ever UK';
+      $('#close').onclick = closeStory; loadX(sheet); setTimeout(function () { $('#close').focus({ preventScroll: true }); }, 30);
+    }).catch(function () { toast('Story could not be loaded'); });
+  }
+  var baseTitle = document.title;
+  function closeSheet() { if (modal.hidden) return; modal.hidden = true; sheet.innerHTML = ''; unlock(); document.title = baseTitle; if (lastFocus && lastFocus.focus) lastFocus.focus({ preventScroll: true }); }
+  function closeStory() { if (openedHere) { openedHere = false; history.back(); } else { history.replaceState(null, '', location.pathname + location.search); closeSheet(); } }
+  function route() { var m = /^#story-(.+)$/.exec(location.hash); if (m) openStory(decodeURIComponent(m[1])); else closeSheet(); }
+  window.addEventListener('hashchange', route);
+  $('.bd', modal).addEventListener('click', closeStory);
+  document.addEventListener('keydown', function (e) {
+    if (modal.hidden) { if (e.key === 'Enter' && e.target.classList && e.target.classList.contains('post')) { openedHere = true; location.hash = 'story-' + e.target.getAttribute('data-id'); } return; }
+    if (e.key === 'Escape') closeStory();
+    if (e.key === 'Tab') { var f = $$('a,button,iframe', sheet); if (!f.length) return; var a = f[0], b = f[f.length - 1]; if (e.shiftKey && document.activeElement === a) { e.preventDefault(); b.focus(); } else if (!e.shiftKey && document.activeElement === b) { e.preventDefault(); a.focus(); } }
+  });
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('a[href^="#story-"]');
+    if (a) { e.preventDefault(); var id = a.getAttribute('href').slice(7); if (modal.hidden) { openedHere = true; location.hash = 'story-' + id; } else { history.replaceState(null, '', '#story-' + id); openStory(id); } return; }
+    var p = e.target.closest('.post');
+    if (p && !e.target.closest('a,button,iframe,blockquote,figure')) { openedHere = true; location.hash = 'story-' + p.getAttribute('data-id'); }
+  });
+
+  reset(); route();
 })();
