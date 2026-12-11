@@ -1,0 +1,433 @@
+{
+ "tested": "2026-12-11",
+ "note": "All enabled feeds returned HTTP 200 with items when tested from the build server on 11 Dec 2026.",
+ "feeds": [
+  {
+   "id": "cps-news",
+   "type": "rss",
+   "url": "https://www.cps.gov.uk/news/rss",
+   "publisher": "Crown Prosecution Service",
+   "tier": "tier1_official",
+   "region": null,
+   "nation": "England",
+   "enabled": true
+  },
+  {
+   "id": "nca-news",
+   "type": "rss",
+   "url": "https://www.nationalcrimeagency.gov.uk/news?format=feed&type=rss",
+   "publisher": "National Crime Agency",
+   "tier": "tier1_official",
+   "region": null,
+   "nation": null,
+   "enabled": true
+  },
+  {
+   "id": "psni-news",
+   "type": "rss",
+   "url": "https://www.psni.police.uk/rss.xml",
+   "publisher": "Police Service of Northern Ireland",
+   "tier": "tier1_official",
+   "region": "Northern Ireland",
+   "nation": "Northern Ireland",
+   "enabled": true
+  },
+  {
+   "id": "met-newsroom",
+   "type": "html_met_newsroom",
+   "url": "https://news.met.police.uk/latest_news",
+   "publisher": "Metropolitan Police",
+   "tier": "tier1_official",
+   "region": "London",
+   "nation": "England",
+   "enabled": true,
+   "note": "HTML newsroom (no RSS); latest items only"
+  },
+  {
+   "id": "judiciary-scot-sentences",
+   "type": "html_backfill",
+   "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions",
+   "publisher": "Judiciary of Scotland",
+   "tier": "tier1_official",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "enabled": true,
+   "note": "no RSS; run python3 collect.py --backfill judiciary-scot --since YYYY-MM-DD"
+  },
+  {
+   "id": "cps-news-archive",
+   "type": "html_backfill",
+   "url": "https://www.cps.gov.uk/news",
+   "publisher": "Crown Prosecution Service",
+   "tier": "tier1_official",
+   "region": null,
+   "nation": "England",
+   "enabled": true,
+   "note": "archive with crime-type filters; run python3 collect.py --backfill cps --since YYYY-MM-DD"
+  },
+  {
+   "id": "avon-somerset-police",
+   "type": "rss",
+   "url": "https://www.avonandsomerset.police.uk/news/rss",
+   "publisher": "Avon and Somerset Police",
+   "tier": "tier1_official",
+   "region": "South West",
+   "nation": "England",
+   "enabled": true
+  },
+  {
+   "id": "judiciary-uk-sentencing-remarks",
+   "type": "rss",
+   "url": "https://www.judiciary.uk/feed/?post_type=judgment&judgment_type=sentencing-remarks",
+   "publisher": "Courts and Tribunals Judiciary",
+   "tier": "tier1_official",
+   "region": null,
+   "nation": "England",
+   "enabled": true,
+   "note": "Atom feed; titles are 'R -v- Name' so most items need the PDF to classify; kept for discovery"
+  },
+  {
+   "id": "govuk-cps",
+   "type": "rss",
+   "url": "https://www.gov.uk/government/organisations/crown-prosecution-service.atom",
+   "publisher": "GOV.UK (CPS)",
+   "tier": "tier1_official",
+   "region": null,
+   "nation": null,
+   "enabled": true
+  },
+  {
+   "id": "govuk-home-office",
+   "type": "rss",
+   "url": "https://www.gov.uk/government/organisations/home-office.atom",
+   "publisher": "GOV.UK (Home Office)",
+   "tier": "tier1_official",
+   "region": null,
+   "nation": null,
+   "enabled": true,
+   "note": "statistics/policy discovery"
+  },
+  {
+   "id": "bbc-uk",
+   "type": "rss",
+   "url": "https://feeds.bbci.co.uk/news/uk/rss.xml",
+   "publisher": "BBC News",
+   "tier": "tier2_newsroom",
+   "region": null,
+   "nation": null,
+   "enabled": true,
+   "require_uk": false
+  },
+  {
+   "id": "bbc-england",
+   "type": "rss",
+   "url": "https://feeds.bbci.co.uk/news/england/rss.xml",
+   "publisher": "BBC News",
+   "tier": "tier2_newsroom",
+   "region": null,
+   "nation": null,
+   "enabled": true,
+   "require_uk": false
+  },
+  {
+   "id": "bbc-london",
+   "type": "rss",
+   "url": "https://feeds.bbci.co.uk/news/england/london/rss.xml",
+   "publisher": "BBC News",
+   "tier": "tier2_newsroom",
+   "region": null,
+   "nation": null,
+   "enabled": true,
+   "require_uk": false
+  },
+  {
+   "id": "sky-uk",
+   "type": "rss",
+   "url": "https://feeds.skynews.com/feeds/rss/uk.xml",
+   "publisher": "Sky News",
+   "tier": "tier2_newsroom",
+   "region": null,
+   "nation": null,
+   "enabled": true,
+   "require_uk": false
+  },
+  {
+   "id": "evening-standard-crime",
+   "type": "rss",
+   "url": "https://www.standard.co.uk/news/crime/rss",
+   "publisher": "Evening Standard",
+   "tier": "tier2_newsroom",
+   "region": null,
+   "nation": null,
+   "enabled": true,
+   "require_uk": false
+  },
+  {
+   "id": "bbc-scotland",
+   "type": "rss",
+   "url": "https://feeds.bbci.co.uk/news/scotland/rss.xml",
+   "publisher": "BBC News",
+   "tier": "tier2_newsroom",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "enabled": true
+  },
+  {
+   "id": "bbc-wales",
+   "type": "rss",
+   "url": "https://feeds.bbci.co.uk/news/wales/rss.xml",
+   "publisher": "BBC News",
+   "tier": "tier2_newsroom",
+   "region": "Wales",
+   "nation": "Wales",
+   "enabled": true
+  },
+  {
+   "id": "bbc-ni",
+   "type": "rss",
+   "url": "https://feeds.bbci.co.uk/news/northern_ireland/rss.xml",
+   "publisher": "BBC News",
+   "tier": "tier2_newsroom",
+   "region": "Northern Ireland",
+   "nation": "Northern Ireland",
+   "enabled": true
+  },
+  {
+   "id": "mylondon",
+   "type": "rss",
+   "url": "https://www.mylondon.news/news/?service=rss",
+   "publisher": "MyLondon (Reach)",
+   "tier": "tier2_newsroom",
+   "region": "London",
+   "nation": "England",
+   "enabled": true
+  },
+  {
+   "id": "men-courts",
+   "type": "rss",
+   "url": "https://www.manchestereveningnews.co.uk/all-about/courts?service=rss",
+   "publisher": "Manchester Evening News (Reach)",
+   "tier": "tier2_newsroom",
+   "region": "North West",
+   "nation": "England",
+   "enabled": true
+  },
+  {
+   "id": "birmingham-live-courts",
+   "type": "rss",
+   "url": "https://www.birminghammail.co.uk/all-about/courts?service=rss",
+   "publisher": "BirminghamLive (Reach)",
+   "tier": "tier2_newsroom",
+   "region": "West Midlands",
+   "nation": "England",
+   "enabled": true
+  },
+  {
+   "id": "liverpool-echo-courts",
+   "type": "rss",
+   "url": "https://www.liverpoolecho.co.uk/all-about/courts?service=rss",
+   "publisher": "Liverpool Echo (Reach)",
+   "tier": "tier2_newsroom",
+   "region": "North West",
+   "nation": "England",
+   "enabled": true
+  },
+  {
+   "id": "walesonline-courts",
+   "type": "rss",
+   "url": "https://www.walesonline.co.uk/all-about/courts?service=rss",
+   "publisher": "WalesOnline (Reach)",
+   "tier": "tier2_newsroom",
+   "region": "Wales",
+   "nation": "Wales",
+   "enabled": true
+  },
+  {
+   "id": "daily-record-courts",
+   "type": "rss",
+   "url": "https://www.dailyrecord.co.uk/all-about/courts?service=rss",
+   "publisher": "Daily Record (Reach)",
+   "tier": "tier2_newsroom",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "enabled": true
+  },
+  {
+   "id": "chroniclelive-courts",
+   "type": "rss",
+   "url": "https://www.chroniclelive.co.uk/all-about/courts?service=rss",
+   "publisher": "ChronicleLive (Reach)",
+   "tier": "tier2_newsroom",
+   "region": "North East",
+   "nation": "England",
+   "enabled": true
+  },
+  {
+   "id": "examinerlive-courts",
+   "type": "rss",
+   "url": "https://www.examinerlive.co.uk/all-about/courts?service=rss",
+   "publisher": "YorkshireLive / ExaminerLive (Reach)",
+   "tier": "tier2_newsroom",
+   "region": "Yorkshire and the Humber",
+   "nation": "England",
+   "enabled": true
+  },
+  {
+   "id": "leeds-live-courts",
+   "type": "rss",
+   "url": "https://www.leeds-live.co.uk/all-about/courts?service=rss",
+   "publisher": "LeedsLive (Reach)",
+   "tier": "tier2_newsroom",
+   "region": "Yorkshire and the Humber",
+   "nation": "England",
+   "enabled": true
+  },
+  {
+   "id": "bristol-post-courts",
+   "type": "rss",
+   "url": "https://www.bristolpost.co.uk/all-about/courts?service=rss",
+   "publisher": "Bristol Post (Reach)",
+   "tier": "tier2_newsroom",
+   "region": "South West",
+   "nation": "England",
+   "enabled": true
+  },
+  {
+   "id": "nottingham-post-courts",
+   "type": "rss",
+   "url": "https://www.nottinghampost.com/all-about/courts?service=rss",
+   "publisher": "Nottingham Post (Reach)",
+   "tier": "tier2_newsroom",
+   "region": "East Midlands",
+   "nation": "England",
+   "enabled": true
+  },
+  {
+   "id": "cornwalllive-courts",
+   "type": "rss",
+   "url": "https://www.cornwalllive.com/all-about/courts?service=rss",
+   "publisher": "CornwallLive (Reach)",
+   "tier": "tier2_newsroom",
+   "region": "South West",
+   "nation": "England",
+   "enabled": true
+  },
+  {
+   "id": "belfastlive-courts",
+   "type": "rss",
+   "url": "https://www.belfastlive.co.uk/all-about/courts?service=rss",
+   "publisher": "Belfast Live (Reach)",
+   "tier": "tier2_newsroom",
+   "region": "Northern Ireland",
+   "nation": "Northern Ireland",
+   "enabled": true
+  },
+  {
+   "id": "northern-echo-crime",
+   "type": "rss",
+   "url": "https://www.thenorthernecho.co.uk/news/crime/rss/",
+   "publisher": "The Northern Echo (Newsquest)",
+   "tier": "tier2_newsroom",
+   "region": "North East",
+   "nation": "England",
+   "enabled": true
+  },
+  {
+   "id": "oxford-mail-crime",
+   "type": "rss",
+   "url": "https://www.oxfordmail.co.uk/news/crime/rss/",
+   "publisher": "Oxford Mail (Newsquest)",
+   "tier": "tier2_newsroom",
+   "region": "South East",
+   "nation": "England",
+   "enabled": true
+  },
+  {
+   "id": "york-press-crime",
+   "type": "rss",
+   "url": "https://www.yorkpress.co.uk/news/crime/rss/",
+   "publisher": "The Press, York (Newsquest)",
+   "tier": "tier2_newsroom",
+   "region": "Yorkshire and the Humber",
+   "nation": "England",
+   "enabled": true
+  },
+  {
+   "id": "lancashire-telegraph-crime",
+   "type": "rss",
+   "url": "https://www.lancashiretelegraph.co.uk/news/crime/rss/",
+   "publisher": "Lancashire Telegraph (Newsquest)",
+   "tier": "tier2_newsroom",
+   "region": "North West",
+   "nation": "England",
+   "enabled": true
+  },
+  {
+   "id": "x-police-video",
+   "type": "connector_x",
+   "url": "X full-archive search (police force and newsroom accounts, has:videos)",
+   "publisher": "UK police forces & newsrooms on X",
+   "tier": "tier3_video_evidence",
+   "region": null,
+   "nation": null,
+   "enabled": true,
+   "note": "run by the scheduled routine through the X connector; see tools/x_video_ingest.md"
+  }
+ ],
+ "skipped_feeds": [
+  {
+   "name": "British Transport Police",
+   "url": "https://www.btp.police.uk/news/rss",
+   "status": "403 (bot protection)",
+   "tested": "2026-12-11"
+  },
+  {
+   "name": "Metropolitan Police + 20 single-force sites on the shared police.uk platform (GMP, West Midlands, Merseyside, West Yorkshire, Northumbria, Kent, Essex, Thames Valley, Sussex, Surrey, Hampshire, South Wales, Leicestershire, Lancashire, Cleveland, Durham, Cheshire, Devon & Cornwall)",
+   "url": "https://www.<force>.police.uk/news/rss",
+   "status": "403 (bot protection) when fetched from this server",
+   "tested": "2026-12-11"
+  },
+  {
+   "name": "GB News",
+   "url": "https://www.gbnews.com/feeds/news/uk.rss",
+   "status": "403",
+   "tested": "2026-12-11"
+  },
+  {
+   "name": "Police Scotland",
+   "url": "https://www.scotland.police.uk/rss/news/",
+   "status": "404 - no public RSS found",
+   "tested": "2026-12-11"
+  },
+  {
+   "name": "Judiciary of Scotland",
+   "url": "(no RSS)",
+   "status": "no RSS; scraped from HTML listing via --backfill judiciary-scot",
+   "tested": "2026-12-11"
+  },
+  {
+   "name": "LBC",
+   "url": "https://www.lbc.co.uk/feeds/rss/news/",
+   "status": "404",
+   "tested": "2026-12-11"
+  },
+  {
+   "name": "The Argus crime",
+   "url": "https://www.theargus.co.uk/news/crime/rss/",
+   "status": "404",
+   "tested": "2026-12-11"
+  },
+  {
+   "name": "KentLive courts",
+   "url": "https://www.kentlive.news/all-about/courts?service=rss",
+   "status": "200 but empty",
+   "tested": "2026-12-11"
+  },
+  {
+   "name": "YorkshireLive courts",
+   "url": "https://www.yorkshirelive.co.uk/all-about/courts?service=rss",
+   "status": "redirects to ExaminerLive (used instead)",
+   "tested": "2026-12-11"
+  }
+ ]
+}

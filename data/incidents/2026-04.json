@@ -1,0 +1,1072 @@
+{
+ "month": "2026-04",
+ "count": 36,
+ "incidents": [
+  {
+   "id": "2026-04-30-sentenced-man-who-was-found-guilty-of-sexual-offen-c17341",
+   "date": "2026-04-30",
+   "date_basis": "CPS announcement",
+   "reported_date": "2026-04-30",
+   "location": "Wood Green",
+   "region": "London",
+   "nation": "England",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences",
+    "violent_assault"
+   ],
+   "title": "Sentenced: man who was found guilty of sexual offences against six women",
+   "summary": "Ross Davidson, 38, has been sentenced today to fourteen years imprisonment after he was previously found guilty of seven offences following two trials at Wood Green Crown Court. This includes two counts of rape, one count of attempted rape, three counts of sexual assault and one count of voyeurism…",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Sentenced: man who was found guilty of sexual offences against six women",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/london-south/news/sentenced-man-who-was-found-guilty-sexual-offences-against-six-women",
+     "published_date": "2026-04-30"
+    }
+   ],
+   "videos": [],
+   "cps_area": "London South"
+  },
+  {
+   "id": "2026-04-30-man-jailed-for-wrexham-rape-dee5c2",
+   "date": "2026-04-30",
+   "date_basis": "CPS announcement",
+   "reported_date": "2026-04-30",
+   "location": "Wrexham",
+   "region": "Wales",
+   "nation": "Wales",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences"
+   ],
+   "title": "Man jailed for Wrexham rape",
+   "summary": "A Manchester man has been jailed at Caernarfon Crown Court after he was convicted of raping a woman in Wrexham.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Man jailed for Wrexham rape",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/cymruwales/news/man-jailed-wrexham-rape",
+     "published_date": "2026-04-30"
+    }
+   ],
+   "videos": [],
+   "cps_area": "Cymru/Wales"
+  },
+  {
+   "id": "2026-04-30-hma-v-stephen-jamieson-9fb79a",
+   "date": "2026-04-30",
+   "date_basis": "sentencing statement",
+   "reported_date": "2026-04-30",
+   "location": "Glasgow",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "murder_homicide",
+   "tags": [
+    "murder_homicide",
+    "firearms_drugs"
+   ],
+   "title": "HMA v Stephen Jamieson",
+   "summary": "At the High Court in Glasgow, Lord Scott imposed a 6-year prison sentence on Stephen Jamieson. The offender pled guilty to a charge of being involved in serious organised crime and supplying controlled drugs.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Stephen Jamieson",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2026/04/30/hma-v-stephen-jamieson",
+     "published_date": "2026-04-30"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2026-04-29-woman-found-guilty-of-murdering-sister-in-camden-f-35bcd0",
+   "date": "2026-04-29",
+   "date_basis": "CPS announcement",
+   "reported_date": "2026-04-29",
+   "location": "Camden",
+   "region": "London",
+   "nation": "England",
+   "category": "murder_homicide",
+   "tags": [
+    "murder_homicide",
+    "knife_crime"
+   ],
+   "title": "Woman found guilty of murdering sister in Camden flat",
+   "summary": "A woman has been found guilty of murdering her sister, who was found stabbed to death in her north London flat.Nancy Pexton, 70, was prosecuted by the dedicated Homicide Unit in the Crown Prosecution Service London.During a trial at the Old Bailey, jurors heard details of how Jennifer Abbott, 69,…",
+   "stage": "Convicted",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Woman found guilty of murdering sister in Camden flat",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/london-north/news/woman-found-guilty-murdering-sister-camden-flat",
+     "published_date": "2026-04-29"
+    }
+   ],
+   "videos": [],
+   "cps_area": "London North"
+  },
+  {
+   "id": "2026-04-27-paedophile-caught-out-at-work-party-and-sentenced-e477e4",
+   "date": "2026-04-27",
+   "date_basis": "CPS announcement",
+   "reported_date": "2026-04-27",
+   "location": "Mold",
+   "region": "Wales",
+   "nation": "Wales",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences",
+    "violent_assault"
+   ],
+   "title": "Paedophile caught out at work party and sentenced for sexually assaulting a child",
+   "summary": "A 35-year-old man who sexually abused a child has been jailed at Mold Crown Court.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Paedophile caught out at work party and sentenced for sexually assaulting a child",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/cymruwales/news/paedophile-caught-out-work-party-and-sentenced-sexually-assaulting-child",
+     "published_date": "2026-04-27"
+    }
+   ],
+   "videos": [],
+   "cps_area": "Cymru/Wales"
+  },
+  {
+   "id": "2026-04-27-boy-16-sentenced-for-targeting-vulnerable-teenage-400014",
+   "date": "2026-04-27",
+   "date_basis": "CPS announcement",
+   "reported_date": "2026-04-27",
+   "location": "South West",
+   "region": "South West",
+   "nation": "England",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences"
+   ],
+   "title": "Boy, 16, sentenced for targeting vulnerable teenage girls online with self-harm campaign lasting 16 months",
+   "summary": "A 16-year-old boy has been sentenced after encouraging other internet users to self-harm, as well as downloading indecent images of children.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Boy, 16, sentenced for targeting vulnerable teenage girls online with self-harm campaign lasting 16 months",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/wessex/news/boy-16-sentenced-targeting-vulnerable-teenage-girls-online-self-harm-campaign",
+     "published_date": "2026-04-27"
+    }
+   ],
+   "videos": [],
+   "cps_area": "Wessex"
+  },
+  {
+   "id": "2026-04-24-my-stalker-has-been-held-to-account-he-hasn-t-gott-0f73f1",
+   "date": "2026-04-24",
+   "date_basis": "CPS announcement",
+   "reported_date": "2026-04-24",
+   "location": "UK-wide / unspecified",
+   "region": "UK-wide / unspecified",
+   "nation": "England and Wales",
+   "category": "domestic_abuse",
+   "tags": [
+    "domestic_abuse"
+   ],
+   "title": "‘My stalker has been held to account. He hasn’t gotten away with it’: Prosecutors stay ahead of stalkers in a digital age as a victim shares her story.",
+   "summary": "A woman who was stalked by her former partner has spoken out for the first time during National Stalking Awareness Week, urging others to recognise the signs of stalking and report it.",
+   "stage": "Arrested",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "‘My stalker has been held to account. He hasn’t gotten away with it’: Prosecutors stay ahead of stalkers in a digital age as a victim shares her story.",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/cps/news/my-stalker-has-been-held-account-he-hasnt-gotten-away-it-prosecutors-stay-ahead-stalkers",
+     "published_date": "2026-04-24"
+    }
+   ],
+   "videos": [],
+   "cps_area": "National"
+  },
+  {
+   "id": "2026-04-24-man-sentenced-to-life-for-rape-and-assault-in-reli-0e31e3",
+   "date": "2026-04-24",
+   "date_basis": "CPS announcement",
+   "reported_date": "2026-04-24",
+   "location": "Walsall",
+   "region": "West Midlands",
+   "nation": "England",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences",
+    "violent_assault"
+   ],
+   "title": "Man sentenced to life for rape and assault in religiously motivated attack",
+   "summary": "A man has been jailed for life with a minimum term of 13-and-a-half years for the religiously aggravated rape and assault of a Sikh woman in her home in Walsall.John Ashby, 32, of no fixed address, was sentenced today (24 April 2026) at Birmingham Crown Court. He pleaded guilty on the second day of…",
+   "stage": "Sentenced",
+   "sentence": "for life",
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Man sentenced to life for rape and assault in religiously motivated attack",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/west-midlands/news/man-sentenced-life-rape-and-assault-religiously-motivated-attack",
+     "published_date": "2026-04-24"
+    }
+   ],
+   "videos": [],
+   "cps_area": "West Midlands"
+  },
+  {
+   "id": "2026-04-24-husband-sentenced-for-attempting-to-kill-wife-d16e31",
+   "date": "2026-04-24",
+   "date_basis": "CPS announcement",
+   "reported_date": "2026-04-24",
+   "location": "Birmingham",
+   "region": "West Midlands",
+   "nation": "England",
+   "category": "murder_homicide",
+   "tags": [
+    "murder_homicide",
+    "violent_assault"
+   ],
+   "title": "Husband sentenced for attempting to kill wife",
+   "summary": "A Birmingham man has been sentenced for attempting to murder his wife after pouring hot oil over her and attacking her in their family home. Raju Mollah, 49, was sentenced today (Friday 24 April) at Birmingham Crown Court to 26 years in custody after being found guilty of attempted murder…",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Husband sentenced for attempting to kill wife",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/west-midlands/news/husband-sentenced-attempting-kill-wife",
+     "published_date": "2026-04-24"
+    }
+   ],
+   "videos": [],
+   "cps_area": "West Midlands"
+  },
+  {
+   "id": "2026-04-24-former-teacher-guilty-of-sexual-abuse-more-than-40-596349",
+   "date": "2026-04-24",
+   "date_basis": "CPS announcement",
+   "reported_date": "2026-04-24",
+   "location": "Kent",
+   "region": "South East",
+   "nation": "England",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences"
+   ],
+   "title": "Former teacher guilty of sexual abuse more than 40 years ago",
+   "summary": "A former teacher at Junior King’s School in Kent has been found guilty of sexually abusing a school pupil more than 40 years ago.Dennis Fletcher was a resident boarding master between 1978 and 1997 and had already pleaded guilty to sexually abusing another boy during the same time at the school…",
+   "stage": "Convicted",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Former teacher guilty of sexual abuse more than 40 years ago",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/south-east/news/former-teacher-guilty-sexual-abuse-more-40-years-ago",
+     "published_date": "2026-04-24"
+    }
+   ],
+   "videos": [],
+   "cps_area": "South East"
+  },
+  {
+   "id": "2026-04-23-three-men-guilty-of-raping-woman-on-brighton-beach-453461",
+   "date": "2026-04-23",
+   "date_basis": "CPS announcement",
+   "reported_date": "2026-04-23",
+   "location": "Brighton",
+   "region": "South East",
+   "nation": "England",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences",
+    "violent_assault"
+   ],
+   "title": "Three men guilty of raping woman on Brighton beach",
+   "summary": "Three men have been found guilty of raping a woman on Brighton beach, including one man who did not participate in the attack, but filmed it.Ibrahim Alshafe and Abdulla Ahmadi raped the woman in the early hours of 4 October 2025, while Karin Al-Danasurt filmed what was happening and sent it to…",
+   "stage": "Convicted",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Three men guilty of raping woman on Brighton beach",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/south-east/news/three-men-guilty-raping-woman-brighton-beach",
+     "published_date": "2026-04-23"
+    }
+   ],
+   "videos": [],
+   "cps_area": "South East"
+  },
+  {
+   "id": "2026-04-23-multiple-rapist-who-deliberately-transmitted-hiv-j-e2887a",
+   "date": "2026-04-23",
+   "date_basis": "CPS announcement",
+   "reported_date": "2026-04-23",
+   "location": "Newcastle",
+   "region": "North East",
+   "nation": "England",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences"
+   ],
+   "title": "Multiple rapist who deliberately transmitted HIV jailed",
+   "summary": "A Washington man who raped and deliberately transmitted HIV to other men has been sentenced to life imprisonment today at Newcastle Crown Court.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Multiple rapist who deliberately transmitted HIV jailed",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/north-east/news/multiple-rapist-who-deliberately-transmitted-hiv-jailed",
+     "published_date": "2026-04-23"
+    }
+   ],
+   "videos": [],
+   "cps_area": "North East"
+  },
+  {
+   "id": "2026-04-23-hma-v-russell-pender-b95e27",
+   "date": "2026-04-23",
+   "date_basis": "sentencing statement",
+   "reported_date": "2026-04-23",
+   "location": "Glasgow",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "knife_crime",
+   "tags": [
+    "knife_crime",
+    "sexual_offences",
+    "public_disorder"
+   ],
+   "title": "HMA v Russell Pender",
+   "summary": "At the High Court in Glasgow, Judge Arrol KC imposed an Order for Lifelong Restriction on 70-year-old Russell Pender, after he found was guilty of 18 sexual offences against children. The punishment part was set at seven years.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Russell Pender",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2026/04/23/hma-v-russell-pender",
+     "published_date": "2026-04-23"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2026-04-22-hma-v-michael-kiernan-8706b0",
+   "date": "2026-04-22",
+   "date_basis": "sentencing statement",
+   "reported_date": "2026-04-22",
+   "location": "Scotland",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "domestic_abuse",
+   "tags": [
+    "domestic_abuse",
+    "violent_assault"
+   ],
+   "title": "HMA v Michael Kiernan",
+   "summary": "At Stornoway Sheriff Court, Sheriff Frazer sentenced Michael Kiernan to 4 years imprisonment after the offender was convicted of sustained domestic abuse and three counts of threatening and abusive behaviour. On sentencing Sheriff Frazer made the following remarks in court: \"Michael Kiernan, you have been convicted following trial of a contravention of section 1 of the Domestic Abuse (Scotland) Act 2018 whilst subject to two separate bail orders imposed on you in February and March 2024.",
+   "stage": "Sentenced",
+   "sentence": "4 years imprisonment",
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Michael Kiernan",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2026/04/22/hma-v-michael-kiernan",
+     "published_date": "2026-04-22"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2026-04-21-hma-v-declan-cunningham-a8fa44",
+   "date": "2026-04-21",
+   "date_basis": "sentencing statement",
+   "reported_date": "2026-04-21",
+   "location": "Edinburgh",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "domestic_abuse",
+   "tags": [
+    "domestic_abuse",
+    "violent_assault"
+   ],
+   "title": "HMA v Declan Cunningham",
+   "summary": "At the High Court in Edinburgh, Judge Jackson KC imposed a community payback order on Declan Cunningham after he was found guilty of domestic abuse and violence charges. Cunningham has been placed under supervision for 12 months, must carry out 240 hours of unpaid work and has been given a 5-month curfew.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Declan Cunningham",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2026/04/21/hma-v-declan-cunningham",
+     "published_date": "2026-04-21"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2026-04-21-hma-v-a-d-logistics-ltd-82d4d9",
+   "date": "2026-04-21",
+   "date_basis": "sentencing statement",
+   "reported_date": "2026-04-21",
+   "location": "Paisley",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "knife_crime",
+   "tags": [
+    "knife_crime"
+   ],
+   "title": "HMA v A & D Logistics Ltd",
+   "summary": "At the Sheriff Court in Paisley, Sheriff Mohan imposed a £50,000 fine on haulage company, A & D Logistics Ltd. The Linwood-based business pled guilty to a charge under the Health & Safety at Work Act after employee, Michael McGonigle, sustained serious injuries while on shift.",
+   "stage": "Charged",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v A & D Logistics Ltd",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2026/04/21/hma-v-ad-logistics-ltd",
+     "published_date": "2026-04-21"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2026-04-21-former-teacher-guilty-of-sexual-abuse-at-a-childre-37dcb1",
+   "date": "2026-04-21",
+   "date_basis": "CPS announcement",
+   "reported_date": "2026-04-21",
+   "location": "Hastings",
+   "region": "South East",
+   "nation": "England",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences",
+    "violent_assault"
+   ],
+   "title": "Former teacher guilty of sexual abuse at a children’s home in the 1970s",
+   "summary": "A man has been found guilty of sexual assaults on young boys at a children’s home in Hastings in the 1970s.",
+   "stage": "Convicted",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Former teacher guilty of sexual abuse at a children’s home in the 1970s",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/south-east/news/former-teacher-guilty-sexual-abuse-childrens-home-1970s",
+     "published_date": "2026-04-21"
+    }
+   ],
+   "videos": [],
+   "cps_area": "South East"
+  },
+  {
+   "id": "2026-04-20-woman-charged-after-car-driven-into-pedestrians-in-04d7e9",
+   "date": "2026-04-20",
+   "date_basis": "CPS announcement",
+   "reported_date": "2026-04-20",
+   "location": "London",
+   "region": "London",
+   "nation": "England",
+   "category": "violent_assault",
+   "tags": [
+    "violent_assault"
+   ],
+   "title": "Woman charged after car driven into pedestrians in central London",
+   "summary": "The Crown Prosecution Service has today announced that Gabrielle Carrington, 29, has been charged with attempted murder after three pedestrians were struck by a car in central London in the early hours of Sunday morning.David Malone, Deputy Chief Crown Prosecutor in London North said:“The Crown…",
+   "stage": "Charged",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Woman charged after car driven into pedestrians in central London",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/london-north/news/woman-charged-after-car-driven-pedestrians-central-london",
+     "published_date": "2026-04-20"
+    }
+   ],
+   "videos": [],
+   "cps_area": "London North"
+  },
+  {
+   "id": "2026-04-17-updated-with-sentence-man-convicted-of-rape-chokin-0eb9cb",
+   "date": "2026-04-17",
+   "date_basis": "CPS announcement",
+   "reported_date": "2026-04-17",
+   "location": "Manchester",
+   "region": "North West",
+   "nation": "England",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences",
+    "violent_assault"
+   ],
+   "title": "Updated with sentence: Man convicted of rape, choking and inflicting GBH after Manchester attack in 2003",
+   "summary": "A rapist who eluded justice for 20 years has been jailed for raping, choking and violently assaulting a woman in July 2003.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Updated with sentence: Man convicted of rape, choking and inflicting GBH after Manchester attack in 2003",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/north-west/news/updated-sentence-man-convicted-rape-choking-and-inflicting-gbh-after-manchester",
+     "published_date": "2026-04-17"
+    }
+   ],
+   "videos": [],
+   "cps_area": "North West"
+  },
+  {
+   "id": "2026-04-17-police-officer-guilty-of-rapes-and-sexual-assaults-bdacba",
+   "date": "2026-04-17",
+   "date_basis": "CPS announcement",
+   "reported_date": "2026-04-17",
+   "location": "South East",
+   "region": "South East",
+   "nation": "England",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences",
+    "domestic_abuse",
+    "violent_assault"
+   ],
+   "title": "Police officer guilty of rapes and sexual assaults",
+   "summary": "A Metropolitan police officer, working in a unit dealing with domestic abuse, has been found guilty of a series of rapes and sexual assaults of women.",
+   "stage": "Convicted",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Police officer guilty of rapes and sexual assaults",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/south-east/news/police-officer-guilty-rapes-and-sexual-assaults",
+     "published_date": "2026-04-17"
+    }
+   ],
+   "videos": [],
+   "cps_area": "South East"
+  },
+  {
+   "id": "2026-04-17-hma-v-brandon-booth-841bfe",
+   "date": "2026-04-17",
+   "date_basis": "sentencing statement",
+   "reported_date": "2026-04-17",
+   "location": "Glasgow",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "murder_homicide",
+   "tags": [
+    "murder_homicide",
+    "knife_crime",
+    "violent_assault"
+   ],
+   "title": "HMA v Brandon Booth",
+   "summary": "At the High Court in Glasgow, Lord Arthurson sentenced Brandon Booth to life imprisonment after he pled guilty to the murder of Dylan Thomas Geddes in Aberdeen. On sentencing Lord Arthurson made the following remarks: Brandon Anthony Booth, you have today at a preliminary hearing tendered a plea in amended terms to a charge of the murder on 10 July 2025 of Mr Dylan Thomas Geddes, a 24 year old young man, in a residential property in Aberdeen.",
+   "stage": "Sentenced",
+   "sentence": "life imprisonment",
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Brandon Booth",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2026/04/17/hma-v-brandon-booth",
+     "published_date": "2026-04-17"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2026-04-17-further-charge-following-golders-green-ambulance-f-d3f4dc",
+   "date": "2026-04-17",
+   "date_basis": "CPS announcement",
+   "reported_date": "2026-04-17",
+   "location": "UK-wide / unspecified",
+   "region": "UK-wide / unspecified",
+   "nation": "England and Wales",
+   "category": "violent_assault",
+   "tags": [
+    "violent_assault",
+    "other_serious"
+   ],
+   "title": "Further charge following Golders Green ambulance fires",
+   "summary": "The Crown Prosecution Service has authorised a further charge following a police investigation into an alleged arson attack in Golders Green.Three people were previously charged in connection to the incident.Frank Ferguson, Head of the Crown Prosecution Service’s Special Crime and Counter Terrorism…",
+   "stage": "Charged",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Further charge following Golders Green ambulance fires",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/cps/news/further-charge-following-golders-green-ambulance-fires",
+     "published_date": "2026-04-17"
+    }
+   ],
+   "videos": [],
+   "cps_area": "National"
+  },
+  {
+   "id": "2026-04-17-brazilian-man-jailed-for-raping-a-teenage-boy-11475f",
+   "date": "2026-04-17",
+   "date_basis": "CPS announcement",
+   "reported_date": "2026-04-17",
+   "location": "South East",
+   "region": "South East",
+   "nation": "England",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences"
+   ],
+   "title": "Brazilian man jailed for raping a teenage boy",
+   "summary": "A Brazilian man who used a translation app to lure a teenage boy to his flat before repeatedly raping him has been jailed for 13 years.",
+   "stage": "Sentenced",
+   "sentence": "for 13 years",
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Brazilian man jailed for raping a teenage boy",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/south-east/news/brazilian-man-jailed-raping-teenage-boy",
+     "published_date": "2026-04-17"
+    }
+   ],
+   "videos": [],
+   "cps_area": "South East"
+  },
+  {
+   "id": "2026-04-16-parents-sentenced-for-death-of-five-week-old-baby-0d5af8",
+   "date": "2026-04-16",
+   "date_basis": "CPS announcement",
+   "reported_date": "2026-04-16",
+   "location": "West Midlands",
+   "region": "West Midlands",
+   "nation": "England",
+   "category": "violent_assault",
+   "tags": [
+    "violent_assault"
+   ],
+   "title": "Parents sentenced for death of five-week-old baby",
+   "summary": "The parents of a five-week-old baby who was repeatedly assaulted throughout her short life have been sentenced for their parts in her death.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Parents sentenced for death of five-week-old baby",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/west-midlands/news/parents-sentenced-death-five-week-old-baby",
+     "published_date": "2026-04-16"
+    }
+   ],
+   "videos": [],
+   "cps_area": "West Midlands"
+  },
+  {
+   "id": "2026-04-16-hma-v-scott-nugent-58f768",
+   "date": "2026-04-16",
+   "date_basis": "sentencing statement",
+   "reported_date": "2026-04-16",
+   "location": "Glasgow",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "murder_homicide",
+   "tags": [
+    "murder_homicide"
+   ],
+   "title": "HMA v Scott Nugent",
+   "summary": "At the High Court in Glasgow, Lord Arthurson sentenced Scott Nugent to 5 years imprisonment after he pled guilty to a charge of causing death and serious injury by dangerous driving. The 42-year-old killed a man and injured another after falling asleep behind the wheel.",
+   "stage": "Sentenced",
+   "sentence": "5 years imprisonment",
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Scott Nugent",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2026/04/16/hma-v-scott-nugent",
+     "published_date": "2026-04-16"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2026-04-15-octogenarian-who-strangled-and-tied-up-a-95-year-o-49432c",
+   "date": "2026-04-15",
+   "date_basis": "CPS announcement",
+   "reported_date": "2026-04-15",
+   "location": "Manchester",
+   "region": "North West",
+   "nation": "England",
+   "category": "domestic_abuse",
+   "tags": [
+    "domestic_abuse",
+    "robbery"
+   ],
+   "title": "Octogenarian who strangled and tied up a 95-year-old woman while demanding money jailed",
+   "summary": "Edwin Morrison, 81, was jailed for seven years at Manchester Crown Court after he persuaded his 95-year-old victim to let him into her house, before strangling and tying her up in an attempted robbery.",
+   "stage": "Sentenced",
+   "sentence": "for seven years",
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Octogenarian who strangled and tied up a 95-year-old woman while demanding money jailed",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/north-west/news/octogenarian-who-strangled-and-tied-95-year-old-woman-while-demanding-money-jailed",
+     "published_date": "2026-04-15"
+    }
+   ],
+   "videos": [],
+   "cps_area": "North West"
+  },
+  {
+   "id": "2026-04-15-dino-donaldson-has-been-found-guilty-of-stabbing-a-855280",
+   "date": "2026-04-15",
+   "date_basis": "post date",
+   "reported_date": "2026-04-15",
+   "location": "London",
+   "region": "London",
+   "nation": "England",
+   "category": "murder_homicide",
+   "tags": [
+    "murder_homicide",
+    "knife_crime"
+   ],
+   "title": "Dino Donaldson has been found guilty of stabbing a university student to death at a West London station in January 2024.",
+   "summary": "Dino Donaldson has been found guilty of stabbing a university student to death at a West London station in January 2024. Watch as CCTV captures him laughing on a night busjust an hour after the brutal murder. Read more:",
+   "stage": "Convicted",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "x-video-search",
+   "sources": [
+    {
+     "title": "Dino Donaldson has been found guilty of stabbing a university student to death at a West London station in January 2024.",
+     "publisher": "British Transport Police (@BTP) on X",
+     "url": "https://x.com/BTP/status/2044418022551486506",
+     "published_date": "2026-04-15"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "x",
+     "url": "https://x.com/BTP/status/2044418022551486506",
+     "embed_url": null,
+     "title": "Video posted by British Transport Police (@BTP) on X, 2026-04-15"
+    }
+   ]
+  },
+  {
+   "id": "2026-04-13-rapist-who-attacked-a-vulnerable-teenager-is-jaile-baee09",
+   "date": "2026-04-13",
+   "date_basis": "CPS announcement",
+   "reported_date": "2026-04-13",
+   "location": "Cardiff",
+   "region": "Wales",
+   "nation": "Wales",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences",
+    "violent_assault"
+   ],
+   "title": "Rapist who attacked a vulnerable teenager is jailed",
+   "summary": "A man who bought weapons before going on to rape a teenager living in supported accommodation, has been sentenced at Cardiff Crown Court.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Rapist who attacked a vulnerable teenager is jailed",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/cymruwales/news/rapist-who-attacked-vulnerable-teenager-jailed",
+     "published_date": "2026-04-13"
+    }
+   ],
+   "videos": [],
+   "cps_area": "Cymru/Wales"
+  },
+  {
+   "id": "2026-04-13-former-private-school-teacher-convicted-for-multip-98b708",
+   "date": "2026-04-13",
+   "date_basis": "CPS announcement",
+   "reported_date": "2026-04-13",
+   "location": "Lewes",
+   "region": "South East",
+   "nation": "England",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences",
+    "violent_assault"
+   ],
+   "title": "Former private school teacher convicted for multiple non recent sexual assaults",
+   "summary": "An ex-private school teacher has been found guilty of numerous child sexual abuse offences against former pupils.David James Clarke, 82, has been found guilty at Lewes Crown Court of 45 counts of child sexual abuse.The Sussex police investigation and subsequent Crown Prosecution Service uncovered…",
+   "stage": "Convicted",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Former private school teacher convicted for multiple non recent sexual assaults",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/cps/news/former-private-school-teacher-convicted-multiple-non-recent-sexual-assaults",
+     "published_date": "2026-04-13"
+    }
+   ],
+   "videos": [],
+   "cps_area": "National"
+  },
+  {
+   "id": "2026-04-10-three-men-jailed-after-sexually-exploiting-14-year-1537d9",
+   "date": "2026-04-10",
+   "date_basis": "CPS announcement",
+   "reported_date": "2026-04-10",
+   "location": "London",
+   "region": "London",
+   "nation": "England",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences"
+   ],
+   "title": "Three men jailed after sexually exploiting 14-year-old girl in London",
+   "summary": "Three men who committed a series of sexual offences against a young girl with learning difficulties have been jailed.The Crown Prosecution Service prosecuted Deon Smith, 45, Jordan Wint, 31 and Daryl German, 43, for a series of sexual offences that took place across several days in June 2025 after…",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Three men jailed after sexually exploiting 14-year-old girl in London",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/london-south/news/three-men-jailed-after-sexually-exploiting-14-year-old-girl-london",
+     "published_date": "2026-04-10"
+    }
+   ],
+   "videos": [],
+   "cps_area": "London South"
+  },
+  {
+   "id": "2026-04-10-hma-v-lee-milne-bdd34a",
+   "date": "2026-04-10",
+   "date_basis": "sentencing statement",
+   "reported_date": "2026-04-10",
+   "location": "Glasgow",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "murder_homicide",
+   "tags": [
+    "murder_homicide",
+    "domestic_abuse",
+    "violent_assault"
+   ],
+   "title": "HMA v Lee Milne",
+   "summary": "At the High Court in Glasgow, Lady Drummond imposed an 11 years extended sentence on Lee Milne after the offender was convicted of Culpable Homicide and domestic abuse. The custodial term was set at 8 years with an extension period of 3 years.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Lee Milne",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2026/04/10/hma-v-lee-milne",
+     "published_date": "2026-04-10"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2026-04-09-man-charged-with-terrorism-offences-0e88db",
+   "date": "2026-04-09",
+   "date_basis": "CPS announcement",
+   "reported_date": "2026-04-09",
+   "location": "UK-wide / unspecified",
+   "region": "UK-wide / unspecified",
+   "nation": "England and Wales",
+   "category": "other_serious",
+   "tags": [
+    "other_serious"
+   ],
+   "title": "Man charged with terrorism offences",
+   "summary": "The Crown Prosecution Service has authorised terrorism offences against a 43-year-old man related to his alleged involvement with a terrorist group based in Somalia.Frank Ferguson, Head of the Crown Prosecution Service’s Special Crime and Counter Terrorism Division, said: “We have decided to…",
+   "stage": "Charged",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Man charged with terrorism offences",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/cps/news/man-charged-terrorism-offences",
+     "published_date": "2026-04-09"
+    }
+   ],
+   "videos": [],
+   "cps_area": "National"
+  },
+  {
+   "id": "2026-04-09-child-sex-offender-jailed-after-grooming-14-year-o-0972c1",
+   "date": "2026-04-09",
+   "date_basis": "CPS announcement",
+   "reported_date": "2026-04-09",
+   "location": "North West",
+   "region": "North West",
+   "nation": "England",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences"
+   ],
+   "title": "Child sex offender jailed after grooming 14-year-old girl",
+   "summary": "Carlo Tritta, 19, who groomed a teenage girl he met on social media, was jailed for 28 months today after admitting the offences.",
+   "stage": "Sentenced",
+   "sentence": "for 28 months",
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Child sex offender jailed after grooming 14-year-old girl",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/north-west/news/child-sex-offender-jailed-after-grooming-14-year-old-girl",
+     "published_date": "2026-04-09"
+    }
+   ],
+   "videos": [],
+   "cps_area": "North West"
+  },
+  {
+   "id": "2026-04-02-man-jailed-for-life-for-killing-his-former-wife-e24f85",
+   "date": "2026-04-02",
+   "date_basis": "CPS announcement",
+   "reported_date": "2026-04-02",
+   "location": "North West",
+   "region": "North West",
+   "nation": "England",
+   "category": "murder_homicide",
+   "tags": [
+    "murder_homicide",
+    "knife_crime"
+   ],
+   "title": "Man jailed for life for killing his former wife",
+   "summary": "A man has been jailed for life for murdering his former wife with a kitchen knife and leaving her to die in the street.",
+   "stage": "Sentenced",
+   "sentence": "for life",
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Man jailed for life for killing his former wife",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/mersey-cheshire/news/man-jailed-life-killing-his-former-wife",
+     "published_date": "2026-04-02"
+    }
+   ],
+   "videos": [],
+   "cps_area": "Mersey-Cheshire"
+  },
+  {
+   "id": "2026-04-02-hma-v-joshua-marky-stewart-8c1df6",
+   "date": "2026-04-02",
+   "date_basis": "sentencing statement",
+   "reported_date": "2026-04-02",
+   "location": "Glasgow",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "violent_assault",
+   "tags": [
+    "violent_assault"
+   ],
+   "title": "HMA v Joshua Marky Stewart",
+   "summary": "At High Court in Glasgow, Lady Drummond sentenced Joshua Stewart after being convicted of assault to severe injury, permanent disfigurement, and danger to life (connected to serious crime). The offender was sentenced to three years and eight months imprisonment, reduced from five years six months because of an early guilty plea.",
+   "stage": "Sentenced",
+   "sentence": "three years and eight months imprisonment",
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Joshua Marky Stewart",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2026/04/02/hma-v-joshua-marky-stewart",
+     "published_date": "2026-04-02"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2026-04-01-cps-announces-36-year-old-man-charged-with-grievou-d5640c",
+   "date": "2026-04-01",
+   "date_basis": "CPS announcement",
+   "reported_date": "2026-04-01",
+   "location": "Derby",
+   "region": "East Midlands",
+   "nation": "England",
+   "category": "violent_assault",
+   "tags": [
+    "violent_assault"
+   ],
+   "title": "CPS announces 36-year-old man charged with grievous bodily harm for Derby incident",
+   "summary": "The Crown Prosecution Service has announced Sandhu Ponnachan has been charged with nine offences, including causing grievous bodily harm (GBH) with intent, following an incident on Friargate, Derby on Saturday 28 March when seven people were injured by a vehicle.Janine McKinney of the Crown…",
+   "stage": "Charged",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "CPS announces 36-year-old man charged with grievous bodily harm for Derby incident",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/east-midlands/news/cps-announces-36-year-old-man-charged-grievous-bodily-harm-derby-incident",
+     "published_date": "2026-04-01"
+    }
+   ],
+   "videos": [],
+   "cps_area": "East Midlands"
+  }
+ ]
+}

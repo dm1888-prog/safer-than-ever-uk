@@ -1,0 +1,722 @@
+{
+ "month": "2025-08",
+ "count": 24,
+ "incidents": [
+  {
+   "id": "2025-08-29-guilty-man-who-murdered-former-prison-officer-in-s-22639e",
+   "date": "2025-08-29",
+   "date_basis": "CPS announcement",
+   "reported_date": "2025-08-29",
+   "location": "North West",
+   "region": "North West",
+   "nation": "England",
+   "category": "murder_homicide",
+   "tags": [
+    "murder_homicide",
+    "firearms_drugs"
+   ],
+   "title": "Guilty: Man who murdered former prison officer in Skelmersdale shooting",
+   "summary": "A man has been found guilty of murdering a former prison officer in a revenge killing outside a gym in Skelmersdale after the victim reported an illicit phone found in prison that exposed the killers’ relationship with a female prison officer.",
+   "stage": "Convicted",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Guilty: Man who murdered former prison officer in Skelmersdale shooting",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/north-west/news/guilty-man-who-murdered-former-prison-officer-skelmersdale-shooting",
+     "published_date": "2025-08-29"
+    }
+   ],
+   "videos": [],
+   "cps_area": "North West"
+  },
+  {
+   "id": "2025-08-28-guilty-killer-who-callously-disposed-of-woman-s-bo-760f3d",
+   "date": "2025-08-28",
+   "date_basis": "CPS announcement",
+   "reported_date": "2025-08-28",
+   "location": "Manchester",
+   "region": "North West",
+   "nation": "England",
+   "category": "murder_homicide",
+   "tags": [
+    "murder_homicide"
+   ],
+   "title": "Guilty: Killer who callously disposed of woman’s body in his shed",
+   "summary": "A man who killed a woman before callously disposing of her body in his garden shed has been found guilty of murder following a trial at Manchester Crown Court.",
+   "stage": "Convicted",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Guilty: Killer who callously disposed of woman’s body in his shed",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/north-west/news/guilty-killer-who-callously-disposed-womans-body-his-shed",
+     "published_date": "2025-08-28"
+    }
+   ],
+   "videos": [],
+   "cps_area": "North West"
+  },
+  {
+   "id": "2025-08-27-hma-v-donald-gunn-sandilands-also-known-as-donna-s-a37d60",
+   "date": "2025-08-27",
+   "date_basis": "sentencing statement",
+   "reported_date": "2025-08-27",
+   "location": "Dundee",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "firearms_drugs",
+   "tags": [
+    "firearms_drugs",
+    "domestic_abuse",
+    "public_disorder",
+    "violent_assault"
+   ],
+   "title": "HMA v Donald Gunn Sandilands also known as Donna Sandilands",
+   "summary": "At the High Court in Dundee, Lord Ericht sentenced Donald Gunn Sandilands (also known as Donna Sandilands) to 6 years' imprisonment after the offender pled guilty to assault to severe injury, permanent impairment, permanent disfigurement and danger of life. On sentencing, Lord Ericht said: \"You have pled guilty to the charge of pursuing Mr Alexander McTavish with a chainsaw and brandishing same at him, uttering threats of violence, entering his house and repeatedly striking him on the body with a chainsaw to his severe injury, permanent impairment, permanent disfigurement and to the danger of ",
+   "stage": "Sentenced",
+   "sentence": "6 years",
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Donald Gunn Sandilands also known as Donna Sandilands",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2025/08/27/hma-v-donald-gunn-sandilands-also-known-as-donna-sandilands",
+     "published_date": "2025-08-27"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2025-08-22-transgender-woman-convicted-of-sexual-assaults-49f570",
+   "date": "2025-08-22",
+   "date_basis": "CPS announcement",
+   "reported_date": "2025-08-22",
+   "location": "Teesside",
+   "region": "North East",
+   "nation": "England",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences",
+    "domestic_abuse",
+    "violent_assault"
+   ],
+   "title": "Transgender woman convicted of sexual assaults",
+   "summary": "A transgender woman who failed to disclose her gender status to a male sexual partner has been found guilty of sexual assault today at Teesside Crown Court.",
+   "stage": "Convicted",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Transgender woman convicted of sexual assaults",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/north-east/news/transgender-woman-convicted-sexual-assaults",
+     "published_date": "2025-08-22"
+    }
+   ],
+   "videos": [],
+   "cps_area": "North East"
+  },
+  {
+   "id": "2025-08-22-teenager-jailed-for-life-for-ilkeston-stabbing-da5078",
+   "date": "2025-08-22",
+   "date_basis": "CPS announcement",
+   "reported_date": "2025-08-22",
+   "location": "Derbyshire",
+   "region": "East Midlands",
+   "nation": "England",
+   "category": "murder_homicide",
+   "tags": [
+    "murder_homicide",
+    "knife_crime"
+   ],
+   "title": "Teenager jailed for life for Ilkeston stabbing",
+   "summary": "A teenager from Ilkeston in Derbyshire has been convicted of the murder of 18-year-old Noah Smedley in the town.Charles Hartle, 18, who was 17 at the time, stabbed Mr Smedley in the heart with a Rambo knife, which he had concealed in his trousers, after a group of friends had bought drugs from him…",
+   "stage": "Sentenced",
+   "sentence": "for life",
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Teenager jailed for life for Ilkeston stabbing",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/east-midlands/news/teenager-jailed-life-ilkeston-stabbing",
+     "published_date": "2025-08-22"
+    }
+   ],
+   "videos": [],
+   "cps_area": "East Midlands"
+  },
+  {
+   "id": "2025-08-21-operation-stovewood-rotherham-man-sentenced-for-re-1d4015",
+   "date": "2025-08-21",
+   "date_basis": "CPS announcement",
+   "reported_date": "2025-08-21",
+   "location": "Rotherham",
+   "region": "Yorkshire and the Humber",
+   "nation": "England",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences"
+   ],
+   "title": "Operation Stovewood: Rotherham man sentenced for repeatedly raping schoolgirl",
+   "summary": "A man has been sentenced to 15 years' imprisonment for grooming and raping a schoolgirl in Rotherham 20 years ago.The Crown Prosecution Service’s (CPS) dedicated Organised Child Sexual Abuse Unit prosecuted Paul Richardson, 63, following an investigation by the National Crime Agency (NCA) under…",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Operation Stovewood: Rotherham man sentenced for repeatedly raping schoolgirl",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/cps/news/operation-stovewood-rotherham-man-sentenced-repeatedly-raping-schoolgirl",
+     "published_date": "2025-08-21"
+    }
+   ],
+   "videos": [],
+   "cps_area": "National"
+  },
+  {
+   "id": "2025-08-21-hma-v-nathan-johnston-526773",
+   "date": "2025-08-21",
+   "date_basis": "sentencing statement",
+   "reported_date": "2025-08-21",
+   "location": "Edinburgh",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "knife_crime",
+   "tags": [
+    "knife_crime",
+    "domestic_abuse",
+    "violent_assault"
+   ],
+   "title": "HMA v Nathan Johnston",
+   "summary": "At the High Court in Edinburgh, Lady Poole sentenced Nathan Johnston to an extended sentence after he pled guilty to attempted murder. The custodial part was set at 6 years and 8 month, and the extension period was set at 3 years.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Nathan Johnston",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2025/08/21/hma-v-nathan-johnston",
+     "published_date": "2025-08-21"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2025-08-21-hma-v-ab-576d21",
+   "date": "2025-08-21",
+   "date_basis": "sentencing statement",
+   "reported_date": "2025-08-21",
+   "location": "Glasgow",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "firearms_drugs",
+   "tags": [
+    "firearms_drugs",
+    "violent_assault",
+    "other_serious"
+   ],
+   "title": "HMA v AB",
+   "summary": "At the High Court in Glasgow, Lord Arthurson sentenced AB, a 17-year-old, to an extended sentence after the offender pled guilty to terrorism offences. The custodial part of the sentence was set at 10 years, while the extension period was set at 8 years.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v AB",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2025/08/21/hma-v-ab",
+     "published_date": "2025-08-21"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2025-08-20-hma-v-dylan-lee-calvey-7397d7",
+   "date": "2025-08-20",
+   "date_basis": "sentencing statement",
+   "reported_date": "2025-08-20",
+   "location": "Glasgow",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences",
+    "domestic_abuse",
+    "violent_assault"
+   ],
+   "title": "HMA v Dylan Lee Calvey",
+   "summary": "At the High Court in Glasgow, Lord Harrower sentenced Dylan Lee Calvey to an extended sentence after the offender was convicted of engaging in a course of abusive behaviour. The custodial part was set at 5 years, while the extension period was set at 2 years.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Dylan Lee Calvey",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2025/08/20/hma-v-dylan-lee-calvey",
+     "published_date": "2025-08-20"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2025-08-19-man-jailed-for-arson-at-the-liverpool-beatles-muse-f2b548",
+   "date": "2025-08-19",
+   "date_basis": "CPS announcement",
+   "reported_date": "2025-08-19",
+   "location": "Liverpool",
+   "region": "North West",
+   "nation": "England",
+   "category": "other_serious",
+   "tags": [
+    "other_serious"
+   ],
+   "title": "Man jailed for arson at the Liverpool Beatles Museum",
+   "summary": "A man has been jailed for starting a fire that damaged the Liverpool Beatles Museum in the city’s famous Matthew Street area.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Man jailed for arson at the Liverpool Beatles Museum",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/mersey-cheshire/news/man-jailed-arson-liverpool-beatles-museum",
+     "published_date": "2025-08-19"
+    }
+   ],
+   "videos": [],
+   "cps_area": "Mersey-Cheshire"
+  },
+  {
+   "id": "2025-08-18-former-vicar-convicted-for-sexual-assaults-connect-f9af91",
+   "date": "2025-08-18",
+   "date_basis": "CPS announcement",
+   "reported_date": "2025-08-18",
+   "location": "Sheffield",
+   "region": "Yorkshire and the Humber",
+   "nation": "England",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences",
+    "violent_assault"
+   ],
+   "title": "Former vicar convicted for sexual assaults connected to his nightclub ‘Nine O Clock service’",
+   "summary": "A former ordained Church of England priest has been found guilty of multiple counts of indecent assaults on nine women in Sheffield in the 1980s and 1990s.",
+   "stage": "Convicted",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Former vicar convicted for sexual assaults connected to his nightclub ‘Nine O Clock service’",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/cps/news/former-vicar-convicted-sexual-assaults-connected-his-nightclub-nine-o-clock-service",
+     "published_date": "2025-08-18"
+    }
+   ],
+   "videos": [],
+   "cps_area": "National"
+  },
+  {
+   "id": "2025-08-15-hma-v-dean-lynch-8cf0e8",
+   "date": "2025-08-15",
+   "date_basis": "sentencing statement",
+   "reported_date": "2025-08-15",
+   "location": "Glasgow",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences"
+   ],
+   "title": "HMA v Dean Lynch",
+   "summary": "At the High Court in Glasgow, Lord Harrower sentenced Dean Lynch to 6 years' imprisonment after the offender was convicted of a single charge of repeatedly raping a woman to her injury. On sentencing Lord Harrower made the following remarks in court: \"Dean Lynch, you have been found guilty of a single charge of repeatedly raping a woman to her injury.",
+   "stage": "Sentenced",
+   "sentence": "6 years",
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Dean Lynch",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2025/08/15/hma-v-dean-lynch",
+     "published_date": "2025-08-15"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2025-08-14-updated-with-sentence-dangerous-offender-previousl-5a9749",
+   "date": "2025-08-14",
+   "date_basis": "CPS announcement",
+   "reported_date": "2025-08-14",
+   "location": "North West",
+   "region": "North West",
+   "nation": "England",
+   "category": "murder_homicide",
+   "tags": [
+    "murder_homicide",
+    "violent_assault"
+   ],
+   "title": "Updated with sentence - Dangerous offender, previously jailed for assaulting homeless man, now jailed for life for his murder",
+   "summary": "A man who was previously jailed for grievous bodily harm in 2013 has pleaded guilty to murder after the man died as a result of the original injuries inflicted on him, over 10 years later – following a successful prosecution by the Crown Prosecution Service.",
+   "stage": "Sentenced",
+   "sentence": "for life",
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Updated with sentence - Dangerous offender, previously jailed for assaulting homeless man, now jailed for life for his murder",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/north-west/news/updated-sentence-dangerous-offender-previously-jailed-assaulting-homeless-man-now",
+     "published_date": "2025-08-14"
+    }
+   ],
+   "videos": [],
+   "cps_area": "North West"
+  },
+  {
+   "id": "2025-08-14-hma-v-barry-kenneth-mackland-56adc5",
+   "date": "2025-08-14",
+   "date_basis": "sentencing statement",
+   "reported_date": "2025-08-14",
+   "location": "Barry",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "domestic_abuse",
+   "tags": [
+    "domestic_abuse"
+   ],
+   "title": "HMA v Barry Kenneth Mackland",
+   "summary": "At the High Court in Glasgow, Lord Harrower sentenced Barry Mackland to 5 years imprisonment after the offender was convicted of three charges of fraud and one charge of theft. On sentencing Lord Harrower made the following remarks in court: \"Barry Kenneth Mackland, on 3 July 2025, at the High Court in Edinburgh, you were found guilty of three charges of fraud, and one of theft carried out between February and June 2022.",
+   "stage": "Sentenced",
+   "sentence": "5 years imprisonment",
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Barry Kenneth Mackland",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2025/08/14/hma-v-barry-kenneth-mackland",
+     "published_date": "2025-08-14"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2025-08-13-hma-v-kevin-malloy-444c49",
+   "date": "2025-08-13",
+   "date_basis": "sentencing statement",
+   "reported_date": "2025-08-13",
+   "location": "Glasgow",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences",
+    "domestic_abuse",
+    "violent_assault"
+   ],
+   "title": "HMA v Kevin Malloy",
+   "summary": "At the High Court in Glasgow Judge Pattison imposed a 12 years extended sentence on Kevin Malloy after he pled guilty to rape and sexual assault against three complainers Please be aware this statement contains graphic description of sexual assault On sentencing Judge Pattison made the following remarks in court: \"I have listened carefully to all that your senior counsel has said on your behalf today – I have given careful consideration to Mr Duguid’s helpful plea together with the evidence the jury accepted at trial, the social work report with risk assessment, your record of previous offendi",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Kevin Malloy",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2025/08/13/hma-v-kevin-malloy",
+     "published_date": "2025-08-13"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2025-08-13-hma-v-frederick-danquah-de0ca1",
+   "date": "2025-08-13",
+   "date_basis": "sentencing statement",
+   "reported_date": "2025-08-13",
+   "location": "Glasgow",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "domestic_abuse",
+   "tags": [
+    "domestic_abuse",
+    "robbery",
+    "public_disorder",
+    "violent_assault"
+   ],
+   "title": "HMA v Frederick Danquah",
+   "summary": "At the High Court in Glasgow Judge Kelly sentenced Frederick Danquah to 10 years imprisonment after the offender was convicted of the attempted murder of his son and culpable and reckless conduct. On sentencing Judge Kelly made the following remarks in court \"Mr Danquah you have been convicted of two very grave offences.",
+   "stage": "Sentenced",
+   "sentence": "10 years imprisonment",
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Frederick Danquah",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2025/08/13/hma-v-frederick-danquah",
+     "published_date": "2025-08-13"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2025-08-12-hma-v-robert-markward-cf83c6",
+   "date": "2025-08-12",
+   "date_basis": "sentencing statement",
+   "reported_date": "2025-08-12",
+   "location": "Glasgow",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "violent_assault",
+   "tags": [
+    "violent_assault"
+   ],
+   "title": "HMA v Robert Markward",
+   "summary": "At the High Court in Glasgow, Lady Ross sentenced Robert Markward to 9 years' imprisonment after the offender was convicted of 10 charges including theft, fraud and assault. On sentencing, Lady Ross said: \"Robert Markward, you were convicted of 10 separate charges.",
+   "stage": "Sentenced",
+   "sentence": "9 years",
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Robert Markward",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2025/08/12/hma-v-robert-markward",
+     "published_date": "2025-08-12"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2025-08-08-youth-found-guilty-of-murdering-15-year-old-harvey-1daca4",
+   "date": "2025-08-08",
+   "date_basis": "CPS announcement",
+   "reported_date": "2025-08-08",
+   "location": "Sheffield",
+   "region": "Yorkshire and the Humber",
+   "nation": "England",
+   "category": "murder_homicide",
+   "tags": [
+    "murder_homicide",
+    "knife_crime"
+   ],
+   "title": "Youth found guilty of murdering 15-year-old Harvey Willgoose in Sheffield School",
+   "summary": "A youth has today (8 August 2025) been convicted of murdering 15-year-old Harvey Willgoose in the courtyard of a Sheffield school in February 2025The youth (who cannot be named for legal reasons) was also found guilty carrying a hunting knife into school premises at Sheffield Crown Court.He took…",
+   "stage": "Convicted",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Youth found guilty of murdering 15-year-old Harvey Willgoose in Sheffield School",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/yorkshire-and-humberside/news/youth-found-guilty-murdering-15-year-old-harvey-willgoose",
+     "published_date": "2025-08-08"
+    }
+   ],
+   "videos": [],
+   "cps_area": "Yorkshire and Humberside"
+  },
+  {
+   "id": "2025-08-07-three-charged-for-displaying-support-for-proscribe-0b8bdb",
+   "date": "2025-08-07",
+   "date_basis": "CPS announcement",
+   "reported_date": "2025-08-07",
+   "location": "UK-wide / unspecified",
+   "region": "UK-wide / unspecified",
+   "nation": "England and Wales",
+   "category": "other_serious",
+   "tags": [
+    "other_serious"
+   ],
+   "title": "Three charged for displaying support for proscribed terrorist group",
+   "summary": "Three people have been charged with showing support for the proscribed terrorist group Palestine Action.Frank Ferguson, Head of the CPS Special Crime and Counter Terrorism Division, said: “Following a review of the evidence provided by the Metropolitan Police Service, we have authorised charges…",
+   "stage": "Charged",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Three charged for displaying support for proscribed terrorist group",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/cps/news/three-charged-displaying-support-proscribed-terrorist-group",
+     "published_date": "2025-08-07"
+    }
+   ],
+   "videos": [],
+   "cps_area": "National"
+  },
+  {
+   "id": "2025-08-07-convicted-rapist-and-associate-guilty-of-further-a-d9c37a",
+   "date": "2025-08-07",
+   "date_basis": "CPS announcement",
+   "reported_date": "2025-08-07",
+   "location": "Havant",
+   "region": "South East",
+   "nation": "England",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences",
+    "violent_assault"
+   ],
+   "title": "Convicted rapist and associate guilty of further attacks against women",
+   "summary": "Bruno Sala, 39, previously of Havant, Portsmouth, formed relationships with each of the women between 2019 to 2020, before setting them up to be raped and abused by himself and other men.",
+   "stage": "Convicted",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Convicted rapist and associate guilty of further attacks against women",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/wessex/news/convicted-rapist-and-associate-guilty-further-attacks-against-women",
+     "published_date": "2025-08-07"
+    }
+   ],
+   "videos": [],
+   "cps_area": "Wessex"
+  },
+  {
+   "id": "2025-08-06-our-message-to-robbery-offenders-is-clear-we-will-67a1cd",
+   "date": "2025-08-06",
+   "date_basis": "post date",
+   "reported_date": "2025-08-06",
+   "location": "UK-wide / unspecified",
+   "region": "UK-wide / unspecified",
+   "nation": "United Kingdom",
+   "category": "robbery",
+   "tags": [
+    "robbery"
+   ],
+   "title": "Our message to robbery offenders is clear: we will find you, and we will arrest you.",
+   "summary": "Our message to robbery offenders is clear: we will find you, and we will arrest you. 🚔 With our extensive CCTV network and a mix of uniformed and plain-clothes officers, we track the suspects down. 👀💪 Read more:",
+   "stage": "Arrested",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "x-video-search",
+   "sources": [
+    {
+     "title": "Our message to robbery offenders is clear: we will find you, and we will arrest you.",
+     "publisher": "British Transport Police (@BTP) on X",
+     "url": "https://x.com/BTP/status/1953155364683153580",
+     "published_date": "2025-08-06"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "x",
+     "url": "https://x.com/BTP/status/1953155364683153580",
+     "embed_url": null,
+     "title": "Video posted by British Transport Police (@BTP) on X, 2025-08-06"
+    }
+   ]
+  },
+  {
+   "id": "2025-08-05-prosecutors-block-sexsomnia-defence-to-see-control-870ec5",
+   "date": "2025-08-05",
+   "date_basis": "CPS announcement",
+   "reported_date": "2025-08-05",
+   "location": "Leicester",
+   "region": "East Midlands",
+   "nation": "England",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences",
+    "domestic_abuse"
+   ],
+   "title": "Prosecutors block 'sexsomnia' defence to see controlling rapist jailed",
+   "summary": "A Leicester man has been jailed for nearly 15 years for rape and controlling or coercive behaviour, after prosecutors challenged his claim he had committed the offences in his sleep.",
+   "stage": "Sentenced",
+   "sentence": "for nearly 15 years",
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Prosecutors block 'sexsomnia' defence to see controlling rapist jailed",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/east-midlands/news/prosecutors-block-sexsomnia-defence-see-controlling-rapist-jailed",
+     "published_date": "2025-08-05"
+    }
+   ],
+   "videos": [],
+   "cps_area": "East Midlands"
+  },
+  {
+   "id": "2025-08-04-hma-v-ab-62fde2",
+   "date": "2025-08-04",
+   "date_basis": "sentencing statement",
+   "reported_date": "2025-08-04",
+   "location": "Edinburgh",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "public_disorder",
+   "tags": [
+    "public_disorder",
+    "violent_assault"
+   ],
+   "title": "HMA v AB",
+   "summary": "At Edinburgh Sheriff Court, Sheriff Fergus Thomson sentenced AB to 18 months detention. The offender, who is under 18 years of age, had previously admitted putting others in danger by recklessly letting off fireworks, starting fires and charges of public disorder.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v AB",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2025/08/04/hma-v-ab",
+     "published_date": "2025-08-04"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2025-08-03-charges-brought-against-two-further-men-following-37ecb3",
+   "date": "2025-08-03",
+   "date_basis": "CPS announcement",
+   "reported_date": "2025-08-03",
+   "location": "Essex",
+   "region": "East of England",
+   "nation": "England",
+   "category": "public_disorder",
+   "tags": [
+    "public_disorder"
+   ],
+   "title": "Charges brought against two further men following disorder in Epping",
+   "summary": "The Crown Prosecution Service have authorised charges against two more men in relation to disorder in Epping, Essex.Rebecca Mundy, Deputy Chief Crown Prosecutor for CPS East of England, said: “The Crown Prosecution Service has authorised Essex Police to charge a further two people following the…",
+   "stage": "Charged",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "cps-news-archive",
+   "sources": [
+    {
+     "title": "Charges brought against two further men following disorder in Epping",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/east-england/news/charges-brought-against-two-further-men-following-disorder-epping",
+     "published_date": "2025-08-03"
+    }
+   ],
+   "videos": [],
+   "cps_area": "East of England"
+  }
+ ]
+}

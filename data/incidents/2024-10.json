@@ -1,0 +1,239 @@
+{
+ "month": "2024-10",
+ "count": 8,
+ "incidents": [
+  {
+   "id": "2024-10-25-hma-v-dylan-brister-cameron-allan-ffa52d",
+   "date": "2024-10-25",
+   "date_basis": "sentencing statement",
+   "reported_date": "2024-10-25",
+   "location": "Dundee",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "murder_homicide",
+   "tags": [
+    "murder_homicide",
+    "sexual_offences",
+    "domestic_abuse",
+    "violent_assault"
+   ],
+   "title": "HMA v Dylan Brister & Cameron Allan",
+   "summary": "At the High Court in Dundee, Lord Harrower sentenced Dylan Brister and Cameron Allan to life imprisonment after they were both convicted of sexual assault, rape, and murder. The punishment part, the minimum time spent in custody before being considered for parole, was set at 23 years for Brister and 19 years for Allan.",
+   "stage": "Sentenced",
+   "sentence": "life imprisonment",
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Dylan Brister & Cameron Allan",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2024/10/25/hma-v-dylan-brister---cameron-allan",
+     "published_date": "2024-10-25"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2024-10-17-hma-v-robert-hasebe-8abfa6",
+   "date": "2024-10-17",
+   "date_basis": "sentencing statement",
+   "reported_date": "2024-10-17",
+   "location": "Glasgow",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "domestic_abuse",
+   "tags": [
+    "domestic_abuse"
+   ],
+   "title": "HMA v Robert Hasebe",
+   "summary": "At the High Court in Glasgow, Lord Colbeck imposed a community payback order on Robert Hasebe after the offender was convicted of causing death by careless, or inconsiderate, driving. The community payback order will comprise 300 hours of unpaid work to be completed in 9 months and a 6 month restriction of liberty order.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Robert Hasebe",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2024/10/17/hma-v-robert-hasebe",
+     "published_date": "2024-10-17"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2024-10-16-hma-v-jamie-boulton-and-nathan-boulton-dc2170",
+   "date": "2024-10-16",
+   "date_basis": "sentencing statement",
+   "reported_date": "2024-10-16",
+   "location": "Edinburgh",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "murder_homicide",
+   "tags": [
+    "murder_homicide",
+    "knife_crime",
+    "domestic_abuse",
+    "violent_assault"
+   ],
+   "title": "HMA v Jamie Boulton and Nathan Boulton",
+   "summary": "At the High Court in Edinburgh Lady Poole sentenced Jamie Walter Boulton to life imprisonment with a punishment part of 18 years after he was convicted of murder. Nathan David Boulton was sentenced to 14 months imprisonment for attempting to defeat the ends of justice.",
+   "stage": "Sentenced",
+   "sentence": "life imprisonment",
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Jamie Boulton and Nathan Boulton",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2024/10/16/hma-v-jamie-boulton-and-nathan-boulton",
+     "published_date": "2024-10-16"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2024-10-15-hma-v-craig-strachan-3a4c9c",
+   "date": "2024-10-15",
+   "date_basis": "sentencing statement",
+   "reported_date": "2024-10-15",
+   "location": "Stirling",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences"
+   ],
+   "title": "HMA v Craig Strachan",
+   "summary": "At the High Court in Stirling Judge Tait sentenced Craig Strachan to 6 years imprisonment after the offender was convicted of rape. He will be subject to the notification requirements of the Sexual Offences Act 2003 for an indefinite period.",
+   "stage": "Sentenced",
+   "sentence": "6 years imprisonment",
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Craig Strachan",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2024/10/15/hma-v-craig-strachan",
+     "published_date": "2024-10-15"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2024-10-10-hma-v-william-mcburnie-eac068",
+   "date": "2024-10-10",
+   "date_basis": "sentencing statement",
+   "reported_date": "2024-10-10",
+   "location": "Livingston",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "murder_homicide",
+   "tags": [
+    "murder_homicide",
+    "domestic_abuse"
+   ],
+   "title": "HMA v William McBurnie",
+   "summary": "At the High Court in Livingston, Lord Mulholland sentenced William McBurnie to an extended sentence of 13 years after the offender pled guilty to attempting to murder his ex-partner and her mother. The custodial term of the sentence was set at 11 years.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v William McBurnie",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2024/10/10/hma-v-william-mcburnie",
+     "published_date": "2024-10-10"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2024-10-03-hma-v-andrew-anderson-c04c22",
+   "date": "2024-10-03",
+   "date_basis": "sentencing statement",
+   "reported_date": "2024-10-03",
+   "location": "Edinburgh",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences",
+    "violent_assault"
+   ],
+   "title": "HMA v Andrew Anderson",
+   "summary": "At the High Court in Edinburgh, Lord Matthews sentenced Andrew Anderson to an Order for Lifelong Restriction after the offender was convicted of sexually assaulting a 15-year-old girl with intent to rape. The punishment part, the minimum time spent in prison before parole can be considered, was set at 3 years.",
+   "stage": "Sentenced",
+   "sentence": "for Life",
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Andrew Anderson",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2024/10/03/hma-v-andrew-anderson",
+     "published_date": "2024-10-03"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2024-10-02-hma-v-sam-barber-bbcbfb",
+   "date": "2024-10-02",
+   "date_basis": "sentencing statement",
+   "reported_date": "2024-10-02",
+   "location": "Glasgow",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "knife_crime",
+   "tags": [
+    "knife_crime"
+   ],
+   "title": "HMA v Sam Barber",
+   "summary": "At the High Court in Glasgow, Lord Arthurson sentenced Sam Barber to 5 years imprisonment after the offender pled guilty to causing death by dangerous driving. Mr Barber was also disqualified from driving for 12 years and 6 months.",
+   "stage": "Sentenced",
+   "sentence": "5 years imprisonment",
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Sam Barber",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2024/10/02/hma-v-sam-barber",
+     "published_date": "2024-10-02"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2024-10-02-hma-v-james-stevenson-david-bilsland-lloyd-cross-g-7e26c7",
+   "date": "2024-10-02",
+   "date_basis": "sentencing statement",
+   "reported_date": "2024-10-02",
+   "location": "Glasgow",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "firearms_drugs",
+   "tags": [
+    "firearms_drugs",
+    "robbery"
+   ],
+   "title": "HMA v James Stevenson, David Bilsland, Lloyd Cross, Gerard Carbin, Paul Bowes & Ryan McPhee",
+   "summary": "At the High Court in Glasgow , Lord Ericht sentenced James Stevenson to 20 years' imprisonment after the offender was convicted of directing others in the importation and supply of cocaine and being involved in serious organised crime through the production and supply of etizolam. David Bilsland was sentenced to 6 years' imprisonment for being concerned in the importation of cocaine, Lloyd Cross was sentenced to 6 years' imprisonment for being concerned in the importation of cocaine, Gerard Carbin was sentenced to 7 years' imprisonment for being concerned in the production and supply of etizol",
+   "stage": "Sentenced",
+   "sentence": "20 years",
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v James Stevenson, David Bilsland, Lloyd Cross, Gerard Carbin, Paul Bowes & Ryan McPhee",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2024/10/02/hma-v-james-stevenson--david-bilsland--lloyd-cross--gerard-carbin--paul-bowes---ryan-mcphee",
+     "published_date": "2024-10-02"
+    }
+   ],
+   "videos": []
+  }
+ ]
+}
