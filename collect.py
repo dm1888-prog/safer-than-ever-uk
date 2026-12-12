@@ -367,9 +367,12 @@ def main():
     for i in added[:15]:
         print(' ', i['date'], i['category'], i['region'], '|', i['title'][:90])
     if not a.dry_run and added:
+        existing_ids = {i['id'] for i in doc['incidents']}
         doc['incidents'].extend(added)
         import dedupe                                   # cluster duplicates, stage tags, Convicted<->Fresh links
-        dedupe.process(doc, audit_since=(dt.date.today() - dt.timedelta(days=a.days)).isoformat())
+        # Existing rows — including videos_only / x_post_id clips — stay as stored.
+        # Fuzzy dedupe may still cluster the new items with each other.
+        dedupe.process(doc, audit_since=(dt.date.today() - dt.timedelta(days=a.days)).isoformat(), preserve_ids=existing_ids)
         import audit_videos                              # embeddable: true/false on every video
         audit_videos.audit(doc['incidents'])
         if not a.no_photos:

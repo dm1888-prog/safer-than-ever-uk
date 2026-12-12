@@ -16,8 +16,14 @@ Matching (any rule, all inside a date window):
   4. high TF-IDF similarity of headline+standfirst, |days| <= 14, with no conflicting names
      and no conflicting place
 Guards: clusters whose distinctive names are disjoint are never merged on text similarity alone.
+X video clips (`videos_only` or `x_post_id`) are never fuzzy-merged: each post stays its own
+chronological entry unless it is the same URL, the same X post id, or the same police reference.
+A later conviction is cross-linked rather than merged, including when the reports are only a few
+days apart. `stage_tag` is written only when missing, so a later run does not relabel stored rows.
+`process(..., preserve_ids=)` (used by incremental collect.py) puts those existing records back
+unchanged.
 """
-import json, re, math, sys, argparse, datetime as dt
+import copy, json, re, math, sys, argparse, datetime as dt
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -138,6 +144,52 @@ def cos(a, b):
 def days(a, b):
     return abs((dt.date.fromisoformat(a) - dt.date.fromisoformat(b)).days)
 
+def pinned_clip(i):
+    """Standalone X posts. Fuzzy clustering must not merge or drop them."""
+    return bool(i.get('videos_only') or i.get('x_post_id'))
+
+def x_post_ids(i):
+    ids = set()
+    if i.get('x_post_id'):
+        ids.add(str(i['x_post_id']))
+    for s in (i.get('sources') or []) + (i.get('videos') or []):
+        m = re.search(r'/status/(\d+)', s.get('url') or '')
+        if m:
+            ids.add(m.group(1))
+    return ids
+
+def _doc_keys(i):
+    urls = {norm_url(s.get('url')) for s in i.get('sources', []) if s.get('url')}
+    refs = set(r.upper() for r in REF_RX.findall((i.get('summary') or '') + ' ' + i.get('title', '')))
+    return urls, x_post_ids(i), refs
+
+def same_document(a, b):
+    ua, xa, ra = _doc_keys(a)
+    ub, xb, rb = _doc_keys(b)
+    return bool((ua & ub) or (xa & xb) or (ra & rb))
+
+def _identity_groups(items):
+    """Split items so only the same URL, X post or police ref share a group."""
+    if not items:
+        return []
+    parent = list(range(len(items)))
+    def find(x):
+        while parent[x] != x:
+            parent[x] = parent[parent[x]]
+            x = parent[x]
+        return x
+    keys = [_doc_keys(i) for i in items]
+    for a in range(len(items)):
+        for b in range(a + 1, len(items)):
+            ua, xa, ra = keys[a]
+            ub, xb, rb = keys[b]
+            if (ua & ub) or (xa & xb) or (ra & rb):
+                parent[find(b)] = find(a)
+    groups = defaultdict(list)
+    for n, item in enumerate(items):
+        groups[find(n)].append(item)
+    return list(groups.values())
+
 GENERIC_PLACES = {'', 'london', 'scotland', 'wales', 'northern ireland', 'uk-wide / unspecified', 'england', 'south east', 'south west', 'east of england', 'east midlands', 'west midlands', 'north west', 'north east', 'yorkshire and the humber', 'thames valley'}
 def place_key(i):
     return (i.get('location') or '').split(',')[0].strip().lower()
@@ -232,8 +284,9 @@ def merge_cluster(items):
     if not base['merged_ids']: base.pop('merged_ids')
     return base
 
-def cluster(incidents, log=None):
+def cluster(incidents, log=None, preserve_ids=None):
     """Return list of clusters (lists of incidents) plus reason edges."""
+    preserve_ids = set(preserve_ids or ())
     C = Corpus(incidents)
     n = len(incidents)
     vecs = [C.vec(i) for i in incidents]
@@ -250,6 +303,7 @@ def cluster(incidents, log=None):
     FURTHER = re.compile(r'\b(further|more|another|second|third|fourth|fifth|sixth)\b', re.I)
     refs = [set(r.upper() for r in REF_RX.findall((i.get('summary') or '') + ' ' + i.get('title', ''))) for i in incidents]
     urls = [{norm_url(s.get('url')) for s in i.get('sources', [])} for i in incidents]
+    xids = [x_post_ids(i) for i in incidents]
     parent = list(range(n)); csur = [set(s) for s in surs]
     def find(x):
         while parent[x] != x: parent[x] = parent[parent[x]]; x = parent[x]
@@ -274,8 +328,10 @@ def cluster(incidents, log=None):
             ra, rb = find(a), find(b)
             conflict = bool(csur[ra]) and bool(csur[rb]) and not (csur[ra] & csur[rb])   # different people named
             outcome_a, outcome_b = ia.get('stage') in ('Convicted', 'Sentenced'), ib.get('stage') in ('Convicted', 'Sentenced')
-            if outcome_a != outcome_b and gap > 3 and not (urls[a] & urls[b]):
-                continue                                                    # different case stages days apart -> link, don't merge
+            same_x = bool(xids[a] & xids[b])
+            # A later conviction is cross-linked, not folded into the earlier report, even inside 3 days.
+            if outcome_a != outcome_b and not (urls[a] & urls[b]) and not (refs[a] & refs[b]) and not same_x:
+                continue
             if urls[a] & urls[b]: reason = 'same URL'
             elif refs[a] & refs[b]: reason = 'police ref ' + ','.join(refs[a] & refs[b])
             elif shared and gap <= 30 and (sim >= 0.12 or same_cat):
@@ -298,6 +354,17 @@ def cluster(incidents, log=None):
                 reason = f'same place+offence, sim {sim:.2f}'
             elif gap <= 3 and same_cat and loose_place and sim >= 0.40:
                 reason = f'same region+offence, sim {sim:.2f}'
+            # Clips stay separate chronological entries. Incremental runs also refuse to
+            # fuzzy-merge into a row that is already in the archive.
+            if pinned_clip(ia) or pinned_clip(ib) or ia['id'] in preserve_ids or ib['id'] in preserve_ids:
+                if urls[a] & urls[b]:
+                    reason = 'same URL'
+                elif same_x:
+                    reason = 'same x post ' + ','.join(sorted(xids[a] & xids[b]))
+                elif refs[a] & refs[b]:
+                    reason = 'police ref ' + ','.join(sorted(refs[a] & refs[b]))
+                else:
+                    reason = None
             if reason:
                 if ra != rb:
                     parent[rb] = ra; csur[ra] |= csur[rb]
@@ -320,13 +387,23 @@ def cluster(incidents, log=None):
     groups = {k: g for k, g in enumerate(out)}
     return [[incidents[k] for k in g] for g in groups.values()], edges, names
 
-def dedupe(incidents, audit=True, audit_since='0000', out=sys.stdout):
-    clusters, edges, names = cluster(incidents)
+def dedupe(incidents, audit=True, audit_since='0000', out=sys.stdout, preserve_ids=None):
+    clusters, edges, names = cluster(incidents, preserve_ids=preserve_ids)
     idx = {id(i): k for k, i in enumerate(incidents)}
-    merged = []
-    multi = [c for c in clusters if len(c) > 1]
+    merged, multi = [], []
     for c in clusters:
-        merged.append(c[0] if len(c) == 1 else merge_cluster(c))
+        # A fuzzy neighbour must not swallow an X clip. Identical posts (same URL / id / ref) still collapse.
+        pinned = [i for i in c if pinned_clip(i)]
+        rest = [i for i in c if not pinned_clip(i)]
+        for g in _identity_groups(pinned):
+            if len(g) == 1:
+                merged.append(g[0])
+            else:
+                merged.append(merge_cluster(g)); multi.append(g)
+        if len(rest) == 1:
+            merged.append(rest[0])
+        elif len(rest) > 1:
+            merged.append(merge_cluster(rest)); multi.append(rest)
     if audit:
         reasons = defaultdict(list)
         for a, b, r in edges: reasons[a].append((b, r)); reasons[b].append((a, r))
@@ -353,15 +430,30 @@ def stage_tag(i, latest):
     return 'Breaking' if days(i['date'], latest) <= 2 else 'Fresh'
 
 def assign_stage_tags(incidents):
-    latest = max(i['date'] for i in incidents)
-    for i in incidents: i['stage_tag'] = stage_tag(i, latest)
-    return Counter(i['stage_tag'] for i in incidents)
+    """Fill stage_tag only when a row does not already have one.
 
-def link_stories(incidents, out=None):
-    """Cross-link Convicted stories to earlier Fresh/Breaking/Charged/Appeal posts about the same case (never merged)."""
-    C = Corpus(incidents)
+    Recomputing Breaking/Fresh from 'days since the newest story' on every run was
+    relabelling curated X clips (Fresh -> Breaking) and rolling older Breaking rows
+    forward whenever a newer day was ingested.
+    """
+    latest = max((i['date'] for i in incidents), default='')
+    if not latest:
+        return Counter()
     for i in incidents:
-        for k in ('original_fresh_id', 'linked_story_ids', 'later_update_ids'): i.pop(k, None)
+        if not i.get('stage_tag'):
+            i['stage_tag'] = stage_tag(i, latest)
+    return Counter(i.get('stage_tag') for i in incidents)
+
+def link_stories(incidents, out=None, preserve_ids=None):
+    """Cross-link Convicted stories to earlier Fresh/Breaking/Charged/Appeal posts about the same case (never merged).
+
+    Existing link fields are left in place when the recomputed value is the same, so a re-run
+    does not rewrite the record. Manual milestone links (for example an arrest clip's
+    ``original_fresh_id``) are kept: only Convicted rows have those fields replaced.
+    ``preserve_ids`` rows are not written at all.
+    """
+    preserve_ids = set(preserve_ids or ())
+    C = Corpus(incidents)
     nm = [C.names(i) for i in incidents]
     strong = [x[0] | x[1] for x in nm]
     span = defaultdict(list)
@@ -371,6 +463,7 @@ def link_stories(incidents, out=None):
     strong = [st - generic for st in strong]
     refs = [set(r.upper() for r in REF_RX.findall((i.get('summary') or '') + ' ' + i.get('title', ''))) for i in incidents]
     vecs = [C.vec(i) for i in incidents]
+    fresh_of, links_of, later_of = {}, {}, {}
     pairs = []
     for a, ia in enumerate(incidents):
         if ia.get('stage_tag') != 'Convicted': continue
@@ -388,26 +481,94 @@ def link_stories(incidents, out=None):
         if not cands: continue
         order = {'Breaking': 0, 'Fresh': 0, 'Appeal': 1, 'Charged': 2}
         cands.sort(key=lambda c: (order.get(incidents[c[0]]['stage_tag'], 3), incidents[c[0]]['date']))
-        orig = incidents[cands[0][0]]
-        ia['original_fresh_id'] = orig['id']
-        ia['linked_story_ids'] = [incidents[b]['id'] for b, _ in sorted(cands, key=lambda c: incidents[c[0]]['date'])]
+        fresh_of[ia['id']] = incidents[cands[0][0]]['id']
+        links_of[ia['id']] = [incidents[b]['id'] for b, _ in sorted(cands, key=lambda c: incidents[c[0]]['date'])]
         for b, why in cands:
             ib = incidents[b]
-            ib.setdefault('later_update_ids', []).append(ia['id'])
-            ib.setdefault('linked_story_ids', [])
-            if ia['id'] not in ib['linked_story_ids']: ib['linked_story_ids'].append(ia['id'])
+            later_of.setdefault(ib['id'], []).append(ia['id'])
+            links_of.setdefault(ib['id'], [])
+            if ia['id'] not in links_of[ib['id']]: links_of[ib['id']].append(ia['id'])
             pairs.append((ia, ib, why))
+    def _set(i, key, value):
+        if i['id'] in preserve_ids: return
+        if i.get(key) != value: i[key] = value
+    def _clear(i, key):
+        if i['id'] in preserve_ids: return
+        if key in i: i.pop(key)
+    for i in incidents:
+        if i.get('stage_tag') == 'Convicted':
+            if i['id'] in fresh_of: _set(i, 'original_fresh_id', fresh_of[i['id']])
+            else: _clear(i, 'original_fresh_id')
+            if i['id'] in links_of and i['id'] in fresh_of: _set(i, 'linked_story_ids', links_of[i['id']])
+            elif i['id'] not in fresh_of: _clear(i, 'linked_story_ids')
+        elif i['id'] in links_of: _set(i, 'linked_story_ids', links_of[i['id']])
+        if i['id'] in later_of: _set(i, 'later_update_ids', later_of[i['id']])
+        elif i.get('later_update_ids'): _clear(i, 'later_update_ids')
     if out:
         print(f'\nCROSS-LINKS: {len({id(a) for a, _, _ in pairs})} Convicted stories linked to {len({id(b) for _, b, _ in pairs})} earlier reports ({len(pairs)} links)', file=out)
         for ia, ib, why in sorted(pairs, key=lambda x: x[0]['date'], reverse=True):
             print(f'   {ia["date"]} CONVICTED "{ia["title"][:70]}"  <-  {ib["date"]} {ib["stage_tag"].upper()} "{ib["title"][:60]}"  <{why}>', file=out)
     return pairs
 
-def process(doc, audit_since='2026-12-01', out=sys.stdout):
-    """Full pipeline used by collect.py and main(): dedupe -> stage tags -> cross-links."""
-    merged, multi = dedupe(doc['incidents'], audit_since=audit_since, out=out)
+def _restore_preserved(merged, multi, originals):
+    """Put pre-existing rows back byte-for-byte after an incremental dedupe.
+
+    A new row that is the same document as an existing one (URL, X post id or police ref)
+    is dropped instead of being folded into the stored row. Any other new row that a merge
+    swallowed is put back on its own.
+    """
+    preserve_ids = set(originals)
+    drop_new = set()
+    readd = []
+    present = {i['id'] for i in merged}
+    for c in multi:
+        old = [i for i in c if i['id'] in preserve_ids]
+        new = [i for i in c if i['id'] not in preserve_ids]
+        if not old:
+            continue
+        for n in new:
+            if any(same_document(n, o) for o in old):
+                drop_new.add(n['id'])
+            elif n['id'] not in present:
+                readd.append(n)
+    out, seen = [], set()
+    for i in merged:
+        if i['id'] in drop_new:
+            continue
+        out.append(originals[i['id']] if i['id'] in originals else i)
+        seen.add(i['id'])
+    for n in readd:
+        if n['id'] not in seen and n['id'] not in drop_new:
+            out.append(n); seen.add(n['id'])
+    for pid, rec in originals.items():
+        if pid not in seen:
+            out.append(rec); seen.add(pid)
+    return out
+
+def process(doc, audit_since='2026-12-01', out=sys.stdout, preserve_ids=None):
+    """Full pipeline used by collect.py and main(): dedupe -> stage tags -> cross-links.
+
+    ``preserve_ids`` is the set of story ids already in the archive. Incremental collect
+    passes it so those rows are not fuzzy-merged, relabelled or otherwise rewritten.
+    """
+    preserve_ids = set(preserve_ids or ())
+    originals = {i['id']: copy.deepcopy(i) for i in doc['incidents'] if i['id'] in preserve_ids}
+    merged, multi = dedupe(doc['incidents'], audit_since=audit_since, out=out, preserve_ids=preserve_ids)
+    if originals:
+        merged = _restore_preserved(merged, multi, originals)
     tags = assign_stage_tags(merged)
-    pairs = link_stories(merged, out=out)
+    pairs = link_stories(merged, out=out, preserve_ids=preserve_ids)
+    if originals:
+        # Stage tags and cross-links must not rewrite a stored row either.
+        have = set()
+        stamped = []
+        for i in merged:
+            stamped.append(originals[i['id']] if i['id'] in originals else i)
+            have.add(i['id'])
+        for pid, rec in originals.items():
+            if pid not in have:
+                stamped.append(rec)
+        merged = stamped
     doc['incidents'] = merged
     print(f'\nSTAGE TAGS: {dict(tags)}', file=out)
     return merged, multi, tags, pairs
