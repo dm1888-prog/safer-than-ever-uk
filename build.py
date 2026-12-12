@@ -1,7 +1,12 @@
 #!/usr/bin/env python3
-"""Safer Than Ever UK - static site generator (stdlib only). Run: python3 build.py"""
-import json, re, html, sys, datetime as dt, shutil
+"""Safer Than Ever UK - static site generator (stdlib only). Run: python3 build.py
+
+Asset URLs get a deterministic ?v=<content hash> so GitHub Pages' Cache-Control
+max-age=600 cannot keep a fresh HTML page paired with stale CSS, JS, or JSON.
+"""
+import hashlib, json, re, html, sys, datetime as dt, shutil
 from pathlib import Path
+from urllib.parse import unquote, urlsplit
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / 'data'
 SITE = 'Safer Than Ever UK'
@@ -53,6 +58,29 @@ def wk_label(k):
 
 SUBMIT = 'https://github.com/dm1888-prog/safer-than-ever-uk/issues/new?title=Verified+Source+Submission&body=Source+URL+(police,+court,+newsroom,+or+primary+video):%0A%0ADate+of+incident:%0A%0ALocation:%0A%0ANotes:'
 VID_N = 0
+# Short content hashes filled in main() before any page is written. Rebuilding
+# unchanged files produces the same tokens. CSS and JS are hashed on their own;
+# DATA_V covers incidents.json, the search index, and every monthly shard.
+CSS_V = JS_V = DATA_V = ''
+HASH_LEN = 12
+
+def content_hash(path):
+    return hashlib.sha256(Path(path).read_bytes()).hexdigest()[:HASH_LEN]
+
+def manifest_hash(paths):
+    """Hash of named file bytes. Paths are sorted so the token does not depend on glob order."""
+    h = hashlib.sha256()
+    for path in sorted((Path(p) for p in paths), key=lambda p: p.relative_to(ROOT).as_posix()):
+        rel = path.relative_to(ROOT).as_posix().encode()
+        blob = path.read_bytes()
+        h.update(rel)
+        h.update(b'\0')
+        h.update(len(blob).to_bytes(8, 'big'))
+        h.update(blob)
+    return h.hexdigest()[:HASH_LEN]
+
+def asset_query(token):
+    return f'?v={token}' if token else ''
 FONTS = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600;6..72,700&display=swap">'
 # Runs before CSS so the first paint matches the saved theme (System follows prefers-color-scheme).
 THEME_BOOT = '''<script>(function(){var t="system";try{var s=localStorage.getItem("steuk_theme_v1");if(s==="light"||s==="dark"||s==="system")t=s;}catch(e){}var d=t==="dark"||(t==="system"&&matchMedia("(prefers-color-scheme: dark)").matches);var r=document.documentElement;r.setAttribute("data-theme",d?"dark":"light");r.setAttribute("data-theme-choice",t);r.style.colorScheme=d?"dark":"light";r.style.background=d?"#161513":"#FAF9F6";var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",d?"#161513":"#FAF9F6");})();</script>'''
@@ -73,11 +101,11 @@ def page(title, body, depth=0, active='', mode='', main_cls=''):
 <title>{e(title)} | {SITE}</title><meta name="description" content="{e(TAGLINE)}"><meta name="theme-color" content="#FAF9F6">
 {THEME_BOOT}
 <meta property="og:title" content="{e(title)} | {SITE}"><meta property="og:description" content="{e(TAGLINE)}">
-{FONTS}<link rel="stylesheet" href="{up}styles.css"></head><body data-root="{up}" data-mode="{mode}">
+{FONTS}<link rel="stylesheet" href="{up}styles.css{asset_query(CSS_V)}"></head><body data-root="{up}" data-mode="{mode}" data-v="{e(DATA_V)}">
 <header class="top"><div class="top-in"><a class="brand" href="{up}index.html">Safer Than Ever <i>UK</i></a><nav class="nav" aria-label="Main">{nav}</nav>{SETTINGS}</div>{TABS if mode else ''}</header>
 <main class="{main_cls}">{body}</main>
 <footer><p>Every story links to its public source: police, prosecutors, courts or established newsrooms. Summaries restate the publisher's own standfirst; nothing is estimated. Official figures: ONS, Home Office, Ministry of Justice.</p><p><a href="{up}methodology.html">Method &amp; verification</a> &middot; <a href="{up}stats.html">Statistics</a> &middot; <a href="{SUBMIT}" rel="noopener" target="_blank">Submit a verified source</a></p></footer>
-<script src="{up}app.js" defer></script></body></html>'''
+<script src="{up}app.js{asset_query(JS_V)}" defer></script></body></html>'''
 
 TABS = '' # set in main()
 SETTINGS = ('<button class="setb" id="settings-btn" aria-label="Settings" aria-expanded="false" aria-controls="settings"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg></button>'
@@ -211,6 +239,13 @@ def main():
             'x': 1 if i['videos'] else 0, 'e': 1 if i.get('has_embed') else 0, 'o': 1 if i.get('videos_only') else 0, 'a': i.get('posted_at') or '',
             'l': i.get('location') or '', 'p': ' '.join(s.get('publisher', '') for s in i['sources']), 'k': (i.get('summary') or '')[:160]} for i in inc]
     (DATA / 'search-index.js').write_text('window.STEUK_INDEX=' + json.dumps(idx, ensure_ascii=False, separators=(',', ':')) + ';')
+    doc['incidents'] = inc; doc['count'] = len(inc)
+    (DATA / 'incidents.json').write_text(json.dumps(doc, ensure_ascii=False, indent=1))
+    global CSS_V, JS_V, DATA_V
+    CSS_V = content_hash(ROOT / 'styles.css')
+    JS_V = content_hash(ROOT / 'app.js')
+    DATA_V = manifest_hash([DATA / 'incidents.json', DATA / 'search-index.js', *(DATA / 'incidents').glob('*.json')])
+    print(f'cache bust: css {CSS_V} / js {JS_V} / data {DATA_V}')
     g = stats.get('outcomes_gap', {}); ov = g.get('overall_volumes_ye_jun_2026', {})
     chg = round(100 * ov['charged_summonsed'] / ov['total_offences'], 1) if ov else None
     nos = round(100 * ov['no_suspect_identified'] / ov['total_offences'], 1) if ov else None
@@ -263,7 +298,7 @@ def main():
 <div class="datepill" id="datepill" aria-hidden="true"><span></span></div>
 <div id="feed" class="feed"></div><div id="sentinel"></div>
 <div class="modal" id="story" hidden role="dialog" aria-modal="true" aria-labelledby="story-title"><div class="bd"></div><div class="sheet"></div></div>
-<script src="data/search-index.js"></script>'''
+<script src="data/search-index.js{asset_query(DATA_V)}"></script>'''
     TABS = tabs_nav(tag_counts(feed_items), 'Latest', f'<a class="tab" href="videos.html">Videos <span class="n">{VID_N}</span></a>')
     (ROOT / 'index.html').write_text(page('Latest', shell('feed'), 0, 'feed', mode='feed'))
     TABS = tabs_nav(tag_counts(vid_items), f'All videos <span class="n">{VID_N}</span>', '<a class="tab" href="index.html">All stories</a>')
@@ -295,7 +330,6 @@ def main():
     mi += '<h2 class="sec">Weekly editions</h2><ul class="mlist">' + ''.join(f'<li><a href="../weeks/{w}.html">{wk_label(w)}</a> <small>{len(by_week[w])}</small></li>' for w in wks) + '</ul>'
     (ROOT / 'months' / 'index.html').write_text(page('Editions', mi, 1, 'months'))
     build_stats(stats); build_method(stats, inc)
-    doc['incidents'] = inc; doc['count'] = len(inc); (DATA / 'incidents.json').write_text(json.dumps(doc, ensure_ascii=False, indent=1))
     check_links()
     print(f'OK: {len(inc)} entries, {len(days)} day pages, {len(wks)} week pages, {len(months)} month pages')
 
@@ -361,14 +395,28 @@ def build_method(stats, inc):
 <h2 class="sec">Feeds polled ({len(feeds["feeds"])})</h2><ul class="mil cols">{fl}</ul><h2 class="sec">Tested but not usable</h2><ul class="mil">{sk}</ul>'''
     (ROOT / 'methodology.html').write_text(page('Method', b, 0, 'method'))
 
+def local_link_path(href):
+    """On-disk path for a local href/src, or None when the link is external or empty.
+
+    Query strings (the ?v= cache buster) and fragments are stripped before the
+    path is checked, so styles.css?v=abc still resolves to styles.css.
+    """
+    if re.match(r'(https?:|mailto:|tel:|data:|javascript:)', href): return None
+    parts = urlsplit(href)
+    if parts.scheme or parts.netloc: return None
+    path = unquote(parts.path)
+    if not path: return None
+    return path
+
 def check_links():
     bad = []
     pages = [p for p in ROOT.rglob('*.html') if '_sources' not in p.parts and 'site' not in p.parts[len(ROOT.parts):][:1]]
     for p in pages:
-        for h in re.findall(r'(?:href|src)="([^"#]+)', p.read_text()):
-            if re.match(r'(https?:|mailto:|tel:|data:)', h): continue
-            if h.startswith('/'): bad.append(f'{p.relative_to(ROOT)} absolute {h}'); continue
-            if not (p.parent / h.split('?')[0]).resolve().exists(): bad.append(f'{p.relative_to(ROOT)} -> {h}')
+        for h in re.findall(r'(?:href|src)="([^"]*)"', p.read_text()):
+            path = local_link_path(h)
+            if path is None: continue
+            if path.startswith('/'): bad.append(f'{p.relative_to(ROOT)} absolute {h}'); continue
+            if not (p.parent / path).resolve().exists(): bad.append(f'{p.relative_to(ROOT)} -> {h}')
     print(f'link check: {len(pages)} pages, {len(bad)} broken')
     for b in bad[:20]: print('  BROKEN', b)
     if bad: sys.exit(2)
