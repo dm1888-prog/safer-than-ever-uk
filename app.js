@@ -28,6 +28,14 @@
 
   // ---------- share ----------
   var ROOT = (document.body.getAttribute('data-root') || '');
+  // data-v is the build's content hash for incidents.json, the search index, and shards.
+  // GitHub Pages caches those files for 10 minutes; the query string makes a fresh HTML
+  // page request the matching JSON instead of a stale cached shard.
+  var DATA_V = (document.body.getAttribute('data-v') || '');
+  function withVersion(url) {
+    if (!DATA_V) return url;
+    return url + (url.indexOf('?') === -1 ? '?v=' : '&v=') + encodeURIComponent(DATA_V);
+  }
   function permalink(id) { var base = new URL(ROOT + 'index.html', location.href); base.hash = 'story-' + id; return base.href; }
   function share(id, title, btn) {
     var url = permalink(id);
@@ -244,7 +252,7 @@
   var I = window.STEUK_INDEX || [], BY = {}; I.forEach(function (x, k) { BY[x.i] = x; x._k = k; });
   var SHARDS = {}, STORE = {};
   function loadShard(m) {
-    if (!SHARDS[m]) SHARDS[m] = fetch(ROOT + 'data/incidents/' + m + '.json').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+    if (!SHARDS[m]) SHARDS[m] = fetch(withVersion(ROOT + 'data/incidents/' + m + '.json')).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
       .then(function (j) { j.incidents.forEach(function (x) { STORE[x.id] = x; }); return j; })
       .catch(function (e) { delete SHARDS[m]; throw e; });
     return SHARDS[m];
