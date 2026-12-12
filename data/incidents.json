@@ -1,8 +1,252 @@
 {
  "schema_version": "1.0",
- "generated": "2026-12-11",
+ "generated": "2026-12-12",
  "sort": "newest first by date, then reported_date",
  "incidents": [
+  {
+   "id": "2026-12-12-us-stalker-sent-tin-foil-wrapped-letter-to-midland-f5db29",
+   "date": "2026-12-12",
+   "date_basis": "publication",
+   "reported_date": "2026-12-12",
+   "location": "West Midlands",
+   "region": "West Midlands",
+   "nation": "England",
+   "category": "domestic_abuse",
+   "tags": [
+    "domestic_abuse"
+   ],
+   "title": "US stalker sent tin-foil wrapped letter to Midland woman – and flew to UK when she rejected him",
+   "summary": "Michael Pillsbury, 38, has now been locked up for his offending",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "birmingham-live-courts",
+   "sources": [
+    {
+     "title": "US stalker sent tin-foil wrapped letter to Midland woman – and flew to UK when she rejected him",
+     "publisher": "BirminghamLive (Reach)",
+     "url": "https://www.birminghammail.co.uk/news/midlands-news/stalker-sent-tin-foil-wrapped-35046825",
+     "published_date": "2026-12-12"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://i2-prod.birminghammail.co.uk/article35046870.ece/ALTERNATES/s1200d/0_JS426689188.jpg",
+   "image_source": "https://www.birminghammail.co.uk/news/midlands-news/stalker-sent-tin-foil-wrapped-35046825",
+   "image_alt": "US stalker sent tin-foil wrapped letter to Midland woman – and flew to UK when she rejected him",
+   "image_publisher": "BirminghamLive (Reach)"
+  },
+  {
+   "id": "2026-12-12-man-stabbed-in-the-cheek-on-gilpin-street-bradford-6abe96",
+   "date": "2026-12-12",
+   "date_basis": "post date",
+   "reported_date": "2026-12-12",
+   "location": "Gilpin Street, Bradford",
+   "region": "Yorkshire and the Humber",
+   "nation": "England",
+   "category": "knife_crime",
+   "tags": [
+    "knife_crime"
+   ],
+   "title": "Man stabbed in the cheek on Gilpin Street, Bradford; injuries serious but not life-threatening",
+   "summary": "Short clip shared by Yapp reports a 26-year-old man was taken to hospital after being stabbed in the cheek on Gilpin Street, Bradford. Police arrived at about 4.55pm on Friday 11 December and the injuries are described as serious but not life-threatening; Bradford CID are investigating. Source: X post by @YappAppLtd; unverified social video.",
+   "stage": "Reported",
+   "sentence": null,
+   "verification_tier": "tier3_video_evidence",
+   "collected_by": "x-video-search",
+   "sources": [
+    {
+     "title": "Man stabbed in the cheek on Gilpin Street, Bradford; injuries serious but not life-threatening",
+     "publisher": "Yapp (@YappAppLtd) on X",
+     "url": "https://x.com/YappAppLtd/status/2131695377497616388",
+     "published_date": "2026-12-12"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "x",
+     "url": "https://x.com/YappAppLtd/status/2131695377497616388",
+     "embed_url": null,
+     "title": "Video posted by Yapp (@YappAppLtd) on X, 2026-12-12",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video (X API v2 media.type=video; audit_videos.x_has_video syndication check passed)"
+    }
+   ],
+   "stage_tag": "Fresh",
+   "prosecution_status": "no_prosecution_known_at_post_date",
+   "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/2131695233192660992/pu/img/ZxQZnlowwNAWRh26.jpg",
+   "image_source": "https://x.com/YappAppLtd/status/2131695377497616388",
+   "image_alt": "Man stabbed in the cheek on Gilpin Street, Bradford; injuries serious but not life-threatening",
+   "image_publisher": "Yapp (@YappAppLtd) on X",
+   "has_embed": true,
+   "posted_at": "2026-12-12T10:19:17.000Z",
+   "x_post_id": "2131695377497616388",
+   "x_author_followers": 30945,
+   "videos_only": true
+  },
+  {
+   "id": "2026-12-12-man-24-arrested-over-alleged-attempted-abduction-o-e06aef",
+   "date": "2026-12-12",
+   "date_basis": "post date",
+   "reported_date": "2026-12-12",
+   "location": "Streatham, London",
+   "region": "London",
+   "nation": "England",
+   "category": "attempted_abduction",
+   "tags": [
+    "attempted_abduction"
+   ],
+   "title": "Man, 24, arrested over alleged attempted abduction of three-year-old girl in Streatham",
+   "summary": "LBC reports a 24-year-old man has been arrested in connection with the alleged attempted abduction of a three-year-old girl in Streatham. The incident happened on Leigham Court Road on 7 December; the clip is an LBC report. Source: X post by @LBC; news outlet video post.",
+   "stage": "Arrested",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "x-video-search",
+   "sources": [
+    {
+     "title": "Man, 24, arrested over alleged attempted abduction of three-year-old girl in Streatham",
+     "publisher": "LBC (@LBC) on X",
+     "url": "https://x.com/LBC/status/2131693150792015945",
+     "published_date": "2026-12-12"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "x",
+     "url": "https://x.com/LBC/status/2131693150792015945",
+     "embed_url": null,
+     "title": "Video posted by LBC (@LBC) on X, 2026-12-12",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video (X API v2 media.type=video; audit_videos.x_has_video syndication check passed)"
+    }
+   ],
+   "stage_tag": "Breaking",
+   "image_url": "https://pbs.twimg.com/media/HZVNf8VXwAADnxI.jpg",
+   "image_source": "https://x.com/LBC/status/2131693150792015945",
+   "image_alt": "Man, 24, arrested over alleged attempted abduction of three-year-old girl in Streatham",
+   "image_publisher": "LBC (@LBC) on X",
+   "has_embed": true,
+   "posted_at": "2026-12-12T10:10:26.000Z",
+   "x_post_id": "2131693150792015945",
+   "x_author_followers": 754328,
+   "original_fresh_id": "2026-12-07-streatham-attempted-abduction"
+  },
+  {
+   "id": "2026-12-12-italian-paedophile-jailed-after-downloading-more-t-788a55",
+   "date": "2026-12-12",
+   "date_basis": "publication",
+   "reported_date": "2026-12-12",
+   "location": "South East",
+   "region": "South East",
+   "nation": "England",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences"
+   ],
+   "title": "Italian paedophile jailed after downloading more than 8,000 indecent images",
+   "summary": "An Italian paedophile has been locked up after downloading more than 8,000 indecent images of children.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "oxford-mail-crime",
+   "sources": [
+    {
+     "title": "Italian paedophile jailed after downloading more than 8,000 indecent images",
+     "publisher": "Oxford Mail (Newsquest)",
+     "url": "https://www.oxfordmail.co.uk/news/26812043.italian-paedophile-found-8-000-indecent-images-jailed/?ref=rss",
+     "published_date": "2026-12-12"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://www.oxfordmail.co.uk/resources/images/21834477/",
+   "image_source": "https://www.oxfordmail.co.uk/news/26812043.italian-paedophile-found-8-000-indecent-images-jailed/?ref=rss",
+   "image_alt": "Italian paedophile jailed after downloading more than 8,000 indecent images",
+   "image_publisher": "Oxford Mail (Newsquest)"
+  },
+  {
+   "id": "2026-12-12-four-gang-members-jailed-over-shooting-of-teenager-1c630d",
+   "date": "2026-12-12",
+   "date_basis": "post date",
+   "reported_date": "2026-12-12",
+   "location": "Sandwell",
+   "region": "West Midlands",
+   "nation": "England",
+   "category": "firearms_drugs",
+   "tags": [
+    "firearms_drugs"
+   ],
+   "title": "Four gang members jailed over shooting of teenager in Sandwell",
+   "summary": "Post reports four gang members have been jailed over the shooting of a teenager in Sandwell; one 21-year-old from Smethwick pleaded guilty to possessing a firearm with intent to endanger life and causing grievous bodily harm. Source: X post by @CrimeLdn; unverified social video.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier3_video_evidence",
+   "collected_by": "x-video-search",
+   "sources": [
+    {
+     "title": "Four gang members jailed over shooting of teenager in Sandwell",
+     "publisher": "London & UK Street News (@CrimeLdn) on X",
+     "url": "https://x.com/CrimeLdn/status/2131704521969545292",
+     "published_date": "2026-12-12"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "x",
+     "url": "https://x.com/CrimeLdn/status/2131704521969545292",
+     "embed_url": null,
+     "title": "Video posted by London & UK Street News (@CrimeLdn) on X, 2026-12-12",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video (X API v2 media.type=video; audit_videos.x_has_video syndication check passed)"
+    }
+   ],
+   "stage_tag": "Convicted",
+   "image_url": "https://pbs.twimg.com/amplify_video_thumb/2131704462955712512/img/mxfsjs5y5Kn-iUyo.jpg",
+   "image_source": "https://x.com/CrimeLdn/status/2131704521969545292",
+   "image_alt": "Four gang members jailed over shooting of teenager in Sandwell",
+   "image_publisher": "London & UK Street News (@CrimeLdn) on X",
+   "has_embed": true,
+   "posted_at": "2026-12-12T10:55:37.000Z",
+   "x_post_id": "2131704521969545292",
+   "x_author_followers": 430832,
+   "videos_only": true
+  },
+  {
+   "id": "2026-12-12-danger-to-women-jailed-for-life-after-sex-attacks-451a54",
+   "date": "2026-12-12",
+   "date_basis": "publication",
+   "reported_date": "2026-12-12",
+   "location": "West Midlands",
+   "region": "West Midlands",
+   "nation": "England",
+   "category": "violent_assault",
+   "tags": [
+    "violent_assault"
+   ],
+   "title": "'Danger to women' jailed for life after sex attacks on three victims in six weeks",
+   "summary": "'Calculating' Seku Manneh, 39, has received a life sentence",
+   "stage": "Sentenced",
+   "sentence": "for life",
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "birmingham-live-courts",
+   "sources": [
+    {
+     "title": "'Danger to women' jailed for life after sex attacks on three victims in six weeks",
+     "publisher": "BirminghamLive (Reach)",
+     "url": "https://www.birminghammail.co.uk/news/midlands-news/danger-women-jailed-life-after-35047132",
+     "published_date": "2026-12-12"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://i2-prod.birminghammail.co.uk/article35047179.ece/ALTERNATES/s1200d/0_JS426693448.jpg",
+   "image_source": "https://www.birminghammail.co.uk/news/midlands-news/danger-women-jailed-life-after-35047132",
+   "image_alt": "'Danger to women' jailed for life after sex attacks on three victims in six weeks",
+   "image_publisher": "BirminghamLive (Reach)"
+  },
   {
    "id": "2026-12-11-youtuber-james-english-sentenced-after-violently-a-bee9e8",
    "date": "2026-12-11",
@@ -72,6 +316,88 @@
    "image_publisher": "Manchester Evening News (Reach)"
   },
   {
+   "id": "2026-12-11-yorkshire-man-charged-with-spreading-terrorist-pub-764f7e",
+   "date": "2026-12-11",
+   "date_basis": "publication",
+   "reported_date": "2026-12-11",
+   "location": "Yorkshire and the Humber",
+   "region": "Yorkshire and the Humber",
+   "nation": "England",
+   "category": "other_serious",
+   "tags": [
+    "other_serious"
+   ],
+   "title": "Yorkshire man charged with spreading terrorist publications",
+   "summary": "Jared Allpress, 29, was remanded in custody",
+   "stage": "Charged",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "examinerlive-courts",
+   "sources": [
+    {
+     "title": "Yorkshire man charged with spreading terrorist publications",
+     "publisher": "YorkshireLive / ExaminerLive (Reach)",
+     "url": "https://www.examinerlive.co.uk/news/west-yorkshire-news/yorkshire-man-charged-spreading-terrorist-35046246",
+     "published_date": "2026-12-11"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Charged",
+   "image_url": "https://i2-prod.examinerlive.co.uk/article33860724.ece/ALTERNATES/s1200d/0_Old-Bailey.jpg",
+   "image_source": "https://www.examinerlive.co.uk/news/west-yorkshire-news/yorkshire-man-charged-spreading-terrorist-35046246",
+   "image_alt": "Yorkshire man charged with spreading terrorist publications",
+   "image_publisher": "YorkshireLive / ExaminerLive (Reach)"
+  },
+  {
+   "id": "2026-12-11-woman-seriously-injured-and-child-hurt-in-vehicle-25285d",
+   "date": "2026-12-11",
+   "date_basis": "post date",
+   "reported_date": "2026-12-11",
+   "location": "Cross Lane, Bradford",
+   "region": "Yorkshire and the Humber",
+   "nation": "England",
+   "category": "road_safety",
+   "tags": [
+    "road_safety"
+   ],
+   "title": "Woman seriously injured and child hurt in vehicle-pedestrian collision on Cross Lane, Bradford",
+   "summary": "Yapp reports police were called to Cross Lane, Bradford at about 8.45am on 11 December after a vehicle and pedestrians collided. A woman was taken to hospital with serious injuries, a child had minor injuries and the driver stopped and is helping police with inquiries. Source: X post by @YappAppLtd; unverified social video.",
+   "stage": "Reported",
+   "sentence": null,
+   "verification_tier": "tier3_video_evidence",
+   "collected_by": "x-video-search",
+   "sources": [
+    {
+     "title": "Woman seriously injured and child hurt in vehicle-pedestrian collision on Cross Lane, Bradford",
+     "publisher": "Yapp (@YappAppLtd) on X",
+     "url": "https://x.com/YappAppLtd/status/2131380770149224703",
+     "published_date": "2026-12-11"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "x",
+     "url": "https://x.com/YappAppLtd/status/2131380770149224703",
+     "embed_url": null,
+     "title": "Video posted by Yapp (@YappAppLtd) on X, 2026-12-11",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video (X API v2 media.type=video; audit_videos.x_has_video syndication check passed)"
+    }
+   ],
+   "stage_tag": "Fresh",
+   "prosecution_status": "no_prosecution_known_at_post_date",
+   "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/2131380630587928576/pu/img/hEhRRYj8-Udn5y-b.jpg",
+   "image_source": "https://x.com/YappAppLtd/status/2131380770149224703",
+   "image_alt": "Woman seriously injured and child hurt in vehicle-pedestrian collision on Cross Lane, Bradford",
+   "image_publisher": "Yapp (@YappAppLtd) on X",
+   "has_embed": true,
+   "posted_at": "2026-12-11T13:29:09.000Z",
+   "x_post_id": "2131380770149224703",
+   "x_author_followers": 30945,
+   "videos_only": true
+  },
+  {
    "id": "2026-12-11-woman-admits-manslaughter-after-great-gran-dies-in-80f95d",
    "date": "2026-12-11",
    "date_basis": "publication",
@@ -139,6 +465,54 @@
    "image_source": "https://www.dailyrecord.co.uk/news/uk-world-news/woman-admits-manslaughter-after-great-37968814",
    "image_alt": "Woman admits manslaughter after death of great-grandmother, 87, following train station incident",
    "image_publisher": "Daily Record (Reach)"
+  },
+  {
+   "id": "2026-12-11-victim-tells-jury-he-was-stabbed-without-provocati-cb59af",
+   "date": "2026-12-11",
+   "date_basis": "post date",
+   "reported_date": "2026-12-11",
+   "location": "Green Park station, London",
+   "region": "London",
+   "nation": "England",
+   "category": "knife_crime",
+   "tags": [
+    "knife_crime"
+   ],
+   "title": "Victim tells jury he was stabbed without provocation outside Green Park station; trial continues",
+   "summary": "Post from a London court-reporting account says the alleged victim told a jury he was stabbed without provocation outside Green Park station. The defendant denies attempted murder and the trial continues with no verdict yet. Source: X post by @LondonStreetsGB; unverified social video.",
+   "stage": "Charged",
+   "sentence": null,
+   "verification_tier": "tier3_video_evidence",
+   "collected_by": "x-video-search",
+   "sources": [
+    {
+     "title": "Victim tells jury he was stabbed without provocation outside Green Park station; trial continues",
+     "publisher": "London Streets (@LondonStreetsGB) on X",
+     "url": "https://x.com/LondonStreetsGB/status/2131454098130325686",
+     "published_date": "2026-12-11"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "x",
+     "url": "https://x.com/LondonStreetsGB/status/2131454098130325686",
+     "embed_url": null,
+     "title": "Video posted by London Streets (@LondonStreetsGB) on X, 2026-12-11",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video (X API v2 media.type=video; audit_videos.x_has_video syndication check passed)"
+    }
+   ],
+   "stage_tag": "Charged",
+   "image_url": "https://pbs.twimg.com/amplify_video_thumb/2131454051166396416/img/wINs5H3hnRq1dOuO.jpg",
+   "image_source": "https://x.com/LondonStreetsGB/status/2131454098130325686",
+   "image_alt": "Victim tells jury he was stabbed without provocation outside Green Park station; trial continues",
+   "image_publisher": "London Streets (@LondonStreetsGB) on X",
+   "has_embed": true,
+   "posted_at": "2026-12-11T18:20:32.000Z",
+   "x_post_id": "2131454098130325686",
+   "x_author_followers": 151,
+   "videos_only": true
   },
   {
    "id": "2026-12-11-two-women-with-prams-appear-to-take-parcels-from-d-57d07c",
@@ -232,6 +606,122 @@
    "image_source": "https://www.dailyrecord.co.uk/news/scottish-news/two-men-appear-court-charged-37969663",
    "image_alt": "Two suspects accused of murdering man on night out in Glasgow",
    "image_publisher": "Daily Record (Reach)"
+  },
+  {
+   "id": "2026-12-11-trial-recap-20-debt-row-ended-with-saltburn-man-st-142761",
+   "date": "2026-12-11",
+   "date_basis": "publication",
+   "reported_date": "2026-12-11",
+   "location": "Teesside",
+   "region": "North East",
+   "nation": "England",
+   "category": "murder_homicide",
+   "tags": [
+    "murder_homicide",
+    "knife_crime",
+    "violent_assault"
+   ],
+   "title": "Trial recap - £20 debt row ended with Saltburn man stabbed to death, jury hears",
+   "summary": "A jury has heard how a row over a £20 debt escalated into a violent confrontation which ended with a Saltburn man being stabbed to death in a back alley. Three men are standing trial at Teesside Crown Court accused of murdering 30-year-old Paul Stewart Miller following a fight in New Marske on Ma…",
+   "stage": "Charged",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "northern-echo-crime",
+   "sources": [
+    {
+     "title": "Trial recap - £20 debt row ended with Saltburn man stabbed to death, jury hears",
+     "publisher": "The Northern Echo (Newsquest)",
+     "url": "https://www.thenorthernecho.co.uk/news/26812006.trial-recap---three-men-deny-murder-saltburn-man-alley-stabbing/?ref=rss",
+     "published_date": "2026-12-11"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Charged",
+   "image_url": "https://www.thenorthernecho.co.uk/resources/images/20639018/",
+   "image_source": "https://www.thenorthernecho.co.uk/news/26812006.trial-recap---three-men-deny-murder-saltburn-man-alley-stabbing/?ref=rss",
+   "image_alt": "Trial recap - £20 debt row ended with Saltburn man stabbed to death, jury hears",
+   "image_publisher": "The Northern Echo (Newsquest)"
+  },
+  {
+   "id": "2026-12-11-trial-of-a-man-accused-of-murdering-well-loved-gra-778f1e",
+   "date": "2026-12-11",
+   "date_basis": "publication",
+   "reported_date": "2026-12-11",
+   "location": "Wales",
+   "region": "Wales",
+   "nation": "Wales",
+   "category": "murder_homicide",
+   "tags": [
+    "murder_homicide"
+   ],
+   "title": "Trial of a man accused of murdering 'well loved' grandad discharged after accused dies in prison",
+   "summary": "Aaron Cook, 37, has died while on remand in prison after being accused of murdering 74-year-old Nicholas 'Brian' Parfitt",
+   "stage": "Charged",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "walesonline-courts",
+   "sources": [
+    {
+     "title": "Trial of a man accused of murdering 'well loved' grandad discharged after accused dies in prison",
+     "publisher": "WalesOnline (Reach)",
+     "url": "https://www.walesonline.co.uk/news/wales-news/trial-man-accused-murdering-well-35045650",
+     "published_date": "2026-12-11"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Charged",
+   "image_url": "https://i2-prod.walesonline.co.uk/article33833526.ece/ALTERNATES/s1200d/0_.jpg",
+   "image_source": "https://www.walesonline.co.uk/news/wales-news/trial-man-accused-murdering-well-35045650",
+   "image_alt": "Trial of a man accused of murdering 'well loved' grandad discharged after accused dies in prison",
+   "image_publisher": "WalesOnline (Reach)"
+  },
+  {
+   "id": "2026-12-11-three-men-jailed-over-class-a-drug-supply-operatio-df4cbb",
+   "date": "2026-12-11",
+   "date_basis": "post date",
+   "reported_date": "2026-12-11",
+   "location": "Maidstone",
+   "region": "South East",
+   "nation": "England",
+   "category": "firearms_drugs",
+   "tags": [
+    "firearms_drugs"
+   ],
+   "title": "Three men jailed over Class A drug supply operation in Maidstone",
+   "summary": "Post reports three men have been jailed for running a drug supply operation in Maidstone, selling cocaine, heroin, crack cocaine and ecstasy to vulnerable drug users; one man was jailed for six years. Source: X post by @Notguiltytv; unverified social video.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier3_video_evidence",
+   "collected_by": "x-video-search",
+   "sources": [
+    {
+     "title": "Three men jailed over Class A drug supply operation in Maidstone",
+     "publisher": "Not Guilty TV (@Notguiltytv) on X",
+     "url": "https://x.com/Notguiltytv/status/2131447267525562551",
+     "published_date": "2026-12-11"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "x",
+     "url": "https://x.com/Notguiltytv/status/2131447267525562551",
+     "embed_url": null,
+     "title": "Video posted by Not Guilty TV (@Notguiltytv) on X, 2026-12-11",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video (X API v2 media.type=video; audit_videos.x_has_video syndication check passed)"
+    }
+   ],
+   "stage_tag": "Convicted",
+   "image_url": "https://pbs.twimg.com/amplify_video_thumb/2131447208058736640/img/ZIq80em4KELCEqCk.jpg",
+   "image_source": "https://x.com/Notguiltytv/status/2131447267525562551",
+   "image_alt": "Three men jailed over Class A drug supply operation in Maidstone",
+   "image_publisher": "Not Guilty TV (@Notguiltytv) on X",
+   "has_embed": true,
+   "posted_at": "2026-12-11T17:53:23.000Z",
+   "x_post_id": "2131447267525562551",
+   "x_author_followers": 28526,
+   "videos_only": true
   },
   {
    "id": "2026-12-11-teesside-man-spotted-wandering-streets-armed-with-34f4d6",
@@ -410,6 +900,39 @@
    "image_source": "https://www.bbc.co.uk/news/articles/cm0l35876zyjo?at_medium=RSS&at_campaign=rss",
    "image_alt": "A man with brown hair, a beard and moustache looking at the camera. He is wearing a brown t-shirt. Behind him there are three wooden chairs and a cabinet.",
    "image_publisher": "BBC News"
+  },
+  {
+   "id": "2026-12-11-south-shields-rapist-jailed-for-attacking-deeply-u-a19255",
+   "date": "2026-12-11",
+   "date_basis": "publication",
+   "reported_date": "2026-12-11",
+   "location": "South Shields",
+   "region": "North East",
+   "nation": "England",
+   "category": "violent_assault",
+   "tags": [
+    "violent_assault"
+   ],
+   "title": "South Shields rapist jailed for attacking deeply unconscious woman",
+   "summary": "The victim woke up to find she had been attacked in her sleep by Michael Booth",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "chroniclelive-courts",
+   "sources": [
+    {
+     "title": "South Shields rapist jailed for attacking deeply unconscious woman",
+     "publisher": "ChronicleLive (Reach)",
+     "url": "https://www.chroniclelive.co.uk/news/north-east-news/south-shields-rapist-jailed-attacking-35042542",
+     "published_date": "2026-12-11"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://i2-prod.chroniclelive.co.uk/article35043076.ece/ALTERNATES/s1200d/0_RKR-111226michaelbooth.jpg",
+   "image_source": "https://www.chroniclelive.co.uk/news/north-east-news/south-shields-rapist-jailed-attacking-35042542",
+   "image_alt": "South Shields rapist jailed for attacking deeply unconscious woman",
+   "image_publisher": "ChronicleLive (Reach)"
   },
   {
    "id": "2026-12-11-snaresbrook-mobile-armoury",
@@ -694,6 +1217,72 @@
    "image_publisher": "Daily Record (Reach)"
   },
   {
+   "id": "2026-12-11-police-launch-appeal-after-man-punched-twice-on-pl-e31e2c",
+   "date": "2026-12-11",
+   "date_basis": "publication",
+   "reported_date": "2026-12-11",
+   "location": "London",
+   "region": "London",
+   "nation": "England",
+   "category": "violent_assault",
+   "tags": [
+    "violent_assault"
+   ],
+   "title": "Police launch appeal after man punched twice on platform at busy Tube station",
+   "summary": "The incident occurred on November 11 at the central London station",
+   "stage": "Reported",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "evening-standard-crime",
+   "sources": [
+    {
+     "title": "Police launch appeal after man punched twice on platform at busy Tube station",
+     "publisher": "Evening Standard",
+     "url": "https://www.standard.co.uk/news/crime/assault-police-appeal-btp-baker-street-tube-b1308726.html",
+     "published_date": "2026-12-11"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Breaking",
+   "image_url": "https://static.standard.co.uk/2026/12/11/20/20/Screenshot-2026-12-11-201446.png?trim=2,3,475,0&auto=webp&quality=75&width=1200",
+   "image_source": "https://www.standard.co.uk/news/crime/assault-police-appeal-btp-baker-street-tube-b1308726.html",
+   "image_alt": "Police launch appeal after man punched twice on platform at busy Tube station",
+   "image_publisher": "Evening Standard"
+  },
+  {
+   "id": "2026-12-11-north-east-police-officer-to-face-trial-accused-of-cc316b",
+   "date": "2026-12-11",
+   "date_basis": "publication",
+   "reported_date": "2026-12-11",
+   "location": "North East",
+   "region": "North East",
+   "nation": "England",
+   "category": "domestic_abuse",
+   "tags": [
+    "domestic_abuse"
+   ],
+   "title": "North East police officer to face trial accused of controlling behaviour",
+   "summary": "The trial of a police officer accused of controlling and coercive behaviour towards a partner has been delayed by four-and-a-half months.",
+   "stage": "Charged",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "northern-echo-crime",
+   "sources": [
+    {
+     "title": "North East police officer to face trial accused of controlling behaviour",
+     "publisher": "The Northern Echo (Newsquest)",
+     "url": "https://www.thenorthernecho.co.uk/news/26810534.northumbria-pc-face-trial-accused-controlling-behaviour/?ref=rss",
+     "published_date": "2026-12-11"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Charged",
+   "image_url": "https://www.thenorthernecho.co.uk/resources/images/21580199/",
+   "image_source": "https://www.thenorthernecho.co.uk/news/26810534.northumbria-pc-face-trial-accused-controlling-behaviour/?ref=rss",
+   "image_alt": "North East police officer to face trial accused of controlling behaviour",
+   "image_publisher": "The Northern Echo (Newsquest)"
+  },
+  {
    "id": "2026-12-11-met-bodycam-officer-smashes-prison-drug-drone-out-d640a1",
    "date": "2026-12-11",
    "date_basis": "post date",
@@ -835,6 +1424,55 @@
    "image_publisher": "Metropolitan Police"
   },
   {
+   "id": "2026-12-11-man-left-with-slash-wound-after-three-men-damage-a-4e0405",
+   "date": "2026-12-11",
+   "date_basis": "post date",
+   "reported_date": "2026-12-11",
+   "location": "Seldon Street, Bradford",
+   "region": "Yorkshire and the Humber",
+   "nation": "England",
+   "category": "violent_assault",
+   "tags": [
+    "violent_assault"
+   ],
+   "title": "Man left with slash wound after three men damage a car with weapons in Bradford",
+   "summary": "Yapp reports police were called to Seldon Street, Bradford at 1.28am on 11 December to three unknown men damaging a car with weapons. A 28-year-old man suffered a slash wound to his hand and the suspects left in a Volkswagen Golf; Bradford CID are investigating. Source: X post by @YappAppLtd; unverified social video.",
+   "stage": "Reported",
+   "sentence": null,
+   "verification_tier": "tier3_video_evidence",
+   "collected_by": "x-video-search",
+   "sources": [
+    {
+     "title": "Man left with slash wound after three men damage a car with weapons in Bradford",
+     "publisher": "Yapp (@YappAppLtd) on X",
+     "url": "https://x.com/YappAppLtd/status/2131423556999242236",
+     "published_date": "2026-12-11"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "x",
+     "url": "https://x.com/YappAppLtd/status/2131423556999242236",
+     "embed_url": null,
+     "title": "Video posted by Yapp (@YappAppLtd) on X, 2026-12-11",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video (X API v2 media.type=video; audit_videos.x_has_video syndication check passed)"
+    }
+   ],
+   "stage_tag": "Fresh",
+   "prosecution_status": "no_prosecution_known_at_post_date",
+   "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/2131423422966034432/pu/img/OpdUxzrR3sI2gO_w.jpg",
+   "image_source": "https://x.com/YappAppLtd/status/2131423556999242236",
+   "image_alt": "Man left with slash wound after three men damage a car with weapons in Bradford",
+   "image_publisher": "Yapp (@YappAppLtd) on X",
+   "has_embed": true,
+   "posted_at": "2026-12-11T16:19:10.000Z",
+   "x_post_id": "2131423556999242236",
+   "x_author_followers": 30945,
+   "videos_only": true
+  },
+  {
    "id": "2026-12-11-man-found-guilty-of-murdering-ice-cream-seller-fed068",
    "date": "2026-12-11",
    "date_basis": "publication",
@@ -867,6 +1505,55 @@
    "image_source": "https://www.bbc.co.uk/news/articles/c6grekrkx7qwo?at_medium=RSS&at_campaign=rss",
    "image_alt": "Shazad Khan, who has a beard and is wearing glasses, serving an ice cream inside an ice cream van. He is smiling and cones are stacked in the foreground.",
    "image_publisher": "BBC News"
+  },
+  {
+   "id": "2026-12-11-man-dies-in-three-vehicle-collision-on-the-a59-nea-7011eb",
+   "date": "2026-12-11",
+   "date_basis": "post date",
+   "reported_date": "2026-12-11",
+   "location": "A59, Whixley, North Yorkshire",
+   "region": "Yorkshire and the Humber",
+   "nation": "England",
+   "category": "road_safety",
+   "tags": [
+    "road_safety"
+   ],
+   "title": "Man dies in three-vehicle collision on the A59 near Whixley; driver seriously hurt",
+   "summary": "Yapp reports a three-vehicle collision on the A59 near Whixley at about 5.30am on 11 December. The driver of one car, a man in his 30s, died at the scene and a 35-year-old driver was seriously injured; the road stayed closed for most of the afternoon. Source: X post by @YappAppLtd; unverified social video.",
+   "stage": "Reported",
+   "sentence": null,
+   "verification_tier": "tier3_video_evidence",
+   "collected_by": "x-video-search",
+   "sources": [
+    {
+     "title": "Man dies in three-vehicle collision on the A59 near Whixley; driver seriously hurt",
+     "publisher": "Yapp (@YappAppLtd) on X",
+     "url": "https://x.com/YappAppLtd/status/2131395874802548988",
+     "published_date": "2026-12-11"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "x",
+     "url": "https://x.com/YappAppLtd/status/2131395874802548988",
+     "embed_url": null,
+     "title": "Video posted by Yapp (@YappAppLtd) on X, 2026-12-11",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video (X API v2 media.type=video; audit_videos.x_has_video syndication check passed)"
+    }
+   ],
+   "stage_tag": "Fresh",
+   "prosecution_status": "no_prosecution_known_at_post_date",
+   "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/2131395730870816768/pu/img/Mu29JQkkm7vzOiqt.jpg",
+   "image_source": "https://x.com/YappAppLtd/status/2131395874802548988",
+   "image_alt": "Man dies in three-vehicle collision on the A59 near Whixley; driver seriously hurt",
+   "image_publisher": "Yapp (@YappAppLtd) on X",
+   "has_embed": true,
+   "posted_at": "2026-12-11T14:29:10.000Z",
+   "x_post_id": "2131395874802548988",
+   "x_author_followers": 30945,
+   "videos_only": true
   },
   {
    "id": "2026-12-11-man-attacked-with-hammer-in-broad-daylight-richmon-69e87e",
@@ -935,6 +1622,88 @@
    "image_publisher": "Nottingham Post (Reach)"
   },
   {
+   "id": "2026-12-11-major-crash-on-glasgow-street-ardrossan-man-taken-8680bf",
+   "date": "2026-12-11",
+   "date_basis": "post date",
+   "reported_date": "2026-12-11",
+   "location": "Glasgow Street, Ardrossan",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "road_safety",
+   "tags": [
+    "road_safety"
+   ],
+   "title": "Major crash on Glasgow Street, Ardrossan; man taken to hospital and road closed",
+   "summary": "Local news account reports Police Scotland were called at about 10am on Friday 11 December to a crash on Glasgow Street, Ardrossan, North Ayrshire. A man was taken to hospital, the road was closed and the post says no passengers were on board the coach involved; the cause has not been stated. Source: X post by @scottApoint; unverified social video.",
+   "stage": "Reported",
+   "sentence": null,
+   "verification_tier": "tier3_video_evidence",
+   "collected_by": "x-video-search",
+   "sources": [
+    {
+     "title": "Major crash on Glasgow Street, Ardrossan; man taken to hospital and road closed",
+     "publisher": "S Devine (@scottApoint) on X",
+     "url": "https://x.com/scottApoint/status/2131375341729984722",
+     "published_date": "2026-12-11"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "x",
+     "url": "https://x.com/scottApoint/status/2131375341729984722",
+     "embed_url": null,
+     "title": "Video posted by S Devine (@scottApoint) on X, 2026-12-11",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video (X API v2 media.type=video; audit_videos.x_has_video syndication check passed)"
+    }
+   ],
+   "stage_tag": "Fresh",
+   "prosecution_status": "no_prosecution_known_at_post_date",
+   "image_url": "https://pbs.twimg.com/amplify_video_thumb/2131374996027047937/img/I578XABFyqqfI0if.jpg",
+   "image_source": "https://x.com/scottApoint/status/2131375341729984722",
+   "image_alt": "Major crash on Glasgow Street, Ardrossan; man taken to hospital and road closed",
+   "image_publisher": "S Devine (@scottApoint) on X",
+   "has_embed": true,
+   "posted_at": "2026-12-11T13:07:35.000Z",
+   "x_post_id": "2131375341729984722",
+   "x_author_followers": 2154,
+   "videos_only": true
+  },
+  {
+   "id": "2026-12-11-london-family-members-running-firearms-operation-f-5d89e3",
+   "date": "2026-12-11",
+   "date_basis": "publication",
+   "reported_date": "2026-12-11",
+   "location": "London",
+   "region": "London",
+   "nation": "England",
+   "category": "firearms_drugs",
+   "tags": [
+    "firearms_drugs"
+   ],
+   "title": "London family members running firearms operation from back of transit van are jailed",
+   "summary": "They were found to be involved in the production and dealing of drugs and the conversion of firearms and ammunition",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "evening-standard-crime",
+   "sources": [
+    {
+     "title": "London family members running firearms operation from back of transit van are jailed",
+     "publisher": "Evening Standard",
+     "url": "https://www.standard.co.uk/news/crime/london-family-members-firearms-operation-van-jailed-hizekiah-roberts-b1308720.html",
+     "published_date": "2026-12-11"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://static.standard.co.uk/2026/12/11/19/30/FotoJet-(74).jpg?trim=37,1,83,0&auto=webp&quality=75&width=1200",
+   "image_source": "https://www.standard.co.uk/news/crime/london-family-members-firearms-operation-van-jailed-hizekiah-roberts-b1308720.html",
+   "image_alt": "London family members running firearms operation from back of transit van are jailed",
+   "image_publisher": "Evening Standard"
+  },
+  {
    "id": "2026-12-11-jury-considering-verdicts-of-trial-of-man-accused-24ce2f",
    "date": "2026-12-11",
    "date_basis": "publication",
@@ -966,6 +1735,39 @@
    "image_source": "https://www.oxfordmail.co.uk/news/26807783.banbury---jury-retires-trial-man-accused-raping-teen/?ref=rss",
    "image_alt": "Jury considering verdicts of trial of man accused of raping teenager",
    "image_publisher": "Oxford Mail (Newsquest)"
+  },
+  {
+   "id": "2026-12-11-if-you-come-don-t-say-we-called-you-life-sentence-d822e6",
+   "date": "2026-12-11",
+   "date_basis": "publication",
+   "reported_date": "2026-12-11",
+   "location": "Leeds",
+   "region": "Yorkshire and the Humber",
+   "nation": "England",
+   "category": "murder_homicide",
+   "tags": [
+    "murder_homicide"
+   ],
+   "title": "'If you come, don't say we called you': Life sentence for brutal murderer who killed mum in front of kids",
+   "summary": "Gareth Brook, 35, got a life sentence at Leeds Crown Court after his children watched him batter his wife to death in a drunken rage at their home in Huddersfield, with one child dialling 999 to raise the alarm",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "chroniclelive-courts",
+   "sources": [
+    {
+     "title": "'If you come, don't say we called you': Life sentence for brutal murderer who killed mum in front of kids",
+     "publisher": "ChronicleLive (Reach)",
+     "url": "https://www.chroniclelive.co.uk/news/uk-news/if-you-come-dont-say-35030424",
+     "published_date": "2026-12-11"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://i2-prod.chroniclelive.co.uk/article35046130.ece/ALTERNATES/s1200d/0_Gareth-Brook-court-case.jpg",
+   "image_source": "https://www.chroniclelive.co.uk/news/uk-news/if-you-come-dont-say-35030424",
+   "image_alt": "'If you come, don't say we called you': Life sentence for brutal murderer who killed mum in front of kids",
+   "image_publisher": "ChronicleLive (Reach)"
   },
   {
    "id": "2026-12-11-heir-to-cornwall-estate-who-broke-guest-s-leg-with-18501e",
@@ -1077,6 +1879,39 @@
    "image_source": "https://news.met.police.uk/news/fresh-appeal-over-dna-evidence-in-unsolved-murder-of-dc-jim-morrison-515995",
    "image_alt": "Fresh appeal over DNA evidence in unsolved murder of DC Jim Morrison",
    "image_publisher": "Metropolitan Police"
+  },
+  {
+   "id": "2026-12-11-four-in-court-after-car-damaged-by-gunshots-22aadc",
+   "date": "2026-12-11",
+   "date_basis": "publication",
+   "reported_date": "2026-12-11",
+   "location": "South Wales",
+   "region": "Wales",
+   "nation": "Wales",
+   "category": "firearms_drugs",
+   "tags": [
+    "firearms_drugs"
+   ],
+   "title": "Four in court after car damaged by gunshots",
+   "summary": "South Wales Police said a vehicle sustained damage \"consistent with a firearms discharge\".",
+   "stage": "Charged",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "bbc-wales",
+   "sources": [
+    {
+     "title": "Four in court after car damaged by gunshots",
+     "publisher": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cm5y1zy3vl94o?at_medium=RSS&at_campaign=rss",
+     "published_date": "2026-12-11"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Charged",
+   "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/eaae/live/43e7e780-da26-11f1-a78c-49bd6dfbb9b5.jpg",
+   "image_source": "https://www.bbc.co.uk/news/articles/cm5y1zy3vl94o?at_medium=RSS&at_campaign=rss",
+   "image_alt": "Armed police officers stand beside several vehicles on a residential street at night, illuminated by headlights and artificial lighting. A marked South Wales Police vehicle is visible in the foregroun",
+   "image_publisher": "BBC News"
   },
   {
    "id": "2026-12-11-five-men-convicted-for-sexually-exploiting-three-g-c3192b",
@@ -1281,6 +2116,54 @@
    "image_source": "https://www.lancashiretelegraph.co.uk/news/26810312.east-lancs-county-lines-gang-jailed-87-years/?ref=rss",
    "image_alt": "East Lancashire drugs gang who exploited children as young as 12 jailed for 87 years",
    "image_publisher": "Lancashire Telegraph (Newsquest)"
+  },
+  {
+   "id": "2026-12-11-driver-jailed-after-100mph-police-pursuit-while-in-e2f6f2",
+   "date": "2026-12-11",
+   "date_basis": "post date",
+   "reported_date": "2026-12-11",
+   "location": "UK-wide / unspecified",
+   "region": "UK-wide / unspecified",
+   "nation": "United Kingdom",
+   "category": "road_safety",
+   "tags": [
+    "road_safety"
+   ],
+   "title": "Driver jailed after 100mph police pursuit while inhaling nitrous oxide from a balloon",
+   "summary": "Post reports a 21-year-old man has been jailed for driving recklessly at speeds of up to 100mph while inhaling nitrous oxide from a large balloon, after members of the public reported his driving to police. Source: X post by @Notguiltytv; unverified social video.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier3_video_evidence",
+   "collected_by": "x-video-search",
+   "sources": [
+    {
+     "title": "Driver jailed after 100mph police pursuit while inhaling nitrous oxide from a balloon",
+     "publisher": "Not Guilty TV (@Notguiltytv) on X",
+     "url": "https://x.com/Notguiltytv/status/2131383340557070741",
+     "published_date": "2026-12-11"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "x",
+     "url": "https://x.com/Notguiltytv/status/2131383340557070741",
+     "embed_url": null,
+     "title": "Video posted by Not Guilty TV (@Notguiltytv) on X, 2026-12-11",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video (X API v2 media.type=video; audit_videos.x_has_video syndication check passed)"
+    }
+   ],
+   "stage_tag": "Convicted",
+   "image_url": "https://pbs.twimg.com/amplify_video_thumb/2131383225335398400/img/SlwjEtR34r_cEGns.jpg",
+   "image_source": "https://x.com/Notguiltytv/status/2131383340557070741",
+   "image_alt": "Driver jailed after 100mph police pursuit while inhaling nitrous oxide from a balloon",
+   "image_publisher": "Not Guilty TV (@Notguiltytv) on X",
+   "has_embed": true,
+   "posted_at": "2026-12-11T13:39:22.000Z",
+   "x_post_id": "2131383340557070741",
+   "x_author_followers": 28526,
+   "videos_only": true
   },
   {
    "id": "2026-12-11-david-goodwillie-private-rape-prosecution-bid-reje-d77303",
@@ -41671,5 +42554,5 @@
    "stage_tag": "Convicted"
   }
  ],
- "count": 1246
+ "count": 1268
 }
