@@ -1,8 +1,1304 @@
 {
  "schema_version": "1.0",
- "generated": "2026-12-12",
+ "generated": "2026-12-14",
  "sort": "newest first by date, then reported_date",
  "incidents": [
+  {
+   "id": "2026-12-14-witness-appeal-to-attempted-break-in-965654",
+   "date": "2026-12-14",
+   "date_basis": "publication",
+   "reported_date": "2026-12-14",
+   "location": "Chilcompton Road, Midsomer Norton",
+   "region": "South West",
+   "nation": "England",
+   "category": "theft",
+   "tags": [
+    "theft"
+   ],
+   "title": "Witness appeal to attempted break-in",
+   "summary": "Two men were seen carrying crowbars before trying to enter a property in Chilcompton Road, Midsomer Norton, at around 8pm on Thursday 10 December.",
+   "stage": "Reported",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "avon-somerset-police",
+   "sources": [
+    {
+     "title": "Witness appeal to attempted break-in",
+     "publisher": "Avon and Somerset Police",
+     "url": "https://www.avonandsomerset.police.uk/news/2026/12/witness-appeal-to-attempted-break-in/",
+     "published_date": "2026-12-14",
+     "tier": "tier1_official"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Appeal",
+   "image_url": "https://media.aspolice.net/uploads/production/20220718165930/Can-you-help_cars_July-2020.jpg",
+   "image_source": "https://www.avonandsomerset.police.uk/news/2026/12/witness-appeal-to-attempted-break-in/",
+   "image_alt": "Witness appeal to attempted break-in",
+   "image_publisher": "Avon and Somerset Police"
+  },
+  {
+   "id": "2026-12-14-wallsend-control-freak-went-on-punching-spree-and-776a7b",
+   "date": "2026-12-14",
+   "date_basis": "publication",
+   "reported_date": "2026-12-14",
+   "location": "Wallsend",
+   "region": "North East",
+   "nation": "England",
+   "category": "domestic_abuse",
+   "tags": [
+    "domestic_abuse"
+   ],
+   "title": "Wallsend control freak went on 'punching spree' and strangled partner until she passed out",
+   "summary": "John Flannigan, of Wallsend, subjected the woman to violence and threats after moving in with her",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "chroniclelive-courts",
+   "sources": [
+    {
+     "title": "Control freak launched 'punching spree' and strangled woman until she passed out",
+     "publisher": "ChronicleLive (Reach)",
+     "url": "https://www.chroniclelive.co.uk/news/north-east-news/wallsend-control-freak-went-punching-35043702",
+     "published_date": "2026-12-14"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://i2-prod.chroniclelive.co.uk/article35043955.ece/ALTERNATES/s1200d/0_RKR-111226johnflannigan.jpg",
+   "image_source": "https://www.chroniclelive.co.uk/news/north-east-news/wallsend-control-freak-went-punching-35043702",
+   "image_alt": "Wallsend control freak went on 'punching spree' and strangled partner until she passed out",
+   "image_publisher": "ChronicleLive (Reach)"
+  },
+  {
+   "id": "2026-12-14-three-more-arrested-over-alleged-ford-transit-van-ebd5d5",
+   "date": "2026-12-14",
+   "date_basis": "publication",
+   "reported_date": "2026-12-14",
+   "location": "Blackpool and St Annes",
+   "region": "North West",
+   "nation": "England",
+   "category": "theft",
+   "tags": [
+    "theft"
+   ],
+   "title": "Three more arrested over alleged Ford Transit van thefts",
+   "summary": "Three more arrests have been made after a spate of alleged Ford Transit van thefts in Blackpool and St Annes.",
+   "stage": "Arrested",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "lancashire-telegraph-crime",
+   "sources": [
+    {
+     "title": "Three more arrested over alleged Ford Transit van thefts",
+     "publisher": "Lancashire Telegraph (Newsquest)",
+     "url": "https://www.lancashiretelegraph.co.uk/news/26814681.three-arrested-alleged-blackpool-van-thefts/?ref=rss",
+     "published_date": "2026-12-14"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Fresh",
+   "image_url": "https://www.lancashiretelegraph.co.uk/resources/images/16500974.jpg?type=og-image",
+   "image_source": "https://www.lancashiretelegraph.co.uk/news/26814681.three-arrested-alleged-blackpool-van-thefts/?ref=rss",
+   "image_alt": "Three more arrested over alleged Ford Transit van thefts",
+   "image_publisher": "Lancashire Telegraph (Newsquest)"
+  },
+  {
+   "id": "2026-12-14-runcorn-man-who-groomed-girl-for-sex-is-son-of-twi-b80921",
+   "date": "2026-12-14",
+   "date_basis": "publication",
+   "reported_date": "2026-12-14",
+   "location": "Runcorn",
+   "region": "North West",
+   "nation": "England",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences"
+   ],
+   "title": "Runcorn man who groomed girl for sex is son of twisted paedophile who died behind bars",
+   "summary": "Aaron Woodward followed his dad Roy Woodward into prison for child sex offences",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "liverpool-echo-courts",
+   "sources": [
+    {
+     "title": "Man who groomed girl for sex is son of paedophile who died in prison",
+     "publisher": "Liverpool Echo (Reach)",
+     "url": "https://www.liverpoolecho.co.uk/news/liverpool-news/man-who-groomed-girl-sex-35043605",
+     "published_date": "2026-12-14"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://i2-prod.liverpoolecho.co.uk/article35051048.ece/ALTERNATES/s1200d/1_Mancrop.jpg",
+   "image_source": "https://www.liverpoolecho.co.uk/news/liverpool-news/man-who-groomed-girl-sex-35043605",
+   "image_alt": "Runcorn man who groomed girl for sex is son of twisted paedophile who died behind bars",
+   "image_publisher": "Liverpool Echo (Reach)"
+  },
+  {
+   "id": "2026-12-14-north-east-thug-stabbed-housemate-over-urinating-o-2aa8a4",
+   "date": "2026-12-14",
+   "date_basis": "publication",
+   "reported_date": "2026-12-14",
+   "location": "Eston, Middlesbrough",
+   "region": "North East",
+   "nation": "England",
+   "category": "knife_crime",
+   "tags": [
+    "knife_crime"
+   ],
+   "title": "North East thug stabbed housemate over urinating on the toilet seat",
+   "summary": "Sean Coyne has been jailed for 16 months after stabbing his housemate in the abdomen with a carving knife during a row over a toilet seat at Teesside Crown Court.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "northern-echo-crime",
+   "sources": [
+    {
+     "title": "North East thug stabbed housemate over urinating on the toilet seat",
+     "publisher": "The Northern Echo (Newsquest)",
+     "url": "https://www.thenorthernecho.co.uk/news/26811938.eston-thug-stabbed-housemate-urinating-toilet-seat/?ref=rss",
+     "published_date": "2026-12-14"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://www.thenorthernecho.co.uk/resources/images/21834118.jpg?type=og-image",
+   "image_source": "https://www.thenorthernecho.co.uk/news/26811938.eston-thug-stabbed-housemate-urinating-toilet-seat/?ref=rss",
+   "image_alt": "North East thug stabbed housemate over urinating on the toilet seat",
+   "image_publisher": "The Northern Echo (Newsquest)"
+  },
+  {
+   "id": "2026-12-14-county-durham-thug-ploughed-his-4x4-car-into-three-652338",
+   "date": "2026-12-14",
+   "date_basis": "publication",
+   "reported_date": "2026-12-14",
+   "location": "Trimdon Colliery, County Durham",
+   "region": "North East",
+   "nation": "England",
+   "category": "violent_assault",
+   "tags": [
+    "violent_assault"
+   ],
+   "title": "County Durham thug ploughed his 4x4 car into three people after row in pub",
+   "summary": "Lee Thompson was jailed for five years and one month for dangerous driving after 'arming himself with a car' and ploughing his Subaru into three people outside a Trimdon Colliery pub.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "northern-echo-crime",
+   "sources": [
+    {
+     "title": "County Durham thug ploughed his 4x4 car into three people after row in pub",
+     "publisher": "The Northern Echo (Newsquest)",
+     "url": "https://www.thenorthernecho.co.uk/news/26810852.wingate-punter-ploughed-three-people-row-boozer/?ref=rss",
+     "published_date": "2026-12-14"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://www.thenorthernecho.co.uk/resources/images/21832670.jpg?type=og-image&xType=0&yType=0",
+   "image_source": "https://www.thenorthernecho.co.uk/news/26810852.wingate-punter-ploughed-three-people-row-boozer/?ref=rss",
+   "image_alt": "County Durham thug ploughed his 4x4 car into three people after row in pub",
+   "image_publisher": "The Northern Echo (Newsquest)"
+  },
+  {
+   "id": "2026-12-14-boy-attacked-man-in-street-leaving-him-with-broken-6518e1",
+   "date": "2026-12-14",
+   "date_basis": "publication",
+   "reported_date": "2026-12-14",
+   "location": "Hartlepool",
+   "region": "North East",
+   "nation": "England",
+   "category": "violent_assault",
+   "tags": [
+    "violent_assault"
+   ],
+   "title": "Boy attacked man in street leaving him with broken hip and more than 80 staples",
+   "summary": "A boy launched an attack on a man in the street leaving him with a broken hip and more than 80 staples in his leg.",
+   "stage": "Charged",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "northern-echo-crime",
+   "sources": [
+    {
+     "title": "Boy attacked man in street leaving him with broken hip and more than 80 staples",
+     "publisher": "The Northern Echo (Newsquest)",
+     "url": "https://www.thenorthernecho.co.uk/news/26811424.hartlepool-boy-attacked-man-leaving-broken-hip/?ref=rss",
+     "published_date": "2026-12-14"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Charged",
+   "image_url": "https://www.thenorthernecho.co.uk/resources/images/19896183.jpg?type=og-image&xType=0&yType=110",
+   "image_source": "https://www.thenorthernecho.co.uk/news/26811424.hartlepool-boy-attacked-man-leaving-broken-hip/?ref=rss",
+   "image_alt": "Boy attacked man in street leaving him with broken hip and more than 80 staples",
+   "image_publisher": "The Northern Echo (Newsquest)"
+  },
+  {
+   "id": "2026-12-14-blackburn-paedophile-admits-making-26-indecent-ima-5cc8e8",
+   "date": "2026-12-14",
+   "date_basis": "publication",
+   "reported_date": "2026-12-14",
+   "location": "Blackburn",
+   "region": "North West",
+   "nation": "England",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences"
+   ],
+   "title": "Blackburn paedophile admits making 26 indecent images of children",
+   "summary": "A Blackburn paedophile had admitted to making more than 25 indecent images of children and will be sentenced in April",
+   "stage": "Convicted",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "lancashire-telegraph-crime",
+   "sources": [
+    {
+     "title": "Blackburn paedophile admits making 26 indecent images of children",
+     "publisher": "Lancashire Telegraph (Newsquest)",
+     "url": "https://www.lancashiretelegraph.co.uk/news/26808578.blackburn-man-admits-making-26-indecent-images-children/?ref=rss",
+     "published_date": "2026-12-14"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://www.lancashiretelegraph.co.uk/resources/images/21019113.jpg?type=og-image",
+   "image_source": "https://www.lancashiretelegraph.co.uk/news/26808578.blackburn-man-admits-making-26-indecent-images-children/?ref=rss",
+   "image_alt": "Blackburn paedophile admits making 26 indecent images of children",
+   "image_publisher": "Lancashire Telegraph (Newsquest)"
+  },
+  {
+   "id": "2026-12-14-accrington-thug-jailed-after-three-hour-attack-lef-bbd58b",
+   "date": "2026-12-14",
+   "date_basis": "publication",
+   "reported_date": "2026-12-14",
+   "location": "Accrington",
+   "region": "North West",
+   "nation": "England",
+   "category": "domestic_abuse",
+   "tags": [
+    "domestic_abuse"
+   ],
+   "title": "Accrington thug jailed after three-hour attack left ex-partner fearing for her life",
+   "summary": "A violent Accrington thug subjected his former partner to a terrifying three-hour attack.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "lancashire-telegraph-crime",
+   "sources": [
+    {
+     "title": "Accrington thug jailed after three-hour attack left ex-partner fearing for her life",
+     "publisher": "Lancashire Telegraph (Newsquest)",
+     "url": "https://www.lancashiretelegraph.co.uk/news/26810642.accrington-man-jailed-three-hour-attack-ex-partner/?ref=rss",
+     "published_date": "2026-12-14"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://www.lancashiretelegraph.co.uk/resources/images/21832290.jpg?type=og-image",
+   "image_source": "https://www.lancashiretelegraph.co.uk/news/26810642.accrington-man-jailed-three-hour-attack-ex-partner/?ref=rss",
+   "image_alt": "Accrington thug jailed after three-hour attack left ex-partner fearing for her life",
+   "image_publisher": "Lancashire Telegraph (Newsquest)"
+  },
+  {
+   "id": "2026-12-14-accrington-man-denies-allegations-that-he-threaten-06133a",
+   "date": "2026-12-14",
+   "date_basis": "publication",
+   "reported_date": "2026-12-14",
+   "location": "Church, Accrington",
+   "region": "North West",
+   "nation": "England",
+   "category": "other_serious",
+   "tags": [
+    "other_serious"
+   ],
+   "title": "Accrington man denies allegations that he threatened to burn woman's home",
+   "summary": "A man accused of threatening to burn down a woman's house and racially aggravated harassment will face trial in 2028",
+   "stage": "Charged",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "lancashire-telegraph-crime",
+   "sources": [
+    {
+     "title": "Accrington man denies allegations that he threatened to burn woman's home",
+     "publisher": "Lancashire Telegraph (Newsquest)",
+     "url": "https://www.lancashiretelegraph.co.uk/news/26808510.man-accused-threats-racial-harassment-face-trial/?ref=rss",
+     "published_date": "2026-12-14"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Charged",
+   "image_url": "https://www.lancashiretelegraph.co.uk/resources/images/16716612.jpg?type=og-image",
+   "image_source": "https://www.lancashiretelegraph.co.uk/news/26808510.man-accused-threats-racial-harassment-face-trial/?ref=rss",
+   "image_alt": "Accrington man denies allegations that he threatened to burn woman's home",
+   "image_publisher": "Lancashire Telegraph (Newsquest)"
+  },
+  {
+   "id": "2026-12-13-whitley-bay-man-denies-strangling-woman-on-two-sep-f8349f",
+   "date": "2026-12-13",
+   "date_basis": "publication",
+   "reported_date": "2026-12-13",
+   "location": "Whitley Bay, North Tyneside",
+   "region": "North East",
+   "nation": "England",
+   "category": "domestic_abuse",
+   "tags": [
+    "domestic_abuse"
+   ],
+   "title": "Whitley Bay man denies strangling woman on two separate occasions",
+   "summary": "Dexter Allan has pleaded not guilty to two counts of Intentional strangulation",
+   "stage": "Charged",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "chroniclelive-courts",
+   "sources": [
+    {
+     "title": "Whitley Bay man denied strangling woman on two separate occasions",
+     "publisher": "ChronicleLive (Reach)",
+     "url": "https://www.chroniclelive.co.uk/news/north-east-news/whitley-bay-man-denies-strangling-35037341",
+     "published_date": "2026-12-13"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Charged",
+   "image_url": "https://i2-prod.chroniclelive.co.uk/article35039989.ece/ALTERNATES/s1200d/0_CCP_NEC_101226_COURT04JPG.jpg",
+   "image_source": "https://www.chroniclelive.co.uk/news/north-east-news/whitley-bay-man-denies-strangling-35037341",
+   "image_alt": "Whitley Bay man denies strangling woman on two separate occasions",
+   "image_publisher": "ChronicleLive (Reach)"
+  },
+  {
+   "id": "2026-12-13-teenager-arrested-at-tram-stop-after-firearm-disco-a2d9a7",
+   "date": "2026-12-13",
+   "date_basis": "publication",
+   "reported_date": "2026-12-13",
+   "location": "New Islington Metrolink station, Ancoats, Manchester",
+   "region": "North West",
+   "nation": "England",
+   "category": "firearms_drugs",
+   "tags": [
+    "firearms_drugs"
+   ],
+   "title": "Teenager arrested at tram stop after 'firearm' discovered",
+   "summary": "A teenager was arrested at a tram stop after a 'firearm' was discovered. Officers were called to New Islington Metrolink station in Ancoats earlier today (December 13).",
+   "stage": "Arrested",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "men-courts",
+   "sources": [
+    {
+     "title": "Teenager arrested at New Islington tram stop after 'firearm' discovered",
+     "publisher": "Manchester Evening News (Reach)",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/teenager-arrested-new-islington-tram-35050551",
+     "published_date": "2026-12-13"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Fresh",
+   "image_url": "https://i2-prod.manchestereveningnews.co.uk/article10243969.ece/ALTERNATES/s1200d/New_Islington_Metrolink_station_1.jpg",
+   "image_source": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/teenager-arrested-new-islington-tram-35050551",
+   "image_alt": "Teenager arrested at tram stop after 'firearm' discovered",
+   "image_publisher": "Manchester Evening News (Reach)"
+  },
+  {
+   "id": "2026-12-13-spennymoor-mum-fears-man-could-have-killed-son-in-011f53",
+   "date": "2026-12-13",
+   "date_basis": "publication",
+   "reported_date": "2026-12-13",
+   "location": "Spennymoor, County Durham",
+   "region": "North East",
+   "nation": "England",
+   "category": "violent_assault",
+   "tags": [
+    "violent_assault"
+   ],
+   "title": "Spennymoor mum fears man ‘could have killed’ son in brutal attack over football",
+   "summary": "Spennymoor man Lee Ebdon jailed for 23 months after kicking a 13-year-old boy in the head during a brutal April 16 assault in County Durham, court hears.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "northern-echo-crime",
+   "sources": [
+    {
+     "title": "Spennymoor mum fears man ‘could have killed’ son in brutal attack over football",
+     "publisher": "The Northern Echo (Newsquest)",
+     "url": "https://www.thenorthernecho.co.uk/news/26796240.spennymoor-mum-says-son-could-killed/?ref=rss",
+     "published_date": "2026-12-13"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://www.thenorthernecho.co.uk/resources/images/21792022.jpg?type=og-image&xType=0&yType=0",
+   "image_source": "https://www.thenorthernecho.co.uk/news/26796240.spennymoor-mum-says-son-could-killed/?ref=rss",
+   "image_alt": "Spennymoor mum fears man ‘could have killed’ son in brutal attack over football",
+   "image_publisher": "The Northern Echo (Newsquest)"
+  },
+  {
+   "id": "2026-12-13-prolific-burglar-jailed-after-met-solves-crime-spr-994ade",
+   "date": "2026-12-13",
+   "date_basis": "publication",
+   "reported_date": "2026-12-13",
+   "location": "South London",
+   "region": "London",
+   "nation": "England",
+   "category": "theft",
+   "tags": [
+    "theft"
+   ],
+   "title": "Prolific burglar jailed after Met solves crime spree",
+   "summary": "A prolific burglar who targeted nurseries, primary schools and businesses, has been sentenced after a Metropolitan Police investigation linked him to nearly two dozen burglaries over a six-month period.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "met-newsroom",
+   "sources": [
+    {
+     "title": "Prolific burglar jailed after Met solves crime spree",
+     "publisher": "Metropolitan Police",
+     "url": "https://news.met.police.uk/news/prolific-burglar-jailed-after-met-solves-crime-spree-516064",
+     "published_date": "2026-12-13",
+     "tier": "tier1_official"
+    },
+    {
+     "title": "South London burglar who targeted primary schools and nurseries jailed over six years",
+     "publisher": "Evening Standard",
+     "url": "https://www.standard.co.uk/news/crime/south-london-burglar-primary-schools-nurseries-jailed-b1308857.html",
+     "published_date": "2026-12-13",
+     "tier": "tier2_newsroom"
+    },
+    {
+     "title": "A prolific burglar who targeted nurseries, primary schools and businesses, has been sentenced",
+     "publisher": "London & UK Street News (@CrimeLdn) on X",
+     "url": "https://x.com/CrimeLdn/status/2132254768655405342",
+     "published_date": "2026-12-13"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "x",
+     "url": "https://x.com/CrimeLdn/status/2132254768655405342",
+     "embed_url": null,
+     "title": "Video posted by London & UK Street News (@CrimeLdn) on X, 2026-12-13",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video (X API v2 media.type=video; syndication tweet-result mediaDetails type=video)"
+    }
+   ],
+   "stage_tag": "Convicted",
+   "image_url": "https://mnd-assets.mynewsdesk.com/image/upload/b_auto,c_pad,f_jpeg,h_630,q_auto:good,w_1200/16ghp8mnjtm0whvhiclqd7",
+   "image_source": "https://news.met.police.uk/news/prolific-burglar-jailed-after-met-solves-crime-spree-516064",
+   "image_alt": "Prolific burglar jailed after Met solves crime spree",
+   "image_publisher": "Metropolitan Police",
+   "has_embed": true
+  },
+  {
+   "id": "2026-12-13-police-launch-investigation-after-thieves-target-y-0cb7c8",
+   "date": "2026-12-13",
+   "date_basis": "publication",
+   "reported_date": "2026-12-13",
+   "location": "Jefferson Street, Goole",
+   "region": "Yorkshire and the Humber",
+   "nation": "England",
+   "category": "theft",
+   "tags": [
+    "theft"
+   ],
+   "title": "Police launch investigation after thieves target Yorkshire home",
+   "summary": "Humberside are investigating a break-in and theft of a home in Goole.",
+   "stage": "Reported",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "york-press-crime",
+   "sources": [
+    {
+     "title": "Police launch investigation after thieves target Yorkshire home",
+     "publisher": "The Press, York (Newsquest)",
+     "url": "https://www.yorkpress.co.uk/news/26814223.thieves-break-home-jefferson-street-goole/?ref=rss",
+     "published_date": "2026-12-13"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Fresh",
+   "image_url": "https://www.yorkpress.co.uk/resources/images/21218941.jpg?type=og-image",
+   "image_source": "https://www.yorkpress.co.uk/news/26814223.thieves-break-home-jefferson-street-goole/?ref=rss",
+   "image_alt": "Police launch investigation after thieves target Yorkshire home",
+   "image_publisher": "The Press, York (Newsquest)"
+  },
+  {
+   "id": "2026-12-13-police-investigating-a-sexual-assault-on-a-bus-lau-a7443c",
+   "date": "2026-12-13",
+   "date_basis": "publication",
+   "reported_date": "2026-12-13",
+   "location": "Blackpool",
+   "region": "North West",
+   "nation": "England",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences"
+   ],
+   "title": "Police investigating a sexual assault on a bus launch appeal",
+   "summary": "Police appeal for information after a 15-year-old girl was allegedly sexually assaulted on a number 14 bus in Blackpool on November 14. Call 101, log 1012.",
+   "stage": "Reported",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "lancashire-telegraph-crime",
+   "sources": [
+    {
+     "title": "Police investigating a sexual assault on a bus launch appeal",
+     "publisher": "Lancashire Telegraph (Newsquest)",
+     "url": "https://www.lancashiretelegraph.co.uk/news/26814523.police-appeal-15-year-old-sexually-assaulted-bus/?ref=rss",
+     "published_date": "2026-12-13"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Appeal",
+   "image_url": "https://www.lancashiretelegraph.co.uk/resources/images/21839539.jpg?type=og-image",
+   "image_source": "https://www.lancashiretelegraph.co.uk/news/26814523.police-appeal-15-year-old-sexually-assaulted-bus/?ref=rss",
+   "image_alt": "Police investigating a sexual assault on a bus launch appeal",
+   "image_publisher": "Lancashire Telegraph (Newsquest)"
+  },
+  {
+   "id": "2026-12-13-papa-smurf-smuggler-convicted-over-6-2m-cornwall-c-11baa1",
+   "date": "2026-12-13",
+   "date_basis": "publication",
+   "reported_date": "2026-12-13",
+   "location": "Cornwall",
+   "region": "South West",
+   "nation": "England",
+   "category": "firearms_drugs",
+   "tags": [
+    "firearms_drugs"
+   ],
+   "title": "'Papa Smurf' smuggler convicted over £6.2m Cornwall cocaine plot that ended in Border Force chase",
+   "summary": "Patrick Tsang denied smuggling until he was blue in the face - the jury didn't buy it",
+   "stage": "Convicted",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "cornwalllive-courts",
+   "sources": [
+    {
+     "title": "Papa Smurf smuggler convicted over £6.2m Cornish plot",
+     "publisher": "CornwallLive (Reach)",
+     "url": "https://www.cornwalllive.com/news/cornwall-news/papa-smurf-smuggler-convicted-over-11278385",
+     "published_date": "2026-12-13"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://i2-prod.cornwalllive.com/article10850100.ece/ALTERNATES/s1200d/0_Sennen-beach-in-West-Cornwall-from-the-cliffs.jpg",
+   "image_source": "https://www.cornwalllive.com/news/cornwall-news/papa-smurf-smuggler-convicted-over-11278385",
+   "image_alt": "'Papa Smurf' smuggler convicted over £6.2m Cornwall cocaine plot that ended in Border Force chase",
+   "image_publisher": "CornwallLive (Reach)"
+  },
+  {
+   "id": "2026-12-13-motorist-arrested-as-passenger-tries-to-flee-by-ru-472d80",
+   "date": "2026-12-13",
+   "date_basis": "publication",
+   "reported_date": "2026-12-13",
+   "location": "Accrington",
+   "region": "North West",
+   "nation": "England",
+   "category": "firearms_drugs",
+   "tags": [
+    "firearms_drugs"
+   ],
+   "title": "Motorist arrested as passenger tries to flee by running into oncoming traffic",
+   "summary": "Over the weekend officers spotted a suspicious black Ford Focus on Lonsdale Street.",
+   "stage": "Arrested",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "lancashire-telegraph-crime",
+   "sources": [
+    {
+     "title": "Motorist arrested as passenger tries to flee by running into oncoming traffic",
+     "publisher": "Lancashire Telegraph (Newsquest)",
+     "url": "https://www.lancashiretelegraph.co.uk/news/26813644.man-arrested-accrington-suspected-drugs-seizure/?ref=rss",
+     "published_date": "2026-12-13"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Fresh",
+   "image_url": "https://www.lancashiretelegraph.co.uk/resources/images/21837346.jpg?type=og-image",
+   "image_source": "https://www.lancashiretelegraph.co.uk/news/26813644.man-arrested-accrington-suspected-drugs-seizure/?ref=rss",
+   "image_alt": "Motorist arrested as passenger tries to flee by running into oncoming traffic",
+   "image_publisher": "Lancashire Telegraph (Newsquest)"
+  },
+  {
+   "id": "2026-12-13-london-thief-already-banned-from-every-pub-within-6bb0c7",
+   "date": "2026-12-13",
+   "date_basis": "publication",
+   "reported_date": "2026-12-13",
+   "location": "City of London",
+   "region": "London",
+   "nation": "England",
+   "category": "theft",
+   "tags": [
+    "theft"
+   ],
+   "title": "London thief already banned from every pub within M25 jailed for £5k booze thefts",
+   "summary": "James Rayner, 42, of Maple Road, Penge was sentenced to 20 months in prison",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "mylondon",
+   "sources": [
+    {
+     "title": "Thief already banned from every pub within M25 jailed for £5k booze theft",
+     "publisher": "MyLondon (Reach)",
+     "url": "https://www.mylondon.news/news/zone-1-news/london-thief-already-banned-every-35049402",
+     "published_date": "2026-12-13"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://i2-prod.mylondon.news/article35049410.ece/ALTERNATES/s1200d/0_Screenshot-2026-12-13-111942.jpg",
+   "image_source": "https://www.mylondon.news/news/zone-1-news/london-thief-already-banned-every-35049402",
+   "image_alt": "London thief already banned from every pub within M25 jailed for £5k booze thefts",
+   "image_publisher": "MyLondon (Reach)"
+  },
+  {
+   "id": "2026-12-13-gateshead-brute-admits-kicking-woman-in-the-head-d-f4ba3b",
+   "date": "2026-12-13",
+   "date_basis": "publication",
+   "reported_date": "2026-12-13",
+   "location": "Gateshead",
+   "region": "North East",
+   "nation": "England",
+   "category": "violent_assault",
+   "tags": [
+    "violent_assault"
+   ],
+   "title": "Gateshead brute admits kicking woman in the head during violent attack in her own home",
+   "summary": "Raymond Scotland has pleaded guilty to assaulting the woman causing her actual bodily harm",
+   "stage": "Convicted",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "chroniclelive-courts",
+   "sources": [
+    {
+     "title": "Gateshead man admits kicking woman in the head during violent attack",
+     "publisher": "ChronicleLive (Reach)",
+     "url": "https://www.chroniclelive.co.uk/news/north-east-news/gateshead-brute-admits-kicking-woman-35036841",
+     "published_date": "2026-12-13"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://i2-prod.chroniclelive.co.uk/article32311258.ece/ALTERNATES/s1200d/3_NCJ-MEDIA-Newcastle-Crown-Court-01.jpg",
+   "image_source": "https://www.chroniclelive.co.uk/news/north-east-news/gateshead-brute-admits-kicking-woman-35036841",
+   "image_alt": "Gateshead brute admits kicking woman in the head during violent attack in her own home",
+   "image_publisher": "ChronicleLive (Reach)"
+  },
+  {
+   "id": "2026-12-13-four-men-to-face-trial-after-swansea-shooting-inci-897bb6",
+   "date": "2026-12-13",
+   "date_basis": "publication",
+   "reported_date": "2026-12-13",
+   "location": "Swansea Enterprise Park, Swansea",
+   "region": "Wales",
+   "nation": "Wales",
+   "category": "firearms_drugs",
+   "tags": [
+    "firearms_drugs"
+   ],
+   "title": "Four men to face trial after Swansea shooting incident",
+   "summary": "Four defendants appeared in crown court",
+   "stage": "Charged",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "walesonline-courts",
+   "sources": [
+    {
+     "title": "Four men to face trial after Swansea shooting incident",
+     "publisher": "WalesOnline (Reach)",
+     "url": "https://www.walesonline.co.uk/news/wales-news/four-men-face-trial-after-35044617",
+     "published_date": "2026-12-13"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Charged",
+   "image_url": "https://i2-prod.walesonline.co.uk/article35044621.ece/ALTERNATES/s1200d/1_EGR_061126_ClaseRoad.jpg",
+   "image_source": "https://www.walesonline.co.uk/news/wales-news/four-men-face-trial-after-35044617",
+   "image_alt": "Four men to face trial after Swansea shooting incident",
+   "image_publisher": "WalesOnline (Reach)"
+  },
+  {
+   "id": "2026-12-13-footage-shows-a-security-guard-stopping-a-man-at-t-6e2261",
+   "date": "2026-12-13",
+   "date_basis": "post date",
+   "reported_date": "2026-12-13",
+   "location": "Pield Heath Road, Hillingdon",
+   "region": "London",
+   "nation": "England",
+   "category": "theft",
+   "tags": [
+    "theft"
+   ],
+   "title": "Footage shows a security guard stopping a man at Tesco Hillingdon over stolen ham",
+   "summary": "UB1UB2 video, captioned as showing a security guard stopping a man at Tesco Hillingdon over stolen ham on Saturday 12 December at around 10:35am: a security guard and staff member hold a man down by the lottery stand, then push him out of the doors. Source: X post by @UB1UB2; social video.",
+   "stage": "Reported",
+   "sentence": null,
+   "verification_tier": "tier3_video_evidence",
+   "collected_by": "x-video-search",
+   "sources": [
+    {
+     "title": "Footage shows a security guard stopping a man at Tesco Hillingdon over stolen ham",
+     "publisher": "UB1UB2 West London (Southall) (@UB1UB2) on X",
+     "url": "https://x.com/UB1UB2/status/2132070108239380698",
+     "published_date": "2026-12-13"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "x",
+     "url": "https://x.com/UB1UB2/status/2132070108239380698",
+     "embed_url": null,
+     "title": "Video posted by UB1UB2 West London (Southall) (@UB1UB2) on X, 2026-12-13",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video (X API v2 media.type=video; syndication tweet-result mediaDetails type=video)"
+    }
+   ],
+   "stage_tag": "Fresh",
+   "prosecution_status": "no_prosecution_known_at_post_date",
+   "image_url": "https://pbs.twimg.com/amplify_video_thumb/2132070062357880832/img/cT6-2NRBIot1U0SH.jpg",
+   "image_source": "https://x.com/UB1UB2/status/2132070108239380698",
+   "image_alt": "Footage shows a security guard stopping a man at Tesco Hillingdon over stolen ham",
+   "image_publisher": "UB1UB2 West London (Southall) (@UB1UB2) on X",
+   "has_embed": true,
+   "posted_at": "2026-12-13T11:08:20.000Z",
+   "x_post_id": "2132070108239380698",
+   "x_author_followers": 69381,
+   "videos_only": true
+  },
+  {
+   "id": "2026-12-13-fireworks-mob-pay-the-price-for-birmingham-city-ce-83cbd8",
+   "date": "2026-12-13",
+   "date_basis": "publication",
+   "reported_date": "2026-12-13",
+   "location": "Birmingham city centre",
+   "region": "West Midlands",
+   "nation": "England",
+   "category": "public_disorder",
+   "tags": [
+    "public_disorder"
+   ],
+   "title": "Fireworks mob pay the price for Birmingham city centre carnage",
+   "summary": "Ulrich Angwe, Ajay Penfold, George Dandison and Zain Mahmood, admitted affray in relation to trouble in 2023",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "birmingham-live-courts",
+   "sources": [
+    {
+     "title": "Fireworks mob pay the price for Birmingham city centre carnage",
+     "publisher": "BirminghamLive (Reach)",
+     "url": "https://www.birminghammail.co.uk/news/midlands-news/fireworks-mob-pay-price-birmingham-35021514",
+     "published_date": "2026-12-13"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://i2-prod.birminghammail.co.uk/article35021660.ece/ALTERNATES/s1200d/0_Fireworks-four-NTK.jpg",
+   "image_source": "https://www.birminghammail.co.uk/news/midlands-news/fireworks-mob-pay-price-birmingham-35021514",
+   "image_alt": "Fireworks mob pay the price for Birmingham city centre carnage",
+   "image_publisher": "BirminghamLive (Reach)"
+  },
+  {
+   "id": "2026-12-13-east-london-stabbing-sees-boy-17-rushed-to-hospita-2c6523",
+   "date": "2026-12-13",
+   "date_basis": "publication",
+   "reported_date": "2026-12-13",
+   "location": "White Horse Road, Limehouse",
+   "region": "London",
+   "nation": "England",
+   "category": "knife_crime",
+   "tags": [
+    "knife_crime"
+   ],
+   "title": "East London stabbing sees boy, 17, rushed to hospital",
+   "summary": "No arrests have been made so far, the Metropolitan Police confirmed",
+   "stage": "Reported",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "mylondon",
+   "sources": [
+    {
+     "title": "East London stabbing sees boy, 17, rushed to hospital",
+     "publisher": "MyLondon (Reach)",
+     "url": "https://www.mylondon.news/news/east-london-news/limehouse-stabbing-sees-boy-17-35050176",
+     "published_date": "2026-12-13"
+    },
+    {
+     "title": "Reports of a Stabbing at a house party in limehouse last night...",
+     "publisher": "London & UK Street News (@CrimeLdn) on X",
+     "url": "https://x.com/CrimeLdn/status/2132089872177299967",
+     "published_date": "2026-12-13"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "x",
+     "url": "https://x.com/CrimeLdn/status/2132089872177299967",
+     "embed_url": null,
+     "title": "Video posted by London & UK Street News (@CrimeLdn) on X, 2026-12-13",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video (X API v2 media.type=video; syndication tweet-result mediaDetails type=video)"
+    }
+   ],
+   "stage_tag": "Breaking",
+   "image_url": "https://i2-prod.mylondon.news/article35050137.ece/ALTERNATES/s1200d/0_Screenshot-2026-12-13-153543.jpg",
+   "image_source": "https://www.mylondon.news/news/east-london-news/limehouse-stabbing-sees-boy-17-35050176",
+   "image_alt": "East London stabbing sees boy, 17, rushed to hospital",
+   "image_publisher": "MyLondon (Reach)",
+   "has_embed": true
+  },
+  {
+   "id": "2026-12-13-driver-unaware-viable-device-attached-to-van-winds-1495f3",
+   "date": "2026-12-13",
+   "date_basis": "publication",
+   "reported_date": "2026-12-13",
+   "location": "Loughanhill Park, Coleraine, County Londonderry",
+   "region": "Northern Ireland",
+   "nation": "Northern Ireland",
+   "category": "other_serious",
+   "tags": [
+    "other_serious"
+   ],
+   "title": "Driver 'unaware' viable device attached to van windscreen",
+   "summary": "Police believe the device may have been attached to the van on a trip from Londonderry to Coleraine.",
+   "stage": "Reported",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "bbc-ni",
+   "sources": [
+    {
+     "title": "Coleraine: Driver 'unaware' viable device attached to windscreen",
+     "publisher": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/c65y1mr4y0xmo",
+     "published_date": "2026-12-13"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Breaking",
+   "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e1d6/live/5b291760-f750-11f1-8ec1-fbfd4d9a5edf.jpg",
+   "image_source": "https://www.bbc.co.uk/news/articles/c65y1mr4y0xmo",
+   "image_alt": "Driver 'unaware' viable device attached to van windscreen",
+   "image_publisher": "BBC News"
+  },
+  {
+   "id": "2026-12-13-darlington-woman-given-suspended-sentence-for-carr-b384b5",
+   "date": "2026-12-13",
+   "date_basis": "publication",
+   "reported_date": "2026-12-13",
+   "location": "Darlington",
+   "region": "North East",
+   "nation": "England",
+   "category": "knife_crime",
+   "tags": [
+    "knife_crime"
+   ],
+   "title": "Darlington woman given suspended sentence for carrying axe in public",
+   "summary": "Darlington woman Michelle Kelly receives suspended sentence for carrying an axe in public and damaging windows and a front door, Newton Aycliffe Magistrates’ Court hears.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "northern-echo-crime",
+   "sources": [
+    {
+     "title": "Darlington woman sentenced for carrying axe in public",
+     "publisher": "The Northern Echo (Newsquest)",
+     "url": "https://www.thenorthernecho.co.uk/news/26811195.darlington-woman-gets-suspended-sentence-axe-damage/?ref=rss",
+     "published_date": "2026-12-13"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://www.thenorthernecho.co.uk/resources/images/19691205.jpg?type=og-image",
+   "image_source": "https://www.thenorthernecho.co.uk/news/26811195.darlington-woman-gets-suspended-sentence-axe-damage/?ref=rss",
+   "image_alt": "Darlington woman given suspended sentence for carrying axe in public",
+   "image_publisher": "The Northern Echo (Newsquest)"
+  },
+  {
+   "id": "2026-12-13-dangerous-newton-aycliffe-predator-sexually-abused-899156",
+   "date": "2026-12-13",
+   "date_basis": "publication",
+   "reported_date": "2026-12-13",
+   "location": "Newton Aycliffe, County Durham",
+   "region": "North East",
+   "nation": "England",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences"
+   ],
+   "title": "'Dangerous' Newton Aycliffe predator sexually abused girl who took own life",
+   "summary": "A teenage girl who was preyed on by a Newton Aycliffe child sex offender took her own life as his trial loomed, a court heard.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "northern-echo-crime",
+   "sources": [
+    {
+     "title": "'Dangerous' Newton Aycliffe predator sexually abused girl who took own life",
+     "publisher": "The Northern Echo (Newsquest)",
+     "url": "https://www.thenorthernecho.co.uk/news/26812153.newton-aycliffe-predator-sexually-abused-girl-took-life/?ref=rss",
+     "published_date": "2026-12-13"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://www.thenorthernecho.co.uk/resources/images/21834504.jpg?type=og-image",
+   "image_source": "https://www.thenorthernecho.co.uk/news/26812153.newton-aycliffe-predator-sexually-abused-girl-took-life/?ref=rss",
+   "image_alt": "'Dangerous' Newton Aycliffe predator sexually abused girl who took own life",
+   "image_publisher": "The Northern Echo (Newsquest)"
+  },
+  {
+   "id": "2026-12-13-cctv-shows-rampaging-e-bike-gunman-shoot-wildly-at-4fd783",
+   "date": "2026-12-13",
+   "date_basis": "publication",
+   "reported_date": "2026-12-13",
+   "location": "Birmingham",
+   "region": "West Midlands",
+   "nation": "England",
+   "category": "firearms_drugs",
+   "tags": [
+    "firearms_drugs"
+   ],
+   "title": "CCTV shows rampaging e-bike gunman shoot wildly at man near playground before fifth shot hits target",
+   "summary": "Zion St. Juste, aged 21, was involved in three shootings in a matter of two weeks in and around Birmingham",
+   "stage": "Convicted",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "birmingham-live-courts",
+   "sources": [
+    {
+     "title": "CCTV shows gunman shoot wildly near playground before fifth shot hits his target",
+     "publisher": "BirminghamLive (Reach)",
+     "url": "https://www.birminghammail.co.uk/news/midlands-news/cctv-shows-rampaging-e-bike-35041778",
+     "published_date": "2026-12-13"
+    },
+    {
+     "title": "A gang member found guilty of double attempted murder shooting in Birmingham",
+     "publisher": "London & UK Street News (@CrimeLdn) on X",
+     "url": "https://x.com/CrimeLdn/status/2132229955031531924",
+     "published_date": "2026-12-13"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "x",
+     "url": "https://x.com/CrimeLdn/status/2132229955031531924",
+     "embed_url": null,
+     "title": "Video posted by London & UK Street News (@CrimeLdn) on X, 2026-12-13",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video (X API v2 media.type=video; syndication tweet-result mediaDetails type=video)"
+    }
+   ],
+   "stage_tag": "Convicted",
+   "image_url": "https://i2-prod.birminghammail.co.uk/article35041837.ece/ALTERNATES/s1200d/0_Screenshot-2026-12-10-100053.jpg",
+   "image_source": "https://www.birminghammail.co.uk/news/midlands-news/cctv-shows-rampaging-e-bike-35041778",
+   "image_alt": "CCTV shows rampaging e-bike gunman shoot wildly at man near playground before fifth shot hits target",
+   "image_publisher": "BirminghamLive (Reach)",
+   "has_embed": true
+  },
+  {
+   "id": "2026-12-13-career-criminal-with-more-than-100-previous-offenc-bbfee5",
+   "date": "2026-12-13",
+   "date_basis": "publication",
+   "reported_date": "2026-12-13",
+   "location": "Didcot",
+   "region": "South East",
+   "nation": "England",
+   "category": "domestic_abuse",
+   "tags": [
+    "domestic_abuse"
+   ],
+   "title": "Career criminal, with more than 100 previous offences, jailed for strangulation",
+   "summary": "A career criminal, with more than 100 previous offences, has been jailed for strangling a woman.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "oxford-mail-crime",
+   "sources": [
+    {
+     "title": "Career criminal, with more than 100 previous offences, jailed for strangulation",
+     "publisher": "Oxford Mail (Newsquest)",
+     "url": "https://www.oxfordmail.co.uk/news/26811409.didcot---career-criminal-100-previous-offences-jailed/?ref=rss",
+     "published_date": "2026-12-13"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://www.oxfordmail.co.uk/resources/images/21833831.jpg?type=og-image",
+   "image_source": "https://www.oxfordmail.co.uk/news/26811409.didcot---career-criminal-100-previous-offences-jailed/?ref=rss",
+   "image_alt": "Career criminal, with more than 100 previous offences, jailed for strangulation",
+   "image_publisher": "Oxford Mail (Newsquest)"
+  },
+  {
+   "id": "2026-12-13-burglar-defecates-on-floor-during-2-000-raid-on-ha-e7feed",
+   "date": "2026-12-13",
+   "date_basis": "publication",
+   "reported_date": "2026-12-13",
+   "location": "Pontypridd",
+   "region": "Wales",
+   "nation": "Wales",
+   "category": "theft",
+   "tags": [
+    "theft"
+   ],
+   "title": "Burglar defecates on floor during £2,000 raid on hair salon",
+   "summary": "Serial offender Geraint Wills, 48, also burgled and caused damage at a solicitors firm and a dental practice.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "walesonline-courts",
+   "sources": [
+    {
+     "title": "Burglar defecates on floor during £2,000 raid on hair salon",
+     "publisher": "WalesOnline (Reach)",
+     "url": "https://www.walesonline.co.uk/news/wales-news/burglar-defecates-floor-during-2000-34970801",
+     "published_date": "2026-12-13"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://i2-prod.walesonline.co.uk/article35045760.ece/ALTERNATES/s1200d/0_PDR_ECH_111226HairCentre.jpg",
+   "image_source": "https://www.walesonline.co.uk/news/wales-news/burglar-defecates-floor-during-2000-34970801",
+   "image_alt": "Burglar defecates on floor during £2,000 raid on hair salon",
+   "image_publisher": "WalesOnline (Reach)"
+  },
+  {
+   "id": "2026-12-13-brave-woman-praised-for-helping-officer-during-arr-80287f",
+   "date": "2026-12-13",
+   "date_basis": "publication",
+   "reported_date": "2026-12-13",
+   "location": "Finkle Street, Kendal",
+   "region": "North West",
+   "nation": "England",
+   "category": "violent_assault",
+   "tags": [
+    "violent_assault"
+   ],
+   "title": "'Brave' woman praised for helping officer during arrest assault",
+   "summary": "Police praise a woman who helped an officer assaulted during an arrest. A 29-year-old man was arrested.",
+   "stage": "Arrested",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "lancashire-telegraph-crime",
+   "sources": [
+    {
+     "title": "'Brave' woman praised for helping officer during arrest assault",
+     "publisher": "Lancashire Telegraph (Newsquest)",
+     "url": "https://www.lancashiretelegraph.co.uk/news/26813970.woman-praised-police-helping-assaulted-officer/?ref=rss",
+     "published_date": "2026-12-13"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Fresh",
+   "image_url": "https://www.lancashiretelegraph.co.uk/resources/images/21518152.jpg?type=og-image",
+   "image_source": "https://www.lancashiretelegraph.co.uk/news/26813970.woman-praised-police-helping-assaulted-officer/?ref=rss",
+   "image_alt": "'Brave' woman praised for helping officer during arrest assault",
+   "image_publisher": "Lancashire Telegraph (Newsquest)"
+  },
+  {
+   "id": "2026-12-13-balding-domestic-abuser-wanted-over-licence-condit-d470e5",
+   "date": "2026-12-13",
+   "date_basis": "publication",
+   "reported_date": "2026-12-13",
+   "location": "Oxfordshire",
+   "region": "South East",
+   "nation": "England",
+   "category": "domestic_abuse",
+   "tags": [
+    "domestic_abuse"
+   ],
+   "title": "Balding domestic abuser wanted over 'licence condition breaches",
+   "summary": "A balding domestic abuser is wanted by police over allegations he has breached his licence conditions.",
+   "stage": "Reported",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "oxford-mail-crime",
+   "sources": [
+    {
+     "title": "Balding domestic abuser wanted over 'licence condition breaches",
+     "publisher": "Oxford Mail (Newsquest)",
+     "url": "https://www.oxfordmail.co.uk/news/26814274.balding-oxfordshire-domestic-abuser-wanted-breaches/?ref=rss",
+     "published_date": "2026-12-13"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Appeal",
+   "image_url": "https://www.oxfordmail.co.uk/resources/images/21838631.jpg?type=og-image",
+   "image_source": "https://www.oxfordmail.co.uk/news/26814274.balding-oxfordshire-domestic-abuser-wanted-breaches/?ref=rss",
+   "image_alt": "Balding domestic abuser wanted over 'licence condition breaches",
+   "image_publisher": "Oxford Mail (Newsquest)"
+  },
+  {
+   "id": "2026-12-13-armed-police-box-in-an-suv-and-surround-it-with-ca-b50579",
+   "date": "2026-12-13",
+   "date_basis": "post date",
+   "reported_date": "2026-12-13",
+   "location": "M40 near Beaconsfield",
+   "region": "South East",
+   "nation": "England",
+   "category": "other_serious",
+   "tags": [
+    "other_serious"
+   ],
+   "title": "Armed police box in an SUV and surround it with carbines on the M40 near Beaconsfield",
+   "summary": "UB1UB2 video shows armed police boxing in a teal SUV on the M40 near Beaconsfield on Friday 11 December at around 4:00pm, with officers carrying carbines surrounding the vehicle. Source: X post by @UB1UB2; social video.",
+   "stage": "Reported",
+   "sentence": null,
+   "verification_tier": "tier3_video_evidence",
+   "collected_by": "x-video-search",
+   "sources": [
+    {
+     "title": "Armed police box in an SUV and surround it with carbines on the M40 near Beaconsfield",
+     "publisher": "UB1UB2 West London (Southall) (@UB1UB2) on X",
+     "url": "https://x.com/UB1UB2/status/2132075183489917103",
+     "published_date": "2026-12-13"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "x",
+     "url": "https://x.com/UB1UB2/status/2132075183489917103",
+     "embed_url": null,
+     "title": "Video posted by UB1UB2 West London (Southall) (@UB1UB2) on X, 2026-12-13",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video (X API v2 media.type=video; syndication tweet-result mediaDetails type=video)"
+    }
+   ],
+   "stage_tag": "Fresh",
+   "prosecution_status": "no_prosecution_known_at_post_date",
+   "image_url": "https://pbs.twimg.com/amplify_video_thumb/2132075063532716032/img/Ucb92L7w_VFeCjoa.jpg",
+   "image_source": "https://x.com/UB1UB2/status/2132075183489917103",
+   "image_alt": "Armed police box in an SUV and surround it with carbines on the M40 near Beaconsfield",
+   "image_publisher": "UB1UB2 West London (Southall) (@UB1UB2) on X",
+   "has_embed": true,
+   "posted_at": "2026-12-13T11:28:30.000Z",
+   "x_post_id": "2132075183489917103",
+   "x_author_followers": 69381,
+   "videos_only": true
+  },
+  {
+   "id": "2026-12-13-a-man-tried-to-steal-two-tvs-from-teaco-in-east-lo-632790",
+   "date": "2026-12-13",
+   "date_basis": "post date",
+   "reported_date": "2026-12-13",
+   "location": "East London",
+   "region": "London",
+   "nation": "England",
+   "category": "theft",
+   "tags": [
+    "theft"
+   ],
+   "title": "A man tried to steal two tvs from teaco in east London security stopped him",
+   "summary": "CrimeLdn video shows a man carrying a boxed television across a supermarket floor while security staff stand nearby. Source: X post by @CrimeLdn; social video.",
+   "stage": "Reported",
+   "sentence": null,
+   "verification_tier": "tier3_video_evidence",
+   "collected_by": "x-video-search",
+   "sources": [
+    {
+     "title": "A man tried to steal two tvs from teaco in east London security stopped him",
+     "publisher": "London & UK Street News (@CrimeLdn) on X",
+     "url": "https://x.com/CrimeLdn/status/2132179292339454098",
+     "published_date": "2026-12-13"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "x",
+     "url": "https://x.com/CrimeLdn/status/2132179292339454098",
+     "embed_url": null,
+     "title": "Video posted by London & UK Street News (@CrimeLdn) on X, 2026-12-13",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video (X API v2 media.type=video; syndication tweet-result mediaDetails type=video)"
+    }
+   ],
+   "stage_tag": "Fresh",
+   "prosecution_status": "no_prosecution_known_at_post_date",
+   "image_url": "https://pbs.twimg.com/amplify_video_thumb/2132179259405770752/img/OVXT6XrBgh5otvYt.jpg",
+   "image_source": "https://x.com/CrimeLdn/status/2132179292339454098",
+   "image_alt": "A man tried to steal two tvs from teaco in east London security stopped him",
+   "image_publisher": "London & UK Street News (@CrimeLdn) on X",
+   "has_embed": true,
+   "posted_at": "2026-12-13T18:22:11.000Z",
+   "x_post_id": "2132179292339454098",
+   "x_author_followers": 435816,
+   "videos_only": true
+  },
+  {
+   "id": "2026-12-13-44-bikes-worth-114-000-stolen-from-shipping-contai-9091e7",
+   "date": "2026-12-13",
+   "date_basis": "publication",
+   "reported_date": "2026-12-13",
+   "location": "Fairacres retail park, Abingdon",
+   "region": "South East",
+   "nation": "England",
+   "category": "theft",
+   "tags": [
+    "theft"
+   ],
+   "title": "44 bikes worth £114,000 stolen from shipping container by retail park",
+   "summary": "Around £114,000 worth of bikes have ben stolen from a shipping container, it has been reported.",
+   "stage": "Reported",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "oxford-mail-crime",
+   "sources": [
+    {
+     "title": "44 bikes worth £114,000 stolen from shipping container by retail park",
+     "publisher": "Oxford Mail (Newsquest)",
+     "url": "https://www.oxfordmail.co.uk/news/26813955.44-bikes-worth-114-000-stolen-shipping-container/?ref=rss",
+     "published_date": "2026-12-13"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Fresh",
+   "image_url": "https://www.oxfordmail.co.uk/resources/images/14797594.jpg?type=og-image",
+   "image_source": "https://www.oxfordmail.co.uk/news/26813955.44-bikes-worth-114-000-stolen-shipping-container/?ref=rss",
+   "image_alt": "44 bikes worth £114,000 stolen from shipping container by retail park",
+   "image_publisher": "Oxford Mail (Newsquest)"
+  },
+  {
+   "id": "2026-12-12-young-woman-dodges-immediate-prison-after-admittin-9a4e9b",
+   "date": "2026-12-12",
+   "date_basis": "publication",
+   "reported_date": "2026-12-12",
+   "location": "Oxford",
+   "region": "South East",
+   "nation": "England",
+   "category": "violent_assault",
+   "tags": [
+    "violent_assault"
+   ],
+   "title": "Young woman dodges immediate prison after admitting violent offences",
+   "summary": "A young woman has dodged an immediate prison sentence after admitting more than five offences of violence.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "oxford-mail-crime",
+   "sources": [
+    {
+     "title": "Young woman dodges immediate prison after admitting violent offences",
+     "publisher": "Oxford Mail (Newsquest)",
+     "url": "https://www.oxfordmail.co.uk/news/26812090.oxford-woman-dodges-immediate-prison-admitting-violent-offences/?ref=rss",
+     "published_date": "2026-12-12"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://www.oxfordmail.co.uk/resources/images/18058767.jpg?type=og-image",
+   "image_source": "https://www.oxfordmail.co.uk/news/26812090.oxford-woman-dodges-immediate-prison-admitting-violent-offences/?ref=rss",
+   "image_alt": "Young woman dodges immediate prison after admitting violent offences",
+   "image_publisher": "Oxford Mail (Newsquest)"
+  },
   {
    "id": "2026-12-12-us-stalker-sent-tin-foil-wrapped-letter-to-midland-f5db29",
    "date": "2026-12-12",
@@ -35,6 +1331,286 @@
    "image_source": "https://www.birminghammail.co.uk/news/midlands-news/stalker-sent-tin-foil-wrapped-35046825",
    "image_alt": "US stalker sent tin-foil wrapped letter to Midland woman – and flew to UK when she rejected him",
    "image_publisher": "BirminghamLive (Reach)"
+  },
+  {
+   "id": "2026-12-12-thug-battered-woman-in-the-face-with-a-vodka-bottl-831a78",
+   "date": "2026-12-12",
+   "date_basis": "publication",
+   "reported_date": "2026-12-12",
+   "location": "Bristol",
+   "region": "South West",
+   "nation": "England",
+   "category": "domestic_abuse",
+   "tags": [
+    "domestic_abuse"
+   ],
+   "title": "Thug battered woman in the face with a vodka bottle during abusive relationship",
+   "summary": "He subjected his victim to appalling violence",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "bristol-post-courts",
+   "sources": [
+    {
+     "title": "Thug battered woman in the face with a vodka bottle during abusive relationship",
+     "publisher": "Bristol Post (Reach)",
+     "url": "https://www.bristolpost.co.uk/news/bristol-news/thug-battered-woman-face-vodka-11272821",
+     "published_date": "2026-12-12"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://i2-prod.bristolpost.co.uk/article11275536.ece/ALTERNATES/s1200d/0_AMR_111226_JayFenlon.jpg",
+   "image_source": "https://www.bristolpost.co.uk/news/bristol-news/thug-battered-woman-face-vodka-11272821",
+   "image_alt": "Thug battered woman in the face with a vodka bottle during abusive relationship",
+   "image_publisher": "Bristol Post (Reach)"
+  },
+  {
+   "id": "2026-12-12-thug-avoids-jail-over-kfc-fight-that-saw-boy-stabb-0b2259",
+   "date": "2026-12-12",
+   "date_basis": "publication",
+   "reported_date": "2026-12-12",
+   "location": "Midlands",
+   "region": "West Midlands",
+   "nation": "England",
+   "category": "knife_crime",
+   "tags": [
+    "knife_crime"
+   ],
+   "title": "Thug avoids jail over KFC fight that saw boy stabbed in the back",
+   "summary": "Liam Martin brandished a knife during the violence at the KFC branch",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "birmingham-live-courts",
+   "sources": [
+    {
+     "title": "Thug avoids jail over KFC fight that saw boy stabbed in the back",
+     "publisher": "BirminghamLive (Reach)",
+     "url": "https://www.birminghammail.co.uk/news/midlands-news/thug-avoids-jail-over-kfc-35047859",
+     "published_date": "2026-12-12"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://i2-prod.birminghammail.co.uk/article33679954.ece/ALTERNATES/s1200d/0_Energy-And-Economy-In-Poland.jpg",
+   "image_source": "https://www.birminghammail.co.uk/news/midlands-news/thug-avoids-jail-over-kfc-35047859",
+   "image_alt": "Thug avoids jail over KFC fight that saw boy stabbed in the back",
+   "image_publisher": "BirminghamLive (Reach)"
+  },
+  {
+   "id": "2026-12-12-shoplifter-in-peckham-today-4c0750",
+   "date": "2026-12-12",
+   "date_basis": "post date",
+   "reported_date": "2026-12-12",
+   "location": "Peckham, London",
+   "region": "London",
+   "nation": "England",
+   "category": "theft",
+   "tags": [
+    "theft"
+   ],
+   "title": "Shoplifter in Peckham today",
+   "summary": "CrimeLdn video shows a man being held by security staff inside a shop entrance, with staff in hi-vis and police officers nearby. Source: X post by @CrimeLdn; social video.",
+   "stage": "Reported",
+   "sentence": null,
+   "verification_tier": "tier3_video_evidence",
+   "collected_by": "x-video-search",
+   "sources": [
+    {
+     "title": "Shoplifter in Peckham today",
+     "publisher": "London & UK Street News (@CrimeLdn) on X",
+     "url": "https://x.com/CrimeLdn/status/2131845015014109656",
+     "published_date": "2026-12-12"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "x",
+     "url": "https://x.com/CrimeLdn/status/2131845015014109656",
+     "embed_url": null,
+     "title": "Video posted by London & UK Street News (@CrimeLdn) on X, 2026-12-12",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video (X API v2 media.type=video; syndication tweet-result mediaDetails type=video)"
+    }
+   ],
+   "stage_tag": "Fresh",
+   "prosecution_status": "no_prosecution_known_at_post_date",
+   "image_url": "https://pbs.twimg.com/amplify_video_thumb/2131844939680006144/img/RBveAmWrp44mGmeP.jpg",
+   "image_source": "https://x.com/CrimeLdn/status/2131845015014109656",
+   "image_alt": "Shoplifter in Peckham today",
+   "image_publisher": "London & UK Street News (@CrimeLdn) on X",
+   "has_embed": true,
+   "posted_at": "2026-12-12T20:13:54.000Z",
+   "x_post_id": "2131845015014109656",
+   "x_author_followers": 435816,
+   "videos_only": true
+  },
+  {
+   "id": "2026-12-12-screaming-man-murdered-in-ten-minute-handsworth-hm-abf109",
+   "date": "2026-12-12",
+   "date_basis": "publication",
+   "reported_date": "2026-12-12",
+   "location": "Handsworth, Birmingham",
+   "region": "West Midlands",
+   "nation": "England",
+   "category": "murder_homicide",
+   "tags": [
+    "murder_homicide"
+   ],
+   "title": "Screaming man murdered in ten-minute Handsworth HMO corkscrew horror",
+   "summary": "Paul Holloway, aged 39, killed 60-year-old Mark Regan after inviting him back to his home in Handsworth",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "birmingham-live-courts",
+   "sources": [
+    {
+     "title": "Screaming man murdered in ten-minute Handsworth HMO corkscrew horror",
+     "publisher": "BirminghamLive (Reach)",
+     "url": "https://www.birminghammail.co.uk/news/midlands-news/screaming-man-murdered-ten-minute-35042641",
+     "published_date": "2026-12-12"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://i2-prod.birminghammail.co.uk/article35043063.ece/ALTERNATES/s1200d/0_Holloway-cold.jpg",
+   "image_source": "https://www.birminghammail.co.uk/news/midlands-news/screaming-man-murdered-ten-minute-35042641",
+   "image_alt": "Screaming man murdered in ten-minute Handsworth HMO corkscrew horror",
+   "image_publisher": "BirminghamLive (Reach)"
+  },
+  {
+   "id": "2026-12-12-police-investigating-shoplifting-at-lidl-want-to-s-dd3bae",
+   "date": "2026-12-12",
+   "date_basis": "publication",
+   "reported_date": "2026-12-12",
+   "location": "Darwen",
+   "region": "North West",
+   "nation": "England",
+   "category": "theft",
+   "tags": [
+    "theft"
+   ],
+   "title": "Police investigating shoplifting at Lidl want to speak to these two",
+   "summary": "Police are asking for the public's help to find two people wanted over shoplifting offences at a Lidl store.",
+   "stage": "Reported",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "lancashire-telegraph-crime",
+   "sources": [
+    {
+     "title": "Police investigating shoplifting at Lidl want to speak to these two",
+     "publisher": "Lancashire Telegraph (Newsquest)",
+     "url": "https://www.lancashiretelegraph.co.uk/news/26812529.two-wanted-shoplifting-offences-lidl-darwen/?ref=rss",
+     "published_date": "2026-12-12"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Appeal",
+   "image_url": "https://www.lancashiretelegraph.co.uk/resources/images/21835732.jpg?type=og-image&xType=0&yType=127",
+   "image_source": "https://www.lancashiretelegraph.co.uk/news/26812529.two-wanted-shoplifting-offences-lidl-darwen/?ref=rss",
+   "image_alt": "Police investigating shoplifting at Lidl want to speak to these two",
+   "image_publisher": "Lancashire Telegraph (Newsquest)"
+  },
+  {
+   "id": "2026-12-12-paedophile-found-out-after-email-address-linked-to-f296c0",
+   "date": "2026-12-12",
+   "date_basis": "publication",
+   "reported_date": "2026-12-12",
+   "location": "Byker, Newcastle",
+   "region": "North East",
+   "nation": "England",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences"
+   ],
+   "title": "Paedophile found out after email address linked to indecent photos of children",
+   "summary": "Jordan Taylor-O'Brien was handed a suspended prison sentence at Newcastle Magistrates' Court",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "chroniclelive-courts",
+   "sources": [
+    {
+     "title": "Paedophile found out after email address linked to indecent photos of children",
+     "publisher": "ChronicleLive (Reach)",
+     "url": "https://www.chroniclelive.co.uk/news/north-east-news/byker-paedophile-found-out-after-35039651",
+     "published_date": "2026-12-12"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://i2-prod.chroniclelive.co.uk/article23973470.ece/ALTERNATES/s1200d/0_Newcastle-Crown.jpg",
+   "image_source": "https://www.chroniclelive.co.uk/news/north-east-news/byker-paedophile-found-out-after-35039651",
+   "image_alt": "Paedophile found out after email address linked to indecent photos of children",
+   "image_publisher": "ChronicleLive (Reach)"
+  },
+  {
+   "id": "2026-12-12-man-who-left-partner-with-black-eye-and-burst-lip-526453",
+   "date": "2026-12-12",
+   "date_basis": "publication",
+   "reported_date": "2026-12-12",
+   "location": "County Durham",
+   "region": "North East",
+   "nation": "England",
+   "category": "domestic_abuse",
+   "tags": [
+    "domestic_abuse"
+   ],
+   "title": "Man who left partner with black eye and burst lip threatened to blow up her home",
+   "summary": "A man who left his partner with a black eye and burst lip later threatened to blow up her home and “ruin her life” when she ended their turbulent relationship.",
+   "stage": "Convicted",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "northern-echo-crime",
+   "sources": [
+    {
+     "title": "Man who left partner with black eye and burst lip threatened to blow up her home",
+     "publisher": "The Northern Echo (Newsquest)",
+     "url": "https://www.thenorthernecho.co.uk/news/26808160.man-remand-arranged-county-durham-friend-bribe-ex-partner/?ref=rss",
+     "published_date": "2026-12-12"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://www.thenorthernecho.co.uk/resources/images/13895750.jpg?type=og-image",
+   "image_source": "https://www.thenorthernecho.co.uk/news/26808160.man-remand-arranged-county-durham-friend-bribe-ex-partner/?ref=rss",
+   "image_alt": "Man who left partner with black eye and burst lip threatened to blow up her home",
+   "image_publisher": "The Northern Echo (Newsquest)"
+  },
+  {
+   "id": "2026-12-12-man-thrown-out-of-his-car-and-robbed-in-grand-thef-c72f47",
+   "date": "2026-12-12",
+   "date_basis": "publication",
+   "reported_date": "2026-12-12",
+   "location": "Pontypool",
+   "region": "Wales",
+   "nation": "Wales",
+   "category": "robbery",
+   "tags": [
+    "robbery"
+   ],
+   "title": "Man thrown out of his car and robbed in Grand Theft Auto style attack",
+   "summary": "James West, 41, threatened to bite his victim on the neck and said he would \"rip it off\".",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "walesonline-courts",
+   "sources": [
+    {
+     "title": "Man thrown out of his car and robbed in Grand Theft Auto style attack",
+     "publisher": "WalesOnline (Reach)",
+     "url": "https://www.walesonline.co.uk/news/wales-news/man-thrown-out-car-robbed-35033626",
+     "published_date": "2026-12-12"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://i2-prod.walesonline.co.uk/article34944928.ece/ALTERNATES/s1200d/0_Cardiff-Crown-stock-pic_04.jpg",
+   "image_source": "https://www.walesonline.co.uk/news/wales-news/man-thrown-out-car-robbed-35033626",
+   "image_alt": "Man thrown out of his car and robbed in Grand Theft Auto style attack",
+   "image_publisher": "WalesOnline (Reach)"
   },
   {
    "id": "2026-12-12-man-stabbed-in-the-cheek-on-gilpin-street-bradford-6abe96",
@@ -86,6 +1662,39 @@
    "videos_only": true
   },
   {
+   "id": "2026-12-12-man-s-skull-fractured-by-baseball-bat-as-brawl-bre-305529",
+   "date": "2026-12-12",
+   "date_basis": "publication",
+   "reported_date": "2026-12-12",
+   "location": "Radford, Nottingham",
+   "region": "East Midlands",
+   "nation": "England",
+   "category": "violent_assault",
+   "tags": [
+    "violent_assault"
+   ],
+   "title": "Man's skull fractured by baseball bat as brawl breaks out at retail park",
+   "summary": "Chairs were thrown and punches exchanged in front of shoppers",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "nottingham-post-courts",
+   "sources": [
+    {
+     "title": "Man's skull fractured by baseball bat as brawl breaks out at retail park",
+     "publisher": "Nottingham Post (Reach)",
+     "url": "https://www.nottinghampost.com/news/nottingham-news/mans-skull-fractured-after-hit-11277312",
+     "published_date": "2026-12-12"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://i2-prod.nottinghampost.com/article11277314.ece/ALTERNATES/s1200d/0_Midland-Way-Radford-2.png",
+   "image_source": "https://www.nottinghampost.com/news/nottingham-news/mans-skull-fractured-after-hit-11277312",
+   "image_alt": "Man's skull fractured by baseball bat as brawl breaks out at retail park",
+   "image_publisher": "Nottingham Post (Reach)"
+  },
+  {
    "id": "2026-12-12-man-24-arrested-over-alleged-attempted-abduction-o-e06aef",
    "date": "2026-12-12",
    "date_basis": "post date",
@@ -134,6 +1743,39 @@
    "original_fresh_id": "2026-12-07-streatham-attempted-abduction"
   },
   {
+   "id": "2026-12-12-major-court-ruling-for-killer-who-stabbed-stepdad-dd871e",
+   "date": "2026-12-12",
+   "date_basis": "publication",
+   "reported_date": "2026-12-12",
+   "location": "Shirebrook, Derbyshire",
+   "region": "East Midlands",
+   "nation": "England",
+   "category": "murder_homicide",
+   "tags": [
+    "murder_homicide"
+   ],
+   "title": "Major court ruling for killer who stabbed stepdad and dog at Midlands home",
+   "summary": "Logan Procter had 'kill lists' on his phone and a collection of knives and Samurai swords",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "birmingham-live-courts",
+   "sources": [
+    {
+     "title": "Major court ruling for killer who stabbed stepdad and dog at Midlands home",
+     "publisher": "BirminghamLive (Reach)",
+     "url": "https://www.birminghammail.co.uk/news/midlands-news/major-court-ruling-teen-killer-35046748",
+     "published_date": "2026-12-12"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Appeal",
+   "image_url": "https://i2-prod.birminghammail.co.uk/article33792810.ece/ALTERNATES/s1200d/0_logan-procter-180306.jpg",
+   "image_source": "https://www.birminghammail.co.uk/news/midlands-news/major-court-ruling-teen-killer-35046748",
+   "image_alt": "Major court ruling for killer who stabbed stepdad and dog at Midlands home",
+   "image_publisher": "BirminghamLive (Reach)"
+  },
+  {
    "id": "2026-12-12-italian-paedophile-jailed-after-downloading-more-t-788a55",
    "date": "2026-12-12",
    "date_basis": "publication",
@@ -165,6 +1807,72 @@
    "image_source": "https://www.oxfordmail.co.uk/news/26812043.italian-paedophile-found-8-000-indecent-images-jailed/?ref=rss",
    "image_alt": "Italian paedophile jailed after downloading more than 8,000 indecent images",
    "image_publisher": "Oxford Mail (Newsquest)"
+  },
+  {
+   "id": "2026-12-12-gosforth-teen-found-with-machete-down-trousers-aft-e28be7",
+   "date": "2026-12-12",
+   "date_basis": "publication",
+   "reported_date": "2026-12-12",
+   "location": "Barrack Road, Newcastle",
+   "region": "North East",
+   "nation": "England",
+   "category": "knife_crime",
+   "tags": [
+    "knife_crime"
+   ],
+   "title": "Gosforth teen found with machete down trousers after police stop-and-search",
+   "summary": "Hannan Bukhari, the son of doctor, had the blade to 'scare away any would-be assailants' on his way to meet a friend",
+   "stage": "Convicted",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "chroniclelive-courts",
+   "sources": [
+    {
+     "title": "Gosforth teen found with machete down trousers after police stop-and-search",
+     "publisher": "ChronicleLive (Reach)",
+     "url": "https://www.chroniclelive.co.uk/news/north-east-news/gosforth-teen-found-machete-down-35025423",
+     "published_date": "2026-12-12"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://i2-prod.chroniclelive.co.uk/article35028178.ece/ALTERNATES/s1200d/0_IBP_NEC_081226court_01JPG.jpg",
+   "image_source": "https://www.chroniclelive.co.uk/news/north-east-news/gosforth-teen-found-machete-down-35025423",
+   "image_alt": "Gosforth teen found with machete down trousers after police stop-and-search",
+   "image_publisher": "ChronicleLive (Reach)"
+  },
+  {
+   "id": "2026-12-12-from-canada-to-greater-manchester-as-huge-magic-mu-eef2c1",
+   "date": "2026-12-12",
+   "date_basis": "publication",
+   "reported_date": "2026-12-12",
+   "location": "Oldham",
+   "region": "North West",
+   "nation": "England",
+   "category": "firearms_drugs",
+   "tags": [
+    "firearms_drugs"
+   ],
+   "title": "From Canada to Greater Manchester as huge 'magic mushrooms' operation uncovered",
+   "summary": "An Oldham man imported parcels of 'magic mushrooms' from Canada and supplied Class A drugs to customers across the country",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "lancashire-telegraph-crime",
+   "sources": [
+    {
+     "title": "From Canada to Greater Manchester as huge 'magic mushrooms' operation uncovered",
+     "publisher": "Lancashire Telegraph (Newsquest)",
+     "url": "https://www.lancashiretelegraph.co.uk/news/26813319.oldham-man-jailed-magic-mushrooms-canada/?ref=rss",
+     "published_date": "2026-12-12"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://www.lancashiretelegraph.co.uk/resources/images/21833687.jpg?type=og-image&xType=0&yType=321",
+   "image_source": "https://www.lancashiretelegraph.co.uk/news/26813319.oldham-man-jailed-magic-mushrooms-canada/?ref=rss",
+   "image_alt": "From Canada to Greater Manchester as huge 'magic mushrooms' operation uncovered",
+   "image_publisher": "Lancashire Telegraph (Newsquest)"
   },
   {
    "id": "2026-12-12-four-gang-members-jailed-over-shooting-of-teenager-1c630d",
@@ -215,6 +1923,47 @@
    "videos_only": true
   },
   {
+   "id": "2026-12-12-e-fit-of-suspect-released-as-part-of-investigation-56fd55",
+   "date": "2026-12-12",
+   "date_basis": "publication",
+   "reported_date": "2026-12-12",
+   "location": "Connaught Bridge and Royal Docks, Newham",
+   "region": "London",
+   "nation": "England",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences"
+   ],
+   "title": "E-fit of suspect released as part of investigation into Newham exposures",
+   "summary": "Officers are investigating seven incidents which occurred between June and November this year",
+   "stage": "Reported",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "met-newsroom",
+   "sources": [
+    {
+     "title": "E-fit of suspect released as part of investigation into Newham exposures",
+     "publisher": "Metropolitan Police",
+     "url": "https://news.met.police.uk/news/e-fit-of-suspect-released-as-part-of-investigation-into-newham-exposures-516056",
+     "published_date": "2026-12-12",
+     "tier": "tier1_official"
+    },
+    {
+     "title": "E-fit released in hunt for man who exposed himself to 6 women and girls",
+     "publisher": "MyLondon (Reach)",
+     "url": "https://www.mylondon.news/news/east-london-news/police-release-e-fit-hunt-35049122",
+     "published_date": "2026-12-13",
+     "tier": "tier2_newsroom"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Appeal",
+   "image_url": "https://mnd-assets.mynewsdesk.com/image/upload/b_auto,c_pad,f_jpeg,h_630,q_auto:good,w_1200/urxvmv2dnzq6ms9fk9gy90",
+   "image_source": "https://news.met.police.uk/news/e-fit-of-suspect-released-as-part-of-investigation-into-newham-exposures-516056",
+   "image_alt": "E-fit of suspect released as part of investigation into Newham exposures",
+   "image_publisher": "Metropolitan Police"
+  },
+  {
    "id": "2026-12-12-danger-to-women-jailed-for-life-after-sex-attacks-451a54",
    "date": "2026-12-12",
    "date_basis": "publication",
@@ -246,6 +1995,138 @@
    "image_source": "https://www.birminghammail.co.uk/news/midlands-news/danger-women-jailed-life-after-35047132",
    "image_alt": "'Danger to women' jailed for life after sex attacks on three victims in six weeks",
    "image_publisher": "BirminghamLive (Reach)"
+  },
+  {
+   "id": "2026-12-12-brothers-raided-by-counter-terrorism-police-forced-3c1f47",
+   "date": "2026-12-12",
+   "date_basis": "publication",
+   "reported_date": "2026-12-12",
+   "location": "Rassau, Ebbw Vale",
+   "region": "Wales",
+   "nation": "Wales",
+   "category": "firearms_drugs",
+   "tags": [
+    "firearms_drugs"
+   ],
+   "title": "Brothers raided by counter terrorism police forced to hand over £75k stash",
+   "summary": "Adam, 44, and Luke Challenger, 33, were found with messages on their phone which indicated they were both involved in supplying cocaine to users.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "walesonline-courts",
+   "sources": [
+    {
+     "title": "Brothers raided by counter terrorism police forced to hand over £75k stash",
+     "publisher": "WalesOnline (Reach)",
+     "url": "https://www.walesonline.co.uk/news/wales-news/brothers-raided-counter-terrorism-police-35045719",
+     "published_date": "2026-12-12"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://i2-prod.walesonline.co.uk/article33907445.ece/ALTERNATES/s1200d/0_Challenger.jpg",
+   "image_source": "https://www.walesonline.co.uk/news/wales-news/brothers-raided-counter-terrorism-police-35045719",
+   "image_alt": "Brothers raided by counter terrorism police forced to hand over £75k stash",
+   "image_publisher": "WalesOnline (Reach)"
+  },
+  {
+   "id": "2026-12-12-bishop-auckland-shoplifter-crashed-into-pensioner-c7001a",
+   "date": "2026-12-12",
+   "date_basis": "publication",
+   "reported_date": "2026-12-12",
+   "location": "Newgate Street, Bishop Auckland",
+   "region": "North East",
+   "nation": "England",
+   "category": "theft",
+   "tags": [
+    "theft"
+   ],
+   "title": "Bishop Auckland shoplifter crashed into pensioner while fleeing shop breaking her hip",
+   "summary": "A shoplifter crashed into an elderly woman as he fled a clothing store with stolen goods.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "northern-echo-crime",
+   "sources": [
+    {
+     "title": "Bishop Auckland shoplifter crashed into pensioner while fleeing shop breaking her hip",
+     "publisher": "The Northern Echo (Newsquest)",
+     "url": "https://www.thenorthernecho.co.uk/news/26808538.bishop-auckland-shoplifter-crashed-pensioner-fleeing-shop/?ref=rss",
+     "published_date": "2026-12-12"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://www.thenorthernecho.co.uk/resources/images/21830603.jpg?type=og-image&xType=0&yType=0",
+   "image_source": "https://www.thenorthernecho.co.uk/news/26808538.bishop-auckland-shoplifter-crashed-pensioner-fleeing-shop/?ref=rss",
+   "image_alt": "Bishop Auckland shoplifter crashed into pensioner while fleeing shop breaking her hip",
+   "image_publisher": "The Northern Echo (Newsquest)"
+  },
+  {
+   "id": "2026-12-12-bishop-auckland-man-convicted-of-attempting-sexual-bbe69b",
+   "date": "2026-12-12",
+   "date_basis": "publication",
+   "reported_date": "2026-12-12",
+   "location": "Bishop Auckland",
+   "region": "North East",
+   "nation": "England",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences"
+   ],
+   "title": "Bishop Auckland man convicted of attempting sexual communication with a child",
+   "summary": "Bishop Auckland man Andrew Black, 53, convicted of attempting sexual communication with a child and given a community order and five-year SHPO.",
+   "stage": "Convicted",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "northern-echo-crime",
+   "sources": [
+    {
+     "title": "Bishop Auckland man convicted of attempting sexual communication with a child",
+     "publisher": "The Northern Echo (Newsquest)",
+     "url": "https://www.thenorthernecho.co.uk/news/26808902.bishop-auckland-man-given-sexual-harm-prevention-order/?ref=rss",
+     "published_date": "2026-12-12"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://www.thenorthernecho.co.uk/resources/images/21029703.jpg?type=og-image",
+   "image_source": "https://www.thenorthernecho.co.uk/news/26808902.bishop-auckland-man-given-sexual-harm-prevention-order/?ref=rss",
+   "image_alt": "Bishop Auckland man convicted of attempting sexual communication with a child",
+   "image_publisher": "The Northern Echo (Newsquest)"
+  },
+  {
+   "id": "2026-12-12-barman-left-needing-surgery-after-glass-launched-a-7fe6c5",
+   "date": "2026-12-12",
+   "date_basis": "publication",
+   "reported_date": "2026-12-12",
+   "location": "City Arms, Cowley Road, Oxford",
+   "region": "South East",
+   "nation": "England",
+   "category": "violent_assault",
+   "tags": [
+    "violent_assault"
+   ],
+   "title": "Barman left needing surgery after glass launched at him during row over tequila shot",
+   "summary": "A barman was left with blood pouring from his head and required surgery after an angry customer launched a glass at him following a row over a tequila shot.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "oxford-mail-crime",
+   "sources": [
+    {
+     "title": "Barman left needing surgery after glass launched at him during row over tequila shot",
+     "publisher": "Oxford Mail (Newsquest)",
+     "url": "https://www.oxfordmail.co.uk/news/26811053.oxford-man-jailed-throwing-glass-barman-tequila-row/?ref=rss",
+     "published_date": "2026-12-12"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://www.oxfordmail.co.uk/resources/images/21832785.jpg?type=og-image",
+   "image_source": "https://www.oxfordmail.co.uk/news/26811053.oxford-man-jailed-throwing-glass-barman-tequila-row/?ref=rss",
+   "image_alt": "Barman left needing surgery after glass launched at him during row over tequila shot",
+   "image_publisher": "Oxford Mail (Newsquest)"
   },
   {
    "id": "2026-12-11-youtuber-james-english-sentenced-after-violently-a-bee9e8",
@@ -42554,5 +44435,5 @@
    "stage_tag": "Convicted"
   }
  ],
- "count": 1268
+ "count": 1321
 }
