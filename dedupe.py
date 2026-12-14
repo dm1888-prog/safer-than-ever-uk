@@ -98,7 +98,15 @@ class Corpus:
         gaz = {}
         try: gaz = json.loads((DATA / 'gazetteer.json').read_text())
         except Exception: pass
-        self.places = {p.lower() for p in gaz} | {w.lower() for p in gaz for w in p.split()}
+        self.places = {p.lower() for p in gaz} | {w.lower() for p in gaz for w in re.findall(r"[a-z']{3,}", p.lower())}
+        self.place_phrases = set()
+        for raw in list(gaz) + [i.get('location') or '' for i in incidents] + [i.get('region') or '' for i in incidents]:
+            for part in re.split(r'[,;/]| - ', raw):
+                pl = re.sub(r'\s+', ' ', part.strip().lower())
+                if len(pl) >= 4:
+                    self.place_phrases.add(pl)
+                for w in re.findall(r"[a-z']{4,}", pl):
+                    self.places.add(w)
         docs = [set(tokens(self.text(i))) for i in incidents]
         self.df = Counter(w for d in docs for w in d)
         self.N = len(incidents)
@@ -113,6 +121,9 @@ class Corpus:
     def _ok(self, words):
         low = [w.lower() for w in words]
         if len(low) < 2 or any(w in ORG_WORDS or w in TITLES for w in low): return False
+        phrase = ' '.join(low)
+        # Towns and court places ("Newton Aycliffe", "Bishop Auckland") are not people.
+        if phrase in self.place_phrases or all(w in self.places for w in low): return False
         if low[0] in self.places: return False
         if self.lower_freq.get(low[0], 0) >= 2: return False                 # common word at sentence start
         if all(self.lower_freq.get(w, 0) >= 2 for w in low[1:]): return False  # 'Dexter fanatic' style
@@ -191,6 +202,26 @@ def _identity_groups(items):
     return list(groups.values())
 
 GENERIC_PLACES = {'', 'london', 'scotland', 'wales', 'northern ireland', 'uk-wide / unspecified', 'england', 'south east', 'south west', 'east of england', 'east midlands', 'west midlands', 'north west', 'north east', 'yorkshire and the humber', 'thames valley'}
+QTY_RX = re.compile(
+    r'\b(?:more than\s+|over\s+|at least\s+|up to\s+)?(\d{1,3}(?:,\d{3})+|\d{1,7})\s+'
+    r'(?:indecent\s+|child\s+)?(images?|photos?|pictures?|videos?|clips?|counts?|charges?|offences?)\b', re.I)
+
+def qty_map(i):
+    """Significant counts in a headline or standfirst, keyed by what was counted."""
+    text = f"{i.get('title') or ''} {i.get('summary') or ''}"
+    out = {}
+    for m in QTY_RX.finditer(text):
+        key = m.group(2).lower().rstrip('s')
+        out.setdefault(key, set()).add(int(m.group(1).replace(',', '')))
+    return out
+
+def qty_conflict(a, b):
+    """406 indecent images is not the same case as 26 indecent images."""
+    ma, mb = qty_map(a), qty_map(b)
+    for k in ma.keys() & mb.keys():
+        if ma[k].isdisjoint(mb[k]):
+            return True
+    return False
 def place_key(i):
     return (i.get('location') or '').split(',')[0].strip().lower()
 
@@ -322,8 +353,11 @@ def cluster(incidents, log=None, preserve_ids=None):
             shared = {x for x in names[a] & names[b] if name_df[x] <= 12}
             pa, pb = place_key(ia), place_key(ib)
             same_place = pa == pb and pa not in GENERIC_PLACES
-            same_region = ia.get('region') == ib.get('region') and ia.get('region') != 'UK-wide / unspecified'
-            loose_place = same_place or same_region or pa in GENERIC_PLACES or pb in GENERIC_PLACES
+            same_region = ia.get('region') == ib.get('region') and ia.get('region') not in ('UK-wide / unspecified', None, '')
+            # A named town in one story is not "the same place" as a different town, and a
+            # region-shaped location ("South East") must not glue that story to another region.
+            place_conflict = bool(pa and pb and pa != pb and pa not in GENERIC_PLACES and pb not in GENERIC_PLACES)
+            loose_place = same_place or (same_region and not place_conflict)
             same_cat = ia['category'] == ib['category'] or ia['category'] in ib.get('tags', []) or ib['category'] in ia.get('tags', [])
             ra, rb = find(a), find(b)
             conflict = bool(csur[ra]) and bool(csur[rb]) and not (csur[ra] & csur[rb])   # different people named
@@ -334,7 +368,9 @@ def cluster(incidents, log=None, preserve_ids=None):
                 continue
             if urls[a] & urls[b]: reason = 'same URL'
             elif refs[a] & refs[b]: reason = 'police ref ' + ','.join(refs[a] & refs[b])
-            elif shared and gap <= 30 and (sim >= 0.12 or same_cat):
+            elif pub[a] == pub[b] and ia.get('category') != ib.get('category'):
+                continue                                                    # same desk, different offence
+            elif shared and gap <= 30 and same_cat and (sim >= 0.12 or same_place) and not qty_conflict(ia, ib):
                 reason = f'name: {", ".join(sorted(shared))} (sim {sim:.2f})'
             elif conflict:
                 continue
@@ -348,11 +384,11 @@ def cluster(incidents, log=None, preserve_ids=None):
                 reason = f'titled name: {", ".join(sorted((weak[a] | names[a]) & (weak[b] | names[b])))} (sim {sim:.2f})'
             elif surs[a] & surs[b] and not (names[a] and names[b]) and gap <= 3 and sim >= 0.30 and loose_place:
                 reason = f'surname: {", ".join(sorted(surs[a] & surs[b]))} (sim {sim:.2f})'
-            elif gap <= 14 and sim >= 0.50 and (loose_place or sim >= 0.62):
+            elif gap <= 14 and sim >= 0.50 and not place_conflict and (loose_place or sim >= 0.72) and not qty_conflict(ia, ib):
                 reason = f'text sim {sim:.2f}'
-            elif gap <= 3 and same_cat and same_place and sim >= 0.30:
+            elif gap <= 3 and same_cat and same_place and sim >= 0.30 and not qty_conflict(ia, ib):
                 reason = f'same place+offence, sim {sim:.2f}'
-            elif gap <= 3 and same_cat and loose_place and sim >= 0.40:
+            elif gap <= 3 and same_cat and same_region and not place_conflict and sim >= 0.55 and not qty_conflict(ia, ib):
                 reason = f'same region+offence, sim {sim:.2f}'
             # Clips stay separate chronological entries. Incremental runs also refuse to
             # fuzzy-merge into a row that is already in the archive.

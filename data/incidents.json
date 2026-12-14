@@ -481,7 +481,12 @@
      "title": "Video posted by London & UK Street News (@CrimeLdn) on X, 2026-12-13",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video; syndication tweet-result mediaDetails type=video)"
+     "embed_check": "media: video (X API v2 media.type=video; syndication tweet-result mediaDetails type=video)",
+     "provider": "x",
+     "duration_s": 229,
+     "poster": "media/posters/d6c47a6deab4dd06.webp",
+     "poster_w": 640,
+     "poster_h": 806
     }
    ],
    "stage_tag": "Convicted",
@@ -756,7 +761,12 @@
      "title": "Video posted by UB1UB2 West London (Southall) (@UB1UB2) on X, 2026-12-13",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video; syndication tweet-result mediaDetails type=video)"
+     "embed_check": "media: video (X API v2 media.type=video; syndication tweet-result mediaDetails type=video)",
+     "provider": "x",
+     "duration_s": 15,
+     "poster": "media/posters/29804318b9f4cb79.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Fresh",
@@ -844,7 +854,12 @@
      "title": "Video posted by London & UK Street News (@CrimeLdn) on X, 2026-12-13",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video; syndication tweet-result mediaDetails type=video)"
+     "embed_check": "media: video (X API v2 media.type=video; syndication tweet-result mediaDetails type=video)",
+     "provider": "x",
+     "duration_s": 6,
+     "poster": "media/posters/ca10bc7f98705ad8.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Breaking",
@@ -993,7 +1008,12 @@
      "title": "Video posted by London & UK Street News (@CrimeLdn) on X, 2026-12-13",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video; syndication tweet-result mediaDetails type=video)"
+     "embed_check": "media: video (X API v2 media.type=video; syndication tweet-result mediaDetails type=video)",
+     "provider": "x",
+     "duration_s": 29,
+     "poster": "media/posters/02ed09500c89d92e.webp",
+     "poster_w": 640,
+     "poster_h": 640
     }
    ],
    "stage_tag": "Convicted",
@@ -1169,7 +1189,12 @@
      "title": "Video posted by UB1UB2 West London (Southall) (@UB1UB2) on X, 2026-12-13",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video; syndication tweet-result mediaDetails type=video)"
+     "embed_check": "media: video (X API v2 media.type=video; syndication tweet-result mediaDetails type=video)",
+     "provider": "x",
+     "duration_s": 17,
+     "poster": "media/posters/f05b2175f66f5302.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Fresh",
@@ -1218,7 +1243,12 @@
      "title": "Video posted by London & UK Street News (@CrimeLdn) on X, 2026-12-13",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video; syndication tweet-result mediaDetails type=video)"
+     "embed_check": "media: video (X API v2 media.type=video; syndication tweet-result mediaDetails type=video)",
+     "provider": "x",
+     "duration_s": 14,
+     "poster": "media/posters/f0f28d3b059b3275.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Fresh",
@@ -1432,7 +1462,12 @@
      "title": "Video posted by London & UK Street News (@CrimeLdn) on X, 2026-12-12",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video; syndication tweet-result mediaDetails type=video)"
+     "embed_check": "media: video (X API v2 media.type=video; syndication tweet-result mediaDetails type=video)",
+     "provider": "x",
+     "duration_s": 64,
+     "poster": "media/posters/b13f18dccfafa353.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Fresh",
@@ -1646,7 +1681,12 @@
      "title": "Video posted by Yapp (@YappAppLtd) on X, 2026-12-12",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video; audit_videos.x_has_video syndication check passed)"
+     "embed_check": "media: video (X API v2 media.type=video; audit_videos.x_has_video syndication check passed)",
+     "provider": "x",
+     "duration_s": 6,
+     "poster": "media/posters/2809b2d317bd0707.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Fresh",
@@ -1728,7 +1768,12 @@
      "title": "Video posted by LBC (@LBC) on X, 2026-12-12",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video; audit_videos.x_has_video syndication check passed)"
+     "embed_check": "media: video (X API v2 media.type=video; audit_videos.x_has_video syndication check passed)",
+     "provider": "x",
+     "duration_s": 64,
+     "poster": "media/posters/0c3678411596946e.webp",
+     "poster_w": 640,
+     "poster_h": 640
     }
    ],
    "stage_tag": "Breaking",
@@ -1908,7 +1953,12 @@
      "title": "Video posted by London & UK Street News (@CrimeLdn) on X, 2026-12-12",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video; audit_videos.x_has_video syndication check passed)"
+     "embed_check": "media: video (X API v2 media.type=video; audit_videos.x_has_video syndication check passed)",
+     "provider": "x",
+     "duration_s": 63,
+     "poster": "media/posters/b9fcc6cd4370ddc3.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Convicted",
@@ -2263,7 +2313,12 @@
      "title": "Video posted by Yapp (@YappAppLtd) on X, 2026-12-11",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video; audit_videos.x_has_video syndication check passed)"
+     "embed_check": "media: video (X API v2 media.type=video; audit_videos.x_has_video syndication check passed)",
+     "provider": "x",
+     "duration_s": 6,
+     "poster": "media/posters/52c072da11c0595b.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Fresh",
@@ -2381,7 +2436,12 @@
      "title": "Video posted by London Streets (@LondonStreetsGB) on X, 2026-12-11",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video; audit_videos.x_has_video syndication check passed)"
+     "embed_check": "media: video (X API v2 media.type=video; audit_videos.x_has_video syndication check passed)",
+     "provider": "x",
+     "duration_s": 32,
+     "poster": "media/posters/99450e4860e74be0.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Charged",
@@ -2429,7 +2489,12 @@
      "title": "Video posted by UB1UB2 West London (Southall) (@UB1UB2) on X, 2026-12-11",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 22,
+     "poster": "media/posters/a281cf898974574b.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Fresh",
@@ -2590,7 +2655,12 @@
      "title": "Video posted by Not Guilty TV (@Notguiltytv) on X, 2026-12-11",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video; audit_videos.x_has_video syndication check passed)"
+     "embed_check": "media: video (X API v2 media.type=video; audit_videos.x_has_video syndication check passed)",
+     "provider": "x",
+     "duration_s": 37,
+     "poster": "media/posters/5bb68cee31e9437a.webp",
+     "poster_w": 640,
+     "poster_h": 356
     }
    ],
    "stage_tag": "Convicted",
@@ -2734,7 +2804,12 @@
      "title": "Video posted by Yapp (@YappAppLtd) on X, 2026-12-11",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 6,
+     "poster": "media/posters/83ec3b92b2e60f38.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Breaking",
@@ -2859,7 +2934,11 @@
      "title": "Metropolitan Police footage: officers find the vans (11 Dec 2026)",
      "embeddable": true,
      "embed_type": "iframe",
-     "embed_check": "frameable HTTP 200"
+     "embed_check": "frameable HTTP 200",
+     "provider": "mynewsdesk",
+     "poster": "media/posters/a346a20571be0609.webp",
+     "poster_w": 640,
+     "poster_h": 360
     },
     {
      "platform": "met_newsroom",
@@ -2868,7 +2947,11 @@
      "title": "Metropolitan Police footage: Roberts buying tools (11 Dec 2026)",
      "embeddable": true,
      "embed_type": "iframe",
-     "embed_check": "frameable HTTP 200"
+     "embed_check": "frameable HTTP 200",
+     "provider": "mynewsdesk",
+     "poster": "media/posters/35140e3ed01e92a6.webp",
+     "poster_w": 640,
+     "poster_h": 360
     }
    ],
    "verification_tier": "tier1_official",
@@ -2919,7 +3002,12 @@
      "title": "Video posted by E X X ➠A L E R T S (@ExxAlerts) on X, 2026-12-11",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 58,
+     "poster": "media/posters/7652d8c740a2c9f7.webp",
+     "poster_w": 640,
+     "poster_h": 360
     }
    ],
    "stage_tag": "Fresh",
@@ -3015,7 +3103,12 @@
      "title": "Video posted by UB1UB2 West London (Southall) (@UB1UB2) on X, 2026-12-11",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 38,
+     "poster": "media/posters/dc72553253f4202f.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Fresh",
@@ -3197,7 +3290,12 @@
      "title": "Video posted by Donna Louise (@DonnaLouise1212) on X, 2026-12-11",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 155,
+     "poster": "media/posters/8dc576a9e44777fd.webp",
+     "poster_w": 640,
+     "poster_h": 360
     }
    ],
    "stage_tag": "Convicted",
@@ -3338,7 +3436,12 @@
      "title": "Video posted by Yapp (@YappAppLtd) on X, 2026-12-11",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video; audit_videos.x_has_video syndication check passed)"
+     "embed_check": "media: video (X API v2 media.type=video; audit_videos.x_has_video syndication check passed)",
+     "provider": "x",
+     "duration_s": 12,
+     "poster": "media/posters/f4b12e06a8087a02.webp",
+     "poster_w": 640,
+     "poster_h": 360
     }
    ],
    "stage_tag": "Fresh",
@@ -3421,7 +3524,12 @@
      "title": "Video posted by Yapp (@YappAppLtd) on X, 2026-12-11",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video; audit_videos.x_has_video syndication check passed)"
+     "embed_check": "media: video (X API v2 media.type=video; audit_videos.x_has_video syndication check passed)",
+     "provider": "x",
+     "duration_s": 12,
+     "poster": "media/posters/a93202f1ba57cf88.webp",
+     "poster_w": 640,
+     "poster_h": 360
     }
    ],
    "stage_tag": "Fresh",
@@ -3536,7 +3644,12 @@
      "title": "Video posted by S Devine (@scottApoint) on X, 2026-12-11",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video; audit_videos.x_has_video syndication check passed)"
+     "embed_check": "media: video (X API v2 media.type=video; audit_videos.x_has_video syndication check passed)",
+     "provider": "x",
+     "duration_s": 36,
+     "poster": "media/posters/a0e44335b381e95f.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Fresh",
@@ -3950,7 +4063,12 @@
      "title": "Video posted by Sovereign Media (@sov_media) on X, 2026-12-11",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 28,
+     "poster": "media/posters/48b2c6818236d429.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Fresh",
@@ -4032,7 +4150,12 @@
      "title": "Video posted by Not Guilty TV (@Notguiltytv) on X, 2026-12-11",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video; audit_videos.x_has_video syndication check passed)"
+     "embed_check": "media: video (X API v2 media.type=video; audit_videos.x_has_video syndication check passed)",
+     "provider": "x",
+     "duration_s": 67,
+     "poster": "media/posters/51be3b769a61ce43.webp",
+     "poster_w": 640,
+     "poster_h": 360
     }
    ],
    "stage_tag": "Convicted",
@@ -4124,7 +4247,12 @@
      "title": "Video posted by Crown Prosecution Service (@CPSUK) on X, 2026-12-11",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 22,
+     "poster": "media/posters/e4802c1d6379ed66.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Convicted",
@@ -4679,7 +4807,12 @@
      "title": "Video posted by Kurrgas (@kurrgas) on X, 2026-12-10",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 28,
+     "poster": "media/posters/d0ea64592afdc48e.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Fresh",
@@ -4915,7 +5048,12 @@
      "title": "Video posted by UB1UB2 West London (Southall) (@UB1UB2) on X, 2026-12-10",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 22,
+     "poster": "media/posters/6fcffb6d3933a03f.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Fresh",
@@ -5032,7 +5170,12 @@
      "title": "Video posted by 🥊 Face Off (@DailyFaceOffs1) on X, 2026-12-10",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 15,
+     "poster": "media/posters/4e9a196f0af32722.webp",
+     "poster_w": 640,
+     "poster_h": 888
     }
    ],
    "stage_tag": "Fresh",
@@ -5143,7 +5286,12 @@
      "title": "Video posted by Restore Britain Oldham (@RestoreOldham) on X, 2026-12-10",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 211,
+     "poster": "media/posters/07114f841b1e46c1.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Fresh",
@@ -5296,7 +5444,12 @@
      "title": "Video posted by Glasgow Times (@Glasgow_Times) on X, 2026-12-10",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 69,
+     "poster": "media/posters/dcd22631c1de54d2.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Fresh",
@@ -5344,7 +5497,12 @@
      "title": "Video posted by Allegiance Pledger 🇺🇸 (@burntoast317) on X, 2026-12-10",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 80,
+     "poster": "media/posters/3629152a8e3bb658.webp",
+     "poster_w": 640,
+     "poster_h": 1248
     }
    ],
    "stage_tag": "Fresh",
@@ -5504,7 +5662,12 @@
      "title": "Video posted by Nova Intel (@intel_nova) on X, 2026-12-10",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 24,
+     "poster": "media/posters/6169032c04e71275.webp",
+     "poster_w": 640,
+     "poster_h": 592
     }
    ],
    "stage_tag": "Fresh",
@@ -5654,7 +5817,12 @@
      "title": "Video posted by British Shitholes (@britishshithole) on X, 2026-12-10",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 31,
+     "poster": "media/posters/6126275f887990c2.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Fresh",
@@ -5828,7 +5996,12 @@
      "title": "Video posted by Abbasi  (@MohammedAbbasi) on X, 2026-12-10",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 19,
+     "poster": "media/posters/4a5e78709bf9e8bd.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Fresh",
@@ -6038,7 +6211,12 @@
      "title": "Video posted by Not Guilty TV (@Notguiltytv) on X, 2026-12-10",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 91,
+     "poster": "media/posters/bfe5c307fe3741c2.webp",
+     "poster_w": 640,
+     "poster_h": 360
     }
    ],
    "stage_tag": "Convicted",
@@ -6619,7 +6797,12 @@
      "title": "Video posted by London Streets (@LondonStreetsGB) on X, 2026-12-09",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 33,
+     "poster": "media/posters/3a4a4d3e0a878259.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Fresh",
@@ -6727,7 +6910,12 @@
      "title": "Video posted by Rafan The Road Runner (@Losrafascartel1) on X, 2026-12-09",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 158,
+     "poster": "media/posters/83e3fd74da9469b1.webp",
+     "poster_w": 640,
+     "poster_h": 1402
     }
    ],
    "stage_tag": "Fresh",
@@ -6895,7 +7083,12 @@
      "title": "Video posted by Daily Express (@Daily_Express) on X, 2026-12-09",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 51,
+     "poster": "media/posters/e1d250c5e6fb6f40.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Fresh",
@@ -6944,7 +7137,12 @@
      "title": "Video posted by BBC London (@BBCLondonNews) on X, 2026-12-09",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 11,
+     "poster": "media/posters/0c217eaf093e29b0.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Appeal",
@@ -7060,7 +7258,12 @@
      "title": "Video posted by British Shitholes (@britishshithole) on X, 2026-12-09",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 25,
+     "poster": "media/posters/0eb30a83d6bae55a.webp",
+     "poster_w": 640,
+     "poster_h": 1126
     }
    ],
    "stage_tag": "Fresh",
@@ -7539,7 +7742,12 @@
      "title": "Video posted by Floki (@0x_Brandon1) on X, 2026-12-09",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 289,
+     "poster": "media/posters/2c03f303e18c6b1c.webp",
+     "poster_w": 640,
+     "poster_h": 360
     }
    ],
    "stage_tag": "Fresh",
@@ -8358,7 +8566,12 @@
      "title": "Video posted by UB1UB2 West London (Southall) (@UB1UB2) on X, 2026-12-07",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 14,
+     "poster": "media/posters/092251fa948fbf02.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Fresh",
@@ -8492,7 +8705,11 @@
      "title": "Metropolitan Police: Streatham attempted kidnap CCTV (released 11 Dec 2026)",
      "embeddable": true,
      "embed_type": "iframe",
-     "embed_check": "frameable HTTP 200"
+     "embed_check": "frameable HTTP 200",
+     "provider": "mynewsdesk",
+     "poster": "media/posters/40c77e415c6d890b.webp",
+     "poster_w": 640,
+     "poster_h": 360
     },
     {
      "platform": "x",
@@ -8501,7 +8718,12 @@
      "title": "LBC on X: CCTV footage of the moment a man attempted to abduct a three-year-old girl in Streatham (11 Dec 2026)",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video"
+     "embed_check": "media: video",
+     "provider": "x",
+     "duration_s": 20,
+     "poster": "media/posters/b743330b988c11df.webp",
+     "poster_w": 640,
+     "poster_h": 640
     },
     {
      "platform": "x",
@@ -8510,7 +8732,9 @@
      "title": "LBC on X: Watch the shocking moment a man tries to abduct three-year-old girl (11 Dec 2026)",
      "embeddable": false,
      "embed_type": "link",
-     "embed_check": "media: none"
+     "embed_check": "media: none",
+     "provider": "x",
+     "unavailable": true
     },
     {
      "platform": "news",
@@ -8565,7 +8789,12 @@
      "title": "Video posted by British Shitholes (@britishshithole) on X, 2026-12-07",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 67,
+     "poster": "media/posters/bcdd29b6cab510fd.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Fresh",
@@ -8614,7 +8843,12 @@
      "title": "Video posted by UB1UB2 West London (Southall) (@UB1UB2) on X, 2026-12-07",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 23,
+     "poster": "media/posters/8dc1f544b11203ce.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Fresh",
@@ -8787,7 +9021,12 @@
      "title": "Video posted by DJE MEDIA (@DJEMEDIA_) on X, 2026-12-06",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 189,
+     "poster": "media/posters/e7fb566afb91a63a.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Fresh",
@@ -8865,7 +9104,12 @@
      "title": "Video posted by UB1UB2 West London (Southall) (@UB1UB2) on X, 2026-12-05",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 99,
+     "poster": "media/posters/f25ed2d33f053097.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Fresh",
@@ -8914,7 +9158,12 @@
      "title": "Video posted by UB1UB2 West London (Southall) (@UB1UB2) on X, 2026-12-05",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 24,
+     "poster": "media/posters/afdc321326cc94d4.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Fresh",
@@ -8963,7 +9212,12 @@
      "title": "Video posted by SEATTLESUBMISSIONS (@SEATTLESUBMISS) on X, 2026-12-05",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 50,
+     "poster": "media/posters/54532acb5d2bb8ca.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Fresh",
@@ -9012,7 +9266,12 @@
      "title": "Video posted by Allen Hampton (@Hamp_Allen) on X, 2026-12-05",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 20,
+     "poster": "media/posters/dffd65b35c4ae711.webp",
+     "poster_w": 640,
+     "poster_h": 1260
     }
    ],
    "stage_tag": "Fresh",
@@ -9060,7 +9319,12 @@
      "title": "Video posted by ZeRaM.ink base.eth (@i_zeram) on X, 2026-12-05",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 15,
+     "poster": "media/posters/7b2074f854eedb4f.webp",
+     "poster_w": 640,
+     "poster_h": 360
     }
    ],
    "stage_tag": "Fresh",
@@ -9109,7 +9373,12 @@
      "title": "Video posted by UB1UB2 West London (Southall) (@UB1UB2) on X, 2026-12-05",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 16,
+     "poster": "media/posters/ad6e551f6befea02.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Fresh",
@@ -9158,7 +9427,12 @@
      "title": "Video posted by UB1UB2 West London (Southall) (@UB1UB2) on X, 2026-12-05",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 13,
+     "poster": "media/posters/c65f332184f74ea6.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Fresh",
@@ -9207,7 +9481,12 @@
      "title": "Video posted by 5Pillars (@5Pillarsuk) on X, 2026-12-05",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 10,
+     "poster": "media/posters/f9d3d50c85e08d22.webp",
+     "poster_w": 640,
+     "poster_h": 1148
     }
    ],
    "stage_tag": "Fresh",
@@ -9296,7 +9575,12 @@
      "title": "Video posted by London & UK Street News (@CrimeLdn) on X, 2026-12-04",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 22,
+     "poster": "media/posters/35c87651e991eb71.webp",
+     "poster_w": 640,
+     "poster_h": 1128
     }
    ],
    "stage_tag": "Fresh",
@@ -9460,7 +9744,12 @@
      "title": "Video posted by London Streets (@LondonStreetsGB) on X, 2026-12-04",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 31,
+     "poster": "media/posters/f48e09f2302f6390.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Fresh",
@@ -9509,7 +9798,12 @@
      "title": "Video posted by Marguerite Celestine Rothwell (@Marguerite32352) on X, 2026-12-04",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 42,
+     "poster": "media/posters/a28d2cfe0d473134.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Fresh",
@@ -9681,7 +9975,12 @@
      "title": "Video posted by The Nationalist GB (@TheNatGB) on X, 2026-12-04",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 58,
+     "poster": "media/posters/955348e77f8aa2a4.webp",
+     "poster_w": 640,
+     "poster_h": 1040
     }
    ],
    "stage_tag": "Fresh",
@@ -9763,7 +10062,12 @@
      "title": "Video posted by London Streets (@LondonStreetsGB) on X, 2026-12-04",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 33,
+     "poster": "media/posters/42ad508b22d45f50.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Appeal",
@@ -9842,7 +10146,12 @@
      "title": "Video posted by Crime Scene Images London (@csi_london) on X, 2026-12-03",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 9,
+     "poster": "media/posters/694b360f3517dd47.webp",
+     "poster_w": 640,
+     "poster_h": 426
     }
    ],
    "stage_tag": "Breaking",
@@ -9891,7 +10200,12 @@
      "title": "Video posted by Not Guilty TV (@Notguiltytv) on X, 2026-12-03",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 61,
+     "poster": "media/posters/0ec6c997cd2df0e8.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Fresh",
@@ -9999,7 +10313,12 @@
      "title": "Video posted by Not Guilty TV (@Notguiltytv) on X, 2026-12-03",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 74,
+     "poster": "media/posters/1861225bc615ec3a.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Convicted",
@@ -10047,7 +10366,12 @@
      "title": "Video posted by Brandon 🇵🇸 (@Brandons__1) on X, 2026-12-03",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 178,
+     "poster": "media/posters/6b5f0f52188f3962.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Fresh",
@@ -10184,7 +10508,12 @@
      "title": "Video posted by The Nationalist GB (@TheNatGB) on X, 2026-12-02",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 82,
+     "poster": "media/posters/cb35e4ddfeb19456.webp",
+     "poster_w": 640,
+     "poster_h": 714
     }
    ],
    "stage_tag": "Fresh",
@@ -10265,7 +10594,12 @@
      "title": "Video posted by Knight Templar (@PeopleWaker) on X, 2026-12-01",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 57,
+     "poster": "media/posters/3aabcce9f3cfd0a2.webp",
+     "poster_w": 640,
+     "poster_h": 1062
     }
    ],
    "stage_tag": "Fresh",
@@ -10314,7 +10648,12 @@
      "title": "Video posted by Cruizinc (@Cruizincc) on X, 2026-12-01",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 127,
+     "poster": "media/posters/f768eb0219075e0e.webp",
+     "poster_w": 640,
+     "poster_h": 800
     }
    ],
    "stage_tag": "Fresh",
@@ -10388,7 +10727,12 @@
      "title": "Video posted by Yapp (@YappAppLtd) on X, 2026-11-30",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 12,
+     "poster": "media/posters/0426cb9655d08b07.webp",
+     "poster_w": 640,
+     "poster_h": 1134
     }
    ],
    "stage_tag": "Fresh",
@@ -10437,7 +10781,12 @@
      "title": "Video posted by CopMotion (@_MrSteal_YoGirl) on X, 2026-11-30",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 62,
+     "poster": "media/posters/20a7a7e0b6e8a4af.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Fresh",
@@ -10515,7 +10864,12 @@
      "title": "Video posted by London Streets (@LondonStreetsGB) on X, 2026-11-29",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 27,
+     "poster": "media/posters/70773f156cfc7456.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Fresh",
@@ -10564,7 +10918,12 @@
      "title": "Video posted by Kurrgas (@kurrgas) on X, 2026-11-29",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 2,
+     "poster": "media/posters/51410455dcd50678.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Fresh",
@@ -10613,7 +10972,12 @@
      "title": "Video posted by London Streets (@LondonStreetsGB) on X, 2026-11-29",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 30,
+     "poster": "media/posters/0a9a85e25bf029bf.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Appeal",
@@ -10662,7 +11026,12 @@
      "title": "Video posted by London & UK Street News (@CrimeLdn) on X, 2026-11-28",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 62,
+     "poster": "media/posters/b8ece31958c999f5.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Fresh",
@@ -10710,7 +11079,12 @@
      "title": "Video posted by London Streets (@LondonStreetsGB) on X, 2026-11-27",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 27,
+     "poster": "media/posters/cf31fede4af9702b.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Fresh",
@@ -10788,7 +11162,12 @@
      "title": "Video posted by Crime Scene Images London (@csi_london) on X, 2026-11-27",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 9,
+     "poster": "media/posters/43cc60fbee0ddc6a.webp",
+     "poster_w": 640,
+     "poster_h": 426
     }
    ],
    "stage_tag": "Fresh",
@@ -10837,7 +11216,12 @@
      "title": "Video posted by British Shitholes (@britishshithole) on X, 2026-11-27",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 69,
+     "poster": "media/posters/bc730e9e38b3876a.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Fresh",
@@ -10919,7 +11303,12 @@
      "title": "Video posted by corinne alexandra molyneux (@corinneale23107) on X, 2026-11-26",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 23,
+     "poster": "media/posters/9af9d3e7cb69427a.webp",
+     "poster_w": 640,
+     "poster_h": 1136
     }
    ],
    "stage_tag": "Fresh",
@@ -10968,7 +11357,12 @@
      "title": "Video posted by London & UK Street News (@CrimeLdn) on X, 2026-11-26",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 43,
+     "poster": "media/posters/913cfb05d28e7cbf.webp",
+     "poster_w": 640,
+     "poster_h": 338
     }
    ],
    "stage_tag": "Fresh",
@@ -11049,7 +11443,12 @@
      "title": "Video posted by Allegiance Pledger 🇺🇸 (@burntoast317) on X, 2026-11-26",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 33,
+     "poster": "media/posters/583334ed8aa775e7.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Fresh",
@@ -11129,7 +11528,12 @@
      "title": "Video posted by London & UK Street News (@CrimeLdn) on X, 2026-11-24",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 17,
+     "poster": "media/posters/df7995fdbed493d5.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Fresh",
@@ -11178,7 +11582,12 @@
      "title": "Video posted by WasAcop (@WasAcop) on X, 2026-11-24",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 53,
+     "poster": "media/posters/7bd634c8d142c6d3.webp",
+     "poster_w": 640,
+     "poster_h": 360
     }
    ],
    "stage_tag": "Fresh",
@@ -11226,7 +11635,12 @@
      "title": "Video posted by London & UK Street News (@CrimeLdn) on X, 2026-11-23",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 78,
+     "poster": "media/posters/abe6ab007d94f17d.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Fresh",
@@ -11336,7 +11750,12 @@
      "title": "Video posted by welshman (@welshmaan) on X, 2026-11-21",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 27,
+     "poster": "media/posters/eebdf8dc0b72671a.webp",
+     "poster_w": 640,
+     "poster_h": 1136
     }
    ],
    "stage_tag": "Charged",
@@ -11384,7 +11803,12 @@
      "title": "Video posted by London & UK Street News (@CrimeLdn) on X, 2026-11-20",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 4,
+     "poster": "media/posters/667c91908e7a3aa4.webp",
+     "poster_w": 640,
+     "poster_h": 1148
     }
    ],
    "stage_tag": "Fresh",
@@ -11464,7 +11888,12 @@
      "title": "Video posted by London & UK Street News (@CrimeLdn) on X, 2026-11-20",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 12,
+     "poster": "media/posters/80d46e48b6f77d6f.webp",
+     "poster_w": 640,
+     "poster_h": 726
     }
    ],
    "stage_tag": "Fresh",
@@ -11695,7 +12124,12 @@
      "title": "Video posted by Crime Scene Images London (@csi_london) on X, 2026-11-17",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 323,
+     "poster": "media/posters/0ebc0b5c1dbeeb9e.webp",
+     "poster_w": 640,
+     "poster_h": 360
     }
    ],
    "stage_tag": "Fresh",
@@ -11744,7 +12178,12 @@
      "title": "Video posted by The Independent (@Independent) on X, 2026-11-17",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 106,
+     "poster": "media/posters/d8e94935d8d81c61.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Fresh",
@@ -11792,7 +12231,12 @@
      "title": "Video posted by Furkan Gözükara (@FurkanGozukara) on X, 2026-11-15",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 44,
+     "poster": "media/posters/88e75ff97dc57ca7.webp",
+     "poster_w": 640,
+     "poster_h": 466
     }
    ],
    "stage_tag": "Fresh",
@@ -11841,7 +12285,12 @@
      "title": "Video posted by Crime Scene Images London (@csi_london) on X, 2026-11-14",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 39,
+     "poster": "media/posters/75ffc78d1da72bb5.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Fresh",
@@ -12043,7 +12492,12 @@
      "title": "Video posted by World Wide Leak (@leaklive1) on X, 2026-11-11",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 54,
+     "poster": "media/posters/492f7d01042c8853.webp",
+     "poster_w": 640,
+     "poster_h": 360
     }
    ],
    "stage_tag": "Fresh",
@@ -12092,7 +12546,12 @@
      "title": "Video posted by London Streets (@LondonStreetsGB) on X, 2026-11-10",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 21,
+     "poster": "media/posters/247fc52ee23cac80.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Appeal",
@@ -12292,7 +12751,12 @@
      "title": "Video posted by Raymond (@Raymond82310289) on X, 2026-11-03",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 116,
+     "poster": "media/posters/d4f74071cc25aebe.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Fresh",
@@ -12435,7 +12899,12 @@
      "title": "Video posted by The Patriots Voice 🏴󠁧󠁢󠁥󠁮󠁧󠁿 🇬🇧 (@Proudofthisland) on X, 2026-11-01",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 8,
+     "poster": "media/posters/f0dc8d2119f473ab.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Fresh",
@@ -12543,7 +13012,12 @@
      "title": "Video posted by Greatest Hits Radio Sussex & Kent News (@GHRSussexKent) on X, 2026-10-29",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 50,
+     "poster": "media/posters/c1a470b73d3ad4cf.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Fresh",
@@ -12621,7 +13095,12 @@
      "title": "Video posted by ClippinYou (@ClippinYou) on X, 2026-10-28",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 10,
+     "poster": "media/posters/74d7a3c2f4ffee6d.webp",
+     "poster_w": 640,
+     "poster_h": 640
     }
    ],
    "stage_tag": "Fresh",
@@ -12822,7 +13301,12 @@
      "title": "Video posted by SubX.News® (@SubxNews) on X, 2026-10-25",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 65,
+     "poster": "media/posters/bc86f0310ab77519.webp",
+     "poster_w": 640,
+     "poster_h": 800
     }
    ],
    "stage_tag": "Fresh",
@@ -12871,7 +13355,12 @@
      "title": "Video posted by UK Cop Humour (@UKCopHumour) on X, 2026-10-25",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 15,
+     "poster": "media/posters/18268293d0ba96a9.webp",
+     "poster_w": 640,
+     "poster_h": 640
     }
    ],
    "stage_tag": "Fresh",
@@ -12920,7 +13409,12 @@
      "title": "Video posted by Not Guilty TV (@Notguiltytv) on X, 2026-10-25",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 95,
+     "poster": "media/posters/ffb67317ad373141.webp",
+     "poster_w": 640,
+     "poster_h": 908
     }
    ],
    "stage_tag": "Fresh",
@@ -12968,7 +13462,12 @@
      "title": "Video posted by Street Crime UK (@StreetCrimeUK) on X, 2026-10-24",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 17,
+     "poster": "media/posters/6ef888294f881efa.webp",
+     "poster_w": 640,
+     "poster_h": 360
     }
    ],
    "stage_tag": "Appeal",
@@ -13017,7 +13516,12 @@
      "title": "Video posted by Street Crime UK (@StreetCrimeUK) on X, 2026-10-24",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 32,
+     "poster": "media/posters/181daac6cde104cc.webp",
+     "poster_w": 640,
+     "poster_h": 360
     }
    ],
    "stage_tag": "Appeal",
@@ -13098,7 +13602,12 @@
      "title": "Video posted by Street Crime UK (@StreetCrimeUK) on X, 2026-10-23",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 25,
+     "poster": "media/posters/ff3c09e1497838a5.webp",
+     "poster_w": 640,
+     "poster_h": 358
     }
    ],
    "stage_tag": "Fresh",
@@ -13146,7 +13655,12 @@
      "title": "Video posted by Street Crime UK (@StreetCrimeUK) on X, 2026-10-23",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 6,
+     "poster": "media/posters/9cb3f73f42a0c1ee.webp",
+     "poster_w": 640,
+     "poster_h": 360
     }
    ],
    "stage_tag": "Fresh",
@@ -13285,7 +13799,12 @@
      "title": "Video posted by Street Crime UK (@StreetCrimeUK) on X, 2026-10-22",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 44,
+     "poster": "media/posters/ca8a70ec67d1599f.webp",
+     "poster_w": 640,
+     "poster_h": 360
     }
    ],
    "stage_tag": "Fresh",
@@ -13334,7 +13853,12 @@
      "title": "Video posted by Street Crime UK (@StreetCrimeUK) on X, 2026-10-22",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 48,
+     "poster": "media/posters/ba9f1ee6305e8827.webp",
+     "poster_w": 640,
+     "poster_h": 360
     }
    ],
    "stage_tag": "Fresh",
@@ -13413,7 +13937,12 @@
      "title": "Video posted by Street Crime UK (@StreetCrimeUK) on X, 2026-10-22",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 46,
+     "poster": "media/posters/62066a6b4a346672.webp",
+     "poster_w": 640,
+     "poster_h": 360
     }
    ],
    "stage_tag": "Appeal",
@@ -13462,7 +13991,12 @@
      "title": "Video posted by Street Crime UK (@StreetCrimeUK) on X, 2026-10-21",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 23,
+     "poster": "media/posters/283f50fe511e5873.webp",
+     "poster_w": 640,
+     "poster_h": 384
     }
    ],
    "stage_tag": "Fresh",
@@ -13511,7 +14045,12 @@
      "title": "Video posted by Street Crime UK (@StreetCrimeUK) on X, 2026-10-21",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 26,
+     "poster": "media/posters/534f0ec9ead79bcb.webp",
+     "poster_w": 640,
+     "poster_h": 360
     }
    ],
    "stage_tag": "Fresh",
@@ -13560,7 +14099,12 @@
      "title": "Video posted by BritMatters 🇬🇧 (@britmatters) on X, 2026-10-21",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 118,
+     "poster": "media/posters/3b038c532c5c7079.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Fresh",
@@ -13609,7 +14153,12 @@
      "title": "Video posted by British Transport Police (@BTP) on X, 2026-10-21",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 33,
+     "poster": "media/posters/2490049ef8ec5bc8.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Convicted",
@@ -13718,7 +14267,12 @@
      "title": "Video posted by The Telegraph (@Telegraph) on X, 2026-10-20",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 16,
+     "poster": "media/posters/c16d637b5e182f08.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Fresh",
@@ -13856,7 +14410,12 @@
      "title": "Video posted by London Streets (@LondonStreetsGB) on X, 2026-10-19",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 31,
+     "poster": "media/posters/366d41b93794973a.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Fresh",
@@ -13904,7 +14463,12 @@
      "title": "Video posted by Street Crime UK (@StreetCrimeUK) on X, 2026-10-18",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 65,
+     "poster": "media/posters/0d1cae68c3913bfa.webp",
+     "poster_w": 640,
+     "poster_h": 360
     }
    ],
    "stage_tag": "Fresh",
@@ -13952,7 +14516,12 @@
      "title": "Video posted by UK Dispatch (@UKDispatch_) on X, 2026-10-18",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 11,
+     "poster": "media/posters/22b8920947f34a98.webp",
+     "poster_w": 640,
+     "poster_h": 784
     }
    ],
    "stage_tag": "Fresh",
@@ -14001,7 +14570,12 @@
      "title": "Video posted by Ligma News (@LigmaInstitute) on X, 2026-10-18",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 35,
+     "poster": "media/posters/8e5c6ca66b477aca.webp",
+     "poster_w": 640,
+     "poster_h": 1204
     }
    ],
    "stage_tag": "Fresh",
@@ -14050,7 +14624,12 @@
      "title": "Video posted by Zonjy (@zonjy_) on X, 2026-10-17",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 24,
+     "poster": "media/posters/4613d5ad5b6a5c2c.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Fresh",
@@ -14098,7 +14677,12 @@
      "title": "Video posted by Zonjy (@zonjy_) on X, 2026-10-16",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video (X API v2 media.type=video)"
+     "embed_check": "media: video (X API v2 media.type=video)",
+     "provider": "x",
+     "duration_s": 60,
+     "poster": "media/posters/9cef0a892d371791.webp",
+     "poster_w": 640,
+     "poster_h": 360
     }
    ],
    "stage_tag": "Fresh",
@@ -14268,7 +14852,12 @@
      "title": "Video posted by Merseyside Police (@MerseyPolice) on X, 2026-10-13",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video"
+     "embed_check": "media: video",
+     "provider": "x",
+     "duration_s": 61,
+     "poster": "media/posters/47b34c879abe30f6.webp",
+     "poster_w": 640,
+     "poster_h": 360
     }
    ],
    "prosecution_status": "no_prosecution_known_at_post_date",
@@ -14314,7 +14903,12 @@
      "title": "Video posted by British Transport Police (@BTP) on X, 2026-10-12",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video"
+     "embed_check": "media: video",
+     "provider": "x",
+     "duration_s": 52,
+     "poster": "media/posters/9c18b6f079c4273a.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Convicted",
@@ -14420,7 +15014,12 @@
      "title": "Video posted by Merseyside Police (@MerseyPolice) on X, 2026-10-12",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video"
+     "embed_check": "media: video",
+     "provider": "x",
+     "duration_s": 25,
+     "poster": "media/posters/b88de2c93d21b0e0.webp",
+     "poster_w": 640,
+     "poster_h": 360
     }
    ],
    "prosecution_status": "no_prosecution_known_at_post_date",
@@ -19523,7 +20122,12 @@
      "title": "Video posted by Avon and Somerset Police (@ASPolice) on X, 2026-05-11",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video"
+     "embed_check": "media: video",
+     "provider": "x",
+     "duration_s": 13,
+     "poster": "media/posters/254768713bae069a.webp",
+     "poster_w": 640,
+     "poster_h": 360
     }
    ],
    "prosecution_status": "no_prosecution_known_at_post_date",
@@ -20615,7 +21219,12 @@
      "title": "Video posted by British Transport Police (@BTP) on X, 2026-04-15",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video"
+     "embed_check": "media: video",
+     "provider": "x",
+     "duration_s": 50,
+     "poster": "media/posters/2b3f091497c09787.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Convicted",
@@ -20966,7 +21575,12 @@
      "title": "Video posted by Sky News (@SkyNews) on X, 2026-03-27",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video"
+     "embed_check": "media: video",
+     "provider": "x",
+     "duration_s": 48,
+     "poster": "media/posters/b1b532806c464879.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Convicted",
@@ -22333,7 +22947,12 @@
      "title": "Video posted by British Transport Police (@BTP) on X, 2026-02-27",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video"
+     "embed_check": "media: video",
+     "provider": "x",
+     "duration_s": 42,
+     "poster": "media/posters/47ca0f3ab7fc5371.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Convicted",
@@ -22994,7 +23613,12 @@
      "title": "Video posted by British Transport Police (@BTP) on X, 2026-02-13",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video"
+     "embed_check": "media: video",
+     "provider": "x",
+     "duration_s": 41,
+     "poster": "media/posters/8515240b4947c24f.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Convicted",
@@ -23634,7 +24258,9 @@
      "title": "Video posted by British Transport Police (@BTP) on X, 2026-01-30",
      "embeddable": false,
      "embed_type": "link",
-     "embed_check": "media: none"
+     "embed_check": "media: none",
+     "provider": "x",
+     "unavailable": true
     }
    ],
    "stage_tag": "Convicted",
@@ -24933,7 +25559,12 @@
      "title": "Video posted by Avon and Somerset Police (@ASPolice) on X, 2025-12-30",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video"
+     "embed_check": "media: video",
+     "provider": "x",
+     "duration_s": 12,
+     "poster": "media/posters/c81a524d20ad1c1e.webp",
+     "poster_w": 640,
+     "poster_h": 480
     }
    ],
    "prosecution_status": "no_prosecution_known_at_post_date",
@@ -25249,7 +25880,12 @@
      "title": "Video posted by Metropolitan Police (@metpoliceuk) on X, 2025-12-19",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video"
+     "embed_check": "media: video",
+     "provider": "x",
+     "duration_s": 50,
+     "poster": "media/posters/7d85f5918d65dfc0.webp",
+     "poster_w": 640,
+     "poster_h": 640
     }
    ],
    "stage_tag": "Convicted",
@@ -27556,7 +28192,12 @@
      "title": "Video posted by Metropolitan Police (@metpoliceuk) on X, 2025-10-24",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video"
+     "embed_check": "media: video",
+     "provider": "x",
+     "duration_s": 64,
+     "poster": "media/posters/916a6c7768115118.webp",
+     "poster_w": 640,
+     "poster_h": 640
     }
    ],
    "stage_tag": "Convicted",
@@ -27789,7 +28430,12 @@
      "title": "Video posted by Merseyside Police (@MerseyPolice) on X, 2025-10-16",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video"
+     "embed_check": "media: video",
+     "provider": "x",
+     "duration_s": 37,
+     "poster": "media/posters/b9bc79c9ffb29e27.webp",
+     "poster_w": 640,
+     "poster_h": 360
     }
    ],
    "stage_tag": "Fresh",
@@ -28808,7 +29454,12 @@
      "title": "Video posted by British Transport Police (@BTP) on X, 2025-09-12",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video"
+     "embed_check": "media: video",
+     "provider": "x",
+     "duration_s": 48,
+     "poster": "media/posters/2059d6e22f4186fb.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Convicted",
@@ -30050,7 +30701,12 @@
      "title": "Video posted by British Transport Police (@BTP) on X, 2025-08-06",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video"
+     "embed_check": "media: video",
+     "provider": "x",
+     "duration_s": 80,
+     "poster": "media/posters/3cddeed6527b583f.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Fresh",
@@ -30282,7 +30938,12 @@
      "title": "Video posted by British Transport Police (@BTP) on X, 2025-07-30",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video"
+     "embed_check": "media: video",
+     "provider": "x",
+     "duration_s": 43,
+     "poster": "media/posters/a52ed00341afb992.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Convicted",
@@ -31597,7 +32258,12 @@
      "title": "Video posted by British Transport Police (@BTP) on X, 2025-07-01",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video"
+     "embed_check": "media: video",
+     "provider": "x",
+     "duration_s": 49,
+     "poster": "media/posters/0e5bbd204e77a234.webp",
+     "poster_w": 640,
+     "poster_h": 1138
     }
    ],
    "stage_tag": "Convicted",
@@ -35584,7 +36250,12 @@
      "title": "Video posted by Metropolitan Police (@metpoliceuk) on X, 2025-03-24",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video"
+     "embed_check": "media: video",
+     "provider": "x",
+     "duration_s": 47,
+     "poster": "media/posters/f35553321b76e955.webp",
+     "poster_w": 640,
+     "poster_h": 360
     }
    ],
    "stage_tag": "Convicted",
@@ -37156,7 +37827,12 @@
      "title": "Video posted by Avon and Somerset Police (@ASPolice) on X, 2025-02-07",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video"
+     "embed_check": "media: video",
+     "provider": "x",
+     "duration_s": 53,
+     "poster": "media/posters/1fc3811b2171e780.webp",
+     "poster_w": 640,
+     "poster_h": 360
     }
    ],
    "stage_tag": "Convicted",
@@ -37833,7 +38509,12 @@
      "title": "Video posted by Greater Manchester Police (@gmpolice) on X, 2025-01-20",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video"
+     "embed_check": "media: video",
+     "provider": "x",
+     "duration_s": 10,
+     "poster": "media/posters/830becf7ebf8cf8a.webp",
+     "poster_w": 640,
+     "poster_h": 360
     }
    ],
    "stage_tag": "Convicted",
@@ -39381,7 +40062,12 @@
      "title": "Video posted by Merseyside Police (@MerseyPolice) on X, 2024-11-28",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video"
+     "embed_check": "media: video",
+     "provider": "x",
+     "duration_s": 74,
+     "poster": "media/posters/2d41099006135efc.webp",
+     "poster_w": 640,
+     "poster_h": 360
     }
    ],
    "stage_tag": "Convicted",
@@ -39701,7 +40387,12 @@
      "title": "Video posted by Metropolitan Police (@metpoliceuk) on X, 2024-11-15",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video"
+     "embed_check": "media: video",
+     "provider": "x",
+     "duration_s": 31,
+     "poster": "media/posters/752c0a794e26e880.webp",
+     "poster_w": 640,
+     "poster_h": 360
     }
    ],
    "prosecution_status": "no_prosecution_known_at_post_date",
@@ -39775,7 +40466,12 @@
      "title": "Video posted by Avon and Somerset Police (@ASPolice) on X, 2024-11-11",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video"
+     "embed_check": "media: video",
+     "provider": "x",
+     "duration_s": 9,
+     "poster": "media/posters/337e67752c0e2102.webp",
+     "poster_w": 640,
+     "poster_h": 360
     }
    ],
    "prosecution_status": "no_prosecution_known_at_post_date",
@@ -39851,7 +40547,12 @@
      "title": "Video posted by Merseyside Police (@MerseyPolice) on X, 2024-11-08",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video"
+     "embed_check": "media: video",
+     "provider": "x",
+     "duration_s": 10,
+     "poster": "media/posters/4fbd154c16345b78.webp",
+     "poster_w": 640,
+     "poster_h": 720
     }
    ],
    "prosecution_status": "no_prosecution_known_at_post_date",
@@ -40292,7 +40993,12 @@
      "title": "Video posted by Metropolitan Police (@metpoliceuk) on X, 2024-09-23",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video"
+     "embed_check": "media: video",
+     "provider": "x",
+     "duration_s": 155,
+     "poster": "media/posters/988ecacaabc775a0.webp",
+     "poster_w": 640,
+     "poster_h": 640
     }
    ],
    "prosecution_status": "no_prosecution_known_at_post_date",
@@ -40338,7 +41044,12 @@
      "title": "Video posted by Avon and Somerset Police (@ASPolice) on X, 2024-09-20",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video"
+     "embed_check": "media: video",
+     "provider": "x",
+     "duration_s": 18,
+     "poster": "media/posters/670b75d8e29986a9.webp",
+     "poster_w": 640,
+     "poster_h": 360
     }
    ],
    "stage_tag": "Convicted",
@@ -40412,7 +41123,12 @@
      "title": "Video posted by Avon and Somerset Police (@ASPolice) on X, 2024-09-17",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video"
+     "embed_check": "media: video",
+     "provider": "x",
+     "duration_s": 19,
+     "poster": "media/posters/f7a33adc9d004d8c.webp",
+     "poster_w": 640,
+     "poster_h": 360
     }
    ],
    "stage_tag": "Convicted",
@@ -40517,7 +41233,12 @@
      "title": "Video posted by Merseyside Police (@MerseyPolice) on X, 2024-09-11",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video"
+     "embed_check": "media: video",
+     "provider": "x",
+     "duration_s": 75,
+     "poster": "media/posters/a19112451320d440.webp",
+     "poster_w": 640,
+     "poster_h": 360
     }
    ],
    "stage_tag": "Convicted",
@@ -40768,7 +41489,12 @@
      "title": "Video posted by Metropolitan Police (@metpoliceuk) on X, 2024-08-22",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video"
+     "embed_check": "media: video",
+     "provider": "x",
+     "duration_s": 27,
+     "poster": "media/posters/0a12df707fe477f0.webp",
+     "poster_w": 640,
+     "poster_h": 640
     }
    ],
    "stage_tag": "Convicted",
@@ -40812,7 +41538,12 @@
      "title": "Video posted by Merseyside Police (@MerseyPolice) on X, 2024-08-22",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video"
+     "embed_check": "media: video",
+     "provider": "x",
+     "duration_s": 10,
+     "poster": "media/posters/d35e09185d94ec69.webp",
+     "poster_w": 640,
+     "poster_h": 360
     }
    ],
    "stage_tag": "Convicted",
@@ -40951,7 +41682,12 @@
      "title": "Video posted by Lancashire Police (@LancsPolice) on X, 2024-08-16",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video"
+     "embed_check": "media: video",
+     "provider": "x",
+     "duration_s": 61,
+     "poster": "media/posters/5bd7e5a110a3590b.webp",
+     "poster_w": 640,
+     "poster_h": 360
     }
    ],
    "stage_tag": "Fresh",
@@ -41026,7 +41762,12 @@
      "title": "Video posted by Merseyside Police (@MerseyPolice) on X, 2024-08-13",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video"
+     "embed_check": "media: video",
+     "provider": "x",
+     "duration_s": 20,
+     "poster": "media/posters/1c34e7a12cd93a5f.webp",
+     "poster_w": 640,
+     "poster_h": 360
     }
    ],
    "stage_tag": "Convicted",
@@ -41100,7 +41841,12 @@
      "title": "Video posted by Metropolitan Police (@metpoliceuk) on X, 2024-08-09",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video"
+     "embed_check": "media: video",
+     "provider": "x",
+     "duration_s": 8,
+     "poster": "media/posters/97791ceddddb3fdb.webp",
+     "poster_w": 640,
+     "poster_h": 640
     }
    ],
    "stage_tag": "Convicted",
@@ -41235,7 +41981,12 @@
      "title": "Video posted by Merseyside Police (@MerseyPolice) on X, 2024-08-02",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video"
+     "embed_check": "media: video",
+     "provider": "x",
+     "duration_s": 86,
+     "poster": "media/posters/f7ae3948e2d24ba8.webp",
+     "poster_w": 640,
+     "poster_h": 360
     }
    ],
    "stage_tag": "Fresh",
@@ -41311,7 +42062,12 @@
      "title": "Video posted by ITV News (@itvnews) on X, 2024-07-31",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video"
+     "embed_check": "media: video",
+     "provider": "x",
+     "duration_s": 131,
+     "poster": "media/posters/6e3b1028483ab18e.webp",
+     "poster_w": 640,
+     "poster_h": 360
     }
    ],
    "prosecution_status": "no_prosecution_known_at_post_date",
@@ -41356,7 +42112,12 @@
      "title": "Video posted by Metropolitan Police (@metpoliceuk) on X, 2024-07-31",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video"
+     "embed_check": "media: video",
+     "provider": "x",
+     "duration_s": 27,
+     "poster": "media/posters/9f551837ede75b46.webp",
+     "poster_w": 640,
+     "poster_h": 360
     }
    ],
    "prosecution_status": "no_prosecution_known_at_post_date",
@@ -41585,7 +42346,12 @@
      "title": "Video posted by Derbyshire Police (@DerbysPolice) on X, 2024-07-19",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video"
+     "embed_check": "media: video",
+     "provider": "x",
+     "duration_s": 90,
+     "poster": "media/posters/109371cda33b80fc.webp",
+     "poster_w": 640,
+     "poster_h": 360
     }
    ],
    "prosecution_status": "no_prosecution_known_at_post_date",
@@ -41660,7 +42426,12 @@
      "title": "Video posted by Metropolitan Police (@metpoliceuk) on X, 2024-07-17",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video"
+     "embed_check": "media: video",
+     "provider": "x",
+     "duration_s": 167,
+     "poster": "media/posters/9fd945deb23a904e.webp",
+     "poster_w": 640,
+     "poster_h": 640
     }
    ],
    "prosecution_status": "no_prosecution_known_at_post_date",
@@ -41829,7 +42600,12 @@
      "title": "Video posted by Essex Police (@EssexPoliceUK) on X, 2024-07-04",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video"
+     "embed_check": "media: video",
+     "provider": "x",
+     "duration_s": 100,
+     "poster": "media/posters/c254d476f87b6f5f.webp",
+     "poster_w": 640,
+     "poster_h": 360
     }
    ],
    "stage_tag": "Fresh",
@@ -42331,7 +43107,12 @@
      "title": "Video posted by Avon and Somerset Police (@ASPolice) on X, 2024-05-23",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video"
+     "embed_check": "media: video",
+     "provider": "x",
+     "duration_s": 46,
+     "poster": "media/posters/fe12db1efbb9ab69.webp",
+     "poster_w": 640,
+     "poster_h": 360
     }
    ],
    "stage_tag": "Convicted",
@@ -42440,7 +43221,12 @@
      "title": "Video posted by West Midlands Police (@WMPolice) on X, 2024-05-22",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video"
+     "embed_check": "media: video",
+     "provider": "x",
+     "duration_s": 54,
+     "poster": "media/posters/a031e85be4a13e57.webp",
+     "poster_w": 640,
+     "poster_h": 512
     }
    ],
    "stage_tag": "Convicted",
@@ -42546,7 +43332,12 @@
      "title": "Video posted by Metropolitan Police (@metpoliceuk) on X, 2024-05-16",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video"
+     "embed_check": "media: video",
+     "provider": "x",
+     "duration_s": 34,
+     "poster": "media/posters/bb132a054b6c7976.webp",
+     "poster_w": 640,
+     "poster_h": 640
     }
    ],
    "stage_tag": "Fresh",
@@ -42742,7 +43533,12 @@
      "title": "Video posted by Avon and Somerset Police (@ASPolice) on X, 2024-05-01",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video"
+     "embed_check": "media: video",
+     "provider": "x",
+     "duration_s": 6,
+     "poster": "media/posters/a98bf06bf26f6f1c.webp",
+     "poster_w": 640,
+     "poster_h": 360
     }
    ],
    "prosecution_status": "no_prosecution_known_at_post_date",
@@ -42787,7 +43583,12 @@
      "title": "Video posted by Avon and Somerset Police (@ASPolice) on X, 2024-04-29",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video"
+     "embed_check": "media: video",
+     "provider": "x",
+     "duration_s": 10,
+     "poster": "media/posters/532827f059862960.webp",
+     "poster_w": 640,
+     "poster_h": 448
     }
    ],
    "prosecution_status": "no_prosecution_known_at_post_date",
@@ -43626,7 +44427,12 @@
      "title": "Video posted by Avon and Somerset Police (@ASPolice) on X, 2024-03-18",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video"
+     "embed_check": "media: video",
+     "provider": "x",
+     "duration_s": 18,
+     "poster": "media/posters/3565c64e452721c9.webp",
+     "poster_w": 640,
+     "poster_h": 360
     }
    ],
    "prosecution_status": "no_prosecution_known_at_post_date",
@@ -43920,7 +44726,12 @@
      "title": "Video posted by Lancashire Police (@LancsPolice) on X, 2024-02-22",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video"
+     "embed_check": "media: video",
+     "provider": "x",
+     "duration_s": 21,
+     "poster": "media/posters/b55610580607e478.webp",
+     "poster_w": 640,
+     "poster_h": 360
     }
    ],
    "stage_tag": "Fresh",
@@ -44053,7 +44864,12 @@
      "title": "Video posted by Metropolitan Police (@metpoliceuk) on X, 2024-02-05",
      "embeddable": true,
      "embed_type": "x",
-     "embed_check": "media: video"
+     "embed_check": "media: video",
+     "provider": "x",
+     "duration_s": 21,
+     "poster": "media/posters/dd6f977ac83969af.webp",
+     "poster_w": 640,
+     "poster_h": 640
     }
    ],
    "prosecution_status": "no_prosecution_known_at_post_date",

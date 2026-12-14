@@ -355,7 +355,12 @@ def main():
     ap.add_argument('--dry-run', action='store_true'); ap.add_argument('--rebuild', action='store_true')
     ap.add_argument('--days', type=int, default=14); ap.add_argument('--backfill', choices=['cps', 'judiciary-scot'])
     ap.add_argument('--since', default='2024-01-01'); ap.add_argument('--no-photos', action='store_true')
+    ap.add_argument('--reddit', action='store_true', help='Stage Reddit video candidates to data/inbox/. Does not change the archive.')
     a = ap.parse_args()
+    if a.reddit:
+        import reddit_collect
+        reddit_collect.main()
+        return
     doc = load_incidents(); ded = Deduper(doc['incidents'])
     if a.backfill == 'cps':
         added = backfill_cps(ded, a.since, a.dry_run)

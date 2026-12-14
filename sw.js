@@ -1,0 +1,34 @@
+/* CEEFAX 2077 service worker. HTML and data are network-first so a new edition cannot be paired with a stale feed. */
+const VERSION = 'steuk-baa135c64722';
+const SHELL = ['./offline.html', './styles.css?v=33cc7bf5f7d9', './app.js?v=152c9b33b1b0', './assets/favicon.svg', './assets/icon-192.png'];
+self.addEventListener('install', (event) => {
+  event.waitUntil(caches.open(VERSION).then((cache) => cache.addAll(SHELL)).then(() => self.skipWaiting()));
+});
+self.addEventListener('activate', (event) => {
+  event.waitUntil(caches.keys().then((keys) => Promise.all(keys.filter((k) => k !== VERSION).map((k) => caches.delete(k)))).then(() => self.clients.claim()));
+});
+function isData(url) {
+  return /\/(data\/|feed\.|videos\.(xml|atom|json)|catalogue\.js|threads\.js|uk-grid\.js)/.test(url.pathname) || url.pathname.endsWith('.json');
+}
+async function networkFirst(request) {
+  const cache = await caches.open(VERSION);
+  try {
+    const fresh = await fetch(request);
+    if (fresh && fresh.ok) cache.put(request, fresh.clone());
+    return fresh;
+  } catch (err) {
+    const cached = await cache.match(request);
+    if (cached) return cached;
+    if (request.mode === 'navigate') {
+      const offline = await cache.match('./offline.html');
+      if (offline) return offline;
+    }
+    throw err;
+  }
+}
+self.addEventListener('fetch', (event) => {
+  const url = new URL(event.request.url);
+  if (url.origin !== self.location.origin || event.request.method !== 'GET') return;
+  const doc = event.request.mode === 'navigate' || url.pathname.endsWith('.html') || url.pathname.endsWith('/');
+  if (doc || isData(url)) event.respondWith(networkFirst(event.request));
+});

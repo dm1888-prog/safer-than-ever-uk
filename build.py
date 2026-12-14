@@ -7,6 +7,7 @@ max-age=600 cannot keep a fresh HTML page paired with stale CSS, JS, or JSON.
 import hashlib, json, re, html, sys, datetime as dt, shutil
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
+import chrome, providers, threads as case_threads, media_cache
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / 'data'
 SITE = 'Safer Than Ever UK'
@@ -92,20 +93,9 @@ REGION_LABEL = {'London': 'London (Metropolitan Police / City of London)', 'Nort
                 'Scotland': 'Scotland (Police Scotland)', 'Northern Ireland': 'Northern Ireland (PSNI)', 'UK-wide / unspecified': 'UK-wide / unspecified'}
 MONTHS_RX = r'(January|February|March|April|May|June|July|August|September|October|November|December)'
 
-def page(title, body, depth=0, active='', mode='', main_cls=''):
-    up = '../' * depth
-    vlabel = f'Videos<span class="n">{VID_N}</span>' if VID_N else 'Videos'
-    items = [('feed', 'index.html', 'Feed', ''), ('videos', 'videos.html', vlabel, ''), ('months', 'months/index.html', 'Editions', ''), ('stats', 'stats.html', 'Stats', ''), ('method', 'methodology.html', 'Method', ' class="opt"')]
-    nav = ''.join(f'<a href="{up}{h}"{c}{" aria-current=page" if k == active else ""}>{t}</a>' for k, h, t, c in items) + f'<a href="{SUBMIT}" rel="noopener" target="_blank">Submit</a>'
-    return f'''<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>{e(title)} | {SITE}</title><meta name="description" content="{e(TAGLINE)}"><meta name="theme-color" content="#FAF9F6">
-{THEME_BOOT}
-<meta property="og:title" content="{e(title)} | {SITE}"><meta property="og:description" content="{e(TAGLINE)}">
-{FONTS}<link rel="stylesheet" href="{up}styles.css{asset_query(CSS_V)}"></head><body data-root="{up}" data-mode="{mode}" data-v="{e(DATA_V)}">
-<header class="top"><div class="top-in"><a class="brand" href="{up}index.html">Safer Than Ever <i>UK</i></a><nav class="nav" aria-label="Main">{nav}</nav>{SETTINGS}</div>{TABS if mode else ''}</header>
-<main class="{main_cls}">{body}</main>
-<footer><p>Every story links to its public source: police, prosecutors, courts or established newsrooms. Summaries restate the publisher's own standfirst; nothing is estimated. Official figures: ONS, Home Office, Ministry of Justice.</p><p><a href="{up}methodology.html">Method &amp; verification</a> &middot; <a href="{up}stats.html">Statistics</a> &middot; <a href="{SUBMIT}" rel="noopener" target="_blank">Submit a verified source</a></p></footer>
-<script src="{up}app.js{asset_query(JS_V)}" defer></script></body></html>'''
+def page(title, body, depth=0, active='', mode='', main_cls='', description=None, og=None, extra_head=''):
+    chrome.CSS_V, chrome.JS_V, chrome.DATA_V, chrome.VID_N = CSS_V, JS_V, DATA_V, VID_N
+    return chrome.page(title, body, depth, active, mode, main_cls, description=description, og=og, extra_head=extra_head)
 
 TABS = '' # set in main()
 SETTINGS = ('<button class="setb" id="settings-btn" aria-label="Settings" aria-expanded="false" aria-controls="settings"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg></button>'
@@ -153,27 +143,7 @@ def tier_cls(i):
     return ''
 
 def entry(i, depth, show_date=True):
-    up = '../' * depth
-    link = f'{up}index.html#story-{e(i["id"])}'
-    n = len(i['sources'])
-    ph = f'<div class="ph"><img src="{e(i["image_url"])}" alt="{e(i.get("image_alt") or i["title"])}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></div>' if i.get('image_url') else ''
-    stamp = f'<p class="stamp">Offence: {ym_label(i["offence_period"])} &rarr; {"Sentenced" if i["stage"] == "Sentenced" else "Convicted"}: {ym_label(i["date"][:7])}</p>' if i.get('offence_period') and i.get('stage_tag') == 'Convicted' else ''
-    emb = next((v for v in i['videos'] if v.get('embeddable')), None)
-    vids = ''
-    if emb:
-        t = emb.get('embed_type'); src = emb.get('url', '')
-        if t == 'youtube': src = 'https://www.youtube-nocookie.com/embed/' + (yt_id(emb.get('embed_url') or src) or '') + '?enablejsapi=1&rel=0'
-        elif t in ('iframe', 'file'): src = emb.get('embed_url') or src
-        vids = f'<div class="vslot vs-{e(t)}" data-type="{e(t)}" data-src="{e(src)}" data-title="{e(emb.get("title") or "Video")}"><span class="vload">Loading video&hellip;</span></div>'
-    elif i['videos']:
-        vids = f'<a class="vidout" href="{e(i["videos"][0]["url"])}" rel="noopener" target="_blank">&#9654;&nbsp; Watch the video at source &#8599;</a>'
-    src = ' &middot; '.join(f'<a href="{e(s["url"])}" rel="noopener" target="_blank">{e(s.get("publisher") or "Source")}</a>' for s in i['sources'])
-    d = f'<time class="d">{fmt_short(i["date"])}</time>'
-    social = '<p class="social-tag">Tier 3 social video</p>' if i.get('videos_only') else ''
-    return f'''<article class="post{" hasv" if emb else ""}" id="{e(i["id"])}"><div class="meta"><span class="st st-{e(i.get("stage_tag","Fresh"))}">{e(i.get("stage_tag","Fresh"))}</span><span class="dot{tier_cls(i)}">{e(tier_label(i))}</span><span class="dot">{e(i.get("location") or i["region"])}</span>{d}</div>{social}
-<h3><a href="{link}" style="text-decoration:none">{e(i["title"])}</a></h3><p class="ex">{e(i.get("summary"))}</p>{vids}{ph}{stamp}
-<div class="acts"><a href="{link}" style="padding:0 8px;height:36px;display:inline-flex;align-items:center">Open story{f" &middot; {n} sources" if n > 1 else ""}</a><button data-save="{e(i["id"])}" aria-pressed="false" class="r"><span aria-hidden="true">&#9734;</span><span>Save</span></button><button data-share="{e(i["id"])}" data-title="{e(i["title"])}"><span aria-hidden="true">&#8599;</span><span>Share</span></button></div>
-<p class="note">Sources: {src}</p></article>'''
+    return chrome.card(i, depth)
 
 def svg_chart(series_list, title, unit, milestones=(), w=460, h=230):
     pts_all = [p for s in series_list for p in s['points']]
@@ -219,6 +189,20 @@ def main():
     if len(ids) != len(set(ids)): errors.append('duplicate ids: ' + ', '.join(sorted({x for x in ids if ids.count(x) > 1})))
     if errors:
         print('VALIDATION ERRORS:'); [print(' -', x) for x in errors[:50]]; sys.exit(1)
+    media_cache.prepare(inc)
+    for i in inc:
+        for v in i.get('videos') or []:
+            if not v.get('provider'):
+                found = providers.detect(v)
+                if found: v['provider'] = found
+            for problem in providers.validate_video(v, lambda p: (ROOT / p).exists()):
+                errors.append(f"{i.get('id')}: {problem}")
+        if any(v.get('embeddable') and not v.get('unavailable') for v in i.get('videos') or []):
+            i['has_embed'] = True
+        else:
+            i.pop('has_embed', None)
+    if errors:
+        print('VALIDATION ERRORS:'); [print(' -', x) for x in errors[:50]]; sys.exit(1)
     inc.sort(key=lambda i: (i['date'], i['id']), reverse=True)
     for d in ('days', 'weeks', 'months'):
         shutil.rmtree(ROOT / d, ignore_errors=True); (ROOT / d).mkdir()
@@ -235,16 +219,22 @@ def main():
     for f in shard.glob('*.json'): f.unlink()
     for m in months:
         (shard / f'{m}.json').write_text(json.dumps({'month': m, 'count': len(by_month[m]), 'incidents': by_month[m]}, ensure_ascii=False, separators=(',', ':')))
+    built_threads = case_threads.build_threads(inc)
+    (DATA / 'threads.js').write_text('window.STEUK_THREADS=' + json.dumps({'threads': built_threads}, ensure_ascii=False, separators=(',', ':')) + ';')
+    (DATA / 'uk-grid.js').write_text('window.STEUK_GRID=' + json.dumps(json.loads((DATA / 'uk-grid.json').read_text()), separators=(',', ':')) + ';')
     idx = [{'i': i['id'], 'd': i['date'], 't': i['title'], 'c': i['category'], 'n': i['nation'], 'r': i['region'], 'g': i.get('stage_tag', 'Fresh'), 'v': i['verification_tier'],
-            'x': 1 if i['videos'] else 0, 'e': 1 if i.get('has_embed') else 0, 'o': 1 if i.get('videos_only') else 0, 'a': i.get('posted_at') or '',
-            'l': i.get('location') or '', 'p': ' '.join(s.get('publisher', '') for s in i['sources']), 'k': (i.get('summary') or '')[:160]} for i in inc]
-    (DATA / 'search-index.js').write_text('window.STEUK_INDEX=' + json.dumps(idx, ensure_ascii=False, separators=(',', ':')) + ';')
+            'x': 1 if i.get('videos') else 0, 'e': 1 if i.get('has_embed') else 0, 'o': 1 if i.get('videos_only') else 0,
+            'l': i.get('location') or '', 'k': (i.get('summary') or '')[:90]} for i in inc]
+    (DATA / 'catalogue.js').write_text('window.STEUK_CAT=' + json.dumps({'latest': inc[0]['date'] if inc else '', 'rows': idx}, ensure_ascii=False, separators=(',', ':')) + ';')
+    old_index = DATA / 'search-index.js'
+    if old_index.exists():
+        old_index.unlink()
     doc['incidents'] = inc; doc['count'] = len(inc)
     (DATA / 'incidents.json').write_text(json.dumps(doc, ensure_ascii=False, indent=1))
     global CSS_V, JS_V, DATA_V
     CSS_V = content_hash(ROOT / 'styles.css')
     JS_V = content_hash(ROOT / 'app.js')
-    DATA_V = manifest_hash([DATA / 'incidents.json', DATA / 'search-index.js', *(DATA / 'incidents').glob('*.json')])
+    DATA_V = manifest_hash([DATA / 'incidents.json', DATA / 'catalogue.js', DATA / 'threads.js', DATA / 'uk-grid.js', *(DATA / 'incidents').glob('*.json')])
     print(f'cache bust: css {CSS_V} / js {JS_V} / data {DATA_V}')
     g = stats.get('outcomes_gap', {}); ov = g.get('overall_volumes_ye_jun_2026', {})
     chg = round(100 * ov['charged_summonsed'] / ov['total_offences'], 1) if ov else None
@@ -276,34 +266,42 @@ def main():
     opt = lambda vals: ''.join(f'<option value="{e(k)}">{e(v)}</option>' for k, v in vals)
     regions = sorted({i['region'] for i in inc}, key=lambda r: (r == 'UK-wide / unspecified', r))
     years = sorted({i['date'][:4] for i in inc}, reverse=True)
+    led = chrome.led_svg()
+    chrome.TICKER_ITEMS = [(i['id'], f'{fmt_short(i["date"])} {i["title"]}') for i in feed_items[:14]]
+    def ssr(items):
+        html_bits, last = [], None
+        for i in items[:4]:
+            if i['date'] != last:
+                html_bits.append(f'<h2 class="dh" data-d="{i["date"]}"><span>{fmt(i["date"])}</span></h2>')
+                last = i['date']
+            html_bits.append(chrome.card(i, 0))
+        return ''.join(html_bits)
     def shell(mode):
         vid = mode == 'videos'
-        mc = vid_month if vid else feed_month
-        strip = (f'<div class="strip" id="strip" role="note"><span>England &amp; Wales outcomes: <b>{chg}%</b> charged &middot; <b>{nos}%</b> no suspect identified (Home Office, YE Jun 2026) &middot; <a href="stats.html">Full stats &rarr;</a></span><button class="x" aria-label="Dismiss">&times;</button></div>') if chg else ''
-        return f'''<h1 class="sr" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">{"Video stories" if vid else "Latest UK crime and court reports"}</h1>
-<div class="sbar"><input id="q" type="search" placeholder="{"Search video stories" if vid else "Search names, places, offences"}" aria-label="Search the archive" autocomplete="off" enterkeyhint="search"><button class="fbtn" id="fbtn" aria-expanded="false" aria-controls="drawer">Filters<b id="fcount"></b></button></div>
+        items = vid_items if vid else feed_items
+        n_main, n_all = len(feed_items), len(inc)
+        return f'''<h1 class="ed">{"P200 Videos" if vid else "P100 Latest"}</h1>
+<div class="deck"><div><b>{n_all}</b><span>records kept</span></div><div><b>{n_main}</b><span>on the main feed</span></div><div><b>{chg}%</b><span>charged, YE Jun 2026. Not a trend claim.</span></div></div>
+<p class="fine">England and Wales outcomes, Home Office year ending June 2026: {chg}% charged or summonsed, {nos}% closed with no suspect identified. <a href="stats.html">The figures</a></p>
+<div class="layout"><aside class="side">
+<div class="sbar"><input id="q" type="search" placeholder="Names, places, offences" aria-label="Search the archive" autocomplete="off" enterkeyhint="search"><button class="fbtn" id="fbtn" type="button" aria-expanded="false" aria-controls="drawer">Filters <b id="fcount"></b></button></div>
 <div class="drawer" id="drawer" hidden>
-<div class="seg" id="seg" role="group" aria-label="Time period"><button data-t="all" aria-pressed="true">All</button><button data-t="day" aria-pressed="false">Day</button><button data-t="week" aria-pressed="false">Week</button><button data-t="month" aria-pressed="false">Month</button><button data-t="year" aria-pressed="false">Year</button></div>
-<label id="w-day" hidden>Day<input id="f-day" type="date" min="{inc[-1]["date"]}" max="{inc[0]["date"]}"></label>
-<label id="w-week" hidden>Week containing<input id="f-week" type="date" min="{inc[-1]["date"]}" max="{inc[0]["date"]}"></label>
-<label id="w-month" hidden>Month<select id="f-month"><option value="">Choose a month</option>{opt((m, f"{month_name(m)} ({mc[m]})") for m in months if m in mc)}</select></label>
-<label id="w-year" hidden>Year<select id="f-year"><option value="">Choose a year</option>{opt((y, y) for y in years)}</select></label>
-<label>Region / police force area<select id="f-region"><option value="">All of the UK</option>{opt((r, REGION_LABEL.get(r, r)) for r in regions)}</select></label>
-<p class="note">Outcome context (England &amp; Wales only, not per force): {chg}% of recorded offences charged/summonsed; {nos}% closed with no suspect identified. Source: Home Office Crime Outcomes, YE June 2026.</p>
-<div class="g2"><label>Stage<select id="f-stage"><option value="">All stages</option><option value="Breaking">Breaking</option><option value="BF">Breaking + Fresh</option><option value="Fresh">Fresh</option><option value="Charged">Charged</option><option value="Convicted">Convicted</option><option value="Appeal">Appeal</option></select></label>
-<label>Verification<select id="f-tier"><option value="">All tiers</option>{opt(TIER.items())}</select></label></div>
+<div class="g2"><label>From<input id="f-from" type="date" min="{inc[-1]["date"]}" max="{inc[0]["date"]}"></label><label>To<input id="f-to" type="date" min="{inc[-1]["date"]}" max="{inc[0]["date"]}"></label></div>
+<label>Region<select id="f-region"><option value="">All of the UK</option>{opt((r, REGION_LABEL.get(r, r)) for r in regions)}</select></label>
+<div id="filter-map">{led}</div>
 <label>Category<select id="f-cat"><option value="">All categories</option>{opt(CAT.items())}</select></label>
-<div class="drow">{"" if vid else '<label class="chk"><input id="f-video" type="checkbox"> Video only</label>'}<button class="lnk" id="clear" type="button">Clear all</button></div></div>
-{strip}<div class="status" id="status" aria-live="polite"></div>
-<div class="datepill" id="datepill" aria-hidden="true"><span></span></div>
-<div id="feed" class="feed"></div><div id="sentinel"></div>
-<div class="modal" id="story" hidden role="dialog" aria-modal="true" aria-labelledby="story-title"><div class="bd"></div><div class="sheet"></div></div>
-<script src="data/search-index.js{asset_query(DATA_V)}"></script>'''
-    TABS = tabs_nav(tag_counts(feed_items), 'Latest', f'<a class="tab" href="videos.html">Videos <span class="n">{VID_N}</span></a>')
+<label>Verification<select id="f-tier"><option value="">All tiers</option>{opt(TIER.items())}</select></label>
+<label class="chk"><input id="f-video" type="checkbox"> Has video</label>
+<button class="btn ghost" id="clear" type="button">Clear</button>
+<p class="fine">Outcome rates are England and Wales only, and they are not counted per force.</p>
+</div></aside><div>
+<div class="tabs" role="group" aria-label="Views"><button type="button" data-tab="latest" aria-pressed="true">All</button><button type="button" data-tab="fresh" aria-pressed="false">Live</button><button type="button" data-tab="convicted" aria-pressed="false">Convicted</button><button type="button" data-tab="saved" aria-pressed="false">Saved</button>{'<button type="button" id="reel-open">Reel</button>' if vid else ''}</div>
+<div class="status" id="status" aria-live="polite"></div>
+<div id="feed">{ssr(items)}</div><div id="sentinel"></div>
+{'<div id="reel" hidden><button type="button" id="reel-close">Close</button><div id="reel-map"></div><div id="reel-scroller"></div></div>' if vid else ''}
+</div></div>'''
     (ROOT / 'index.html').write_text(page('Latest', shell('feed'), 0, 'feed', mode='feed'))
-    TABS = tabs_nav(tag_counts(vid_items), f'All videos <span class="n">{VID_N}</span>', '<a class="tab" href="index.html">All stories</a>')
-    (ROOT / 'videos.html').write_text(page('Videos', shell('videos'), 0, 'videos', mode='videos'))
-    TABS = ''
+    (ROOT / 'videos.html').write_text(page('Videos', shell('videos'), 0, 'videos', mode='videos', extra_head=chrome.video_head()))
     for k, d in enumerate(days):
         nav = '<nav class="pn">' + (f'<a href="{days[k+1]}.html">&larr; {fmt_short(days[k+1])}</a>' if k + 1 < len(days) else '<span></span>') + f'<a href="../weeks/{wk(d)}.html">Week</a><a href="../months/{d[:7]}.html">Month</a>' + (f'<a href="{days[k-1]}.html">{fmt_short(days[k-1])} &rarr;</a>' if k else '<span></span>') + '</nav>'
         b = f'<h1 class="ed">{fmt(d)}</h1><p class="sub">Daily edition &middot; {len(by_day[d])} entr{"y" if len(by_day[d])==1 else "ies"}</p>{nav}' + ''.join(entry(i, 1, False) for i in by_day[d]) + nav
@@ -330,8 +328,18 @@ def main():
     mi += '<h2 class="sec">Weekly editions</h2><ul class="mlist">' + ''.join(f'<li><a href="../weeks/{w}.html">{wk_label(w)}</a> <small>{len(by_week[w])}</small></li>' for w in wks) + '</ul>'
     (ROOT / 'months' / 'index.html').write_text(page('Editions', mi, 1, 'months'))
     build_stats(stats); build_method(stats, inc)
+    write_stories(inc, built_threads)
+    write_map()
+    write_cases(inc, built_threads)
+    write_testcard()
+    write_offline()
+    write_feeds(inc)
+    write_manifest()
+    write_worker()
+    n_only = sum(1 for i in inc if i.get('videos_only'))
+    n_embed = sum(1 for i in inc if i.get('has_embed'))
     check_links()
-    print(f'OK: {len(inc)} entries, {len(days)} day pages, {len(wks)} week pages, {len(months)} month pages')
+    print(f'OK: {len(inc)} records, {len(inc) - n_only} main feed, {n_only} videos_only, {n_embed} embeddable, {len(built_threads)} case threads, {len(days)} day pages')
 
 def build_stats(stats):
     sr = stats['series']; ms = stats.get('milestones', [])
@@ -373,7 +381,10 @@ def gap_html(stats):
     for r in g['by_offence_group']:
         c, n = r['charged_summonsed_pct'], r['no_suspect_identified_pct']
         rows += f'<tr><th scope="row">{e(r["offence_group"].replace("of which: ", "&nbsp;&nbsp;- ") if False else r["offence_group"])}</th><td class="num">{c}%</td><td class="num">{n}%</td><td class="num">{r["evidential_difficulties_victim_not_supporting_pct"]}%</td><td class="bar"><span class="b-c" style="width:{c}%"></span><span class="b-n" style="width:{n}%"></span></td></tr>'
+    charged = round(100 * ov['charged_summonsed'] / ov['total_offences'], 1)
+    none = round(100 * ov['no_suspect_identified'] / ov['total_offences'], 1)
     return f'''<section class="gap"><h2 class="sec">The solved vs unsolved gap</h2>
+<p><button type="button" class="btn" data-chart data-charged="{charged}" data-nosuspect="{none}">Share this figure</button></p>
 <p class="big">Of <b>{ov["total_offences"]:,}</b> offences police recorded in England &amp; Wales in the year to June 2026, <b>{ov["charged_summonsed"]:,}</b> had resulted in a charge or summons and <b>{ov["no_suspect_identified"]:,}</b> were closed with <i>no suspect identified</i> (Home Office outcome 18).</p>
 <p>The court sentencings in this archive are the <b>solved and prosecuted fraction</b>. Police appeals and Tier 3 video-evidence entries sit in the other columns: incidents where, when published, nobody had been charged.</p>
 <div class="tblwrap"><table class="tbl gaptbl"><thead><tr><th>Offence group</th><th>Charged / summonsed</th><th>No suspect identified</th><th>Victim does not support action</th><th class="bar"><span class="lg b-c"></span> charged <span class="lg b-n"></span> no suspect</th></tr></thead><tbody>{rows}</tbody></table></div>
@@ -407,6 +418,191 @@ def local_link_path(href):
     path = unquote(parts.path)
     if not path: return None
     return path
+
+def write_stories(inc, built):
+    by = {i['id']: i for i in inc}
+    of = case_threads.thread_index(built)
+    threads_by = {t['id']: t for t in built}
+    folder = ROOT / 'stories'
+    if folder.exists():
+        shutil.rmtree(folder)
+    folder.mkdir()
+    ids = [i['id'] for i in inc]
+    for n, i in enumerate(inc):
+        th = threads_by.get(of.get(i['id']))
+        timeline = ''
+        if th and len(th['story_ids']) > 1:
+            rows = []
+            for sid in th['story_ids']:
+                o = by[sid]
+                mark = ' class="now"' if sid == i['id'] else ''
+                rows.append(f'<li{mark}><a href="{e(sid)}.html"><b>{e(o["date"])} · {e(o.get("stage_tag") or "")}</b> {e(o["title"])}</a></li>')
+            timeline = (f'<h2 class="sec" id="timeline">This case</h2>'
+                        f'<button type="button" data-follow="{e(th["id"])}">Follow case</button>'
+                        f'<ol class="timeline">{"".join(rows)}</ol>'
+                        f'<p class="fine">These are separate records. Nothing here has been merged.</p>')
+        newer = ids[n - 1] if n else ''
+        older = ids[n + 1] if n + 1 < len(ids) else ''
+        nav = '<nav class="pn">' + (f'<a href="{e(newer)}.html">Newer</a>' if newer else '<span></span>') + '<a href="../index.html">Feed</a>' + (f'<a href="{e(older)}.html">Older</a>' if older else '<span></span>') + '</nav>'
+        facts = [('Date', i['date']), ('Place', ', '.join(x for x in [i.get('location'), i.get('region'), i.get('nation')] if x)),
+                  ('Category', CAT.get(i.get('category'), i.get('category'))), ('Stage', i.get('stage_tag') or i.get('stage')),
+                  ('Verification', 'Tier 3 social video' if i.get('videos_only') else TIER.get(i.get('verification_tier'), ''))]
+        if i.get('sentence'):
+            facts.append(('Outcome', i['sentence']))
+        fact_html = ''.join(f'<dt>{e(a)}</dt><dd>{e(b)}</dd>' for a, b in facts)
+        srcs = []
+        for s in i.get('sources') or []:
+            srcs.append(f'<li><a href="{e(s.get("url"))}" rel="noopener" target="_blank"><span><b>{e(s.get("publisher") or "Source")}</b><br>{e(s.get("title") or "")}</span><span>↗</span></a></li>')
+        vids = ''.join(chrome.facade(v, i, 1) for v in i.get('videos') or [])
+        summary = (i.get('summary') or '')[:220]
+        poster = next((v.get('poster') for v in i.get('videos') or [] if v.get('poster')), '')
+        image = (chrome.ORIGIN + '/' + poster) if poster else (i.get('image_url') if str(i.get('image_url') or '').startswith('https://') else '')
+        body = f'''<article class="sheet"><p class="kicker">{e(i["date"])} · {e(i.get("region") or "")}</p>
+<h1>{e(i["title"])}</h1>{nav}
+<p class="stand">{e(i.get("summary") or "")}</p>
+<div class="actions"><button type="button" data-share="{e(i["id"])}" data-title="{e(i["title"])}">Share</button>
+<button type="button" data-card="{e(i["id"])}" data-title="{e(i["title"])}">Card</button>
+<button type="button" data-save="{e(i["id"])}">Save</button></div>
+{vids}{timeline}
+<dl class="facts">{fact_html}</dl>
+<h2 class="sec">Sources</h2><ul class="srcs">{''.join(srcs)}</ul>
+<p class="fine">The summary restates the publisher. People who have been charged are presumed innocent unless a court has convicted them.</p>
+</article>'''
+        og = {'title': i['title'], 'description': summary, 'url': f'{chrome.ORIGIN}/stories/{i["id"]}.html', 'image': image, 'type': 'article'}
+        (folder / f'{i["id"]}.html').write_text(page(i['title'], body, 1, description=summary, og=og))
+    print(f'stories: {len(inc)}')
+
+
+def write_map():
+    led = chrome.led_svg()
+    body = f'''<h1 class="ed">P300 Map</h1>
+<p class="sub">Archive reports by region. The light is a count of stories, not a crime rate.</p>
+<div id="map-mount">{led}</div>
+<div class="regionkeys" id="regionkeys"></div>
+<div class="replay"><p class="kicker">Time replay</p>
+<div class="g2"><label>Month<select id="replay-month"></select></label><label>Category<select id="replay-cat"></select></label></div>
+<p id="replay-date"></p>
+<div class="row"><button type="button" class="btn" id="replay-play">Play</button><input id="replay-range" type="range" min="0" max="0" value="0" aria-label="Replay day"></div>
+<p class="fine">A month plays in about 20 seconds. Each step is one real day in the archive.</p></div>
+<form class="lookup" id="postcode"><label>UK postcode<input id="pc" name="pc" autocomplete="postal-code" inputmode="text" placeholder="SW1A 1AA"></label><button class="btn" type="submit">Look up</button></form>
+<div id="pc-out" aria-live="polite"></div>
+<div id="map-list"></div>'''
+    (ROOT / 'map.html').write_text(page('Map', body, 0, 'map', mode='map'))
+
+
+def write_cases(inc, built):
+    by = {i['id']: i for i in inc}
+    items = []
+    for t in built:
+        rows = ''.join(f'<li><a href="stories/{e(sid)}.html"><b>{e(by[sid]["date"])} · {e(by[sid].get("stage_tag") or "")}</b> {e(by[sid]["title"])}</a></li>' for sid in t['story_ids'] if sid in by)
+        items.append(f'<li id="{e(t["id"])}" data-case="{e(t["id"])}"><button type="button" data-follow="{e(t["id"])}">Follow case</button><h2 class="sec">{e(t["title"])}</h2><ol class="timeline">{rows}</ol></li>')
+    body = f'''<h1 class="ed">P500 Cases</h1>
+<p class="sub">{len(built)} threads. Each line is still its own record.</p>
+<button type="button" class="btn ghost" id="following-only" aria-pressed="false">Following</button>
+<ul class="pc-list" id="case-list">{''.join(items)}</ul>'''
+    (ROOT / 'cases.html').write_text(page('Cases', body, 0, 'cases', mode='cases'))
+
+
+def write_testcard():
+    bars = ''.join(f'<i style="background:{c}"></i>' for c in ['#fff', '#FFE14A', '#3DFFF3', '#39FF6A', '#FF2A2A', '#3A4BFF', '#FF4DFF', '#111'])
+    body = f'''<article class="testcard"><h1 class="ed">P000</h1>
+<p class="sub">Test card. This page is not a report and contains no incident.</p>
+<div class="testbars" aria-hidden="true">{bars}</div>
+<div class="circle">CEEFAX<br>2077</div>
+<p>If you can read this, the desk is on. Return with P100.</p></article>'''
+    (ROOT / 'p000.html').write_text(page('Test card', body, 0, 'test'))
+
+
+def write_offline():
+    body = '''<h1 class="ed">Hold</h1><p>You are offline. This is the last edition this device saved. It will refresh from the network when you are back, and it will not pretend an old feed is today's.</p><p><a href="index.html">Try the feed</a></p>'''
+    (ROOT / 'offline.html').write_text(page('Offline', body, 0))
+
+
+def _rfc(day):
+    y, m, d = (int(x) for x in day.split('-'))
+    return dt.datetime(y, m, d, 12, tzinfo=dt.timezone.utc).strftime('%a, %d %b %Y %H:%M:%S GMT')
+
+
+def write_feeds(inc):
+    stories = [i for i in inc if not i.get('videos_only')][:40]
+    videos = [i for i in inc if i.get('has_embed')][:40]
+    def items(rows):
+        out = []
+        for i in rows:
+            url = f'{chrome.ORIGIN}/stories/{i["id"]}.html'
+            out.append((i, url))
+        return out
+    def rss(title, path, rows):
+        body = ''.join(f'<item><title>{e(i["title"])}</title><link>{url}</link><guid>{url}</guid><pubDate>{_rfc(i["date"])}</pubDate><description>{e(i.get("summary") or "")}</description></item>' for i, url in items(rows))
+        xml = f'<?xml version="1.0" encoding="utf-8"?><rss version="2.0"><channel><title>{e(title)}</title><link>{chrome.ORIGIN}/</link><description>{e(TAGLINE)}</description>{body}</channel></rss>'
+        (ROOT / path).write_text(xml)
+    def atom(title, path, rows):
+        body = ''.join(f'<entry><title>{e(i["title"])}</title><link href="{url}"/><id>{url}</id><updated>{i["date"]}T12:00:00Z</updated><summary>{e(i.get("summary") or "")}</summary></entry>' for i, url in items(rows))
+        xml = f'<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom"><title>{e(title)}</title><link href="{chrome.ORIGIN}/"/><updated>{rows[0]["date"]}T12:00:00Z</updated><id>{chrome.ORIGIN}/{path}</id>{body}</feed>'
+        (ROOT / path).write_text(xml)
+    def jfeed(title, path, rows):
+        doc = {'version': 'https://jsonfeed.org/version/1.1', 'title': title, 'home_page_url': chrome.ORIGIN + '/', 'feed_url': chrome.ORIGIN + '/' + path,
+               'items': [{'id': url, 'url': url, 'title': i['title'], 'content_text': i.get('summary') or '', 'date_published': i['date'] + 'T12:00:00Z'} for i, url in items(rows)]}
+        (ROOT / path).write_text(json.dumps(doc, ensure_ascii=False, indent=1))
+    rss('Safer Than Ever UK', 'feed.xml', stories)
+    atom('Safer Than Ever UK', 'feed.atom', stories)
+    jfeed('Safer Than Ever UK', 'feed.json', stories)
+    rss('Safer Than Ever UK videos', 'videos.xml', videos)
+    atom('Safer Than Ever UK videos', 'videos.atom', videos)
+    jfeed('Safer Than Ever UK videos', 'videos.json', videos)
+
+
+def write_manifest():
+    doc = {
+        'name': 'Safer Than Ever UK', 'short_name': 'CEEFAX 2077', 'start_url': './index.html', 'scope': './',
+        'display': 'standalone', 'background_color': '#070B12', 'theme_color': '#070B12',
+        'description': TAGLINE,
+        'icons': [
+            {'src': 'assets/icon-192.png', 'sizes': '192x192', 'type': 'image/png', 'purpose': 'any'},
+            {'src': 'assets/icon-512.png', 'sizes': '512x512', 'type': 'image/png', 'purpose': 'any maskable'},
+        ],
+    }
+    (ROOT / 'manifest.webmanifest').write_text(json.dumps(doc, indent=1))
+
+
+def write_worker():
+    version = DATA_V or 'dev'
+    (ROOT / 'sw.js').write_text(f'''/* CEEFAX 2077 service worker. HTML and data are network-first so a new edition cannot be paired with a stale feed. */
+const VERSION = 'steuk-{version}';
+const SHELL = ['./offline.html', './styles.css?v={CSS_V}', './app.js?v={JS_V}', './assets/favicon.svg', './assets/icon-192.png'];
+self.addEventListener('install', (event) => {{
+  event.waitUntil(caches.open(VERSION).then((cache) => cache.addAll(SHELL)).then(() => self.skipWaiting()));
+}});
+self.addEventListener('activate', (event) => {{
+  event.waitUntil(caches.keys().then((keys) => Promise.all(keys.filter((k) => k !== VERSION).map((k) => caches.delete(k)))).then(() => self.clients.claim()));
+}});
+function isData(url) {{
+  return /\\/(data\\/|feed\\.|videos\\.(xml|atom|json)|catalogue\\.js|threads\\.js|uk-grid\\.js)/.test(url.pathname) || url.pathname.endsWith('.json');
+}}
+async function networkFirst(request) {{
+  const cache = await caches.open(VERSION);
+  try {{
+    const fresh = await fetch(request);
+    if (fresh && fresh.ok) cache.put(request, fresh.clone());
+    return fresh;
+  }} catch (err) {{
+    const cached = await cache.match(request);
+    if (cached) return cached;
+    if (request.mode === 'navigate') {{
+      const offline = await cache.match('./offline.html');
+      if (offline) return offline;
+    }}
+    throw err;
+  }}
+}}
+self.addEventListener('fetch', (event) => {{
+  const url = new URL(event.request.url);
+  if (url.origin !== self.location.origin || event.request.method !== 'GET') return;
+  const doc = event.request.mode === 'navigate' || url.pathname.endsWith('.html') || url.pathname.endsWith('/');
+  if (doc || isData(url)) event.respondWith(networkFirst(event.request));
+}});
+''')
+
 
 def check_links():
     bad = []
