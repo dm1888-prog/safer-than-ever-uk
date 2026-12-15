@@ -184,13 +184,20 @@ def load_health():
     return {k: v for k, v in blob.items() if isinstance(v, dict) and str(k).startswith('http')}
 
 
-def prepare(incidents, log=print, pause=0.12):
-    """Mutates incidents: posters, health, provider, and verified official videos."""
+def prepare(incidents, log=print, pause=0.12, freeze_ids=None):
+    """Mutates incidents: posters, health, provider, and verified official videos.
+
+    freeze_ids are records already in the archive. A build must not attach a
+    newly discovered video onto them or rewrite their stored fields.
+    """
     health = load_health()
     added = []
+    freeze_ids = set(freeze_ids or ())
     seen_pages, page_budget = set(), 24
     # Official pages already cited by a story. Capped so a build cannot wander the web.
     for inc in incidents:
+        if inc.get('id') in freeze_ids:
+            continue
         for src in inc.get('sources') or []:
             if page_budget <= 0:
                 break
@@ -263,6 +270,8 @@ def prepare(incidents, log=print, pause=0.12):
             elif provider == 'youtube':
                 vid = providers.yt_id(video)
                 if not vid:
+                    continue
+                if inc.get('id') in freeze_ids and video.get('poster'):
                     continue
                 thumb = f'https://i.ytimg.com/vi/{vid}/hqdefault.jpg'
                 try:

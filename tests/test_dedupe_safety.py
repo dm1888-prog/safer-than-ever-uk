@@ -296,6 +296,26 @@ class DedupeFalseMerge(unittest.TestCase):
         self.assertEqual(multi, [])
         self.assertEqual({i['id'] for i in merged}, {'a26', 'b406', 'c8k'})
 
+    def test_distinct_youtube_films_stay_separate(self):
+        def film(id, vid, title, location):
+            row = news(id, '2026-12-11', title, f'https://www.youtube.com/watch?v={vid}', stage='Sentenced', stage_tag='Convicted')
+            row['location'] = location
+            row['region'] = 'West Midlands'
+            row['category'] = 'firearms_drugs'
+            row['tags'] = ['firearms_drugs']
+            row['verification_tier'] = 'tier1_official'
+            row['sources'][0]['publisher'] = 'West Midlands Police'
+            row['videos'] = [{'platform': 'youtube', 'url': f'https://www.youtube.com/watch?v={vid}', 'embeddable': True}]
+            return row
+        a = film('smethwick', 'AAAAAAAAAAA', 'Four men jailed following a shooting in Smethwick', 'Smethwick')
+        b = film('sutton', 'BBBBBBBBBBB', 'E-bike gunmen jailed after shootings in Sutton Coldfield', 'Sutton Coldfield')
+        self.assertNotEqual(dedupe.norm_url(a['sources'][0]['url']), dedupe.norm_url(b['sources'][0]['url']))
+        same = 'https://www.youtube.com/watch?v=AAAAAAAAAAA&t=12'
+        self.assertEqual(dedupe.norm_url(a['sources'][0]['url']), dedupe.norm_url(same))
+        merged, multi, _, _ = dedupe.process({'incidents': [a, b]}, out=io.StringIO())
+        self.assertEqual(multi, [])
+        self.assertEqual({i['id'] for i in merged}, {'smethwick', 'sutton'})
+
     def test_same_url_still_merges_news(self):
         a = news('a', '2026-12-11', 'Phone theft caught on camera in London', 'https://example.com/same')
         b = news('b', '2026-12-11', 'Phone theft caught on camera in London', 'https://example.com/same')

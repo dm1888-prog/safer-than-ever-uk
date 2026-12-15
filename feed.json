@@ -5,6 +5,13 @@
  "feed_url": "https://dm1888-prog.github.io/safer-than-ever-uk/feed.json",
  "items": [
   {
+   "id": "https://dm1888-prog.github.io/safer-than-ever-uk/stories/2026-12-14-yt-f324c6cf.html",
+   "url": "https://dm1888-prog.github.io/safer-than-ever-uk/stories/2026-12-14-yt-f324c6cf.html",
+   "title": "People smuggling gang convicted after a Channel crossing was filmed",
+   "content_text": "The Crown Prosecution Service said members of a gang were convicted on 14 December after buying boats in the UK and taking them to northern France. The video shows a small boat in the Channel spotted by a search and rescue helicopter. No individual is named.",
+   "date_published": "2026-12-14T12:00:00Z"
+  },
+  {
    "id": "https://dm1888-prog.github.io/safer-than-ever-uk/stories/2026-12-14-witness-appeal-to-attempted-break-in-965654.html",
    "url": "https://dm1888-prog.github.io/safer-than-ever-uk/stories/2026-12-14-witness-appeal-to-attempted-break-in-965654.html",
    "title": "Witness appeal to attempted break-in",
@@ -275,13 +282,6 @@
    "url": "https://dm1888-prog.github.io/safer-than-ever-uk/stories/2026-12-12-paedophile-found-out-after-email-address-linked-to-f296c0.html",
    "title": "Paedophile found out after email address linked to indecent photos of children",
    "content_text": "Jordan Taylor-O'Brien was handed a suspended prison sentence at Newcastle Magistrates' Court",
-   "date_published": "2026-12-12T12:00:00Z"
-  },
-  {
-   "id": "https://dm1888-prog.github.io/safer-than-ever-uk/stories/2026-12-12-man-who-left-partner-with-black-eye-and-burst-lip-526453.html",
-   "url": "https://dm1888-prog.github.io/safer-than-ever-uk/stories/2026-12-12-man-who-left-partner-with-black-eye-and-burst-lip-526453.html",
-   "title": "Man who left partner with black eye and burst lip threatened to blow up her home",
-   "content_text": "A man who left his partner with a black eye and burst lip later threatened to blow up her home and “ruin her life” when she ended their turbulent relationship.",
    "date_published": "2026-12-12T12:00:00Z"
   }
  ]

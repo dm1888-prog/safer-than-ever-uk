@@ -30,5 +30,11 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(event.request.url);
   if (url.origin !== self.location.origin || event.request.method !== 'GET') return;
   const doc = event.request.mode === 'navigate' || url.pathname.endsWith('.html') || url.pathname.endsWith('/');
-  if (doc || isData(url)) event.respondWith(networkFirst(event.request));
+  const poster = /\/media\/(posters|fonts)\//.test(url.pathname);
+  if (poster) event.respondWith(caches.open(VERSION).then(async (cache) => {
+    const hit = await cache.match(event.request);
+    const fresh = fetch(event.request).then((res) => { if (res && res.ok) cache.put(event.request, res.clone()); return res; }).catch(() => hit);
+    return hit || fresh;
+  }));
+  else if (doc || isData(url)) event.respondWith(networkFirst(event.request));
 });

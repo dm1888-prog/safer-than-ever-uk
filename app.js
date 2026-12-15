@@ -321,6 +321,12 @@
     if (!node) return;
     var facade = $('.facade', slot); if (facade) facade.hidden = true;
     slot.appendChild(node);
+    if (provider === 'youtube' && node.tagName === 'IFRAME') {
+      node.addEventListener('load', function () {
+        post(node, { event: 'listening', id: 1 });
+        post(node, { event: 'command', func: 'addEventListener', args: ['onStateChange'] });
+      });
+    }
     slot.setAttribute('data-live', '1'); slot.setAttribute('data-at', String(Date.now()));
     slot.classList.add('is-live');
     var rec2 = $('.rec', slot); if (rec2 && why !== 'warm') rec2.hidden = false;
@@ -426,6 +432,7 @@
   if (pq) pq.addEventListener('input', function () { psel = 0; renderPal(); });
   document.addEventListener('keydown', function (ev) {
     if ((ev.metaKey || ev.ctrlKey) && (ev.key === 'k' || ev.key === 'K')) { ev.preventDefault(); if (pal && pal.hidden) openPal(); else closePal(); return; }
+    if (ev.key === '/' && !ev.target.closest('input, textarea') && pal && pal.hidden) { ev.preventDefault(); openPal(); return; }
     if (!pal || pal.hidden) return;
     var links = $$('[role="option"]', pl);
     if (ev.key === 'Escape') { ev.preventDefault(); closePal(); pbtn && pbtn.focus(); }
@@ -818,6 +825,213 @@
   if (brand) brand.addEventListener('click', function (ev) {
     clocks++; if (clocks >= 7) { ev.preventDefault(); location.href = ROOT + 'p000.html'; }
   });
+
+  document.body.classList.remove('tune');
+  var ORIGINS = { youtube: 'https://www.youtube-nocookie.com', x: 'https://platform.x.com', vimeo: 'https://player.vimeo.com', tiktok: 'https://www.tiktok.com', reddit: 'https://www.redditmedia.com', dailymotion: 'https://www.dailymotion.com', streamable: 'https://streamable.com', police: 'https://www.youtube-nocookie.com' };
+  var warmed = {};
+  function warm(provider) {
+    var origin = ORIGINS[provider];
+    if (!origin || warmed[origin]) return;
+    warmed[origin] = 1;
+    var link = document.createElement('link');
+    link.rel = 'preconnect'; link.href = origin; link.crossOrigin = 'anonymous';
+    document.head.appendChild(link);
+  }
+  document.addEventListener('pointerover', function (ev) {
+    var el = ev.target.closest('.tile, .upnext a, .vslot');
+    if (el) warm(el.getAttribute('data-provider'));
+  });
+  var WATCH_KEY = 'steuk_watch_v1', LATER_KEY = 'steuk_later_v1', AREA_KEY = 'steuk_area_v1', VISIT_KEY = 'steuk_visit_v1', SUB_KEY = 'steuk_subs_v1';
+  function readJSON(key, fallback) { try { var v = JSON.parse(localStorage.getItem(key) || ''); return v == null ? fallback : v; } catch (e) { return fallback; } }
+  function writeJSON(key, value) { try { localStorage.setItem(key, JSON.stringify(value)); } catch (e) {} }
+  function stampOf(r) { var t = Date.parse(r.a || (r.d + 'T12:00:00Z')); return isNaN(t) ? 0 : t; }
+  function cloneTile(id) {
+    var found = document.querySelector('.tile[data-id="' + (window.CSS && CSS.escape ? CSS.escape(id) : id) + '"]');
+    if (found) { var copy = found.cloneNode(true); copy.hidden = false; return copy; }
+    var r = BY[id]; if (!r) return null;
+    var a = document.createElement('a');
+    a.className = 'tile'; a.href = storyURL(id); a.setAttribute('data-id', id); a.setAttribute('data-provider', r.m || '');
+    a.innerHTML = '<span class="tile-t">' + esc(r.t) + '</span><span class="tile-m">' + esc(r.l || r.r || '') + '</span>';
+    return a;
+  }
+  function paintPips() {
+    var watched = readJSON(WATCH_KEY, {});
+    $$('.tile').forEach(function (tile) {
+      var w = watched[tile.getAttribute('data-id')];
+      var pip = $('.pip', tile);
+      if (!pip) return;
+      pip.hidden = !w;
+      pip.classList.toggle('on', !!(w && w.s === 1));
+      pip.classList.toggle('done', !!(w && w.s === 2));
+    });
+  }
+  var prevVisit = 0;
+  try { prevVisit = +localStorage.getItem(VISIT_KEY) || 0; } catch (e) {}
+  window.addEventListener('pagehide', function () { try { localStorage.setItem(VISIT_KEY, String(Date.now())); } catch (e) {} });
+  var newRail = $('#shelf-new .rail');
+  if (newRail) {
+    var note = $('#shelf-new .fine');
+    if (!prevVisit) { if (note) note.textContent = 'First docking on this deck. These are the newest clips.'; }
+    else {
+      var landed = 0;
+      $$('.tile', newRail).forEach(function (tile) {
+        var r = BY[tile.getAttribute('data-id')];
+        var show = !!(r && stampOf(r) > prevVisit);
+        tile.hidden = !show;
+        if (show) landed++;
+      });
+      if (note) note.textContent = landed ? (landed + ' landed while you were away. Not a view count.') : 'Nothing new since you last docked.';
+    }
+  }
+  var hold = $('#shelf-continue');
+  if (hold) {
+    var watched = readJSON(WATCH_KEY, {});
+    var ids = Object.keys(watched).filter(function (id) { return watched[id] && watched[id].s === 1; }).sort(function (a, b) { return (watched[b].at || 0) - (watched[a].at || 0); }).slice(0, 10);
+    if (ids.length) {
+      var rail = $('.rail', hold);
+      var nodes = ids.map(cloneTile).filter(Boolean);
+      rail.innerHTML = '';
+      nodes.forEach(function (n) { rail.appendChild(n); });
+      hold.hidden = false;
+    }
+  }
+  function paintNear(area) {
+    var rail = $('#shelf-near .rail');
+    if (!rail || !area) return;
+    var q = (area.place || '').toLowerCase();
+    var rows = ROWS.filter(function (r) { return r.e && ((r.l || '').toLowerCase().indexOf(q) !== -1 || (area.region && r.r === area.region)); }).slice(0, 10);
+    var nodes = rows.map(function (r) { return cloneTile(r.i); }).filter(Boolean);
+    rail.innerHTML = '';
+    nodes.forEach(function (n) { rail.appendChild(n); });
+    var note = $('#shelf-near .fine');
+    if (note) note.textContent = rows.length ? ('Locked on ' + (area.label || area.place) + '. Town and region only.') : 'No clip names that place yet.';
+    paintPips();
+  }
+  var savedArea = readJSON(AREA_KEY, null);
+  if (savedArea && $('#near-q')) { $('#near-q').value = savedArea.label || savedArea.place || ''; paintNear(savedArea); }
+  var nearForm = $('#near-form');
+  if (nearForm) nearForm.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    var q = ($('#near-q').value || '').trim();
+    if (!q) return;
+    if (/^[a-z]{1,2}\d[a-z\d]?\s*\d[a-z]{2}$/i.test(q)) {
+      fetch('https://api.postcodes.io/postcodes/' + encodeURIComponent(q)).then(function (r) { return r.json(); }).then(function (data) {
+        var res = data && data.result;
+        if (!res) { toast('That postcode did not lock.'); return; }
+        var area = { place: res.admin_district || res.parish || q, region: '', label: q.toUpperCase() + ' · ' + (res.admin_district || '') };
+        writeJSON(AREA_KEY, area); paintNear(area);
+      }).catch(function () { toast('The postcode desk is quiet. Try a town name.'); });
+      return;
+    }
+    writeJSON(AREA_KEY, { place: q, label: q }); paintNear({ place: q, label: q });
+  });
+  document.addEventListener('click', function (ev) {
+    var chip = ev.target.closest('[data-chip]');
+    if (chip) {
+      var kind = chip.getAttribute('data-chip'), val = chip.getAttribute('data-val');
+      $$('[data-chip="' + kind + '"]').forEach(function (b) { b.setAttribute('aria-pressed', String(b === chip)); });
+      var shelf = kind === 'c' ? '#shelf-cat' : '#shelf-region';
+      var rows = ROWS.filter(function (r) { return r.e && (kind === 'c' ? r.c === val : r.r === val); }).slice(0, 8);
+      var rail = $(shelf + ' .rail');
+      var nodes = rows.map(function (r) { return cloneTile(r.i); }).filter(Boolean);
+      if (rail) { rail.innerHTML = ''; nodes.forEach(function (n) { rail.appendChild(n); }); paintPips(); }
+      return;
+    }
+    var later = ev.target.closest('[data-later]');
+    if (later) {
+      ev.preventDefault();
+      var id = later.getAttribute('data-later');
+      var list = readJSON(LATER_KEY, []);
+      var at = list.indexOf(id);
+      if (at === -1) list.unshift(id); else list.splice(at, 1);
+      writeJSON(LATER_KEY, list.slice(0, 40));
+      later.setAttribute('aria-pressed', String(at === -1));
+      toast(at === -1 ? 'Stowed for later' : 'Released from later');
+    }
+    var sub = ev.target.closest('[data-sub]');
+    if (sub) {
+      ev.preventDefault();
+      var parts = sub.getAttribute('data-sub').split(':');
+      var bag = readJSON(SUB_KEY, {});
+      bag[parts[0]] = bag[parts[0]] || {};
+      if (bag[parts[0]][parts[1]]) delete bag[parts[0]][parts[1]]; else bag[parts[0]][parts[1]] = 1;
+      writeJSON(SUB_KEY, bag);
+      toast(bag[parts[0]][parts[1]] ? 'Following on this deck' : 'Unfollowed');
+    }
+  });
+  paintPips();
+  var nextBox = $('#set-next');
+  if (nextBox) {
+    try { nextBox.checked = localStorage.getItem('steuk_autonext_v1') !== '0'; } catch (e) {}
+    nextBox.addEventListener('change', function () { try { localStorage.setItem('steuk_autonext_v1', this.checked ? '1' : '0'); } catch (e) {} });
+  }
+  function nextAllowed(provider) {
+    if (provider === 'youtube' || provider === 'vimeo' || provider === 'streamable' || provider === 'file') return true;
+    if (provider === 'dailymotion') return finePointer();
+    return false;
+  }
+  function goNext() {
+    try { if (localStorage.getItem('steuk_autonext_v1') === '0') return; } catch (e) {}
+    var a = $('.upnext a');
+    if (!a) return;
+    var href = a.getAttribute('href');
+    var provider = a.getAttribute('data-provider') || '';
+    if (nextAllowed(provider)) location.href = href + (href.indexOf('?') === -1 ? '?' : '&') + 'play=1';
+    else location.href = href;
+  }
+  var stage = $('#stage .vslot');
+  if (stage) {
+    var file = $('video', stage);
+    if (file) file.addEventListener('ended', function () {
+      var bag = readJSON(WATCH_KEY, {});
+      var id = ($('[data-watch]') || {}).id;
+      var sid = document.querySelector('[data-watch]');
+      if (sid) { bag[sid.getAttribute('data-watch')] = { s: 2, at: Date.now() }; writeJSON(WATCH_KEY, bag); }
+      goNext();
+    });
+    if (/[?&]play=1/.test(location.search) && stage.getAttribute('data-autoplay') === 'muted') mount(stage, 'inview');
+    document.addEventListener('keydown', function (ev) {
+      if (ev.target.closest('input, textarea, select') || (pal && !pal.hidden) || ev.metaKey || ev.ctrlKey || ev.altKey) return;
+      var links = $$('.upnext a');
+      var cur = -1; links.forEach(function (a, i) { if (a.classList.contains('on')) cur = i; });
+      if (ev.key === 'j' || ev.key === 'J') { ev.preventDefault(); var n = links[cur + 1] || links[0]; if (n) location.href = n.href; }
+      if (ev.key === 'k' || ev.key === 'K') { ev.preventDefault(); var p = links[cur - 1] || links[links.length - 1]; if (p) location.href = p.href; }
+      if (ev.key === ' ') {
+        ev.preventDefault();
+        if (stage.getAttribute('data-live') === '1') {
+          var video = $('video', stage), frame = $('iframe', stage);
+          if (video) { if (video.paused) video.play(); else video.pause(); }
+          if (frame && /youtube/.test(frame.src || '')) {
+            var paused = stage.getAttribute('data-paused') === '1';
+            post(frame, { event: 'command', func: paused ? 'playVideo' : 'pauseVideo', args: '' });
+            stage.setAttribute('data-paused', paused ? '0' : '1');
+          }
+        } else mount(stage, 'tap');
+      }
+      if (ev.key === 'm' || ev.key === 'M') {
+        var video = $('video', stage), frame = $('iframe', stage);
+        if (video) video.muted = !video.muted;
+        if (frame && /youtube/.test(frame.src || '')) post(frame, { event: 'command', func: 'mute', args: '' });
+      }
+      if (ev.key === 'f' || ev.key === 'F') { var node = stage; if (node.requestFullscreen) node.requestFullscreen(); }
+    });
+  }
+  window.addEventListener('message', function (ev) {
+    var data = ev.data;
+    if (typeof data === 'string') { try { data = JSON.parse(data); } catch (e) { return; } }
+    if (!data || data.event !== 'onStateChange' || data.info !== 0) return;
+    var sid = document.querySelector('[data-watch]');
+    if (!sid) return;
+    var bag = readJSON(WATCH_KEY, {});
+    bag[sid.getAttribute('data-watch')] = { s: 2, at: Date.now() };
+    writeJSON(WATCH_KEY, bag);
+    goNext();
+  });
+  if (storyFile) {
+    var bag = readJSON(WATCH_KEY, {});
+    if (!bag[sid] || bag[sid].s !== 2) bag[sid] = { s: 1, at: Date.now() };
+    writeJSON(WATCH_KEY, bag);
+  }
 
   (function alienField() {
     var c = document.getElementById('void');
