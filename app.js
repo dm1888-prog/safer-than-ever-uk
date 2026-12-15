@@ -940,10 +940,31 @@
     a2.addEventListener('click', function () { a2.hidden = true; try { localStorage.setItem('steuk_a2hs_off', '1'); } catch (e) {} });
   }
   if ('serviceWorker' in navigator && location.protocol !== 'file:') {
-    window.addEventListener('load', function () {
-      navigator.serviceWorker.register(ROOT + 'sw.js').catch(function () {});
-    });
+    navigator.serviceWorker.register(ROOT + 'sw.js').catch(function () {});
   }
+  document.addEventListener('pointerdown', function (ev) {
+    var a = ev.target.closest('a[data-page]');
+    if (!a || a.dataset.warm) return;
+    a.dataset.warm = '1';
+    var link = document.createElement('link');
+    link.rel = 'prefetch'; link.as = 'document'; link.href = a.href;
+    document.head.appendChild(link);
+  }, { passive: true });
+  (function mastScroll() {
+    var top = document.querySelector('.chrome-top');
+    if (!top) return;
+    var last = 0;
+    window.addEventListener('scroll', function () {
+      var y = window.scrollY || 0;
+      document.body.classList.toggle('mast-slim', y > 80);
+      if (reduced()) { document.body.classList.remove('mast-away'); last = y; return; }
+      var down = y > last + 6 && y > 64;
+      var up = y < last - 6;
+      if (down) document.body.classList.add('mast-away');
+      else if (up || y < 8) document.body.classList.remove('mast-away');
+      last = y;
+    }, { passive: true });
+  })();
   var clocks = 0, brand = $('.brand');
   if (brand) brand.addEventListener('click', function (ev) {
     clocks++; if (clocks >= 7) { ev.preventDefault(); location.href = ROOT + 'p000.html'; }
@@ -1403,7 +1424,12 @@
       var html = '', slice = order.slice(at, at + 8);
       slice.forEach(function (item) {
         var r = item.row;
-        html += '<a class="rel" href="' + storyURL(r.i) + '" data-provider="' + esc(r.m || '') + '"><b>' + esc(r.d) + '</b><em>' + esc(item.why) + '</em><span>' + esc(r.t) + '</span><small>' + esc(r.l || r.r || '') + '</small></a>';
+        var tone = {'Same case':'mag','Same place':'cyn','Same force':'cyn','Same category':'blu','Same region':'grn','Similar words':'wht','Close in time':'yel','Recent':'wht'}[item.why] || 'wht';
+        var still = r.q ? '<img src="' + esc(ROOT + r.q) + '" alt="" width="84" height="56" loading="lazy" decoding="async">' : '<i class="nopic"></i>';
+        var badge = '';
+        if (r.ds) { var sec = r.ds | 0, mm = (sec / 60) | 0, ss = sec % 60; badge = mm + ':' + (ss < 10 ? '0' : '') + ss; }
+        else if (r.m) badge = String(r.m).slice(0, 3).toUpperCase();
+        html += '<a class="rel" href="' + storyURL(r.i) + '" data-provider="' + esc(r.m || '') + '"><span class="rel-still">' + still + (badge ? '<b class="rel-badge">' + esc(badge) + '</b>' : '') + '</span><span class="rel-copy"><span class="rel-meta"><b class="rel-date">' + esc(r.d) + '</b> <em class="why-' + tone + '">' + esc(item.why) + '</em></span><span class="rel-hed">' + esc(r.t) + '</span><span class="rel-place">' + esc(r.l || r.r || '') + '</span></span></a>';
       });
       box.insertAdjacentHTML('beforeend', html);
       at += slice.length;
@@ -1455,10 +1481,11 @@
   })();
   (function sinceVisit() {
     var node = $('#since');     if (!node || !ROWS.length) return;
-    if (!prevVisit) { node.textContent = 'First visit'; return; }
+    if (!prevVisit) { node.title = 'First visit'; node.className = 'sdot'; return; }
     var n = 0;
     ROWS.forEach(function (r) { if (stampOf(r) > prevVisit) n++; });
-    node.textContent = n ? (n + ' new') : 'Caught up';
+    node.title = n ? (n + ' new since last visit') : 'Caught up';
+    node.className = 'sdot' + (n ? ' on' : '');
     $$('article.story').forEach(function (art) {
       var r = BY[art.getAttribute('data-id')];
       if (r && stampOf(r) > prevVisit) art.classList.add('is-new');

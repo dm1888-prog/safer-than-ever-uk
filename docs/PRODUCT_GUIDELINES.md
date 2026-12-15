@@ -58,6 +58,8 @@ Field levels, saved on the device: Calm (quiet), Standard (default, louder), Mad
 
 A record may carry `country`. If it does not, readers treat it as `GB`. The archive file is not rewritten to add that field. Nothing here rejects a future country code.
 
+The phone header is one strip, about 60px, with a small wordmark and coloured text keys. It thins on scroll and hides on the way down. Field, FM and jump live in the one control sheet. The related list is teletext rows on solid black: yellow date, coloured reason, white headline, green place, and a poster. The bottom keys are coloured words, not blocks, and the page pads by their height.
+
 Laptop width (1100px and up) is a three-column desk: postcode and the LED map, the story, then what is new, case threads, the charge rate and the prison gauge. The map and the heat strip say archive volume, not a crime rate. A postcode is asked from postcodes.io in the browser and is not stored.
 
 ## 5. Habit, without dark patterns

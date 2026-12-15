@@ -251,6 +251,12 @@ def main():
         pub = ((i.get('sources') or [{}])[0].get('publisher') or '')
         if pub:
             row['f'] = pub
+        poster = next((v.get('poster') for v in (i.get('videos') or []) if v.get('poster') and v.get('embeddable') and not v.get('unavailable')), '')
+        if poster:
+            row['q'] = poster
+        dur = next((v.get('duration_s') for v in (i.get('videos') or []) if v.get('duration_s')), None)
+        if isinstance(dur, int) and dur > 0:
+            row['ds'] = dur
         country = (i.get('country') or '').strip().upper()
         if country and country != 'GB':
             row['u'] = country
