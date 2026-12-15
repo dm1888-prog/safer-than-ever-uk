@@ -75,7 +75,7 @@ Craft: zero fabrication, tiers honest, embed only, records byte-identical, dedup
 
 ### 01 — YouTube-feel
 
-Branch `iteration/01-youtube-feel`, on top of Teletext 2077. Eleven new Tier 1 YouTube rows, all official, none merged into an old record. Three candidates were refused because dedupe would have folded them into an existing row. Reddit, TikTok, and X added nothing this pass: Reddit and several force sites returned 403 from this environment, and no new social clip was verified by hand.
+Branch `iteration/01-youtube-feel`, rebased onto `main` after PR #7 squash-merged. Eleven new Tier 1 YouTube rows, all official, none merged into an old record. Three candidates were refused because dedupe would have folded them into an existing row. Reddit, TikTok, and X added nothing this pass: Reddit and several force sites returned 403 from this environment, and no new social clip was verified by hand.
 
 Motto, scored 0–5, honestly: innovative 4, fun 4, informative 5, convenient 4, habit-forming with no dark patterns 4, mesmerising 4, jaw-dropping 3, shareable 4, broad appeal 3. Jaw-dropping stays at 3 because the desk is still a static archive with a loud skin, not a new kind of product. Broad appeal stays at 3 because the subject is UK incidents, not a general entertainment tube. Never conservative, never boring: 4. The rails are a broadcast desk, not a spreadsheet, and they still have to stay readable.
 
