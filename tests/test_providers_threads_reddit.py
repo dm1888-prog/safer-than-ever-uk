@@ -39,7 +39,12 @@ class Providers(unittest.TestCase):
                 self.assertIn(needle, src)
             if provider == 'youtube':
                 self.assertIn('mute=1', src)
+                self.assertIn('playsinline=1', src)
+                self.assertIn('controls=0', src)
                 self.assertIn('youtube-nocookie.com', src)
+            if provider == 'dailymotion':
+                self.assertIn('mute=1', src)
+                self.assertIn('controls=0', src)
             if provider == 'file':
                 self.assertEqual(src, '')
                 self.assertTrue(providers.file_src(video).endswith('.mp4'))

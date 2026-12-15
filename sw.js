@@ -1,6 +1,6 @@
-/* Teletext 2077 service worker. HTML and data are network-first so a new edition cannot be paired with a stale feed. */
-const VERSION = 'steuk-7c7e527aaf9f-5678cd29f9ea-029733de02f3';
-const SHELL = ['./offline.html', './styles.css?v=5678cd29f9ea', './app.js?v=029733de02f3', './assets/favicon.svg', './assets/icon-192.png'];
+/* Safer Than Ever service worker. Section pages are stale-while-revalidate so a channel change can paint from cache. Stories and data stay network-first. */
+const VERSION = 'steuk-1aea86ba6149-52a71f7f0db3-370328479d20';
+const SHELL = ['./offline.html', './index.html', './videos.html', './live.html', './map.html', './stats.html', './styles.css?v=52a71f7f0db3', './app.js?v=370328479d20', './assets/favicon.svg', './assets/icon-192.png', './assets/icon-512.png', './manifest.webmanifest'];
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(VERSION).then((cache) => cache.addAll(SHELL)).then(() => self.skipWaiting()));
 });
@@ -30,8 +30,9 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(event.request.url);
   if (url.origin !== self.location.origin || event.request.method !== 'GET') return;
   const doc = event.request.mode === 'navigate' || url.pathname.endsWith('.html') || url.pathname.endsWith('/');
-  const poster = /\/media\/(posters|fonts)\//.test(url.pathname);
-  if (poster) event.respondWith(caches.open(VERSION).then(async (cache) => {
+  const section = /\/(index|live|videos|map|stats|cases|methodology|quiz|recap|embed)\.html$/.test(url.pathname) || /\/$/.test(url.pathname);
+  const poster = /\/media\/(posters|fonts|og)\//.test(url.pathname);
+  if (poster || section) event.respondWith(caches.open(VERSION).then(async (cache) => {
     const hit = await cache.match(event.request);
     const fresh = fetch(event.request).then((res) => { if (res && res.ok) cache.put(event.request, res.clone()); return res; }).catch(() => hit);
     return hit || fresh;

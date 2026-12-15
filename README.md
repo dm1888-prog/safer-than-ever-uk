@@ -70,7 +70,7 @@ Top level sections: `ons_crime` (with `csew` and `police_recorded_crime` side by
 - `collect.py` runs dedupe + stage tags + cross-links + photo enrichment on every run (`--no-photos` to skip).
 - `index.html` is an endless reverse-chronological feed streaming `data/incidents/YYYY-MM.json`; `videos.html` is the same feed limited to stories with video. Each story has a permalink at `stories/<id>.html`. Filters (category, region, tier, date range, has-video) live in the URL. Needs http(s).
 
-## Teletext 2077
+## Safer Than Ever
 
 `python3 build.py` is still the only build. It writes the feed, story pages, the LED map, case threads, posters, feeds (`feed.xml`, `feed.atom`, `feed.json`, and the `videos.*` set), the manifest and `sw.js`.
 

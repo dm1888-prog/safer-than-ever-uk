@@ -67,7 +67,7 @@ PROVIDERS = {
         'autoplay': 'gesture',
         'desktop_hover': False,
         'ios_inview': False,
-        'notes': 'Official widgets.js embed, loaded once, on tap. X does not offer reliable muted autoplay. The clip is not downloaded.',
+        'notes': 'Default is a native video of the mp4 X already publishes on video.twimg.com (syndication mediaDetails), with a source link. A flag switches that off. Fallback is the official Tweet embed, one tap on X\'s play control. The file is never copied onto this site.',
     },
     'reddit': {
         'label': 'Reddit',
@@ -175,6 +175,20 @@ def x_handle(video):
     return m.group(1) if m else ''
 
 
+def x_status_id(video):
+    m = X_STATUS.search(video.get('url') or '') or X_STATUS.search(video.get('embed_url') or '')
+    return m.group(2) if m else ''
+
+
+def x_iframe_src(video, theme='dark'):
+    """Official embed. One tap on X's own play control. Used when native playback is off or fails."""
+    sid = x_status_id(video)
+    if not sid:
+        return ''
+    theme = 'dark' if theme != 'light' else 'light'
+    return f'https://platform.twitter.com/embed/Tweet.html?id={sid}&dnt=true&theme={theme}'
+
+
 def embed_src(video, autoplay=False):
     """Official embed URL, or '' when the native file element should be used."""
     provider = detect(video)
@@ -184,7 +198,7 @@ def embed_src(video, autoplay=False):
         vid = yt_id(video)
         if not vid:
             return ''
-        q = 'rel=0&modestbranding=1&playsinline=1&enablejsapi=1'
+        q = 'rel=0&modestbranding=1&playsinline=1&controls=0&enablejsapi=1&iv_load_policy=3'
         if autoplay:
             q += '&autoplay=1&mute=1'
         return f'https://www.youtube-nocookie.com/embed/{vid}?{q}'
@@ -200,7 +214,7 @@ def embed_src(video, autoplay=False):
         m = DM.search(embed or url)
         if not m:
             return ''
-        q = 'queue-enable=false'
+        q = 'queue-enable=false&ui-start-screen-info=0&controls=0'
         if autoplay:
             q += '&autoplay=1&mute=1'
         return f'https://www.dailymotion.com/embed/video/{m.group(1)}?{q}'

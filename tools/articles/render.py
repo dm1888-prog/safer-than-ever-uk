@@ -537,7 +537,9 @@ def bind_chrome(records):
     chrome.CSS_V = build.content_hash(ROOT / 'styles.css')
     chrome.JS_V = build.content_hash(ROOT / 'app.js')
     data_paths = [ROOT / 'data' / 'incidents.json', ROOT / 'data' / 'catalogue.js',
-                  ROOT / 'data' / 'threads.js', ROOT / 'data' / 'uk-grid.js']
+                  ROOT / 'data' / 'threads.js', ROOT / 'data' / 'uk-grid.js',
+                  ROOT / 'data' / 'x-play.js', ROOT / 'data' / 'find.js',
+                  ROOT / 'data' / 'reality.js', ROOT / 'data' / 'spoken.js']
     shard = ROOT / 'data' / 'incidents'
     if shard.exists():
         data_paths.extend(shard.glob('*.json'))

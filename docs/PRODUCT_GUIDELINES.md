@@ -1,10 +1,10 @@
-# Teletext 2077 rulebook
+# Safer Than Ever rulebook
 
 Pass motto, in the owner's words: "Cracked alien ware agi level software that provides innovative gold madness fun informative convenient addicting mesmerising jaw dropping tell your friends new website everyone goes on is the pass motto."
 
 That sentence is the pass bar. An iteration that is merely correct, tidy, or familiar has not passed. Taste rule: never conservative, never boring. The only hard limits are readability, the performance budget, reduced motion, and no fabrication.
 
-The look is Teletext 2077 plus original alien tech, with a playful retro-futurist cartoon-sci-fi energy: neon tube outlines, chunky rounded chrome, a transport-tube whoosh between pages, holographic panels, and, on Madd only, small original saucers. Do not use Futurama characters, logos, names, fonts, or any other copyrighted asset. Cheeky lines belong on loaders, empty states, and other UI chrome. Never joke about a victim, a defendant, or a crime.
+The site name is Safer Than Ever. The look stays teletext-plus-original-alien-tech: neon tube outlines, chunky rounded chrome, a transport-tube whoosh between pages, holographic panels, and, on Madd only, small original saucers. The wordmark is set in Silkscreen (OFL). Spray-paint tags, drips, stencil grain, a channel card and a slow flash live only on the chrome, and they scale with Calm / Standard / Madd. They use Permanent Marker (OFL, `media/fonts/`) or CSS drawn here. No Futurama, no Rockstar, no Pricedown, no third-party graffiti art. Cheeky lines belong on loaders, empty states, and other UI chrome. Never joke about a victim, a defendant, or a crime, and never lay those effects over footage or a case.
 
 Every future iteration scores itself against this file before it opens.
 
@@ -19,6 +19,7 @@ Every future iteration scores itself against this file before it opens.
 - Dedupe safety test. `tests/test_dedupe_safety.py` must pass, including a full reprocess that keeps every row. Distinct YouTube films are distinct documents: the `v=` id is part of the URL.
 - Educational explainers, campaign spots, and generic patrol films are not incident records.
 - Stage candidates, then append by id. Report counts by platform and by tier.
+- Harvester candidates (`tools/harvester/`) are staged, judged one by one against `docs/HARVESTER_JUDGE.md`, and only approved ids are appended by `tools/harvester/promote.py`. Anything doubtful is dropped.
 
 ## 2. Design system
 
@@ -41,15 +42,25 @@ Field levels, saved on the device: Calm (quiet), Standard (default, louder), Mad
 
 | Page | File | Role |
 |---|---|---|
-| P100 | `index.html` | Shelves, then the tape |
-| P150 | `live.html` | Newest clips by `posted_at` |
-| P200 | `videos.html` | Every embeddable clip |
-| P300 | `map.html` | LED map, replay, postcode |
+| P100 | `index.html` | Hero clip, shelves, then the tape. Laptop wings. |
+| P150 | `live.html` | Newest clips by `posted_at`, snap frames |
+| P200 | `videos.html` | Every embeddable clip, snap frames, swipe mode |
+| P300 | `map.html` | LED map, replay, postcode. Archive volume, not a crime rate |
 | P400 | `stats.html` | Official figures, labelled as such |
 | P500 | `cases.html` | Threads of ids, not merged records |
 | P600 | `methodology.html` | How a row gets in |
+| P700 | `recap.html` | One day's lines, about 60 seconds. `?d=` is the share link |
+| P710 | `quiz.html` | Five questions from the published tables |
+| — | `widget.html` | Embeddable ticker. No script, no tracker |
+| — | `embed.html` | The copy-paste snippet |
 | P000 | `p000.html` | Test card, no incident |
-| — | `stories/<id>.html` | Watch page |
+| — | `stories/<id>.html` | Watch page, sticky player, related feed |
+
+A record may carry `country`. If it does not, readers treat it as `GB`. The archive file is not rewritten to add that field. Nothing here rejects a future country code.
+
+The phone header is one strip, about 60px, with a small wordmark and coloured text keys. It thins on scroll and hides on the way down. Field, FM and jump live in the one control sheet. The related list is teletext rows on solid black: yellow date, coloured reason, white headline, green place, and a poster. The bottom keys are coloured words, not blocks, and the page pads by their height.
+
+Laptop width (1100px and up) is a three-column desk: postcode and the LED map, the story, then what is new, case threads, the charge rate and the prison gauge. The map and the heat strip say archive volume, not a crime rate. A postcode is asked from postcodes.io in the browser and is not stored.
 
 ## 5. Habit, without dark patterns
 
@@ -59,7 +70,8 @@ All of this stays in `localStorage`. No account. No tracker.
 - Watch later. Continue watching.
 - Follow an area, a force, a category, or a case.
 - New since last visit: a count and a badge, from the previous visit's clock. First visit says so.
-- Near you: a saved town or postcode. Street-crime counts from data.police.uk are labelled with their month and are not the archive count.
+- Near you: a town name the person typed can be saved. A postcode lookup is not stored, and neither is a coordinate.
+- Follow a case. A new conviction or sentence on a followed thread shows a banner and, where the browser allows, the app icon badge. There is no push server.
 - Next-clip autoplay is muted, only where the provider allows it, and there is a switch to turn it off.
 - No streaks, no guilt, no fake urgency, no notification spam.
 
@@ -80,3 +92,21 @@ Branch `iteration/01-youtube-feel`, on top of Teletext 2077. Eleven new Tier 1 Y
 Motto, scored 0–5, honestly: innovative 4, fun 4, informative 5, convenient 4, habit-forming with no dark patterns 4, mesmerising 4, jaw-dropping 3, shareable 4, broad appeal 3. Jaw-dropping stays at 3 because the desk is still a static archive with a loud skin, not a new kind of product. Broad appeal stays at 3 because the subject is UK incidents, not a general entertainment tube. Never conservative, never boring: 4. The rails are a broadcast desk, not a spreadsheet, and they still have to stay readable.
 
 Craft: fabrication 5, tiers 5, embed only 5, records byte-identical 5, dedupe tests 5, reduced motion 5, shelves and watch page 4, local-only habits 4, no dark patterns 4. Lighthouse for this pass is still the previous gzipped mobile run (Index 99, Videos 98) until a fresh run is recorded on this head. No embed is requested before intent.
+
+### 02 — Instant desk
+
+Branch `cursor/iteration-02-instant-play-4ed0`. No archive row was added, edited or dropped. `data/incidents.json` stayed byte-identical. `collect.py` and `dedupe.py` were not run.
+
+Playback. One frame for every platform: poster, then a crossfade, then our mute control and a source badge that links out. YouTube stays on the official nocookie iframe (`controls=0`, `playsinline=1`, `mute=1`, `autoplay=1`). Dailymotion uses the official embed with the same idea. X, on by default, plays the mp4 X already hosts on `video.twimg.com`, chosen at build from the public syndication `mediaDetails` variants and stored only as a URL in `data/x-play.json`. The bytes are never saved. A 403 or a missing URL falls back to the official tweet embed. The switch is `localStorage` `steuk_x_native_v1` (or `?xnative=0`). The document referrer policy is `no-referrer` because that CDN answers 403 when the request carries this site's referrer. The next two or three players warm up only after the first pointer or key press, so a cold mobile load is not a pile of video connections.
+
+Related. The watch page ranks every other real id: same case, same place, same publisher, same category, same region, shared words, then closeness in time. Score zero falls back to newest first. Chunks of eight, prefetched. `related.py` is what the tests lock; `app.js` uses the same weights.
+
+Also in this pass: snap frames sized with `svh`/`dvh` (proximity, assist only at rest, off while details are open, instant if motion is reduced); a sticky player on the watch page; laptop wings; a field meter for Calm / Standard / Madd; section prerender hints and a stale-while-revalidate shell; share cards that are text and blocks (`media/og/`, safe headlines); swipe mode; search from `data/find.js` on focus; the postcode desk; the recap, the quiz, the widget, the FM toggle (off until pressed, headlines already scrubbed), and the reality panel (England and Wales figures only, hidden for Scotland and Northern Ireland, hidden when the release has no matching line). No per-force rate is invented. No per-person rate is shown unless the release printed one (homicide, 8.3 per million).
+
+Push notifications are not built. They would need a server GitHub Pages does not provide: VAPID keys, a subscription endpoint, and a service-worker `push` handler. The on-device badge is the substitute until that decision is made.
+
+A cold load leaves the poster in place until the first pointer or key. That keeps the mobile lab off the video file: Lighthouse mobile on this head is Index 99 (LCP 2.0s, CLS 0.003, TBT 0) and Videos 99 (LCP 1.8s, CLS 0.015, TBT 0). Once that gesture has happened, the clip in view starts muted on its own. In this lab, an X clip then reached a frame in 178ms with the site's tap counter still empty, over HTTP 206 from `video.twimg.com`. The same lab on the previous desk needed two taps and never reported a frame. YouTube's iframe became visible at about 1.8s, also with no tap counted. A cold click from P100 to P200 on localhost was 213ms after this work and 138ms before it; the pages are heavier. Repeat visits can paint from the service worker.
+
+Motto, scored 0–5: innovative 4, fun 4, informative 5, convenient 4, habit-forming with no dark patterns 4, mesmerising 4, jaw-dropping 4, shareable 4, broad appeal 3. Broad appeal stays at 3 because the subject is still UK incidents. Jaw-dropping moves to 4 because the desk finally plays and fills a laptop, and it is not a 5 because a cold load still shows a poster first.
+
+Craft: fabrication 5, tiers 5, embed only 5 (X is the platform's own URL, not a copy), records byte-identical 5, dedupe tests 5, reduced motion 5, AA aimed at both themes 4, Lighthouse 5 on this head, shelves and watch page 5, local-only habits 5, no dark patterns 5.
