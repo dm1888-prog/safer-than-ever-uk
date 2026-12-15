@@ -527,13 +527,13 @@ def write_testcard():
     body = f'''<article class="testcard"><h1 class="ed">P000</h1>
 <p class="sub">Test card. This page is not a report and contains no incident.</p>
 <div class="testbars" aria-hidden="true">{bars}</div>
-<div class="circle">CEEFAX<br>2077</div>
-<p>If you can read this, the desk is on. Return with P100.</p></article>'''
+<div class="circle">TELETEXT<br>2077</div>
+<p>If you can read this, the tube is pressurised. Ride back on P100. This card is not a report.</p></article>'''
     (ROOT / 'p000.html').write_text(page('Test card', body, 0, 'test'))
 
 
 def write_offline():
-    body = '''<h1 class="ed">Hold</h1><p>You are offline. This is the last edition this device saved. It will refresh from the network when you are back, and it will not pretend an old feed is today's.</p><p><a href="index.html">Try the feed</a></p>'''
+    body = '''<h1 class="ed">Tube hold</h1><p>The tube lost pressure. This is the last edition this deck stowed. It refills from the network when you are back, and it will not pretend an old edition is live.</p><p><a href="index.html">Rejoin the deck</a></p>'''
     (ROOT / 'offline.html').write_text(page('Offline', body, 0))
 
 
@@ -573,7 +573,7 @@ def write_feeds(inc):
 
 def write_manifest():
     doc = {
-        'name': 'Safer Than Ever UK', 'short_name': 'CEEFAX 2077', 'start_url': './index.html', 'scope': './',
+        'name': 'Safer Than Ever UK', 'short_name': 'Teletext 2077', 'start_url': './index.html', 'scope': './',
         'display': 'standalone', 'background_color': '#070B12', 'theme_color': '#070B12',
         'description': TAGLINE,
         'icons': [
@@ -586,7 +586,7 @@ def write_manifest():
 
 def write_worker():
     version = f'{DATA_V}-{CSS_V}-{JS_V}'
-    (ROOT / 'sw.js').write_text(f'''/* CEEFAX 2077 service worker. HTML and data are network-first so a new edition cannot be paired with a stale feed. */
+    (ROOT / 'sw.js').write_text(f'''/* Teletext 2077 service worker. HTML and data are network-first so a new edition cannot be paired with a stale feed. */
 const VERSION = 'steuk-{version}';
 const SHELL = ['./offline.html', './styles.css?v={CSS_V}', './app.js?v={JS_V}', './assets/favicon.svg', './assets/icon-192.png'];
 self.addEventListener('install', (event) => {{

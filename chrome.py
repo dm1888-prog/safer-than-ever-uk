@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""HTML chrome for the CEEFAX 2077 static site. build.py is still the build."""
+"""HTML chrome for the Teletext 2077 static site. build.py is still the build."""
 import html, json
 from pathlib import Path
 import providers
@@ -81,10 +81,15 @@ def settings():
         '<button type="button" data-theme-choice="dark" aria-pressed="true">Dark</button>'
         '<button type="button" data-theme-choice="light" aria-pressed="false">Paper</button>'
         '<button type="button" data-theme-choice="system" aria-pressed="false">System</button></div>'
+        '<p class="kicker">Field</p>'
+        '<div class="seg" id="field-seg" role="group" aria-label="Background intensity">'
+        '<button type="button" data-field-choice="calm" aria-pressed="false">Calm</button>'
+        '<button type="button" data-field-choice="standard" aria-pressed="true">Standard</button>'
+        '<button type="button" data-field-choice="madd" aria-pressed="false">Madd</button></div>'
         '<p class="kicker">Feed media</p>'
         '<label class="sw"><span>Photos</span><input type="checkbox" role="switch" id="set-photos" checked></label>'
         '<label class="sw"><span>Video players</span><input type="checkbox" role="switch" id="set-videos" checked></label>'
-        '<p class="fine">Saved on this device. P000 is the test card.</p></div>'
+        '<p class="fine">Calm is a quiet sky. Standard is the night shift. Madd is full thrust. Saved on this deck. If motion is reduced, the sky stays a still frame. P000 is the test card.</p></div>'
     )
 
 
@@ -93,7 +98,7 @@ def palette():
             '<form id="palette-form"><label class="kicker" for="palette-q">Jump</label>'
             '<input id="palette-q" type="search" placeholder="P100, a town, a case, a date" autocomplete="off" enterkeyhint="go">'
             '</form><ul id="palette-list" role="listbox"></ul>'
-            '<p class="fine">Esc closes. Enter opens. Try P000.</p></div>')
+            '<p class="fine">Esc docks. Enter launches. Try P000, or type calm, standard, madd.</p></div>')
 
 
 def page(title, body, depth=0, active='', mode='', main_cls='', description=None, og=None, extra_head=''):
@@ -126,7 +131,7 @@ def page(title, body, depth=0, active='', mode='', main_cls='', description=None
 <link rel="manifest" href="{up}manifest.webmanifest">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="CEEFAX 2077">
+<meta name="apple-mobile-web-app-title" content="Teletext 2077">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="alternate" type="application/rss+xml" title="Latest stories" href="{up}feed.xml">
 <link rel="alternate" type="application/atom+xml" title="Latest stories" href="{up}feed.atom">
@@ -149,7 +154,7 @@ def page(title, body, depth=0, active='', mode='', main_cls='', description=None
 <a class="skip" href="#main">Skip to content</a>
 <div class="colourbar" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
 <header class="mast"><div class="mast-row">
-<a class="brand" href="{up}index.html" data-page="P100"><span>CEEFAX</span> <i>2077</i></a>
+<a class="brand" href="{up}index.html" data-page="P100"><span>TELETEXT</span> <i>2077</i></a>
 <p class="page-no" id="page-no">{code}</p>
 <p class="clock" id="clock" aria-hidden="true"></p>
 <span class="follow-dot" id="follow-dot" hidden>NEW</span>
@@ -160,7 +165,7 @@ def page(title, body, depth=0, active='', mode='', main_cls='', description=None
 <div class="ticker" id="ticker" aria-label="Latest headlines">{ticker_html(depth)}</div>
 <main id="main" class="{e(main_cls)}">{body}</main>
 <footer class="colophon"><p>Every story links to a public source. Summaries restate the publisher. Nothing here is a crime statistic. <a href="{up}methodology.html">Method</a> · <a href="{up}months/index.html">Editions</a> · <a href="{up}feed.xml">RSS</a></p>
-<p class="a2hs" id="a2hs" hidden>iPhone: Share, then Add to Home Screen. The saved edition updates from the network and does not keep a stale feed.</p>
+<p class="a2hs" id="a2hs" hidden>iPhone: Share, then bolt this deck to your Home Screen. It refills from the network and will not pretend an old edition is live.</p>
 </footer>
 <nav class="fastext" aria-label="Fast text">{fastext(depth, active)}</nav>
 {palette()}
@@ -207,7 +212,7 @@ def facade(video, incident, depth=0):
     if poster:
         img = f'<img src="{up}{e(poster)}" width="640" height="360" alt="" decoding="async" loading="lazy">'
     else:
-        img = '<span class="nopic">NO STILL</span>'
+        img = '<span class="nopic">NO SIGNAL</span>'
     overlay = (f'<span class="cctv" aria-hidden="true"><span class="ts" data-when="{e(when)}"></span>'
                f'<span class="bug">{e(place)}</span><span class="bug2">{e(bug)}</span></span>')
     rec = '<span class="rec" hidden>REC</span>'
