@@ -193,8 +193,8 @@ def page(title, body, depth=0, active='', mode='', main_cls='', description=None
 <p class="a2hs" id="a2hs" hidden>iPhone: Share, then bolt this deck to your Home Screen. It refills from the network and will not pretend an old edition is live.</p>
 </footer>
 <nav class="fastext" aria-label="Fast text">{fastext(depth, active)}</nav>
-<button type="button" class="showtab showtab-l" data-rail="left" aria-label="Show the left rail">◀</button>
-<button type="button" class="showtab showtab-r" data-rail="right" aria-label="Show the right rail">▶</button>
+<button type="button" class="showtab showtab-l" data-rail="left" aria-label="Near panel"><span class="tabmark" aria-hidden="true"></span></button>
+<button type="button" class="showtab showtab-r" data-rail="right" aria-label="Side panel"><span class="tabmark" aria-hidden="true"></span></button>
 {palette()}
 {'' if mode == 'watch' else f'<script src="{up}data/catalogue.js{q(DATA_V)}" defer></script>'}
 {('<script>window.STEUK_LAZY_CAT=1</script>' if mode == 'watch' else '')}
@@ -246,8 +246,8 @@ def facade(video, incident, depth=0, eager=False):
     overlay = (f'<span class="cctv" aria-hidden="true"><span class="ts" data-when="{e(when)}"></span>'
                f'<span class="bug">{e(place)}</span><span class="bug2">{e(bug)}</span></span>')
     pov = (f'<div class="pov"><a class="srcbadge" href="{e(video.get("url") or "")}" rel="noopener" target="_blank">{e(meta["label"])}</a>'
-           f'<button type="button" class="mutebtn" aria-pressed="true" aria-label="Muted">Muted</button>'
            f'<p class="pov-title">{e(title)}</p></div>')
+    mute = '<button type="button" class="mutebtn" aria-pressed="true" aria-label="Muted">Muted</button>'
     rec = '<span class="rec" hidden>REC</span>'
     dur_html = f'<span class="vdur">{e(dur)}</span>' if dur else ''
     src = providers.embed_src(video, autoplay=False)
@@ -255,8 +255,15 @@ def facade(video, incident, depth=0, eager=False):
     xid_for_shape = providers.x_status_id(video) if provider == 'x' else ''
     shape_url = (XMAP.get(xid_for_shape) or '') + ' ' + (video.get('embed_url') or '') + ' ' + (video.get('url') or '')
     dims = re.search(r'/(\d+)x(\d+)/', shape_url)
-    if dims and int(dims.group(2)) > int(dims.group(1)):
-        shape = ' tall'
+    if dims:
+        rw, rh = int(dims.group(1)), int(dims.group(2))
+        ratio = rw / rh if rh else 1
+        if 0.9 <= ratio <= 1.12:
+            shape = ' square'
+        elif rh > rw * 1.15:
+            shape = ' tall'
+        elif 1.2 <= ratio <= 1.45:
+            shape = ' box'
     extra = ''
     if provider == 'youtube':
         yid = providers.yt_id(video)
@@ -274,11 +281,11 @@ def facade(video, incident, depth=0, eager=False):
         poster_attr = f' poster="{up}{e(poster)}"' if poster else ''
         return (f'<div class="vslot is-file wide" data-provider="file" data-autoplay="muted" data-title="{e(title)}">'
                 f'<video class="xnative" controls playsinline webkit-playsinline preload="metadata"{poster_attr} width="{w}" height="{h}">'
-                f'<source src="{e(file_url)}" type="video/mp4"></video>{overlay}{pov}{rec}</div>')
+                f'<source src="{e(file_url)}" type="video/mp4"></video>{overlay}{mute}{pov}{rec}</div>')
     return (f'<div class="vslot{shape}" data-provider="{e(provider)}" data-autoplay="{e(meta["autoplay"])}" '
             f'data-src="{e(src or video.get("url") or "")}" data-page="{e(video.get("url") or "")}" data-title="{e(title)}"{extra}>'
             f'<button type="button" class="facade" aria-label="Play video: {e(title)}">{img}'
-            f'<span class="play" aria-hidden="true">▶</span>{dur_html}{overlay}</button>{pov}{rec}</div>')
+            f'<span class="play" aria-hidden="true">▶</span>{dur_html}{overlay}</button>{mute}{pov}{rec}</div>')
 
 
 PLAT = {'x': 'X', 'youtube': 'YouTube', 'reddit': 'Reddit', 'tiktok': 'TikTok', 'police': 'Police',
