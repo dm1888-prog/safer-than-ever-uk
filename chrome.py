@@ -52,13 +52,16 @@ def page_code(active):
     return {'feed': 'P100', 'live': 'P150', 'videos': 'P200', 'map': 'P300', 'stats': 'P400', 'cases': 'P500', 'method': 'P600', 'test': 'P000'}.get(active, 'P101')
 
 
+NAV_INK = {'feed': 'fk-red', 'live': 'fk-green', 'videos': 'fk-yellow', 'map': 'fk-cyan', 'stats': 'fk-magenta', 'cases': 'fk-white'}
+
+
 def nav(depth, active):
     up = '../' * depth
     bits = []
     for key, code, href, label in PAGES:
         cur = ' aria-current="page"' if key == active else ''
-        n = f'<span class="pn">{VID_N}</span>' if key == 'videos' and VID_N else ''
-        bits.append(f'<a href="{up}{href}" data-page="{code}"{cur}><b>{code}</b> {label}{n}</a>')
+        ink = NAV_INK.get(key, 'fk-white')
+        bits.append(f'<a class="{ink}" href="{up}{href}" data-page="{code}"{cur}>{code}<span>{label}</span></a>')
     return ''.join(bits)
 
 
@@ -69,15 +72,17 @@ def fastext(depth, active):
     bits = []
     for cls, key, code, href, label in keys:
         cur = ' aria-current="page"' if key == active else ''
-        bits.append(f'<a class="{cls}" href="{up}{href}" data-page="{code}"{cur}><b>{code}</b><span>{label}</span></a>')
+        bits.append(f'<a class="{cls}" href="{up}{href}" data-page="{code}"{cur}>{code} {label}</a>')
     return ''.join(bits)
 
 
 def settings():
     return (
-        '<button class="iconb" id="palette-btn" aria-label="Jump to a page, place or case" aria-haspopup="dialog" aria-controls="palette">P?</button>'
-        '<button class="iconb" id="settings-btn" aria-label="Settings" aria-expanded="false" aria-controls="settings">SET</button>'
-        '<div class="setp" id="settings" hidden role="dialog" aria-label="Settings"><p class="kicker">Appearance</p>'
+        '<button class="iconb" id="settings-btn" aria-label="Controls" aria-expanded="false" aria-controls="settings">+</button>'
+        '<div class="setp" id="settings" hidden role="dialog" aria-label="Controls"><p class="kicker">Controls</p>'
+        '<div class="sheet-row"><button class="iconb" id="fm-btn" type="button" aria-pressed="false">FM</button>'
+        '<button class="iconb" id="palette-btn" type="button" aria-label="Jump to a page, place or case">P?</button></div>'
+        '<p class="kicker">Appearance</p>'
         '<div class="seg" id="theme-seg" role="group" aria-label="Colour theme">'
         '<button type="button" data-theme-choice="dark" aria-pressed="true">Dark</button>'
         '<button type="button" data-theme-choice="light" aria-pressed="false">Paper</button>'
@@ -151,7 +156,11 @@ def page(title, body, depth=0, active='', mode='', main_cls='', description=None
 <meta name="twitter:description" content="{e(og_desc)}">
 {FONTS.format(up=up)}
 <link rel="stylesheet" href="{up}styles.css{q(CSS_V)}">
-<script type="speculationrules">{{"prerender":[{{"source":"document","where":{{"or":[{{"href_matches":"*/index.html"}},{{"href_matches":"*/videos.html"}},{{"href_matches":"*/live.html"}},{{"href_matches":"*/map.html"}},{{"href_matches":"*/stats.html"}},{{"href_matches":"*/cases.html"}}]}},"eagerness":"moderate"}}],"prefetch":[{{"source":"document","where":{{"href_matches":"*/stories/*"}},"eagerness":"moderate"}}]}}</script>
+<link rel="prefetch" href="{up}index.html" as="document">
+<link rel="prefetch" href="{up}videos.html" as="document">
+<link rel="prefetch" href="{up}live.html" as="document">
+<link rel="prefetch" href="{up}map.html" as="document">
+<script type="speculationrules">{{"prerender":[{{"source":"document","where":{{"or":[{{"href_matches":"*/index.html"}},{{"href_matches":"*/videos.html"}},{{"href_matches":"*/live.html"}},{{"href_matches":"*/map.html"}}]}},"eagerness":"eager"}}],"prefetch":[{{"source":"document","where":{{"href_matches":"*/stories/*"}},"eagerness":"moderate"}}]}}</script>
 {extra_head}</head>
 <body class="tune" data-root="{up}" data-mode="{e(mode)}" data-v="{e(DATA_V)}" data-page="{code}" data-country="GB">
 <canvas id="void" aria-hidden="true"></canvas>
@@ -160,25 +169,19 @@ def page(title, body, depth=0, active='', mode='', main_cls='', description=None
 <div id="flash" class="flash" aria-hidden="true"></div>
 <div id="mission" class="mission" hidden><p class="kicker">CHANNEL</p><p class="mission-title" id="mission-title"></p></div>
 <a class="skip" href="#main">Skip to content</a>
+<div class="chrome-top">
 <div class="colourbar" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-<header class="mast"><div class="mast-row">
-<a class="brand" href="{up}index.html" data-page="P100"><b>SAFER</b><small>THAN EVER</small></a>
-<p class="page-no" id="page-no">{code}</p>
-<div class="meter" role="group" aria-label="Field intensity">
-<button type="button" data-field-choice="calm" aria-pressed="false" title="Calm"><i></i></button>
-<button type="button" data-field-choice="standard" aria-pressed="true" title="Standard"><i></i><i></i></button>
-<button type="button" data-field-choice="madd" aria-pressed="false" title="Madd"><i></i><i></i><i></i></button>
-</div>
-<p class="clock" id="clock" aria-hidden="true"></p>
-<span class="since" id="since">&nbsp;</span>
+<header class="mast" id="mast"><div class="strip">
+<a class="brand" href="{up}index.html" data-page="P100" title="Safer Than Ever"><b>SAFER</b></a>
+<nav class="fastrow" aria-label="Pages">{nav(depth, active)}</nav>
+<span class="sdot" id="since" title=""></span>
 <span class="follow-dot" id="follow-dot" hidden>NEW</span>
-<button class="iconb" id="fm-btn" type="button" aria-pressed="false" aria-label="Read the latest headlines aloud">FM</button>
+<p class="clock" id="clock" aria-hidden="true"></p>
 {settings()}
-</div>
-<nav class="pagenav" aria-label="Pages">{nav(depth, active)}</nav>
-</header>
-<div id="case-banner" class="banner" hidden></div>
+</div></header>
 <div class="ticker" id="ticker" aria-label="Latest headlines">{ticker_html(depth)}</div>
+</div>
+<div id="case-banner" class="banner" hidden></div>
 <main id="main" class="{e(main_cls)}">{body}</main>
 <footer class="colophon"><p>Every story links to a public source. Summaries restate the publisher. Nothing here is a crime statistic. <a href="{up}methodology.html">Method</a> · <a href="{up}months/index.html">Editions</a> · <a href="{up}recap.html">Today</a> · <a href="{up}quiz.html">Quiz</a> · <a href="{up}embed.html">Embed</a> · <a href="{up}feed.xml">RSS</a></p>
 <p class="a2hs" id="a2hs" hidden>iPhone: Share, then bolt this deck to your Home Screen. It refills from the network and will not pretend an old edition is live.</p>
