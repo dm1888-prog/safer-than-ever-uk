@@ -488,6 +488,7 @@
   var pages = [
     ['P100', 'Latest', 'index.html'], ['P150', 'Live', 'live.html'], ['P200', 'Videos', 'videos.html'], ['P300', 'Map', 'map.html'],
     ['P400', 'Stats', 'stats.html'], ['P500', 'Cases', 'cases.html'], ['P600', 'Method', 'methodology.html'],
+    ['P700', 'Articles', 'articles/index.html'], ['P720', 'Two-tier', 'two-tier/index.html'],
     ['P000', 'Test card', 'p000.html']
   ];
   var pal = $('#palette'), pq = $('#palette-q'), pl = $('#palette-list'), psel = 0;

@@ -32,7 +32,9 @@ VIOLENT = {'murder_homicide', 'knife_crime', 'violent_assault', 'firearms_drugs'
 PAGES = [('feed', 'P100', 'index.html', 'Latest'), ('live', 'P150', 'live.html', 'Live'),
          ('videos', 'P200', 'videos.html', 'Videos'),
          ('map', 'P300', 'map.html', 'Map'), ('stats', 'P400', 'stats.html', 'Stats'),
-         ('cases', 'P500', 'cases.html', 'Cases')]
+         ('cases', 'P500', 'cases.html', 'Cases'),
+         ('articles', 'P700', 'articles/index.html', 'Articles'),
+         ('twotier', 'P720', 'two-tier/index.html', 'Two-tier')]
 
 THEME_BOOT = r'''<script>(function(){var t="dark";try{var s=localStorage.getItem("steuk_theme_v1");if(s==="light"||s==="dark"||s==="system")t=s;}catch(err){}var q=/[?&]theme=(light|dark|system)/.exec(location.search);if(q)t=q[1];var dark=t==="dark"||(t==="system"&&matchMedia("(prefers-color-scheme: dark)").matches);if(t==="system")dark=matchMedia("(prefers-color-scheme: dark)").matches;var r=document.documentElement;r.setAttribute("data-theme",dark?"dark":"light");r.setAttribute("data-theme-choice",t);r.style.colorScheme=dark?"dark":"light";r.style.background=dark?"#070B12":"#F3EFE2";var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",dark?"#070B12":"#F3EFE2");})();</script>'''
 
@@ -49,10 +51,10 @@ def asset(depth, name):
 
 
 def page_code(active):
-    return {'feed': 'P100', 'live': 'P150', 'videos': 'P200', 'map': 'P300', 'stats': 'P400', 'cases': 'P500', 'method': 'P600', 'test': 'P000'}.get(active, 'P101')
+    return {'feed': 'P100', 'live': 'P150', 'videos': 'P200', 'map': 'P300', 'stats': 'P400', 'cases': 'P500', 'method': 'P600', 'test': 'P000', 'articles': 'P700', 'twotier': 'P720'}.get(active, 'P101')
 
 
-NAV_INK = {'feed': 'fk-red', 'live': 'fk-green', 'videos': 'fk-yellow', 'map': 'fk-cyan', 'stats': 'fk-magenta', 'cases': 'fk-white'}
+NAV_INK = {'feed': 'fk-red', 'live': 'fk-green', 'videos': 'fk-yellow', 'map': 'fk-cyan', 'stats': 'fk-magenta', 'cases': 'fk-white', 'articles': 'fk-magenta', 'twotier': 'fk-white'}
 
 
 def nav(depth, active):
@@ -68,7 +70,9 @@ def nav(depth, active):
 def fastext(depth, active):
     up = '../' * depth
     keys = [('k-red', 'feed', 'P100', 'index.html', 'Latest'), ('k-green', 'videos', 'P200', 'videos.html', 'Videos'),
-            ('k-yellow', 'map', 'P300', 'map.html', 'Map'), ('k-cyan', 'stats', 'P400', 'stats.html', 'Stats')]
+            ('k-yellow', 'map', 'P300', 'map.html', 'Map'), ('k-cyan', 'stats', 'P400', 'stats.html', 'Stats'),
+            ('k-magenta', 'articles', 'P700', 'articles/index.html', 'Articles'),
+            ('k-white', 'twotier', 'P720', 'two-tier/index.html', 'Two-tier')]
     bits = []
     for cls, key, code, href, label in keys:
         cur = ' aria-current="page"' if key == active else ''

@@ -352,6 +352,7 @@ def main():
                     '<button class="btn" type="submit">Lock on</button></form>')
             desk = ('<div class="desk" id="desk">'
                     + rail('continue', 'P100 · HOLD', 'Continue watching', 'Opened on this deck, not finished. Stays on this device.', []).replace('class="shelf"', 'class="shelf" hidden', 1)
+                    + '<!-- shelf-articles -->'
                     + rail('new', 'P100 · NEW', 'Since you last docked', 'First docking shows the newest clips. After that, only what landed while you were away.', clips[:8])
                     + rail('today', 'P100 · TODAY', f'Newest day · {newest}', 'The newest publication day in the archive. Not a claim that this is every incident that day.', today)
                     + rail('trend', 'P100 · TREND', 'Trending', 'Sorted by more sources and newer dates. Not a view count.', trending)
@@ -447,6 +448,7 @@ def main():
     spoken_items = [{'id': i['id'], 'date': i['date'], 'line': copytext.safe_headline(i)} for i in inc[:8]]
     (ROOT / 'widget.html').write_text(pages_extra.widget_html(spoken_items, chrome.ORIGIN))
     (ROOT / 'embed.html').write_text(page('Embed', pages_extra.embed_body(chrome.ORIGIN), 0))
+    render_articles()
     n_only = sum(1 for i in inc if i.get('videos_only'))
     n_embed = sum(1 for i in inc if i.get('has_embed'))
     check_links()
@@ -785,5 +787,19 @@ def check_links():
     for b in bad[:20]: print('  BROKEN', b)
     if bad: sys.exit(2)
 
+def render_articles():
+    """Write article and two-tier pages. Does not read incidents back out to disk."""
+    import importlib.util
+    path = ROOT / 'tools' / 'articles' / 'render.py'
+    spec = importlib.util.spec_from_file_location('steuk_articles_render', path)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod.render_site()
+
+
 if __name__ == '__main__':
-    main()
+    if '--articles' in sys.argv:
+        render_articles()
+        check_links()
+    else:
+        main()

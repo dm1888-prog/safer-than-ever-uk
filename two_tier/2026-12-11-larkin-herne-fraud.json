@@ -1,0 +1,66 @@
+{
+  "id": "2026-12-11-larkin-herne-fraud",
+  "title": "Same counts. One goes inside.",
+  "offence_type": "fraud",
+  "date": "2026-12-11",
+  "date_display": "11 December 2026",
+  "court": "Bristol Crown Court",
+  "status": "sentenced",
+  "appeal": "none_reported",
+  "appeal_note": "The Avon and Somerset Police report and the Manchester Evening News piece do not mention an appeal.",
+  "same_offence": true,
+  "gap_rank": 100,
+  "gap_basis": "One immediate prison term and one suspended term, for the same two counts.",
+  "article": "2026-12-15-same-fraud-one-inside",
+  "records": [
+    "2026-12-14-sisters-sentenced-for-200-000-romance-fraud-agains-016a99"
+  ],
+  "ai_written": true,
+  "shared_facts": [
+    "Each was sentenced for two counts of fraud by false representation.",
+    "They were convicted by a jury following a trial.",
+    "The police report says they dishonestly obtained more than £200,000."
+  ],
+  "differences": [
+    "Both were convicted by a jury after a trial, on the same day, for the same two counts. Neither cited report describes a guilty plea.",
+    "The police report does not state previous convictions, a split of roles, or a Sentencing Council category.",
+    "The police report says the victim's will left all of his estate to Herne. It does not say the court treated that as the reason the sentence was suspended.",
+    "The Manchester Evening News says Larkin reportedly married the man in 2017, and that this is according to reports. The police bulletin does not say that, and neither source says the court named a marriage as the reason one sentence was suspended."
+  ],
+  "sides": [
+    {
+      "name": "Marie Larkin, 48",
+      "offence": "Two counts of fraud by false representation",
+      "plea": "Convicted by a jury following a trial. The cited reports do not describe a guilty plea.",
+      "sentence": "three-and-a-half years in prison",
+      "immediate": true,
+      "time_likely_served": "Not stated by the court in the sources cited.",
+      "guideline_range": "Not stated in the Avon and Somerset Police report or the Manchester Evening News piece. No category or starting point is given."
+    },
+    {
+      "name": "Caroline Herne, 46",
+      "offence": "Two counts of fraud by false representation",
+      "plea": "Convicted by a jury following a trial. The cited reports do not describe a guilty plea.",
+      "sentence": "two-and-a-half years in prison, suspended for three years",
+      "immediate": false,
+      "time_likely_served": "Not stated by the court in the sources cited.",
+      "guideline_range": "Not stated in the Avon and Somerset Police report or the Manchester Evening News piece. No category or starting point is given."
+    }
+  ],
+  "citations": [
+    {
+      "id": "c1",
+      "title": "Sisters sentenced for £200,000 romance fraud",
+      "publisher": "Avon and Somerset Police",
+      "url": "https://www.avonandsomerset.police.uk/news/2026/12/sisters-sentenced-for-200000-romance-fraud/",
+      "snippet": "Sisters sentenced for £200,000 romance fraud. Posted on 14 December 2026.\nTwo women have been sentenced after they defrauded an elderly man of more than £200,000.\nSisters Marie Larkin, 48, and Caroline Herne, 46, were each sentenced for two counts of fraud by false representation at Bristol Crown Court on Friday (December 11).\nLarkin will serve three-and-a-half years in prison while Herne was sentenced to two-and-a-half years in prison, suspended for three years. A restraining order is also in place not to contact the victim for five years.\nThey were convicted by a jury following a trial at the same court in August.\nThe victim in this case is a 95-year-old man who became involved in Larkin and Herne in 2015.\nThe sisters exploited the victim's loneliness and trust and dishonestly obtained more than £200,000.\nIt wasn't until 2020 that the victim came to the attention of the police.\nHis will left all of his estate to Herne.\nWhile the victim was not harmed physically, he suffered significant emotional and financial harm.\nThe victim was deliberately targeted because he was wealthy, isolated and lacked a support network.\nThe defendants quickly exploited him, taking £10,000 within the first week under the guise of helping him.\nIt took six years before he recognised he had been the victim of fraud and abuse."
+    },
+    {
+      "id": "c2",
+      "title": "Sisters sentenced over a romance fraud",
+      "publisher": "Manchester Evening News",
+      "url": "https://www.manchestereveningnews.co.uk/news/uk-news/cruel-sisters-preyed-lonely-pensioner-35054830",
+      "snippet": "14 Dec 2026. Caroline Herne and Marie Larkin.\nAfter gaining the trust of the victim in 2015, sisters Marie Larkin, 48, and Caroline Herne, 46, preyed on the vulnerable pensioner.\nThe pair schemed their romance fraud, with Larkin reportedly marrying the pensioner in 2017. According to reports, they are still married.\nThe court also heard how Larkin and Herne pocketed more than £200,000.\nThey took £10,000 from the pensioner within just a week.\nTheir romance scam only came to light in 2020.\nAt the time, his will left all of his estate to Herne.\nLarkin and Herne were each sentenced for two counts of fraud by false representation on Friday, December 11.\nLarkin will serve three and a half years in prison while Herne was sentenced to two and a half years in prison, suspended for three years.\nA restraining order is also in place not to contact the victim for five years.\nThey were convicted by a jury following a trial at the same court in August.\nAvon and Somerset police said that while the victim was not harmed physically, he suffered significant emotional and financial harm."
+    }
+  ]
+}
