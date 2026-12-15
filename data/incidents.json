@@ -4,6 +4,57 @@
  "sort": "newest first by date, then reported_date",
  "incidents": [
   {
+   "id": "2026-12-15-armed-police-swoop-on-a-vehicle-this-evening-near-41edd9",
+   "date": "2026-12-15",
+   "date_basis": "post date",
+   "reported_date": "2026-12-15",
+   "location": "Leeds",
+   "region": "Yorkshire and the Humber",
+   "nation": "England",
+   "category": "other_serious",
+   "tags": [
+    "other_serious"
+   ],
+   "title": "Armed police swoop on a vehicle this evening near KFC in Harehills Officers were on Roundhay Road in the Harehills area of Leeds with at least one…",
+   "summary": "Yapp (@YappAppLtd) on X, captioned: \"Armed police swoop on a vehicle this evening near KFC in Harehills Officers were on Roundhay Road in the Harehills area of Leeds with at least one man detained. Did you see this? Share your thoughts below. Updates to follow. 🎬 Full video on the Yapp app 👇 Full story and…\". Source: X post; unverified social video.",
+   "stage": "Arrested",
+   "sentence": null,
+   "verification_tier": "tier3_video_evidence",
+   "collected_by": "harvester:x-search",
+   "sources": [
+    {
+     "title": "Armed police swoop on a vehicle this evening near KFC in Harehills Officers were on Roundhay Road in the Harehills area of Leeds with at least one…",
+     "publisher": "Yapp (@YappAppLtd) on X",
+     "url": "https://x.com/YappAppLtd/status/2132910850411237549",
+     "published_date": "2026-12-15"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "x",
+     "url": "https://x.com/YappAppLtd/status/2132910850411237549",
+     "embed_url": null,
+     "title": "Video posted by Yapp (@YappAppLtd) on X, 2026-12-15",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "X syndication tweet-result: public, mediaDetails type=video",
+     "provider": "x",
+     "duration_s": 7
+    }
+   ],
+   "stage_tag": "Fresh",
+   "has_embed": true,
+   "posted_at": "2026-12-15T18:49:08Z",
+   "prosecution_status": "no_prosecution_known_at_post_date",
+   "videos_only": true,
+   "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/2132910716382314496/pu/img/Wx9nUjK5YqbQ1dqp.jpg",
+   "image_source": "https://x.com/YappAppLtd/status/2132910850411237549",
+   "image_alt": "Armed police swoop on a vehicle this evening near KFC in Harehills Officers were on Roundhay Road in the Harehills area of Leeds with at least one…",
+   "image_publisher": "Yapp (@YappAppLtd) on X",
+   "x_post_id": "2132910850411237549",
+   "x_author_followers": 30957
+  },
+  {
    "id": "2026-12-15-driver-arrested-after-serious-collision-in-pontefr-143827",
    "date": "2026-12-15",
    "date_basis": "post date",
@@ -48858,5 +48909,5 @@
    "stage_tag": "Convicted"
   }
  ],
- "count": 1411
+ "count": 1412
 }
