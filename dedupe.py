@@ -275,6 +275,27 @@ def _identity_groups(items):
     return list(groups.values())
 
 GENERIC_PLACES = {'', 'london', 'scotland', 'wales', 'northern ireland', 'uk-wide / unspecified', 'england', 'south east', 'south west', 'east of england', 'east midlands', 'west midlands', 'north west', 'north east', 'yorkshire and the humber', 'thames valley'}
+QTY_RX = re.compile(
+    r'\b(?:more than\s+|over\s+|at least\s+|up to\s+)?(\d{1,3}(?:,\d{3})+|\d{1,7})\s+'
+    r'(?:indecent\s+|child\s+)?(images?|photos?|pictures?|videos?|clips?|counts?|charges?|offences?)\b', re.I)
+
+def qty_map(i):
+    """Significant counts in a headline or standfirst, keyed by what was counted."""
+    text = f"{i.get('title') or ''} {i.get('summary') or ''}"
+    out = {}
+    for m in QTY_RX.finditer(text):
+        key = m.group(2).lower().rstrip('s')
+        out.setdefault(key, set()).add(int(m.group(1).replace(',', '')))
+    return out
+
+def qty_conflict(a, b):
+    """406 indecent images is not the same case as 26 indecent images."""
+    ma, mb = qty_map(a), qty_map(b)
+    for k in ma.keys() & mb.keys():
+        if ma[k].isdisjoint(mb[k]):
+            return True
+    return False
+
 def place_key(i):
     return (i.get('location') or '').split(',')[0].strip().lower()
 

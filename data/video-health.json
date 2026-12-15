@@ -1,0 +1,974 @@
+{
+ "checked_x": 0,
+ "count": 162,
+ "videos": {
+  "https://x.com/CrimeLdn/status/2132254768655405342": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 229,
+   "poster": "https://pbs.twimg.com/media/HZdKaJDW4AAN-HD.jpg"
+  },
+  "https://x.com/UB1UB2/status/2132070108239380698": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 15,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2132070062357880832/img/cT6-2NRBIot1U0SH.jpg"
+  },
+  "https://x.com/CrimeLdn/status/2132089872177299967": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 6,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2132089819241066496/img/E2JOGQfotCOZ4Er2.jpg"
+  },
+  "https://x.com/CrimeLdn/status/2132229955031531924": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 29,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2132229832058499072/img/AA7Ikwi7PyYXAAo3.jpg"
+  },
+  "https://x.com/UB1UB2/status/2132075183489917103": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 17,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2132075063532716032/img/Ucb92L7w_VFeCjoa.jpg"
+  },
+  "https://x.com/CrimeLdn/status/2132179292339454098": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 14,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2132179259405770752/img/OVXT6XrBgh5otvYt.jpg"
+  },
+  "https://x.com/CrimeLdn/status/2131845015014109656": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 64,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2131844939680006144/img/RBveAmWrp44mGmeP.jpg"
+  },
+  "https://x.com/YappAppLtd/status/2131695377497616388": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 6,
+   "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2131695233192660992/pu/img/ZxQZnlowwNAWRh26.jpg"
+  },
+  "https://x.com/LBC/status/2131693150792015945": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 64,
+   "poster": "https://pbs.twimg.com/media/HZVNf8VXwAADnxI.jpg"
+  },
+  "https://x.com/CrimeLdn/status/2131704521969545292": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 63,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2131704462955712512/img/mxfsjs5y5Kn-iUyo.jpg"
+  },
+  "https://x.com/YappAppLtd/status/2131380770149224703": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 6,
+   "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2131380630587928576/pu/img/hEhRRYj8-Udn5y-b.jpg"
+  },
+  "https://x.com/LondonStreetsGB/status/2131454098130325686": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 32,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2131454051166396416/img/wINs5H3hnRq1dOuO.jpg"
+  },
+  "https://x.com/UB1UB2/status/2131407779562770556": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 22,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2131407744011751424/img/lhAwtSCJvyz-HA96.jpg"
+  },
+  "https://x.com/Notguiltytv/status/2131447267525562551": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 37,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2131447208058736640/img/ZIq80em4KELCEqCk.jpg"
+  },
+  "https://x.com/YappAppLtd/status/2131455107887665502": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 6,
+   "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2131454971216310272/pu/img/qT5ky3uXF9yIh8Cn.jpg"
+  },
+  "https://x.com/ExxAlerts/status/2131453217934635238": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 58,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2131452989978361856/img/kR8jMCL3we5OkB5J.jpg"
+  },
+  "https://x.com/UB1UB2/status/2131466633361105211": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 38,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2131466563895103488/img/mVrGJ_p8rHdeEVyc.jpg"
+  },
+  "https://x.com/DonnaLouise1212/status/2131393238372073633": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 155,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2131393187616829440/img/3C8OhFy_lEj5NtPG.jpg"
+  },
+  "https://x.com/YappAppLtd/status/2131423556999242236": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 12,
+   "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2131423422966034432/pu/img/OpdUxzrR3sI2gO_w.jpg"
+  },
+  "https://x.com/YappAppLtd/status/2131395874802548988": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 12,
+   "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2131395730870816768/pu/img/Mu29JQkkm7vzOiqt.jpg"
+  },
+  "https://x.com/scottApoint/status/2131375341729984722": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 36,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2131374996027047937/img/I578XABFyqqfI0if.jpg"
+  },
+  "https://x.com/sov_media/status/2131479568057790747": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 28,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2131479128578629632/img/alqUPf_GWP7baCYG.jpg"
+  },
+  "https://x.com/Notguiltytv/status/2131383340557070741": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 67,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2131383225335398400/img/SlwjEtR34r_cEGns.jpg"
+  },
+  "https://x.com/CPSUK/status/2131419954004005269": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 22,
+   "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2131419927600910337/pu/img/2Vdcvd5N7jUsYMpk.jpg"
+  },
+  "https://x.com/kurrgas/status/2130837719010193725": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 28,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2130837617373556736/img/SJ5E_8iGvepUXSkL.jpg"
+  },
+  "https://x.com/UB1UB2/status/2131031461021012254": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 22,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2131031360919732224/img/7daY8s-G7TvynsI_.jpg"
+  },
+  "https://x.com/DailyFaceOffs1/status/2131089313568080143": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 15,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2131089170114260993/img/RcOst5s3d2_ra668.jpg"
+  },
+  "https://x.com/RestoreOldham/status/2131044675410706563": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 211,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2131043526221725696/img/1KRxh3qhbd_BrzAS.jpg"
+  },
+  "https://x.com/Glasgow_Times/status/2131040247232315604": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 69,
+   "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2131040203091431424/pu/img/nZTHVX1KIWP_C3rZ.jpg"
+  },
+  "https://x.com/burntoast317/status/2130987405733732663": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 80,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2130987261768417280/img/o5VblX64yZF1oW92.jpg"
+  },
+  "https://x.com/intel_nova/status/2131075218898845875": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 24,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2131015366516084736/img/tQ3Lpq5KB3Z_Ydfz.jpg"
+  },
+  "https://x.com/britishshithole/status/2130995949627486220": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 31,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2130892511975477248/img/CvvjVUKMT2NHukvV.jpg"
+  },
+  "https://x.com/MohammedAbbasi/status/2131173250050748620": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 19,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2131086849212911616/img/fKkQWu_S56clIWR7.jpg"
+  },
+  "https://x.com/Notguiltytv/status/2131148043999486459": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 91,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2131147927913484288/img/zVQeHGVwasWUcxUP.jpg"
+  },
+  "https://x.com/LondonStreetsGB/status/2130754371495600602": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 33,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2130754307796713472/img/3M0Edi2ZgzLubLJx.jpg"
+  },
+  "https://x.com/Losrafascartel1/status/2130812333668573229": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 158,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2130812244648730624/img/jxYzPYMpLGYeCZp9.jpg"
+  },
+  "https://x.com/Daily_Express/status/2130800229016318007": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 51,
+   "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2130800156471590913/pu/img/tHEqkZkeLcpsFyC_.jpg"
+  },
+  "https://x.com/BBCLondonNews/status/2130694201675571585": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 11,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2130693961828515840/img/3JF3EQ1kxO7NRyzv.jpg"
+  },
+  "https://x.com/britishshithole/status/2130739264375894380": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 25,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2130529943624773632/img/iElH2bdngGfZCDBn.jpg"
+  },
+  "https://x.com/0x_Brandon1/status/2130714177861714032": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 289,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2130713950316642304/img/8KfJVB8OdJWmMMSN.jpg"
+  },
+  "https://x.com/UB1UB2/status/2130055825347490100": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 14,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2130055792514441217/img/nB5fhyj9QhpTlYnz.jpg"
+  },
+  "https://x.com/LBC/status/2131362110848549310": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 20,
+   "poster": "https://pbs.twimg.com/media/HZQc5xDXwAAXYT4.jpg"
+  },
+  "https://x.com/LBC/status/2131306344489595064": {
+   "ok": false,
+   "reason": "no video"
+  },
+  "https://x.com/britishshithole/status/2129999383479591352": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 67,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2129906777294512128/img/-Zi8N6j0vYgj_C3Y.jpg"
+  },
+  "https://x.com/UB1UB2/status/2130004471476314532": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 23,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2130004426307801088/img/TEsDM_Q_zbMlDYu9.jpg"
+  },
+  "https://x.com/DJEMEDIA_/status/2129712077291810933": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 189,
+   "poster": "https://pbs.twimg.com/media/HY5B0tEWkAA7d4F.jpg"
+  },
+  "https://x.com/UB1UB2/status/2129252643163836757": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 99,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2129252512855121920/img/WztBCiIFEGZXnIQa.jpg"
+  },
+  "https://x.com/UB1UB2/status/2129257347327643673": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 24,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2129257138346221568/img/kZ_Jx9WG59S09xGj.jpg"
+  },
+  "https://x.com/SEATTLESUBMISS/status/2129338232085340352": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 50,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2127791339832057856/img/zTGkjaby17VjAhn8.jpg"
+  },
+  "https://x.com/Hamp_Allen/status/2129191557706432709": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 20,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2127736713749663744/img/fF2h4vlT2xg7kqQ_.jpg"
+  },
+  "https://x.com/i_zeram/status/2129282732190515346": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 15,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2129282699961495553/img/a3DuyW1vtVCjVSBH.jpg"
+  },
+  "https://x.com/UB1UB2/status/2129180029233885414": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 16,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2129179988729405441/img/MkFrMbSUfCrW6Xnp.jpg"
+  },
+  "https://x.com/UB1UB2/status/2129218395165827224": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 13,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2129218365499592704/img/KgJzH5pD36atHrza.jpg"
+  },
+  "https://x.com/5Pillarsuk/status/2129161336420491541": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 10,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2129161321262276609/img/7rm_NuPUUmSbP0E8.jpg"
+  },
+  "https://x.com/CrimeLdn/status/2128874927994388909": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 22,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2128874852446535680/img/MHPAXRPrMDmTzPo1.jpg"
+  },
+  "https://x.com/LondonStreetsGB/status/2128772853801873842": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 31,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2128772717658968064/img/e3XIVBRqi9JoG9fT.jpg"
+  },
+  "https://x.com/Marguerite32352/status/2128689417472839779": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 42,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2128546455212138496/img/9aKMIJHcMiUQohei.jpg"
+  },
+  "https://x.com/TheNatGB/status/2128855621772689518": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 58,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2128855471268245505/img/1nsyEgt-HElgqdi1.jpg"
+  },
+  "https://x.com/LondonStreetsGB/status/2128845075119481256": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 33,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2128844992735035392/img/gLteQ4Foo4kVvff-.jpg"
+  },
+  "https://x.com/csi_london/status/2128630254671376836": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 9,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2128630175428444160/img/TU9VeOewCwVZDwNO.jpg"
+  },
+  "https://x.com/Notguiltytv/status/2128491207797936162": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 61,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2128491116819341313/img/360LsPJJZjHNZLZ2.jpg"
+  },
+  "https://x.com/Notguiltytv/status/2128495333227327725": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 74,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2128495250335215616/img/xftsXp9Rosr10y-B.jpg"
+  },
+  "https://x.com/Brandons__1/status/2128441270175428684": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 178,
+   "poster": "https://pbs.twimg.com/media/HYm-DaoWEAAQOh6.jpg"
+  },
+  "https://x.com/TheNatGB/status/2128199019927322669": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 82,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2128198951685734400/img/eotHuHb3z9i1lIvb.jpg"
+  },
+  "https://x.com/PeopleWaker/status/2127838182439895454": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 57,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2127838110662660097/img/-JRMFgVWLoTxBpml.jpg"
+  },
+  "https://x.com/Cruizincc/status/2127688511423983836": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 127,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2127127035424210944/img/dLYVgVlz7PLcxzL4.jpg"
+  },
+  "https://x.com/YappAppLtd/status/2127369336507511280": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 12,
+   "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2127369199844524033/pu/img/50EIbncBIrcCiuiH.jpg"
+  },
+  "https://x.com/_MrSteal_YoGirl/status/2127190873536651475": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 62,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2127093319398567936/img/en1VRu6-nukI7v-C.jpg"
+  },
+  "https://x.com/LondonStreetsGB/status/2127107805362663428": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 27,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2127107443347861504/img/8LjkATxHUskpKmpI.jpg"
+  },
+  "https://x.com/kurrgas/status/2127095401203245098": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 2,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2127095382760935424/img/atZyKNM1ZCUjqQlm.jpg"
+  },
+  "https://x.com/LondonStreetsGB/status/2127033058519880064": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 30,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2127032592083931136/img/qZN2sYcVrbXbWX-V.jpg"
+  },
+  "https://x.com/CrimeLdn/status/2126797022934212961": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 62,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2126796743308120065/img/dC80s_Vrb7neQ2hL.jpg"
+  },
+  "https://x.com/LondonStreetsGB/status/2126307458058448924": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 27,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2126306798210564096/img/yfGL1w62Vhy7LRto.jpg"
+  },
+  "https://x.com/csi_london/status/2126349884328403160": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 9,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2126349811012022272/img/MQVMU_xL9qCO-0rZ.jpg"
+  },
+  "https://x.com/britishshithole/status/2126266029487927744": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 69,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2126194414556987392/img/zuTNMqY_B0q2pTru.jpg"
+  },
+  "https://x.com/corinneale23107/status/2125775070241124368": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 23,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2125721913234243585/img/wACGie-Q3P9GZJYK.jpg"
+  },
+  "https://x.com/CrimeLdn/status/2126092997771096243": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 43,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2126092886139654144/img/b0hoShgbEeAE88-t.jpg"
+  },
+  "https://x.com/burntoast317/status/2125933511127314781": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 33,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2125933486238302208/img/WfLfF3pvx4CDEocO.jpg"
+  },
+  "https://x.com/CrimeLdn/status/2125350486811291800": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 17,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2125350468565995520/img/MviDM-PYWLdmyk-e.jpg"
+  },
+  "https://x.com/WasAcop/status/2125120313872527481": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 53,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2125120193538002944/img/dkJzcS-LQNK0UTOs.jpg"
+  },
+  "https://x.com/CrimeLdn/status/2124993044189421795": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 78,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2124992925314539521/img/M_RAgfK3gPjN7pvR.jpg"
+  },
+  "https://x.com/welshmaan/status/2124276373803946342": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 27,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2124276073793728513/img/E4TYRQzvBiGZYuVJ.jpg"
+  },
+  "https://x.com/CrimeLdn/status/2123814908194324625": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 4,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2123814891626618880/img/oOHSNxfjfapfj_Dg.jpg"
+  },
+  "https://x.com/CrimeLdn/status/2123897557130821812": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 12,
+   "poster": "https://pbs.twimg.com/media/HXmZkaeXQAI8YBS.jpg"
+  },
+  "https://x.com/csi_london/status/2122708356360208805": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 323,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2122708230858051584/img/vzvg30oEH5t3-0Yn.jpg"
+  },
+  "https://x.com/Independent/status/2122701518545551387": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 106,
+   "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2122701314257829888/pu/img/-fdSQ3joLh90wd_U.jpg"
+  },
+  "https://x.com/FurkanGozukara/status/2121937714844958938": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 44,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2121937424305545216/img/OqxtZie8hgzhympD.jpg"
+  },
+  "https://x.com/csi_london/status/2121593033799930079": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 39,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2121592929219227648/img/KNqBehISwqQGO_U0.jpg"
+  },
+  "https://x.com/leaklive1/status/2120429320024019383": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 54,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2120308593106788353/img/gNafB4PxvKkeItzq.jpg"
+  },
+  "https://x.com/LondonStreetsGB/status/2120215801202684302": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 21,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2120215372678770689/img/RpBDo00xuO1nTWjl.jpg"
+  },
+  "https://x.com/Raymond82310289/status/2117643527526240763": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 116,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2117643422928351232/img/e8rQqnaQ_d4vaHXi.jpg"
+  },
+  "https://x.com/Proudofthisland/status/2116974797628322218": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 8,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2116974700249169920/img/a3yZfrjQTisFT-SU.jpg"
+  },
+  "https://x.com/GHRSussexKent/status/2115803629860880783": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 50,
+   "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2115803109586878464/pu/img/fEuQplm_ufFQd7FF.jpg"
+  },
+  "https://x.com/ClippinYou/status/2115339147217174765": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 10,
+   "poster": "https://pbs.twimg.com/media/HVsxtc2WoAEJ5ly.jpg"
+  },
+  "https://x.com/SubxNews/status/2114468510370017715": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 65,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2114468011981590528/img/1pmGIoGn2Xr7WTRd.jpg"
+  },
+  "https://x.com/UKCopHumour/status/2114403211486302300": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 15,
+   "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2114402972016709632/pu/img/tpPrNkf-PTOMVu89.jpg"
+  },
+  "https://x.com/Notguiltytv/status/2114272248349479040": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 95,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2114272012126367744/img/Ne-EyybVpuphycCF.jpg"
+  },
+  "https://x.com/StreetCrimeUK/status/2113972524954554423": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 17,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2078526726963900416/img/Uqb1OkP5Tgm-2Ypy.jpg"
+  },
+  "https://x.com/StreetCrimeUK/status/2114093320528105931": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 32,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2078864810469425152/img/yE9OrpeFuhvsFKUD.jpg"
+  },
+  "https://x.com/StreetCrimeUK/status/2113700733648527476": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 25,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2078522257949790208/img/tjprIoAKbjIqW_2t.jpg"
+  },
+  "https://x.com/StreetCrimeUK/status/2113730932624810448": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 6,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2078522659290198016/img/mwCZkPDcJ_k5ID1L.jpg"
+  },
+  "https://x.com/StreetCrimeUK/status/2113376094762180616": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 44,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2078514593740001280/img/SXc0Bgc9IExTZymR.jpg"
+  },
+  "https://x.com/StreetCrimeUK/status/2113300597680095570": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 48,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2078513392445272065/img/KjD92RXVGXZ0cHmf.jpg"
+  },
+  "https://x.com/StreetCrimeUK/status/2113308147062288721": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 46,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2078513494035517440/img/3ODeVDfRFznKVGo4.jpg"
+  },
+  "https://x.com/StreetCrimeUK/status/2112915560082419967": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 23,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2078506375877955584/img/XM49i7pE1nnFDX6C.jpg"
+  },
+  "https://x.com/StreetCrimeUK/status/2112689067590894006": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 26,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2078502892537839616/img/mqOoYkKVnT6Ied97.jpg"
+  },
+  "https://x.com/britmatters/status/2112960603702849711": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 118,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2112960501290352640/img/pY3qMo4TwZ9iJP5n.jpg"
+  },
+  "https://x.com/BTP/status/2112943360793255972": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 33,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2112943313485434881/img/jvzon9a-FwRJ02rI.jpg"
+  },
+  "https://x.com/Telegraph/status/2112486116805030162": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 16,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2112486032058810368/img/HfYdGgoQom-lf5E_.jpg"
+  },
+  "https://x.com/LondonStreetsGB/status/2112159111101952157": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 31,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2112158963084976128/img/36xp7yWERxx0RWsc.jpg"
+  },
+  "https://x.com/StreetCrimeUK/status/2111760449327046752": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 65,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2078254153126592512/img/nJQ_Le7KDilp70be.jpg"
+  },
+  "https://x.com/UKDispatch_/status/2111940116054778277": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 11,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2111940044038516736/img/WVjxY5y6P28886LL.jpg"
+  },
+  "https://x.com/LigmaInstitute/status/2111841910755369346": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 35,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2111445330281504768/img/P9e1nAFj_Cv3h3BH.jpg"
+  },
+  "https://x.com/zonjy_/status/2111374865714331705": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 24,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2111374540764827648/img/S8uiDbQhLx_sNNoz.jpg"
+  },
+  "https://x.com/zonjy_/status/2111166735944392884": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 60,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2111166503089291265/img/L1yVsmjur_fBmyYm.jpg"
+  },
+  "https://x.com/MerseyPolice/status/2109962894825705855": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 61,
+   "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2109962854593966080/pu/img/1bzf2abdI_if5zqL.jpg"
+  },
+  "https://x.com/BTP/status/2109651524347461839": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 52,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2109651452637462528/img/q-7omRiaPlWHDxLC.jpg"
+  },
+  "https://x.com/MerseyPolice/status/2109713371872317714": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 25,
+   "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2109713333020405760/pu/img/x6NkWkX-go7goebq.jpg"
+  },
+  "https://x.com/ASPolice/status/2053869118286131525": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 13,
+   "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2053869066868166656/pu/img/Ff0x-OtPR9d8Hb8N.jpg"
+  },
+  "https://x.com/BTP/status/2044418022551486506": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 50,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2044417871044902912/img/iDgAkG00LhEP7tBd.jpg"
+  },
+  "https://x.com/SkyNews/status/2037594770667618339": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 48,
+   "poster": "https://pbs.twimg.com/media/HEb91IEXQAATOTH.jpg"
+  },
+  "https://x.com/BTP/status/2027434327626178716": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 42,
+   "poster": "https://pbs.twimg.com/media/HCLkxpvWIAESka8.jpg"
+  },
+  "https://x.com/BTP/status/2022313558785102140": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 41,
+   "poster": "https://pbs.twimg.com/media/HBCzdrxW8AAwXa8.jpg"
+  },
+  "https://x.com/BTP/status/2017176466723590234": {
+   "ok": false,
+   "reason": "no video"
+  },
+  "https://x.com/ASPolice/status/2005989362962423888": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 12,
+   "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2005989325352161281/pu/img/FhxzNeuCqiUColT0.jpg"
+  },
+  "https://x.com/metpoliceuk/status/2002014436530237724": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 50,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2002014368079208448/img/YIxlFGQamytmdOW1.jpg"
+  },
+  "https://x.com/metpoliceuk/status/1981753542210633762": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 64,
+   "poster": "https://pbs.twimg.com/media/G4CaV1tWsAIfT70.png"
+  },
+  "https://x.com/MerseyPolice/status/1978778775090335927": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 37,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/1978777706490695680/img/EpnwU42kn93PFkow.jpg"
+  },
+  "https://x.com/BTP/status/1966476253134836138": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 48,
+   "poster": "https://pbs.twimg.com/media/G0pTuppWAAAj1Fv.jpg"
+  },
+  "https://x.com/BTP/status/1953155364683153580": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 80,
+   "poster": "https://pbs.twimg.com/media/GxrxfKbXsAE9AW7.jpg"
+  },
+  "https://x.com/BTP/status/1950506730342731959": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 43,
+   "poster": "https://pbs.twimg.com/media/GxGXiAPXoAA5VGc.jpg"
+  },
+  "https://x.com/BTP/status/1940070734182650218": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 49,
+   "poster": "https://pbs.twimg.com/media/GuyEDH8W4AAXqDU.jpg"
+  },
+  "https://x.com/metpoliceuk/status/1904152585822523482": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 47,
+   "poster": "https://pbs.twimg.com/media/Gmzorn3WUAAfXx6.png"
+  },
+  "https://x.com/ASPolice/status/1887909758906044843": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 53,
+   "poster": "https://pbs.twimg.com/ext_tw_video_thumb/1887909536075329536/pu/img/V68GVD_s_EDYFG9r.jpg"
+  },
+  "https://x.com/gmpolice/status/1881357462961295836": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 10,
+   "poster": "https://pbs.twimg.com/ext_tw_video_thumb/1881357340982628352/pu/img/fHOowLuJx8Y9IW5a.jpg"
+  },
+  "https://x.com/MerseyPolice/status/1862121628135469182": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 74,
+   "poster": "https://pbs.twimg.com/ext_tw_video_thumb/1862121174827675648/pu/img/lDb6UG7P_GfP619o.jpg"
+  },
+  "https://x.com/metpoliceuk/status/1857506329805398139": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 31,
+   "poster": "https://pbs.twimg.com/media/GccwKVUWkAA-Sge.jpg"
+  },
+  "https://x.com/ASPolice/status/1855954527037399227": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 9,
+   "poster": "https://pbs.twimg.com/ext_tw_video_thumb/1855954428244742144/pu/img/XEOlX4JY6LLHyEXv.jpg"
+  },
+  "https://x.com/MerseyPolice/status/1854857044710264957": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 10,
+   "poster": "https://pbs.twimg.com/ext_tw_video_thumb/1854856831975190528/pu/img/m7SvscKPhkUHH4yX.jpg"
+  },
+  "https://x.com/metpoliceuk/status/1838231618919493836": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 155,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/1838230188598910976/img/SQO9rXCqrtzBDtDh.jpg"
+  },
+  "https://x.com/ASPolice/status/1837152409056911479": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 18,
+   "poster": "https://pbs.twimg.com/ext_tw_video_thumb/1837152294426603520/pu/img/HNYdM6rV_mP40lKY.jpg"
+  },
+  "https://x.com/ASPolice/status/1836052704067547272": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 19,
+   "poster": "https://pbs.twimg.com/ext_tw_video_thumb/1836052548970536960/pu/img/R3EedL8-0LOZQnH1.jpg"
+  },
+  "https://x.com/MerseyPolice/status/1833884952829587818": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 75,
+   "poster": "https://pbs.twimg.com/ext_tw_video_thumb/1833883602477539328/pu/img/ArV0ZRmGWiBimsQU.jpg"
+  },
+  "https://x.com/metpoliceuk/status/1826559804082430332": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 27,
+   "poster": "https://pbs.twimg.com/media/GVlIIEfbgAUEDHB.jpg"
+  },
+  "https://x.com/MerseyPolice/status/1826650465297182897": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 10,
+   "poster": "https://pbs.twimg.com/ext_tw_video_thumb/1826650365598531585/pu/img/GCmG9SKdRUvR1MMY.jpg"
+  },
+  "https://x.com/LancsPolice/status/1824422362009190549": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 61,
+   "poster": "https://pbs.twimg.com/ext_tw_video_thumb/1824422228454264832/pu/img/XOZzFEtuzCbutKMH.jpg"
+  },
+  "https://x.com/MerseyPolice/status/1823418401710117197": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 20,
+   "poster": "https://pbs.twimg.com/ext_tw_video_thumb/1823418300962893825/pu/img/dKaDBeVL7ZBpHhUg.jpg"
+  },
+  "https://x.com/metpoliceuk/status/1821924596565569824": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 8,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/1821924563669643265/img/QvT8_XpbJ7kp9_7J.jpg"
+  },
+  "https://x.com/MerseyPolice/status/1819418408753979680": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 86,
+   "poster": "https://pbs.twimg.com/ext_tw_video_thumb/1819417969073516547/pu/img/gXwe7lI45KiRZBVT.jpg"
+  },
+  "https://x.com/itvnews/status/1818690813687136425": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 131,
+   "poster": "https://pbs.twimg.com/ext_tw_video_thumb/1818690464020598784/pu/img/wUq653pDCokMepQ5.jpg"
+  },
+  "https://x.com/metpoliceuk/status/1818606998016962775": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 27,
+   "poster": "https://pbs.twimg.com/media/GTz9bNkXAAEhVzh.jpg"
+  },
+  "https://x.com/DerbysPolice/status/1814344796145631333": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 90,
+   "poster": "https://pbs.twimg.com/ext_tw_video_thumb/1814342373515644928/pu/img/z8cWhBZWBRPQ7eqU.jpg"
+  },
+  "https://x.com/metpoliceuk/status/1813568907086618722": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 167,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/1813568735107518464/img/tQ6JQZepUjzJCPRO.jpg"
+  },
+  "https://x.com/EssexPoliceUK/status/1808870079343263880": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 100,
+   "poster": "https://pbs.twimg.com/ext_tw_video_thumb/1808869894894637056/pu/img/MbmZz6krL-AWG4v1.jpg"
+  },
+  "https://x.com/ASPolice/status/1793686153750548793": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 46,
+   "poster": "https://pbs.twimg.com/ext_tw_video_thumb/1793686039904555008/pu/img/gToCNqLPr65lLvuv.jpg"
+  },
+  "https://x.com/WMPolice/status/1793206646128156890": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 54,
+   "poster": "https://pbs.twimg.com/ext_tw_video_thumb/1793206474367184896/pu/img/Sk50vvQihcps5BwO.jpg"
+  },
+  "https://x.com/metpoliceuk/status/1790994470772633709": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 34,
+   "poster": "https://pbs.twimg.com/ext_tw_video_thumb/1790993141559934977/pu/img/-NVE7g-Ltmm7AKeZ.jpg"
+  },
+  "https://x.com/ASPolice/status/1785659526022103519": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 6,
+   "poster": "https://pbs.twimg.com/ext_tw_video_thumb/1785659425803403264/pu/img/O_0twHrpcR3oa8Lj.jpg"
+  },
+  "https://x.com/ASPolice/status/1784879799938302047": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 10,
+   "poster": "https://pbs.twimg.com/ext_tw_video_thumb/1784879656388177920/pu/img/4xu2baCWuL5bU7qI.jpg"
+  },
+  "https://x.com/ASPolice/status/1769702295074218237": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 18,
+   "poster": "https://pbs.twimg.com/ext_tw_video_thumb/1769702197413961728/pu/img/N5KSLF0AQlHZi0v1.jpg"
+  },
+  "https://x.com/LancsPolice/status/1760717570405966242": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 21,
+   "poster": "https://pbs.twimg.com/ext_tw_video_thumb/1760717471793770496/pu/img/kuJW7N-Bv-9r8-Te.jpg"
+  },
+  "https://x.com/metpoliceuk/status/1754474182665003017": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 21,
+   "poster": "https://pbs.twimg.com/ext_tw_video_thumb/1754473740367273984/pu/img/1y40pz7tme1_vtBL.jpg"
+  }
+ }
+}

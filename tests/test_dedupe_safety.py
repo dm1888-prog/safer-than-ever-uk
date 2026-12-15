@@ -229,5 +229,80 @@ class DedupeSafety(unittest.TestCase):
         self.assertEqual(len(multi), 1)
 
 
+def town_story(id, date, title, summary, url, category, location, region='North East'):
+    row = news(id, date, title, url, stage='Sentenced', stage_tag='Convicted')
+    row['summary'] = summary
+    row['category'] = category
+    row['tags'] = [category]
+    row['location'] = location
+    row['region'] = region
+    row['sources'][0]['publisher'] = 'The Northern Echo (Newsquest)'
+    row['sources'][0]['title'] = title
+    return row
+
+
+class DedupeFalseMerge(unittest.TestCase):
+    def test_town_names_are_not_people(self):
+        axe = town_story(
+            'axe', '2026-12-13',
+            'Darlington woman given suspended sentence for carrying axe in public',
+            'Darlington woman Michelle Kelly receives a suspended sentence, Newton Aycliffe Magistrates’ Court hears.',
+            'https://example.com/axe', 'knife_crime', 'Darlington')
+        predator = town_story(
+            'predator', '2026-12-13',
+            "'Dangerous' Newton Aycliffe predator sexually abused girl who took own life",
+            'A teenage girl who was preyed on by a Newton Aycliffe child sex offender took her own life.',
+            'https://example.com/predator', 'sexual_offences', 'Newton Aycliffe, County Durham')
+        shop = town_story(
+            'shop', '2026-12-12',
+            'Bishop Auckland shoplifter crashed into pensioner while fleeing shop breaking her hip',
+            'A shoplifter crashed into an elderly woman as he fled a clothing store.',
+            'https://example.com/shop', 'theft', 'Newgate Street, Bishop Auckland')
+        comms = town_story(
+            'comms', '2026-12-12',
+            'Bishop Auckland man convicted of attempting sexual communication with a child',
+            'Bishop Auckland man Andrew Black, 53, convicted of attempting sexual communication with a child.',
+            'https://example.com/comms', 'sexual_offences', 'Bishop Auckland')
+        rows = [axe, predator, shop, comms]
+        C = dedupe.Corpus(rows)
+        for row in rows:
+            strong, weak, _ = C.names(row)
+            blob = strong | weak
+            self.assertNotIn('newton aycliffe', blob)
+            self.assertNotIn('bishop auckland', blob)
+        self.assertIn('andrew black', C.names(comms)[0] | C.names(comms)[1])
+        self.assertIn('michelle kelly', C.names(axe)[0] | C.names(axe)[1])
+        merged, multi, _, _ = dedupe.process({'incidents': [copy.deepcopy(r) for r in rows]}, out=io.StringIO())
+        self.assertEqual(multi, [])
+        self.assertEqual({i['id'] for i in merged}, {'axe', 'predator', 'shop', 'comms'})
+
+    def test_different_image_counts_do_not_chain(self):
+        def img(id, date, n, location, region, url):
+            title = f'{location} man admits making {n} indecent images of children'
+            row = news(id, date, title, url, stage='Sentenced', stage_tag='Convicted')
+            row['summary'] = f'A {location} man admitted making {n} indecent images of children.'
+            row['category'] = 'sexual_offences'
+            row['tags'] = ['sexual_offences']
+            row['location'] = location
+            row['region'] = region
+            row['sources'][0]['publisher'] = 'Lancashire Telegraph (Newsquest)' if region == 'North West' else 'Oxford Mail (Newsquest)'
+            return row
+        a = img('a26', '2026-12-14', 26, 'Blackburn', 'North West', 'https://example.com/26')
+        b = img('b406', '2026-12-11', 406, 'Blackburn', 'North West', 'https://example.com/406')
+        c = img('c8k', '2026-12-12', 8000, 'South East', 'South East', 'https://example.com/8000')
+        c['title'] = 'Italian paedophile jailed after downloading more than 8,000 indecent images'
+        c['summary'] = 'An Italian paedophile has been locked up after downloading more than 8,000 indecent images of children.'
+        merged, multi, _, _ = dedupe.process({'incidents': [a, b, c]}, out=io.StringIO())
+        self.assertEqual(multi, [])
+        self.assertEqual({i['id'] for i in merged}, {'a26', 'b406', 'c8k'})
+
+    def test_same_url_still_merges_news(self):
+        a = news('a', '2026-12-11', 'Phone theft caught on camera in London', 'https://example.com/same')
+        b = news('b', '2026-12-11', 'Phone theft caught on camera in London', 'https://example.com/same')
+        merged, multi, _, _ = dedupe.process({'incidents': [a, b]}, out=io.StringIO())
+        self.assertEqual(len(merged), 1)
+        self.assertEqual(len(multi), 1)
+
+
 if __name__ == '__main__':
     unittest.main()
