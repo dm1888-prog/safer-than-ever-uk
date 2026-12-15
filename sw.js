@@ -1,5 +1,5 @@
 /* Safer Than Ever service worker. Section pages are stale-while-revalidate so a channel change can paint from cache. Stories and data stay network-first. */
-const VERSION = 'steuk-5451e7cab88b-8b5946f0b9ee-a5b218f976c2';
+const VERSION = 'steuk-b4c57d2f856c-8b5946f0b9ee-a5b218f976c2';
 const SHELL = ['./offline.html', './index.html', './videos.html', './live.html', './map.html', './stats.html', './styles.css?v=8b5946f0b9ee', './app.js?v=a5b218f976c2', './assets/favicon.svg', './assets/icon-192.png', './assets/icon-512.png', './manifest.webmanifest'];
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(VERSION).then((cache) => cache.addAll(SHELL)).then(() => self.skipWaiting()));

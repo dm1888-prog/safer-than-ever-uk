@@ -4,6 +4,57 @@
  "sort": "newest first by date, then reported_date",
  "incidents": [
   {
+   "id": "2026-12-15-full-emergency-services-response-ongoing-on-holme-fe7ac4",
+   "date": "2026-12-15",
+   "date_basis": "post date",
+   "reported_date": "2026-12-15",
+   "location": "Keighley",
+   "region": "Yorkshire and the Humber",
+   "nation": "England",
+   "category": "road_safety",
+   "tags": [
+    "road_safety"
+   ],
+   "title": "Full emergency services response ongoing on Holme House Lane in Keighley right now after a reported of a serious road traffic collision.",
+   "summary": "Yapp (@YappAppLtd) on X, captioned: \"🚨 Full emergency services response ongoing on Holme House Lane in Keighley right now after a reported of a serious road traffic collision. Police, fire and ambulance crews are all at the scene dealing with the incident. Circumstances around the collision remain unclear at this\". Source: X post; unverified social video.",
+   "stage": "Reported",
+   "sentence": null,
+   "verification_tier": "tier3_video_evidence",
+   "collected_by": "harvester:x-search",
+   "sources": [
+    {
+     "title": "Full emergency services response ongoing on Holme House Lane in Keighley right now after a reported of a serious road traffic collision.",
+     "publisher": "Yapp (@YappAppLtd) on X",
+     "url": "https://x.com/YappAppLtd/status/2132942426020978905",
+     "published_date": "2026-12-15"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "x",
+     "url": "https://x.com/YappAppLtd/status/2132942426020978905",
+     "embed_url": null,
+     "title": "Video posted by Yapp (@YappAppLtd) on X, 2026-12-15",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "X syndication tweet-result: public, mediaDetails type=video",
+     "provider": "x",
+     "duration_s": 11
+    }
+   ],
+   "stage_tag": "Fresh",
+   "has_embed": true,
+   "posted_at": "2026-12-15T20:54:37Z",
+   "prosecution_status": "no_prosecution_known_at_post_date",
+   "videos_only": true,
+   "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/2132942285230727168/pu/img/UYSHGsWAcu7oUeRE.jpg",
+   "image_source": "https://x.com/YappAppLtd/status/2132942426020978905",
+   "image_alt": "Full emergency services response ongoing on Holme House Lane in Keighley right now after a reported of a serious road traffic collision.",
+   "image_publisher": "Yapp (@YappAppLtd) on X",
+   "x_post_id": "2132942426020978905",
+   "x_author_followers": 30956
+  },
+  {
    "id": "2026-12-15-armed-police-swoop-on-a-vehicle-this-evening-near-41edd9",
    "date": "2026-12-15",
    "date_basis": "post date",
@@ -48909,5 +48960,5 @@
    "stage_tag": "Convicted"
   }
  ],
- "count": 1412
+ "count": 1413
 }
