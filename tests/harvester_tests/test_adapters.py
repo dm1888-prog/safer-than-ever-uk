@@ -52,7 +52,9 @@ def test_bing_rss_unwraps_apiclick():
 
 
 def test_met_newsroom_list():
-    items = newsroom.parse_list((FIX / 'met_list.html').read_text())
+    # Named .snapshot, not .html: build.py link-checks every *.html file in the repo,
+    # and this saved newsroom page is full of root-relative links.
+    items = newsroom.parse_list((FIX / 'met_list.html.snapshot').read_text())
     assert items
 
 
