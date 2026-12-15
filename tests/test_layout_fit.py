@@ -104,7 +104,7 @@ const cols = JSON.parse(process.env.COLS);
         let content = false;
         if (el && el.closest) {
           if (el.closest('#void, #scrim, .colourbar')) content = false;
-          else if (el.closest('.stage,.vslot,.watch-first,.wf-head,.related,.feed,.tape,.wing,.tools,.chrome-top,.fastrow,.fastext,article,.story,.deck,.sheet')) content = true;
+          else if (el.closest('.stage,.vslot,.watch-first,.wf-head,.related,.feed,#feed,.desk-main,.layout,.tape,.wing,.tools,.chrome-top,.fastrow,.fastext,article,.story,.deck,.sheet,.snap,.snap-frame,.hero')) content = true;
           else if (el.matches('a,button,input,select,textarea,video,img,svg,iframe,h1,h2,h3,p,li')) content = true;
         }
         if (!content) empty++;
