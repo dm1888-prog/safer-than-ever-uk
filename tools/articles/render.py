@@ -253,6 +253,11 @@ def og_card(path, kicker, title):
         color = (RED, YELLOW, CYAN, GREEN, MAGENTA)[i % 5]
         rect(buf, w, h, 860 + (i * 17) % 80, 140 + (n * i) % 280, 36 + (i * 13) % 50, 18 + (i * 7) % 28, color)
     blit_text(buf, w, h, 64, 120, kicker, CYAN, 4)
+    if title == 'SEARCHING':
+        blit_text(buf, w, h, 64, 220, 'SEARCHING', YELLOW, 6)
+        blit_text(buf, w, h, 64, 560, 'SAFER THAN EVER UK', CYAN, 3)
+        write_png(path, buf, w, h)
+        return
     blit_text(buf, w, h, 64, 170, 'AI-WRITTEN', YELLOW, 4)
     y = 250
     for line in wrap(title, 26):
@@ -420,7 +425,22 @@ def article_page(article, slug, records, pairs_by_id):
     return chrome.page(title, body, 1, 'articles', description=desc, og=og, extra_head=extra)
 
 
+def hold_screen(code):
+    """A blank channel. No headlines, no promises."""
+    return (
+        f'<section class="hold" aria-label="{e(code)}">'
+        f'<p class="hold-code">{e(code)}</p>'
+        f'<p class="hold-line">SEARCHING<span class="blink" aria-hidden="true">_</span></p>'
+        f'<p class="hold-count" aria-hidden="true">{e(code)} 000</p>'
+        f'</section>'
+    )
+
+
 def articles_index(articles):
+    if not articles:
+        og = {'title': 'P700', 'description': 'P700',
+              'url': f'{ORIGIN}/articles/index.html', 'image': f'{ORIGIN}/articles/og/index.png', 'type': 'website'}
+        return chrome.page('P700', hold_screen('P700'), 1, 'articles', description='P700', og=og)
     cards = []
     for slug, article in articles:
         cards.append(
@@ -442,6 +462,11 @@ def articles_index(articles):
 
 
 def pairs_index(pairs):
+    if not pairs:
+        og = {'title': 'P720', 'description': 'P720',
+              'url': f'{ORIGIN}/two-tier/index.html', 'image': f'{ORIGIN}/two-tier/og/index.png', 'type': 'website'}
+        extra = '<link rel="stylesheet" href="../articles/desk.css">'
+        return chrome.page('P720', hold_screen('P720'), 1, 'twotier', description='P720', og=og, extra_head=extra)
     offences = sorted({p.get('offence_type') or 'other' for p in pairs})
     options = '<option value="">All offence types</option>' + ''.join(
         f'<option value="{e(name)}">{e(name)}</option>' for name in offences)
@@ -480,6 +505,8 @@ def pair_page(pair):
 
 
 def shelf_html(articles):
+    if not articles:
+        return ''
     tiles = []
     for slug, article in articles[:8]:
         tiles.append(
@@ -514,7 +541,7 @@ def patch_index(articles):
     found = re.search(r'<section class="shelf" id="shelf-articles"[\s\S]*?</section>', text)
     if found:
         text = text[:found.start()] + shelf + text[found.end():]
-    elif '<!-- shelf-articles -->' in text:
+    elif '<!-- shelf-articles -->' in text and shelf:
         text = text.replace('<!-- shelf-articles -->', shelf, 1)
     else:
         needle = '<section class="shelf" id="shelf-new"'
@@ -574,17 +601,27 @@ def render_site():
         og_card(ARTICLES / 'og' / f'{slug}.png', 'P700', article.get('title') or slug)
         keep_html.add(f'{slug}.html')
     (ARTICLES / 'index.html').write_text(articles_index(articles))
-    og_card(ARTICLES / 'og' / 'index.png', 'P700', 'ARTICLES')
+    og_card(ARTICLES / 'og' / 'index.png', 'P700', 'SEARCHING' if not articles else 'ARTICLES')
     clean_generated(ARTICLES, keep_html)
+    og_dir = ARTICLES / 'og'
+    if og_dir.exists():
+        for path in og_dir.glob('*.png'):
+            if path.name != 'index.png' and path.stem not in {slug for slug, _ in articles}:
+                path.unlink()
 
     keep_tier = {'index.html'}
     (tier / 'index.html').write_text(pairs_index(pairs))
-    og_card(tier / 'og' / 'index.png', 'P720', 'TWO-TIER WATCH')
+    og_card(tier / 'og' / 'index.png', 'P720', 'SEARCHING' if not pairs else 'TWO-TIER WATCH')
     for pair in pairs:
         (tier / f'{pair["id"]}.html').write_text(pair_page(pair))
         og_card(tier / 'og' / f'{pair["id"]}.png', 'P720', pair.get('title') or pair['id'])
         keep_tier.add(f'{pair["id"]}.html')
     clean_generated(tier, keep_tier)
+    og_dir = tier / 'og'
+    if og_dir.exists():
+        for path in og_dir.glob('*.png'):
+            if path.name != 'index.png' and path.stem not in {p['id'] for p in pairs}:
+                path.unlink()
     patch_index(articles)
     print(f'articles: {len(articles)} pieces, {len(pairs)} two-tier pairs')
     return len(articles), len(pairs)
