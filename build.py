@@ -189,7 +189,8 @@ def main():
     if len(ids) != len(set(ids)): errors.append('duplicate ids: ' + ', '.join(sorted({x for x in ids if ids.count(x) > 1})))
     if errors:
         print('VALIDATION ERRORS:'); [print(' -', x) for x in errors[:50]]; sys.exit(1)
-    media_cache.prepare(inc)
+    frozen = {i['id'] for i in inc if i.get('collected_by') != 'youtube-official-rss'}
+    media_cache.prepare(inc, freeze_ids=frozen)
     for i in inc:
         for v in i.get('videos') or []:
             if not v.get('provider'):
@@ -228,7 +229,7 @@ def main():
     for i in inc:
         row = {'i': i['id'], 'd': i['date'], 't': i['title'], 'c': i['category'], 'n': i['nation'], 'r': i['region'], 'g': i.get('stage_tag', 'Fresh'), 'v': i['verification_tier'],
                'x': 1 if i.get('videos') else 0, 'e': 1 if i.get('has_embed') else 0, 'o': 1 if i.get('videos_only') else 0,
-               'l': i.get('location') or '', 'k': (i.get('summary') or '')[:90]}
+               'l': i.get('location') or '', 'k': (i.get('summary') or '')[:90], 's': len(i.get('sources') or [])}
         if i.get('posted_at'):
             row['a'] = i['posted_at']
         code = media_code(i)
@@ -297,7 +298,40 @@ def main():
         heading = 'P150 Live' if live else 'P200 Videos' if vid else 'P100 Latest'
         pip = '<span class="livepip" aria-hidden="true"></span>' if live else ''
         plats = '''<div class="plats" role="group" aria-label="Platform"><button type="button" data-plat="" aria-pressed="true">All</button><button type="button" data-plat="x">X</button><button type="button" data-plat="youtube">YouTube</button><button type="button" data-plat="police">Police</button><button type="button" data-plat="reddit">Reddit</button><button type="button" data-plat="tiktok">TikTok</button></div>''' if live else ''
-        return f'''<h1 class="ed">{pip}{heading}</h1>
+        desk = ''
+        if mode == 'feed':
+            clips = [i for i in inc if i.get('has_embed')]
+            newest = clips[0]['date'] if clips else inc[0]['date']
+            anchor = dt.date.fromisoformat(newest)
+            def trend_key(i):
+                age = (anchor - dt.date.fromisoformat(i['date'])).days
+                return len(i.get('sources') or []) * 3 - age * 0.35
+            today = [i for i in clips if i['date'] == newest][:10]
+            trending = sorted(clips, key=trend_key, reverse=True)[:10]
+            official = [i for i in clips if i.get('verification_tier') == 'tier1_official'][:10]
+            cats = sorted({i['category'] for i in clips})
+            regs = sorted({i['region'] for i in clips if i.get('region')})
+            def rail(sid, kicker, title, note, rows, extra=''):
+                bits = ''.join(chrome.tile(row, 0, eager=(sid == 'today' and n < 2)) for n, row in enumerate(rows))
+                return (f'<section class="shelf" id="shelf-{sid}" data-shelf="{sid}"><header class="shelf-h">'
+                        f'<p class="kicker">{kicker}</p><h2>{e(title)}</h2><p class="fine">{note}</p></header>'
+                        f'{extra}<div class="rail">{bits}</div></section>')
+            cat_btns = ''.join(f'<button type="button" data-chip="c" data-val="{e(c)}">{e(CAT.get(c, c))}</button>' for c in cats)
+            reg_btns = ''.join(f'<button type="button" data-chip="r" data-val="{e(r)}">{e(r)}</button>' for r in regs)
+            near = ('<form id="near-form" class="near"><label>Town or postcode'
+                    '<input id="near-q" name="q" autocomplete="postal-code" placeholder="SW1A 1AA"></label>'
+                    '<button class="btn" type="submit">Lock on</button></form>')
+            desk = ('<div class="desk" id="desk">'
+                    + rail('continue', 'P100 · HOLD', 'Continue watching', 'Opened on this deck, not finished. Stays on this device.', []).replace('class="shelf"', 'class="shelf" hidden', 1)
+                    + rail('new', 'P100 · NEW', 'Since you last docked', 'First docking shows the newest clips. After that, only what landed while you were away.', clips[:8])
+                    + rail('today', 'P100 · TODAY', f'Newest day · {newest}', 'The newest publication day in the archive. Not a claim that this is every incident that day.', today)
+                    + rail('trend', 'P100 · TREND', 'Trending', 'Sorted by more sources and newer dates. Not a view count.', trending)
+                    + rail('near', 'P100 · NEAR', 'Near you', 'Saved on this device. Matched by town or region, not by street.', [], near)
+                    + rail('official', 'P100 · T1', 'Official police footage', 'Tier 1 clips only. The force published the film.', official)
+                    + rail('cat', 'P100 · CAT', 'By category', 'One rail. Pick a frequency.', [i for i in clips if i['category'] == (cats[0] if cats else '')][:8], f'<div class="chips" data-chips="c">{cat_btns}</div>')
+                    + rail('region', 'P100 · MAP', 'By region', 'Same clips, another cut.', [i for i in clips if i.get('region') == (regs[0] if regs else '')][:8], f'<div class="chips" data-chips="r">{reg_btns}</div>')
+                    + '</div><h2 class="ed tape">The tape</h2>')
+        return f'''{desk}<h1 class="ed">{pip}{heading}</h1>
 <div class="deck"><div><b>{len(live_items) if live else n_all}</b><span>{"clips" if live else "records kept"}</span></div><div><b>{n_main}</b><span>on the main feed</span></div><div><b>{chg}%</b><span>charged, YE Jun 2026. Not a trend claim.</span></div></div>
 <p class="fine">{"Newest UK clips, official and social, by the time they were posted." if live else f"England and Wales outcomes, Home Office year ending June 2026: {chg}% charged or summonsed, {nos}% closed with no suspect identified."} <a href="{"videos.html" if live else "stats.html"}">{"All videos" if live else "The figures"}</a></p>
 {plats}
@@ -473,16 +507,51 @@ def write_stories(inc, built):
         for s in i.get('sources') or []:
             srcs.append(f'<li><a href="{e(s.get("url"))}" rel="noopener" target="_blank"><span><b>{e(s.get("publisher") or "Source")}</b><br>{e(s.get("title") or "")}</span><span>↗</span></a></li>')
         vids = ''.join(chrome.facade(v, i, 1) for v in i.get('videos') or [])
+        related = []
+        mine = of.get(i['id'])
+        for o in inc:
+            if o['id'] == i['id'] or not o.get('has_embed'):
+                continue
+            score = 0
+            if mine and of.get(o['id']) == mine:
+                score += 6
+            if o.get('location') and o.get('location') == i.get('location'):
+                score += 5
+            if o.get('category') == i.get('category'):
+                score += 3
+            if o.get('region') == i.get('region'):
+                score += 2
+            if score:
+                related.append((score, o['date'], o))
+        related.sort(key=lambda row: (row[0], row[1]), reverse=True)
+        next_rows = [o for _, _, o in related[:8]]
+        if len(next_rows) < 4:
+            for o in inc:
+                if o['id'] != i['id'] and o.get('has_embed') and o not in next_rows:
+                    next_rows.append(o)
+                if len(next_rows) >= 8:
+                    break
+        up_next = ''.join(
+            f'<li><a href="{e(o["id"])}.html" data-provider="{e(chrome.platform_code(o))}"><b>{e(o["date"])}</b> {e(o["title"])}</a></li>'
+            for o in next_rows)
         summary = (i.get('summary') or '')[:220]
         poster = next((v.get('poster') for v in i.get('videos') or [] if v.get('poster')), '')
         image = (chrome.ORIGIN + '/' + poster) if poster else (i.get('image_url') if str(i.get('image_url') or '').startswith('https://') else '')
-        body = f'''<article class="sheet"><p class="kicker">{e(i["date"])} · {e(i.get("region") or "")}</p>
+        watch = ''
+        if vids:
+            watch = (f'<div class="watch"><div class="stage" id="stage">{vids}</div>'
+                     f'<aside class="upnext"><h2 class="kicker">Up next</h2><ol>{up_next}</ol>'
+                     f'<p class="fine">J and K move. Space plays. M mutes. F fills the tube. Slash opens the palette. Next clip starts muted only when that provider allows it.</p></aside></div>')
+        body = f'''<article class="sheet" data-watch="{e(i["id"])}"><p class="kicker">{e(i["date"])} · {e(i.get("region") or "")}</p>
 <h1>{e(i["title"])}</h1>{nav}
 <p class="stand">{e(i.get("summary") or "")}</p>
 <div class="actions"><button type="button" data-share="{e(i["id"])}" data-title="{e(i["title"])}">Share</button>
 <button type="button" data-card="{e(i["id"])}" data-title="{e(i["title"])}">Card</button>
-<button type="button" data-save="{e(i["id"])}">Save</button></div>
-{vids}{timeline}
+<button type="button" data-save="{e(i["id"])}">Save</button>
+<button type="button" data-later="{e(i["id"])}">Watch later</button>
+<button type="button" data-sub="area:{e(i.get("location") or i.get("region") or "")}">Follow area</button>
+<button type="button" data-sub="cat:{e(i.get("category") or "")}">Follow category</button></div>
+{watch or vids}{timeline}
 <dl class="facts">{fact_html}</dl>
 <h2 class="sec">Sources</h2><ul class="srcs">{''.join(srcs)}</ul>
 <p class="fine">The summary restates the publisher. People who have been charged are presumed innocent unless a court has convicted them.</p>
@@ -618,7 +687,13 @@ self.addEventListener('fetch', (event) => {{
   const url = new URL(event.request.url);
   if (url.origin !== self.location.origin || event.request.method !== 'GET') return;
   const doc = event.request.mode === 'navigate' || url.pathname.endsWith('.html') || url.pathname.endsWith('/');
-  if (doc || isData(url)) event.respondWith(networkFirst(event.request));
+  const poster = /\\/media\\/(posters|fonts)\\//.test(url.pathname);
+  if (poster) event.respondWith(caches.open(VERSION).then(async (cache) => {{
+    const hit = await cache.match(event.request);
+    const fresh = fetch(event.request).then((res) => {{ if (res && res.ok) cache.put(event.request, res.clone()); return res; }}).catch(() => hit);
+    return hit || fresh;
+  }}));
+  else if (doc || isData(url)) event.respondWith(networkFirst(event.request));
 }});
 ''')
 

@@ -253,6 +253,37 @@ body.no-photos .shot{display:none}
   .hed{font-size:18px}
   .g2{grid-template-columns:1fr}
 }
+.desk{display:flex;flex-direction:column;gap:18px;margin:0 0 18px}
+.shelf{margin:0}
+.shelf-h{padding:0 12px}
+.shelf-h h2{margin:0 0 4px;font:700 18px/1.2 var(--tele);letter-spacing:.02em}
+.rail{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 12px 12px;scrollbar-width:thin}
+.tile{flex:0 0 78vw;max-width:280px;scroll-snap-align:start;text-decoration:none;color:inherit;border:2px solid var(--cyan);border-radius:18px;overflow:hidden;background:var(--bg);box-shadow:4px 4px 0 rgba(92,255,240,.85)}
+.tile-still{display:block;position:relative;aspect-ratio:16/9;background:#05070d}
+.tile-still img,.tile-still .nopic{width:100%;height:100%;object-fit:cover;display:block}
+.tile-t{display:block;padding:8px 10px 0;font:700 14px/1.25 var(--tele);min-height:2.6em}
+.tile-m{display:block;padding:4px 10px 10px;font:12px var(--mono);color:var(--mut)}
+.pip{position:absolute;left:8px;bottom:8px;width:10px;height:10px;border:2px solid var(--yellow);border-radius:50%;background:transparent}
+.pip.on{background:var(--yellow)}
+.pip.done{background:var(--green);border-color:var(--green)}
+.chips{display:flex;gap:6px;overflow-x:auto;padding:0 12px 8px}
+.chips button{border:2px solid var(--cyan);border-radius:999px;background:transparent;color:var(--fg);font:700 12px var(--tele);min-height:36px;padding:0 10px;cursor:pointer}
+.chips button[aria-pressed="true"]{background:var(--yellow);color:#111;border-color:var(--yellow)}
+.near{display:flex;gap:8px;align-items:end;padding:0 12px 8px}
+.near input{height:40px;border:2px solid var(--cyan);border-radius:12px;background:var(--bg);color:var(--fg);padding:0 10px}
+.tape{margin:8px 12px 0}
+.watch{display:grid;gap:12px}
+.watch .stage .vslot{max-width:none}
+.upnext ol{list-style:none;margin:0;padding:0}
+.upnext li{border-bottom:1px solid var(--line)}
+.upnext a{display:block;padding:8px 0;text-decoration:none}
+.upnext a:focus,.upnext a.on{background:var(--yellow);color:#111}
+body.tune .desk .shelf-h .kicker::after{content:" · TUNING"}
+@media (min-width:800px){
+  .tile{flex-basis:280px}
+  .watch{grid-template-columns:minmax(0,1.7fr) minmax(220px,.8fr);align-items:start}
+  .upnext{position:sticky;top:92px}
+}
 body[data-field="standard"] .colourbar{box-shadow:0 0 10px rgba(61,255,243,.65)}
 body[data-field="madd"] .colourbar{box-shadow:0 0 18px #3DFFF3, 0 0 28px #FF4DFF}
 @media (prefers-reduced-motion:reduce){

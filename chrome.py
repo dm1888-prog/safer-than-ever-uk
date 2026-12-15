@@ -89,6 +89,7 @@ def settings():
         '<p class="kicker">Feed media</p>'
         '<label class="sw"><span>Photos</span><input type="checkbox" role="switch" id="set-photos" checked></label>'
         '<label class="sw"><span>Video players</span><input type="checkbox" role="switch" id="set-videos" checked></label>'
+        '<label class="sw"><span>Muted next clip</span><input type="checkbox" role="switch" id="set-next" checked></label>'
         '<p class="fine">Calm is a quiet sky. Standard is the night shift. Madd is full thrust. Saved on this deck. If motion is reduced, the sky stays a still frame. P000 is the test card.</p></div>'
     )
 
@@ -148,7 +149,7 @@ def page(title, body, depth=0, active='', mode='', main_cls='', description=None
 {FONTS.format(up=up)}
 <link rel="stylesheet" href="{up}styles.css{q(CSS_V)}">
 {extra_head}</head>
-<body data-root="{up}" data-mode="{e(mode)}" data-v="{e(DATA_V)}" data-page="{code}">
+<body class="tune" data-root="{up}" data-mode="{e(mode)}" data-v="{e(DATA_V)}" data-page="{code}">
 <canvas id="void" aria-hidden="true"></canvas>
 <div id="scrim" aria-hidden="true"></div>
 <a class="skip" href="#main">Skip to content</a>
@@ -308,10 +309,27 @@ def led_svg():
 
 
 def video_head():
-    hosts, dns, prefetch = providers.preconnect_hosts(['x', 'youtube', 'mynewsdesk', 'file'])
-    bits = []
-    for h in hosts:
-        bits.append(f'<link rel="preconnect" href="{h}" crossorigin>')
-    for h in dns + prefetch:
-        bits.append(f'<link rel="dns-prefetch" href="{h}">')
-    return ''.join(bits)
+    """Speculation only. Provider connections wait for hover, in-view, or play."""
+    return ('<script type="speculationrules">'
+            '{"prefetch":[{"source":"document","where":{"href_matches":"*/stories/*"},"eagerness":"moderate"}]}'
+            '</script>')
+
+
+def tile(i, depth=0, eager=False):
+    up = '../' * depth
+    href = f'{up}stories/{e(i["id"])}.html'
+    emb = next((v for v in i.get('videos') or [] if v.get('embeddable') and not v.get('unavailable')), None)
+    poster = (emb or {}).get('poster') or ''
+    provider = (emb or {}).get('provider') or platform_code(i)
+    if poster:
+        load = 'eager' if eager else 'lazy'
+        pri = ' fetchpriority="high"' if eager else ''
+        img = f'<img src="{up}{e(poster)}" width="320" height="180" alt="" decoding="async" loading="{load}"{pri}>'
+    else:
+        img = '<span class="nopic">NO SIGNAL</span>'
+    loc = i.get('location') or i.get('region') or ''
+    return (f'<a class="tile" href="{href}" data-id="{e(i["id"])}" data-provider="{e(provider)}" '
+            f'data-date="{e(i.get("posted_at") or i.get("date") or "")}">'
+            f'<span class="tile-still">{img}<i class="pip" hidden></i></span>'
+            f'<span class="tile-t">{e(i.get("title") or "")}</span>'
+            f'<span class="tile-m">{e(loc)} · {e((i.get("date") or "")[5:])}</span></a>')

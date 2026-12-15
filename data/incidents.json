@@ -4,6 +4,51 @@
  "sort": "newest first by date, then reported_date",
  "incidents": [
   {
+   "id": "2026-12-14-yt-f324c6cf",
+   "date": "2026-12-14",
+   "date_basis": "publication",
+   "reported_date": "2026-12-14",
+   "posted_at": "2026-12-14T12:00:00Z",
+   "location": "English Channel",
+   "region": "UK-wide / unspecified",
+   "nation": "England",
+   "category": "other_serious",
+   "tags": [
+    "other_serious"
+   ],
+   "title": "People smuggling gang convicted after a Channel crossing was filmed",
+   "summary": "The Crown Prosecution Service said members of a gang were convicted on 14 December after buying boats in the UK and taking them to northern France. The video shows a small boat in the Channel spotted by a search and rescue helicopter. No individual is named.",
+   "stage": "Convicted",
+   "stage_tag": "Convicted",
+   "verification_tier": "tier1_official",
+   "collected_by": "youtube-official-rss",
+   "sources": [
+    {
+     "title": "People smuggling gang convicted after a Channel crossing was filmed",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.youtube.com/watch?v=bgctJtgAwIs",
+     "published_date": "2026-12-14",
+     "tier": "tier1_official"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "provider": "youtube",
+     "url": "https://www.youtube.com/watch?v=bgctJtgAwIs",
+     "embed_url": "https://www.youtube-nocookie.com/embed/bgctJtgAwIs",
+     "embeddable": true,
+     "embed_type": "youtube",
+     "title": "People smuggling gang convicted after a Channel crossing was filmed",
+     "embed_check": "official channel RSS; oembed 200",
+     "poster": "media/posters/b26eb861f6561c87.webp",
+     "poster_w": 640,
+     "poster_h": 360
+    }
+   ],
+   "has_embed": true
+  },
+  {
    "id": "2026-12-14-witness-appeal-to-attempted-break-in-965654",
    "date": "2026-12-14",
    "date_basis": "publication",
@@ -2177,6 +2222,96 @@
    "image_source": "https://www.oxfordmail.co.uk/news/26811053.oxford-man-jailed-throwing-glass-barman-tequila-row/?ref=rss",
    "image_alt": "Barman left needing surgery after glass launched at him during row over tequila shot",
    "image_publisher": "Oxford Mail (Newsquest)"
+  },
+  {
+   "id": "2026-12-11-yt-526134a2",
+   "date": "2026-12-11",
+   "date_basis": "publication",
+   "reported_date": "2026-12-11",
+   "posted_at": "2026-12-11T12:00:00Z",
+   "location": "Smethwick",
+   "region": "West Midlands",
+   "nation": "England",
+   "category": "firearms_drugs",
+   "tags": [
+    "firearms_drugs"
+   ],
+   "title": "Four men jailed following shooting in Smethwick",
+   "summary": "West Midlands Police said four men were jailed following a shooting in Smethwick.",
+   "stage": "Sentenced",
+   "stage_tag": "Convicted",
+   "verification_tier": "tier1_official",
+   "collected_by": "youtube-official-rss",
+   "sources": [
+    {
+     "title": "Four men jailed following shooting in Smethwick",
+     "publisher": "West Midlands Police",
+     "url": "https://www.youtube.com/watch?v=Nv-fcTy85vg",
+     "published_date": "2026-12-11",
+     "tier": "tier1_official"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "provider": "youtube",
+     "url": "https://www.youtube.com/watch?v=Nv-fcTy85vg",
+     "embed_url": "https://www.youtube-nocookie.com/embed/Nv-fcTy85vg",
+     "embeddable": true,
+     "embed_type": "youtube",
+     "title": "Four men jailed following shooting in Smethwick",
+     "embed_check": "official channel RSS; oembed 200",
+     "poster": "media/posters/3d30ddcf3a92bf56.webp",
+     "poster_w": 640,
+     "poster_h": 360
+    }
+   ],
+   "has_embed": true
+  },
+  {
+   "id": "2026-12-11-yt-3f435a90",
+   "date": "2026-12-11",
+   "date_basis": "publication",
+   "reported_date": "2026-12-11",
+   "posted_at": "2026-12-11T12:00:00Z",
+   "location": "Rochdale",
+   "region": "North West",
+   "nation": "England",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences"
+   ],
+   "title": "Five men convicted of sexually exploiting girls in Rochdale",
+   "summary": "The Crown Prosecution Service said five men were convicted of sexually exploiting three girls in Rochdale, in Operation Lytton, and that prosecutors secured 39 guilty verdicts. A sixth defendant was unfit to stand trial. The girls are not named.",
+   "stage": "Convicted",
+   "stage_tag": "Convicted",
+   "verification_tier": "tier1_official",
+   "collected_by": "youtube-official-rss",
+   "sources": [
+    {
+     "title": "Five men convicted of sexually exploiting girls in Rochdale",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.youtube.com/watch?v=iNkEW2NPTC8",
+     "published_date": "2026-12-11",
+     "tier": "tier1_official"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "provider": "youtube",
+     "url": "https://www.youtube.com/watch?v=iNkEW2NPTC8",
+     "embed_url": "https://www.youtube-nocookie.com/embed/iNkEW2NPTC8",
+     "embeddable": true,
+     "embed_type": "youtube",
+     "title": "Five men convicted of sexually exploiting girls in Rochdale",
+     "embed_check": "official channel RSS; oembed 200",
+     "poster": "media/posters/922bdb6a2b60b506.webp",
+     "poster_w": 640,
+     "poster_h": 360
+    }
+   ],
+   "has_embed": true
   },
   {
    "id": "2026-12-11-youtuber-james-english-sentenced-after-violently-a-bee9e8",
@@ -4661,6 +4796,51 @@
    "image_source": "https://www.leeds-live.co.uk/news/yorkshire-news/teen-munched-mcdonalds-breakfast-after-35026872",
    "image_alt": "Chloe Watson murder trial jury retires to consider verdicts",
    "image_publisher": "LeedsLive (Reach)"
+  },
+  {
+   "id": "2026-12-10-yt-bb46d7cb",
+   "date": "2026-12-10",
+   "date_basis": "publication",
+   "reported_date": "2026-12-10",
+   "posted_at": "2026-12-10T12:00:00Z",
+   "location": "Dudley",
+   "region": "West Midlands",
+   "nation": "England",
+   "category": "firearms_drugs",
+   "tags": [
+    "firearms_drugs"
+   ],
+   "title": "Three people arrested on Dudley drugs and firearms warrants",
+   "summary": "West Midlands Police said three people were arrested after seven drugs and firearms warrants in Dudley. The force said doors and windows were forced at addresses on Blackacre Road, Park Hill Street and Colsyll Gardens, and that the operation was led by Dudley’s Serious Organised Crime and Exploitation Team.",
+   "stage": "Arrested",
+   "stage_tag": "Arrested",
+   "verification_tier": "tier1_official",
+   "collected_by": "youtube-official-rss",
+   "sources": [
+    {
+     "title": "Three people arrested on Dudley drugs and firearms warrants",
+     "publisher": "West Midlands Police",
+     "url": "https://www.youtube.com/watch?v=gXb07looPmM",
+     "published_date": "2026-12-10",
+     "tier": "tier1_official"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "provider": "youtube",
+     "url": "https://www.youtube.com/watch?v=gXb07looPmM",
+     "embed_url": "https://www.youtube-nocookie.com/embed/gXb07looPmM",
+     "embeddable": true,
+     "embed_type": "youtube",
+     "title": "Three people arrested on Dudley drugs and firearms warrants",
+     "embed_check": "official channel RSS; oembed 200",
+     "poster": "media/posters/1a6d78d014f0f391.webp",
+     "poster_w": 640,
+     "poster_h": 360
+    }
+   ],
+   "has_embed": true
   },
   {
    "id": "2026-12-10-world-cup-and-ac-milan-star-who-lives-in-oxfordshi-977f26",
@@ -8533,6 +8713,52 @@
    "image_publisher": "The Press, York (Newsquest)"
   },
   {
+   "id": "2026-12-07-yt-58881c68",
+   "date": "2026-12-07",
+   "date_basis": "publication",
+   "reported_date": "2026-12-07",
+   "posted_at": "2026-12-07T12:00:00Z",
+   "location": "Sutton Coldfield",
+   "region": "West Midlands",
+   "nation": "England",
+   "category": "firearms_drugs",
+   "tags": [
+    "firearms_drugs"
+   ],
+   "title": "E-bike gunmen jailed for more than 30 years each after Sutton Coldfield shootings",
+   "summary": "West Midlands Police said Tyrese Henry and Mikey Large were jailed for more than 35 years each after trying to shoot four people in the Sutton Coldfield area. The force said they travelled on electric bikes to Mount View on the Falcon Lodge estate at about 11.20pm on 31 January, and that an innocent man was left partially paralysed. The video title says more than 30 years each.",
+   "stage": "Sentenced",
+   "stage_tag": "Convicted",
+   "verification_tier": "tier1_official",
+   "collected_by": "youtube-official-rss",
+   "sources": [
+    {
+     "title": "E-bike gunmen jailed for more than 30 years each after Sutton Coldfield shootings",
+     "publisher": "West Midlands Police",
+     "url": "https://www.youtube.com/watch?v=6qryQh-W90g",
+     "published_date": "2026-12-07",
+     "tier": "tier1_official"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "provider": "youtube",
+     "url": "https://www.youtube.com/watch?v=6qryQh-W90g",
+     "embed_url": "https://www.youtube-nocookie.com/embed/6qryQh-W90g",
+     "embeddable": true,
+     "embed_type": "youtube",
+     "title": "E-bike gunmen jailed for more than 30 years each after Sutton Coldfield shootings",
+     "embed_check": "official channel RSS; oembed 200",
+     "poster": "media/posters/eade13e4ac9472f7.webp",
+     "poster_w": 640,
+     "poster_h": 360
+    }
+   ],
+   "sentence": "More than 35 years each",
+   "has_embed": true
+  },
+  {
    "id": "2026-12-07-two-people-kick-in-front-door-on-rosedew-road-neig-96b134",
    "date": "2026-12-07",
    "date_basis": "post date",
@@ -10561,6 +10787,96 @@
    "stage_tag": "Convicted"
   },
   {
+   "id": "2026-12-01-yt-19c9b544",
+   "date": "2026-12-01",
+   "date_basis": "publication",
+   "reported_date": "2026-12-01",
+   "posted_at": "2026-12-01T12:00:00Z",
+   "location": "Wolverhampton",
+   "region": "West Midlands",
+   "nation": "England",
+   "category": "murder_homicide",
+   "tags": [
+    "murder_homicide"
+   ],
+   "title": "Man jailed for the murder of Navpreet Singh in Wolverhampton",
+   "summary": "West Midlands Police said Jashan Singh was jailed for murder after he deliberately drove at Navpreet Singh, 26, in Phoenix Park, Wolverhampton, on 22 October the previous year. The force said he was convicted following a trial.",
+   "stage": "Sentenced",
+   "stage_tag": "Convicted",
+   "verification_tier": "tier1_official",
+   "collected_by": "youtube-official-rss",
+   "sources": [
+    {
+     "title": "Man jailed for the murder of Navpreet Singh in Wolverhampton",
+     "publisher": "West Midlands Police",
+     "url": "https://www.youtube.com/watch?v=S6L4rRBdYbI",
+     "published_date": "2026-12-01",
+     "tier": "tier1_official"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "provider": "youtube",
+     "url": "https://www.youtube.com/watch?v=S6L4rRBdYbI",
+     "embed_url": "https://www.youtube-nocookie.com/embed/S6L4rRBdYbI",
+     "embeddable": true,
+     "embed_type": "youtube",
+     "title": "Man jailed for the murder of Navpreet Singh in Wolverhampton",
+     "embed_check": "official channel RSS; oembed 200",
+     "poster": "media/posters/ebbc2132279162f7.webp",
+     "poster_w": 640,
+     "poster_h": 360
+    }
+   ],
+   "has_embed": true
+  },
+  {
+   "id": "2026-12-01-yt-07ae061a",
+   "date": "2026-12-01",
+   "date_basis": "publication",
+   "reported_date": "2026-12-01",
+   "posted_at": "2026-12-01T12:00:00Z",
+   "location": "Tower of London",
+   "region": "London",
+   "nation": "England",
+   "category": "other_serious",
+   "tags": [
+    "other_serious"
+   ],
+   "title": "Two people convicted after throwing food at the Imperial State Crown",
+   "summary": "The Crown Prosecution Service said Fatima Ali and Miriam Cranch were convicted of criminal damage after throwing apple crumble and custard at the case holding the Imperial State Crown in the Jewel House at the Tower of London. The service said they will be sentenced on 11 January 2027.",
+   "stage": "Convicted",
+   "stage_tag": "Convicted",
+   "verification_tier": "tier1_official",
+   "collected_by": "youtube-official-rss",
+   "sources": [
+    {
+     "title": "Two people convicted after throwing food at the Imperial State Crown",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.youtube.com/watch?v=jtB4SV-vcC0",
+     "published_date": "2026-12-01",
+     "tier": "tier1_official"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "provider": "youtube",
+     "url": "https://www.youtube.com/watch?v=jtB4SV-vcC0",
+     "embed_url": "https://www.youtube-nocookie.com/embed/jtB4SV-vcC0",
+     "embeddable": true,
+     "embed_type": "youtube",
+     "title": "Two people convicted after throwing food at the Imperial State Crown",
+     "embed_check": "official channel RSS; oembed 200",
+     "poster": "media/posters/05845b0466eb9de8.webp",
+     "poster_w": 640,
+     "poster_h": 360
+    }
+   ],
+   "has_embed": true
+  },
+  {
    "id": "2026-12-01-youths-try-to-snatch-elderly-man-s-mobility-scoote-d7c19e",
    "date": "2026-12-01",
    "date_basis": "post date",
@@ -11046,6 +11362,51 @@
    "videos_only": true
   },
   {
+   "id": "2026-11-27-yt-a4c1566d",
+   "date": "2026-11-27",
+   "date_basis": "publication",
+   "reported_date": "2026-11-27",
+   "posted_at": "2026-11-27T12:00:00Z",
+   "location": "England and Wales",
+   "region": "UK-wide / unspecified",
+   "nation": "England",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences"
+   ],
+   "title": "Four men convicted of drug-facilitated sexual offences",
+   "summary": "The Crown Prosecution Service said four men were convicted at trial of organised drug-facilitated sexual offences against Joanne Young. The service said consent had to be given by her. The video text does not name the defendants or a town.",
+   "stage": "Convicted",
+   "stage_tag": "Convicted",
+   "verification_tier": "tier1_official",
+   "collected_by": "youtube-official-rss",
+   "sources": [
+    {
+     "title": "Four men convicted of drug-facilitated sexual offences",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.youtube.com/watch?v=x7_zHsUP_hY",
+     "published_date": "2026-11-27",
+     "tier": "tier1_official"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "provider": "youtube",
+     "url": "https://www.youtube.com/watch?v=x7_zHsUP_hY",
+     "embed_url": "https://www.youtube-nocookie.com/embed/x7_zHsUP_hY",
+     "embeddable": true,
+     "embed_type": "youtube",
+     "title": "Four men convicted of drug-facilitated sexual offences",
+     "embed_check": "official channel RSS; oembed 200",
+     "poster": "media/posters/f6da1173ec875b9a.webp",
+     "poster_w": 640,
+     "poster_h": 360
+    }
+   ],
+   "has_embed": true
+  },
+  {
    "id": "2026-11-27-three-teenagers-charged-after-19-year-old-stabbed-d6701c",
    "date": "2026-11-27",
    "date_basis": "post date",
@@ -11495,6 +11856,51 @@
    "stage_tag": "Convicted"
   },
   {
+   "id": "2026-11-25-yt-373e3046",
+   "date": "2026-11-25",
+   "date_basis": "publication",
+   "reported_date": "2026-11-25",
+   "posted_at": "2026-11-25T12:00:00Z",
+   "location": "West Bromwich",
+   "region": "West Midlands",
+   "nation": "England",
+   "category": "murder_homicide",
+   "tags": [
+    "murder_homicide"
+   ],
+   "title": "Father and daughter jailed for killing Chereiss Bailey in Sandwell",
+   "summary": "West Midlands Police said a father and daughter were jailed after a woman was killed and left in a canal in West Bromwich. The force named Hayley-Marie Ferguson, 42, of Heronville Road, and her father John Anslow, 65, and said the woman was Chereiss Bailey.",
+   "stage": "Sentenced",
+   "stage_tag": "Convicted",
+   "verification_tier": "tier1_official",
+   "collected_by": "youtube-official-rss",
+   "sources": [
+    {
+     "title": "Father and daughter jailed for killing Chereiss Bailey in Sandwell",
+     "publisher": "West Midlands Police",
+     "url": "https://www.youtube.com/watch?v=vLXivuNx5QM",
+     "published_date": "2026-11-25",
+     "tier": "tier1_official"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "provider": "youtube",
+     "url": "https://www.youtube.com/watch?v=vLXivuNx5QM",
+     "embed_url": "https://www.youtube-nocookie.com/embed/vLXivuNx5QM",
+     "embeddable": true,
+     "embed_type": "youtube",
+     "title": "Father and daughter jailed for killing Chereiss Bailey in Sandwell",
+     "embed_check": "official channel RSS; oembed 200",
+     "poster": "media/posters/4e4f7678ee406c39.webp",
+     "poster_w": 640,
+     "poster_h": 360
+    }
+   ],
+   "has_embed": true
+  },
+  {
    "id": "2026-11-24-man-caught-stealing-at-barking-asda-escorted-out-b-973098",
    "date": "2026-11-24",
    "date_basis": "post date",
@@ -11909,6 +12315,51 @@
    "videos_only": true
   },
   {
+   "id": "2026-11-19-yt-1949ef5b",
+   "date": "2026-11-19",
+   "date_basis": "publication",
+   "reported_date": "2026-11-19",
+   "posted_at": "2026-11-19T12:00:00Z",
+   "location": "Greater Manchester",
+   "region": "North West",
+   "nation": "England",
+   "category": "firearms_drugs",
+   "tags": [
+    "firearms_drugs"
+   ],
+   "title": "Cannabis farm discovered by officers during a warrant",
+   "summary": "Greater Manchester Police said officers discovered a cannabis farm during a warrant, in a video posted as part of Operation Avro. The video does not name anyone or state a charge.",
+   "stage": "Reported",
+   "stage_tag": "Fresh",
+   "verification_tier": "tier1_official",
+   "collected_by": "youtube-official-rss",
+   "sources": [
+    {
+     "title": "Cannabis farm discovered by officers during a warrant",
+     "publisher": "Greater Manchester Police",
+     "url": "https://www.youtube.com/watch?v=9tJ5gTvRlGQ",
+     "published_date": "2026-11-19",
+     "tier": "tier1_official"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "provider": "youtube",
+     "url": "https://www.youtube.com/watch?v=9tJ5gTvRlGQ",
+     "embed_url": "https://www.youtube-nocookie.com/embed/9tJ5gTvRlGQ",
+     "embeddable": true,
+     "embed_type": "youtube",
+     "title": "Cannabis farm discovered by officers during a warrant",
+     "embed_check": "official channel RSS; oembed 200",
+     "poster": "media/posters/fb57716f4328fe58.webp",
+     "poster_w": 640,
+     "poster_h": 360
+    }
+   ],
+   "has_embed": true
+  },
+  {
    "id": "2026-11-19-hma-v-van-anh-nguyen-and-giap-ba-thai-3e55cd",
    "date": "2026-11-19",
    "date_basis": "sentencing statement",
@@ -12196,6 +12647,52 @@
    "x_post_id": "2122701518545551387",
    "x_author_followers": 3409802,
    "videos_only": true
+  },
+  {
+   "id": "2026-11-16-yt-691d5604",
+   "date": "2026-11-16",
+   "date_basis": "publication",
+   "reported_date": "2026-11-16",
+   "posted_at": "2026-11-16T12:00:00Z",
+   "location": "Skelmersdale",
+   "region": "North West",
+   "nation": "England",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences"
+   ],
+   "title": "Controlling rapist given 23 year sentence",
+   "summary": "Lancashire Police said Simon Eden was given a sentence of more than 20 years. The force said a woman was found distressed and injured at a petrol station in Skelmersdale, and that she later disclosed sexual assault and rape. The video title says a 23 year sentence.",
+   "stage": "Sentenced",
+   "stage_tag": "Convicted",
+   "verification_tier": "tier1_official",
+   "collected_by": "youtube-official-rss",
+   "sources": [
+    {
+     "title": "Controlling rapist given 23 year sentence",
+     "publisher": "Lancashire Police",
+     "url": "https://www.youtube.com/watch?v=4zqFvt6y8sw",
+     "published_date": "2026-11-16",
+     "tier": "tier1_official"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "provider": "youtube",
+     "url": "https://www.youtube.com/watch?v=4zqFvt6y8sw",
+     "embed_url": "https://www.youtube-nocookie.com/embed/4zqFvt6y8sw",
+     "embeddable": true,
+     "embed_type": "youtube",
+     "title": "Controlling rapist given 23 year sentence",
+     "embed_check": "official channel RSS; oembed 200",
+     "poster": "media/posters/7c1f5553abfef0c0.webp",
+     "poster_w": 640,
+     "poster_h": 360
+    }
+   ],
+   "sentence": "More than 20 years",
+   "has_embed": true
   },
   {
    "id": "2026-11-15-police-officer-on-e-bike-chases-down-wanted-shopli-d680da",
@@ -45251,5 +45748,5 @@
    "stage_tag": "Convicted"
   }
  ],
- "count": 1321
+ "count": 1332
 }

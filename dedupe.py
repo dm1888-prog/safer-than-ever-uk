@@ -81,11 +81,16 @@ MEDIA_RX = (
     re.compile(r'tweet_video(?:_thumb)?/(\d{10,})'),
     re.compile(r'(?:youtube\.com/(?:watch\?v=|embed/|shorts/)|youtu\.be/)([\w-]{11})', re.I),
 )
+_YT_ID = MEDIA_RX[-1]
 
 def norm_url(u):
     """Canonical URL. Alternate forms of one link compare equal."""
-    u = (u or '').strip()
-    u = re.sub(r'^https?://(?:www\.)?', '', u, flags=re.I)
+    raw = (u or '').strip()
+    # youtube.com/watch?v= is the same path for every film. The id is the document.
+    film = _YT_ID.search(raw)
+    if film:
+        return 'youtube.com/watch?v=' + film.group(1).lower()
+    u = re.sub(r'^https?://(?:www\.)?', '', raw, flags=re.I)
     u = u.split('#')[0].split('?')[0].rstrip('/').lower()
     u = re.sub(r'^(?:mobile\.|m\.)?(?:twitter\.com)/', 'x.com/', u)
     u = re.sub(r'^(?:mobile\.|m\.)?x\.com/', 'x.com/', u)
