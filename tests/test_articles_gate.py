@@ -159,8 +159,19 @@ class Gate(unittest.TestCase):
     def test_published_examples_pass_the_live_gate(self):
         errors, n_art, n_pairs = run_gate()
         self.assertEqual(errors, [], '\n'.join(errors))
-        self.assertGreaterEqual(n_art, 2)
-        self.assertGreaterEqual(n_pairs, 1)
+        self.assertEqual(n_art, 0)
+        self.assertEqual(n_pairs, 0)
+        render_site()
+        for folder, banned in (
+            (ROOT / 'articles' / 'index.html', ('Same fraud', 'not fuller', 'He filmed', 'coming soon', 'AI-written pieces')),
+            (ROOT / 'two-tier' / 'index.html', ('Larkin', 'Two-tier Watch', 'coming soon', 'Side-by-side')),
+        ):
+            text = folder.read_text(encoding='utf-8')
+            self.assertIn('SEARCHING', text)
+            for word in banned:
+                self.assertNotIn(word, text)
+        home = (ROOT / 'index.html').read_text(encoding='utf-8')
+        self.assertNotIn('id="shelf-articles"', home)
 
 
 if __name__ == '__main__':

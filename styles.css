@@ -265,6 +265,11 @@ body.no-photos .shot{display:none}
 @keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 @keyframes hold{0%{opacity:.2}40%{opacity:1}70%{opacity:.35}100%{opacity:1}}
 @keyframes blink{50%{opacity:.35}}
+.hold{min-height:calc(100svh - var(--chrome) - var(--bar));display:flex;flex-direction:column;justify-content:flex-end;padding:10vh 7vw 14vh;background:#000;color:#F4F7FB}
+.hold-code{margin:0;color:#5CFFF0;font:700 14px/1 var(--tele);letter-spacing:.14em}
+.hold-line{margin:10px 0 0;color:#FFE14A;font:700 clamp(32px,7vw,72px)/1 var(--tele)}
+.hold-count{margin:22px 0 0;color:#3DFF6A;font:700 16px/1 var(--tele);animation:flick 2.2s steps(3,end) infinite}
+@keyframes flick{0%,100%{opacity:1}50%{opacity:.25}}
 @keyframes static{from{opacity:.85}to{opacity:0}}
 @media (min-width:960px){
   main{max-width:none}
@@ -537,5 +542,5 @@ html.rail-rel-slim:not(.rail-rel-off){--col-rel:200px}
   h1.ed::after,.wing h2::after{display:none !important}
   .stage.is-mini .vslot{transition:none}
   .wing,.desk-grid,body[data-mode="watch"] .sheet,.related{transition:none}
-  .wing-l,.wing-r{animation:none !important}
+  .wing-l,.wing-r,.blink,.hold-count{animation:none !important}
 }
