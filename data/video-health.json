@@ -1,6 +1,6 @@
 {
- "checked_x": 3,
- "count": 189,
+ "checked_x": 1,
+ "count": 190,
  "videos": {
   "https://x.com/CrimeLdn/status/2132254768655405342": {
    "ok": true,
@@ -1109,6 +1109,12 @@
    "reason": "video",
    "duration_s": 20,
    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132789251796586498/img/pZB69cL8xf9ePOak.jpg"
+  },
+  "https://x.com/CPSUK/status/2132827699882164431": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 25,
+   "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2132827669712502784/pu/img/u6GXZtVBoHAOkKeH.jpg"
   }
  }
 }

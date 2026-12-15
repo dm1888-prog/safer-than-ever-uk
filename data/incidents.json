@@ -390,6 +390,65 @@
    "image_publisher": "The Northern Echo (Newsquest)"
   },
   {
+   "id": "2026-12-15-cps-footage-former-catering-manager-damages-golf-cbc997",
+   "date": "2026-12-15",
+   "date_basis": "post date",
+   "reported_date": "2026-12-15",
+   "location": "Halifax Golf Club, Halifax",
+   "region": "Yorkshire and the Humber",
+   "nation": "England",
+   "category": "other_serious",
+   "tags": [
+    "other_serious"
+   ],
+   "title": "CPS footage: former catering manager damages golf club kitchen after contract ended",
+   "summary": "The Crown Prosecution Service shared CCTV of a woman damaging the kitchen at her former workplace after her catering contract was terminated. Kirsty Fox-Hendry, 45, cut fridge and freezer wires with a kitchen knife and tipped over a drum of cooking oil at Halifax Golf Club on 25 June. She pleaded guilty to criminal damage at Bradford Magistrates' Court and received a two-year conditional discharge and was ordered to pay £800 compensation.",
+   "stage": "Sentenced",
+   "sentence": "Two-year conditional discharge; £800 compensation",
+   "verification_tier": "tier1_official",
+   "collected_by": "x-video-search",
+   "sources": [
+    {
+     "title": "CPS footage: former catering manager damages golf club kitchen after contract ended",
+     "publisher": "Crown Prosecution Service (@CPSUK) on X",
+     "url": "https://x.com/CPSUK/status/2132827699882164431",
+     "published_date": "2026-12-15"
+    },
+    {
+     "title": "Moment glamorous golf club catering manager goes on kitchen rampage, cutting wires with a knife, in 'revenge attack' for being sacked",
+     "publisher": "Daily Mail",
+     "url": "https://www.dailymail.co.uk/news/article-16359595/Moment-glamorous-golf-club-catering-manager-goes-kitchen-rampage-cutting-wires-knife-revenge-attack-sacked.html",
+     "published_date": "2026-12-12",
+     "tier": "tier2_newsroom"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "x",
+     "url": "https://x.com/CPSUK/status/2132827699882164431",
+     "embed_url": null,
+     "title": "Video posted by Crown Prosecution Service (@CPSUK) on X, 2026-12-15",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video (X API v2 media.type=video; syndication tweet-result mediaDetails type=video)",
+     "provider": "x",
+     "duration_s": 25,
+     "poster": "media/posters/82252a773db89fdc.webp",
+     "poster_w": 640,
+     "poster_h": 360
+    }
+   ],
+   "stage_tag": "Convicted",
+   "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/2132827669712502784/pu/img/u6GXZtVBoHAOkKeH.jpg",
+   "image_source": "https://x.com/CPSUK/status/2132827699882164431",
+   "image_alt": "CPS footage: former catering manager damages golf club kitchen after contract ended",
+   "image_publisher": "Crown Prosecution Service (@CPSUK) on X",
+   "has_embed": true,
+   "posted_at": "2026-12-15T13:18:44.000Z",
+   "x_post_id": "2132827699882164431",
+   "x_author_followers": 237406
+  },
+  {
    "id": "2026-12-15-cctv-shows-man-taking-plant-pot-from-front-of-hous-cee723",
    "date": "2026-12-15",
    "date_basis": "post date",
@@ -48697,5 +48756,5 @@
    "stage_tag": "Convicted"
   }
  ],
- "count": 1408
+ "count": 1409
 }
