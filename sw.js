@@ -1,6 +1,6 @@
 /* Teletext 2077 service worker. HTML and data are network-first so a new edition cannot be paired with a stale feed. */
-const VERSION = 'steuk-4918afb538c7-47752f5fc7c8-b2730d5668f2';
-const SHELL = ['./offline.html', './styles.css?v=47752f5fc7c8', './app.js?v=b2730d5668f2', './assets/favicon.svg', './assets/icon-192.png'];
+const VERSION = 'steuk-1dca033f85d4-5678cd29f9ea-029733de02f3';
+const SHELL = ['./offline.html', './styles.css?v=5678cd29f9ea', './app.js?v=029733de02f3', './assets/favicon.svg', './assets/icon-192.png'];
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(VERSION).then((cache) => cache.addAll(SHELL)).then(() => self.skipWaiting()));
 });
