@@ -10,14 +10,20 @@ merged videos/tags, richest summary.
   python3 dedupe.py --since 2026-12-01 --audit-only
 
 Matching (any rule, all inside a date window):
-  1. same normalised source URL (any window)
-  2. same police reference number (e.g. 5583/07DEC)
-  3. shared distinctive person/case name (e.g. "Charlotte Lane"), |days| <= 30, plus topical overlap
-  4. high TF-IDF similarity of headline+standfirst, |days| <= 14, with no conflicting names
-     and no conflicting place
+  1. same normalised source URL (any window). http/https, www, a tracking query, a trailing
+     slash, a trailing /amp, and twitter.com vs x.com are the same URL
+  2. same X post id, or the same video media id (twimg video snowflake, YouTube id)
+  3. same police reference number (e.g. 5583/07DEC)
+  4. shared distinctive person/case name (e.g. "Charlotte Lane"), |days| <= 30, plus topical overlap
+  5. high TF-IDF similarity of headline+standfirst, |days| <= 14, with no conflicting names,
+     places or headline quantities
 Guards: clusters whose distinctive names are disjoint are never merged on text similarity alone.
+A place (Newton Aycliffe, Bishop Auckland) or an organisation fragment (British Transport Police)
+is not a person name. A generic location does not bridge two different regions. Fuzzy title and
+place rules do not merge headlines that cite different quantities (26 images vs 406 images).
 X video clips (`videos_only` or `x_post_id`) are never fuzzy-merged: each post stays its own
-chronological entry unless it is the same URL, the same X post id, or the same police reference.
+chronological entry unless it is the same URL, the same X post id, the same media id, or the
+same police reference.
 A later conviction is cross-linked rather than merged, including when the reports are only a few
 days apart. `stage_tag` is written only when missing, so a later run does not relabel stored rows.
 `process(..., preserve_ids=)` (used by incremental collect.py) puts those existing records back
@@ -65,11 +71,72 @@ OUTLET_SUFFIX = re.compile(r'\s*(?:[|\-\u2013\u2014:]\s*)(BBC News|BBC|MyLondon|
 PREFIX = re.compile(r'^\s*(CPS|UPDATE|UPDATED|BREAKING|LIVE|WATCH|VIDEO|EXCLUSIVE|Latest)\s*[:\-|]\s*', re.I)
 LIVEISH = re.compile(r'\b(LIVE|live updates|RECAP|key moments|all we know|what we know|possible .* outcomes|day \d+|as it happened|in full)\b', re.I)
 
+ORG_TAIL = {'police', 'court', 'hospital', 'bridge', 'park', 'group', 'magistrates', 'constabulary',
+            'prosecution', 'council', 'prison', 'station', 'force', 'service', 'agency'}
+ORG_PHRASES = {'british transport', 'transport police', 'metropolitan police', 'met police',
+               'crown prosecution', 'crown court', 'palestine action', 'magistrates court'}
+MEDIA_RX = (
+    re.compile(r'amplify_video(?:_thumb)?/(\d{10,})'),
+    re.compile(r'ext_tw_video(?:_thumb)?/(\d{10,})'),
+    re.compile(r'tweet_video(?:_thumb)?/(\d{10,})'),
+    re.compile(r'(?:youtube\.com/(?:watch\?v=|embed/|shorts/)|youtu\.be/)([\w-]{11})', re.I),
+)
+
 def norm_url(u):
+    """Canonical URL. Alternate forms of one link compare equal."""
     u = (u or '').strip()
-    u = re.sub(r'^https?://(www\.)?', '', u, flags=re.I)
-    u = u.split('#')[0].split('?')[0].rstrip('/')
-    return u.lower()
+    u = re.sub(r'^https?://(?:www\.)?', '', u, flags=re.I)
+    u = u.split('#')[0].split('?')[0].rstrip('/').lower()
+    u = re.sub(r'^(?:mobile\.|m\.)?(?:twitter\.com)/', 'x.com/', u)
+    u = re.sub(r'^(?:mobile\.|m\.)?x\.com/', 'x.com/', u)
+    if u.endswith('/amp'):
+        u = u[:-4]
+    return u
+
+def media_ids(i):
+    """Video media ids. The same footage is one document even when the post URL differs."""
+    ids = set()
+    if i.get('media_id'):
+        ids.add(str(i['media_id']))
+    blobs = [i.get('image_url') or '']
+    for s in (i.get('sources') or []) + (i.get('videos') or []):
+        blobs.append(s.get('url') or '')
+        blobs.append(s.get('embed_url') or '')
+    for blob in blobs:
+        for rx in MEDIA_RX:
+            for m in rx.finditer(blob):
+                ids.add(m.group(1).lower())
+    return ids
+
+def headline_numbers(i):
+    """Significant quantities cited in headlines. Years and small counts are ignored."""
+    text = ' '.join([i.get('title') or ''] + [s.get('title') or '' for s in (i.get('sources') or [])])
+    nums = set()
+    for raw in re.findall(r'\d[\d,]*(?:\.\d+)?', text):
+        n = raw.replace(',', '')
+        if re.fullmatch(r'(?:19|20)\d{2}', n):
+            continue
+        try:
+            val = float(n)
+        except ValueError:
+            continue
+        if val >= 10:
+            nums.add(str(int(val)) if val == int(val) else n)
+    return nums
+
+def _followed_by_org_tail(fragment, words):
+    """True when `fragment` is only the leading words of an organisation name.
+
+    "British Transport" in "British Transport Police" is not a person. A real name
+    before a rank such as "Anthony Carroll Senior" is.
+    """
+    frag = [x.lower() for x in fragment]
+    full = [x.lower() for x in words]
+    n = len(frag)
+    for s in range(len(full) - n + 1):
+        if full[s:s + n] == frag and s + n < len(full) and full[s + n] in ORG_TAIL:
+            return True
+    return False
 
 def clean_headline(t):
     t = re.sub(r'\s+', ' ', (t or '')).strip()
@@ -99,6 +166,18 @@ class Corpus:
         try: gaz = json.loads((DATA / 'gazetteer.json').read_text())
         except Exception: pass
         self.places = {p.lower() for p in gaz} | {w.lower() for p in gaz for w in p.split()}
+        # Multi-word places (gazetteer and the archive's own locations) are not person names.
+        self.loc_phrases = set()
+        for p in gaz:
+            pl = re.sub(r'\s+', ' ', p).strip().lower()
+            if ' ' in pl:
+                self.loc_phrases.add(pl)
+        for i in incidents:
+            loc = re.sub(r'\s*\([^)]*\)', '', i.get('location') or '')
+            for part in re.split(r'[,;/|]', loc):
+                part = re.sub(r'\s+', ' ', part).strip().lower()
+                if ' ' in part:
+                    self.loc_phrases.add(part)
         docs = [set(tokens(self.text(i))) for i in incidents]
         self.df = Counter(w for d in docs for w in d)
         self.N = len(incidents)
@@ -114,6 +193,8 @@ class Corpus:
         low = [w.lower() for w in words]
         if len(low) < 2 or any(w in ORG_WORDS or w in TITLES for w in low): return False
         if low[0] in self.places: return False
+        phrase = ' '.join(low)
+        if phrase in self.loc_phrases or phrase in ORG_PHRASES: return False
         if self.lower_freq.get(low[0], 0) >= 2: return False                 # common word at sentence start
         if all(self.lower_freq.get(w, 0) >= 2 for w in low[1:]): return False  # 'Dexter fanatic' style
         return True
@@ -129,9 +210,12 @@ class Corpus:
             while words and words[0].lower() in TITLES: words, titled = words[1:], True
             cands = [words] if len(words) == 2 else ([words, words[:2], words[1:]] if len(words) == 3 else [words[-2:], words[:2]] if len(words) >= 4 else [])
             for w in cands:
-                if self._ok(w):
-                    nm = ' '.join(w[-2:]).lower() if len(w) == 3 else ' '.join(w).lower()
-                    (weak if titled else strong).add(nm); break
+                if not self._ok(w) or _followed_by_org_tail(w, words):
+                    continue
+                nm = ' '.join(w[-2:]).lower() if len(w) == 3 else ' '.join(w).lower()
+                if nm in self.loc_phrases or nm in ORG_PHRASES:
+                    continue
+                (weak if titled else strong).add(nm); break
         for m in re.finditer(r"\b(?:Mr|Mrs|Ms|Miss)\.? ([A-Z][a-z]+(?:-[A-Z][a-z]+)?)\b", txt):
             sur.add(m.group(1).lower())
         sur |= {n.split()[-1] for n in strong}
@@ -161,15 +245,15 @@ def x_post_ids(i):
 def _doc_keys(i):
     urls = {norm_url(s.get('url')) for s in i.get('sources', []) if s.get('url')}
     refs = set(r.upper() for r in REF_RX.findall((i.get('summary') or '') + ' ' + i.get('title', '')))
-    return urls, x_post_ids(i), refs
+    return urls, x_post_ids(i), media_ids(i), refs
 
 def same_document(a, b):
-    ua, xa, ra = _doc_keys(a)
-    ub, xb, rb = _doc_keys(b)
-    return bool((ua & ub) or (xa & xb) or (ra & rb))
+    ua, xa, ma, ra = _doc_keys(a)
+    ub, xb, mb, rb = _doc_keys(b)
+    return bool((ua & ub) or (xa & xb) or (ma & mb) or (ra & rb))
 
 def _identity_groups(items):
-    """Split items so only the same URL, X post or police ref share a group."""
+    """Split items so only the same URL, X post, media id or police ref share a group."""
     if not items:
         return []
     parent = list(range(len(items)))
@@ -181,9 +265,9 @@ def _identity_groups(items):
     keys = [_doc_keys(i) for i in items]
     for a in range(len(items)):
         for b in range(a + 1, len(items)):
-            ua, xa, ra = keys[a]
-            ub, xb, rb = keys[b]
-            if (ua & ub) or (xa & xb) or (ra & rb):
+            ua, xa, ma, ra = keys[a]
+            ub, xb, mb, rb = keys[b]
+            if (ua & ub) or (xa & xb) or (ma & mb) or (ra & rb):
                 parent[find(b)] = find(a)
     groups = defaultdict(list)
     for n, item in enumerate(items):
@@ -304,6 +388,8 @@ def cluster(incidents, log=None, preserve_ids=None):
     refs = [set(r.upper() for r in REF_RX.findall((i.get('summary') or '') + ' ' + i.get('title', ''))) for i in incidents]
     urls = [{norm_url(s.get('url')) for s in i.get('sources', [])} for i in incidents]
     xids = [x_post_ids(i) for i in incidents]
+    mids = [media_ids(i) for i in incidents]
+    hnums = [headline_numbers(i) for i in incidents]
     parent = list(range(n)); csur = [set(s) for s in surs]
     def find(x):
         while parent[x] != x: parent[x] = parent[parent[x]]; x = parent[x]
@@ -314,7 +400,9 @@ def cluster(incidents, log=None, preserve_ids=None):
         for b in order[a_pos + 1:]:
             ia, ib = incidents[a], incidents[b]
             gap = days(ia['date'], ib['date'])
-            if gap > 30 and not (urls[a] & urls[b]):
+            same_x = bool(xids[a] & xids[b])
+            same_media = bool(mids[a] & mids[b])
+            if gap > 30 and not (urls[a] & urls[b]) and not same_x and not same_media:
                 if gap > 400: break
                 continue
             reason = None
@@ -323,16 +411,21 @@ def cluster(incidents, log=None, preserve_ids=None):
             pa, pb = place_key(ia), place_key(ib)
             same_place = pa == pb and pa not in GENERIC_PLACES
             same_region = ia.get('region') == ib.get('region') and ia.get('region') != 'UK-wide / unspecified'
-            loose_place = same_place or same_region or pa in GENERIC_PLACES or pb in GENERIC_PLACES
+            # A region-wide label such as "South East" must not glue a story to a different region.
+            if pa in GENERIC_PLACES or pb in GENERIC_PLACES:
+                loose_place = same_region
+            else:
+                loose_place = same_place or same_region
             same_cat = ia['category'] == ib['category'] or ia['category'] in ib.get('tags', []) or ib['category'] in ia.get('tags', [])
             ra, rb = find(a), find(b)
             conflict = bool(csur[ra]) and bool(csur[rb]) and not (csur[ra] & csur[rb])   # different people named
             outcome_a, outcome_b = ia.get('stage') in ('Convicted', 'Sentenced'), ib.get('stage') in ('Convicted', 'Sentenced')
-            same_x = bool(xids[a] & xids[b])
+            nums_conflict = bool(hnums[a]) and bool(hnums[b]) and not (hnums[a] & hnums[b])
             # A later conviction is cross-linked, not folded into the earlier report, even inside 3 days.
-            if outcome_a != outcome_b and not (urls[a] & urls[b]) and not (refs[a] & refs[b]) and not same_x:
+            if outcome_a != outcome_b and not (urls[a] & urls[b]) and not (refs[a] & refs[b]) and not same_x and not same_media:
                 continue
             if urls[a] & urls[b]: reason = 'same URL'
+            elif same_media: reason = 'same media id ' + ','.join(sorted(mids[a] & mids[b]))
             elif refs[a] & refs[b]: reason = 'police ref ' + ','.join(refs[a] & refs[b])
             elif shared and gap <= 30 and (sim >= 0.12 or same_cat):
                 reason = f'name: {", ".join(sorted(shared))} (sim {sim:.2f})'
@@ -348,11 +441,11 @@ def cluster(incidents, log=None, preserve_ids=None):
                 reason = f'titled name: {", ".join(sorted((weak[a] | names[a]) & (weak[b] | names[b])))} (sim {sim:.2f})'
             elif surs[a] & surs[b] and not (names[a] and names[b]) and gap <= 3 and sim >= 0.30 and loose_place:
                 reason = f'surname: {", ".join(sorted(surs[a] & surs[b]))} (sim {sim:.2f})'
-            elif gap <= 14 and sim >= 0.50 and (loose_place or sim >= 0.62):
+            elif gap <= 14 and sim >= 0.50 and (loose_place or sim >= 0.62) and not nums_conflict:
                 reason = f'text sim {sim:.2f}'
-            elif gap <= 3 and same_cat and same_place and sim >= 0.30:
+            elif gap <= 3 and same_cat and same_place and sim >= 0.30 and not nums_conflict:
                 reason = f'same place+offence, sim {sim:.2f}'
-            elif gap <= 3 and same_cat and loose_place and sim >= 0.40:
+            elif gap <= 3 and same_cat and loose_place and sim >= 0.40 and not nums_conflict:
                 reason = f'same region+offence, sim {sim:.2f}'
             # Clips stay separate chronological entries. Incremental runs also refuse to
             # fuzzy-merge into a row that is already in the archive.
@@ -361,6 +454,8 @@ def cluster(incidents, log=None, preserve_ids=None):
                     reason = 'same URL'
                 elif same_x:
                     reason = 'same x post ' + ','.join(sorted(xids[a] & xids[b]))
+                elif same_media:
+                    reason = 'same media id ' + ','.join(sorted(mids[a] & mids[b]))
                 elif refs[a] & refs[b]:
                     reason = 'police ref ' + ','.join(sorted(refs[a] & refs[b]))
                 else:
@@ -371,7 +466,7 @@ def cluster(incidents, log=None, preserve_ids=None):
                 edges.append((a, b, reason))
     groups = defaultdict(list)
     for k in range(n): groups[find(k)].append(k)
-    strong = {(a, b) for a, b, r in edges if r.startswith(('same URL', 'police ref', 'name:', 'titled name'))}
+    strong = {(a, b) for a, b, r in edges if r.startswith(('same URL', 'same media', 'same x post', 'police ref', 'name:', 'titled name'))}
     strong |= {(b, a) for a, b in strong}
     out = []
     for g in groups.values():
@@ -392,7 +487,7 @@ def dedupe(incidents, audit=True, audit_since='0000', out=sys.stdout, preserve_i
     idx = {id(i): k for k, i in enumerate(incidents)}
     merged, multi = [], []
     for c in clusters:
-        # A fuzzy neighbour must not swallow an X clip. Identical posts (same URL / id / ref) still collapse.
+        # A fuzzy neighbour must not swallow an X clip. Identical posts (same URL / post id / media id / ref) still collapse.
         pinned = [i for i in c if pinned_clip(i)]
         rest = [i for i in c if not pinned_clip(i)]
         for g in _identity_groups(pinned):
