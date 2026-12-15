@@ -1,0 +1,6 @@
+# harvester working data: never committed
+runs/
+staging/
+state/
+__pycache__/
+*.pyc
