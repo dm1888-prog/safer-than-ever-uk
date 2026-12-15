@@ -1,7 +1,7 @@
 {
  "schema_version": "1.0",
- "compiled": "2026-12-11",
- "note": "All figures verified on 11 December 2026 against the official releases and their downloadable tables listed in each section. Figures are as published; rounding follows the source.",
+ "compiled": "2026-12-15",
+ "note": "ONS, Home Office outcomes and MoJ sentencing figures were verified on 11 December 2026 against the official releases and their downloadable tables. Prison population figures were updated on 15 December 2026 from the Ministry of Justice weekly estate bulletin for 14 December 2026. Figures are as published; rounding follows the source.",
  "ons_crime": {
   "release_title": "Crime in England and Wales: year ending June 2026",
   "publisher": "Office for National Statistics (police recorded crime data supplied by the Home Office)",
@@ -102,32 +102,33 @@
   "note": "Outcomes assigned to offences recorded in the period, as first published. Charge/summons is outcome type 1."
  },
  "moj_prison_population": {
-  "release_title": "Prison population: weekly estate figures 2026 - Population bulletin: weekly 7 December 2026",
+  "release_title": "Prison population: weekly estate figures 2026 - Population bulletin: weekly 14 December 2026",
   "publisher": "Ministry of Justice / HM Prison and Probation Service",
-  "release_date": "2026-12-07",
+  "release_date": "2026-12-14",
   "source_url": "https://www.gov.uk/government/publications/prison-population-weekly-estate-figures-2026",
-  "data_file_url": "https://assets.publishing.service.gov.uk/media/6b1689f2b9dd7b9767123fee/prison-pop-7-dec-2026.ods",
-  "as_of": "2026-12-07",
+  "data_file_url": "https://assets.publishing.service.gov.uk/media/6b1fc6f7b13e8be19e32d13b/prison-pop-14-december-2026.ods",
+  "as_of": "2026-12-14",
   "coverage": "England and Wales",
-  "population_total": 86796,
-  "population_adult_male": 83059,
-  "population_female": 3484,
-  "population_ycs": 253,
-  "useable_operational_capacity": 89083,
-  "headroom": 2287,
+  "population_total": 86143,
+  "population_adult_male": 82428,
+  "population_female": 3467,
+  "population_ycs": 248,
+  "useable_operational_capacity": 89057,
+  "headroom": 2914,
   "operating_margin": 1490,
-  "home_detention_curfew_caseload": 2172,
+  "home_detention_curfew_caseload": 2070,
   "previous_week": {
-   "as_of": "2026-11-30",
-   "population_total": 86753,
-   "useable_operational_capacity": 89030,
-   "headroom": 2277
+   "as_of": "2026-12-07",
+   "population_total": 86796,
+   "useable_operational_capacity": 89083,
+   "headroom": 2287
   },
   "twelve_months_ago": {
-   "as_of": "2025-12-08",
-   "population_total": 87056,
-   "useable_operational_capacity": 89388,
-   "headroom": 2332
+   "as_of": "2025-12-15",
+   "population_total": 86962,
+   "useable_operational_capacity": 89454,
+   "headroom": 2492,
+   "home_detention_curfew_caseload": 4342
   }
  },
  "moj_sentencing": {
@@ -2054,7 +2055,7 @@
   }
  ],
  "prison_trend": {
-  "note": "Only the latest two weekly MoJ estate figures were captured in this run; a longer weekly series can be appended from the MoJ weekly estate publications.",
+  "note": "Weekly MoJ estate figures appended from the published population bulletins. A longer weekly series can be appended from the MoJ weekly estate publications.",
   "points": [
    {
     "week": "2026-11-30",
@@ -2064,6 +2065,11 @@
     "week": "2026-12-07",
     "population": 86796,
     "useable_operational_capacity": 89083
+   },
+   {
+    "week": "2026-12-14",
+    "population": 86143,
+    "useable_operational_capacity": 89057
    }
   ]
  },
