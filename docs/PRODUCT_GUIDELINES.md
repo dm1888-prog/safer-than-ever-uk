@@ -19,6 +19,7 @@ Every future iteration scores itself against this file before it opens.
 - Dedupe safety test. `tests/test_dedupe_safety.py` must pass, including a full reprocess that keeps every row. Distinct YouTube films are distinct documents: the `v=` id is part of the URL.
 - Educational explainers, campaign spots, and generic patrol films are not incident records.
 - Stage candidates, then append by id. Report counts by platform and by tier.
+- Harvester candidates (`tools/harvester/`) are staged, judged one by one against `docs/HARVESTER_JUDGE.md`, and only approved ids are appended by `tools/harvester/promote.py`. Anything doubtful is dropped.
 
 ## 2. Design system
 

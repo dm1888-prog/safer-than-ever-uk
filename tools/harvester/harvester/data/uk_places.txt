@@ -1,0 +1,426 @@
+# Extra UK places (towns, districts, landmarks) on top of data/gazetteer.json. One per line.
+Aberdare
+Abergavenny
+Accrington
+Alton
+Andover
+Ashton-under-Lyne
+Aylesford
+Ballymoney
+Banstead
+Bebington
+Beckenham
+Bermondsey
+Bethnal Green
+Bicester
+Billericay
+Bishop's Stortford
+Bletchley
+Bootle
+Borehamwood
+Brentford
+Brentwood
+Bridgwater
+Brierley Hill
+Broadstairs
+Bromsgrove
+Burnage
+Camberwell
+Camden Town
+Canary Wharf
+Cannock
+Canning Town
+Castleford
+Catford
+Chadwell Heath
+Cheshunt
+Chingford
+Chippenham
+Chiswick
+Chorley
+Clacton
+Cleethorpes
+Coalville
+Colindale
+Crosby
+Cricklewood
+Crystal Palace
+Dalston
+Deptford
+Dorchester
+Dulwich
+Dunstable
+Earl's Court
+East Ham
+Eccles
+Elephant and Castle
+Epsom
+Erith
+Euston
+Farnborough
+Feltham
+Finsbury Park
+Forest Gate
+Frome
+Gorton
+Grantham
+Grays
+Hackney Wick
+Hanley
+Harlesden
+Harringay
+Hatfield
+Hayes
+Hendon
+Herne Bay
+Heston
+Highbury
+Hitchin
+Holborn
+Holloway
+Hornchurch
+Hoxton
+Ilkeston
+Kentish Town
+Kilburn
+King's Cross
+Kirkby
+Ladbroke Grove
+Leyton
+Leytonstone
+Lichfield
+Liverpool Street
+Limehouse
+Stepney
+Longsight
+Maida Vale
+Maidenhead
+Marylebone
+Mile End
+Mitcham
+Morden
+Moss Side
+Moseley
+Newcastle-under-Lyme
+New Cross
+Northolt
+Oldbury
+Orpington
+Paddington
+Penge
+Piccadilly
+Pimlico
+Plaistow
+Plumstead
+Poplar
+Putney
+Rainham
+Rayleigh
+Ruislip
+Rusholme
+Shepherd's Bush
+Shoreditch
+Sidcup
+Sparkhill
+Small Heath
+Southall
+Southend-on-Sea
+Sparkbrook
+Stockwell
+Stoke Newington
+Stourbridge
+Stretford
+Surbiton
+Swanley
+Sydenham
+Thamesmead
+Thornton Heath
+Tilbury
+Tooting
+Tottenham Court Road
+Twickenham
+Upton Park
+Uxbridge
+Vauxhall
+Walworth
+Wapping
+Wednesbury
+Wellingborough
+West Ham
+Willesden
+Winson Green
+Wythenshawe
+Yardley
+Hartcliffe
+Bedminster
+Lozells
+Erdington
+Kingstanding
+Chelmsley Wood
+Toxteth
+Everton
+Anfield
+Huyton
+Speke
+Croxteth
+Norris Green
+Cheetham Hill
+Ancoats
+Hulme
+Levenshulme
+Harehills
+Chapeltown
+Seacroft
+Gipton
+Manningham
+Girlington
+Leith
+Govan
+Easterhouse
+Drumchapel
+Gorbals
+Possilpark
+Partick
+Shettleston
+Springburn
+Pilton
+Niddrie
+Wester Hailes
+Splott
+Grangetown
+Butetown
+Townhill
+Shankill
+Ardoyne
+Andersonstown
+Newtownards
+Holyhead
+Ebbw Vale
+Llandudno
+Kirkintilloch
+Bathgate
+Wishaw
+Bellshill
+Rutherglen
+Dumbarton
+Alloa
+Peterhead
+Fraserburgh
+Oban
+Fort William
+Thurso
+Lerwick
+Kirkwall
+Ardrossan
+Saltcoats
+Jarrow
+Byker
+Benwell
+Cramlington
+Bishop Auckland
+Peterlee
+Seaham
+Thornaby
+Billingham
+Guisborough
+Whitby
+Skipton
+Ripon
+Goole
+Beverley
+Pontefract
+Ossett
+Morley
+Pudsey
+Otley
+Ilkley
+Brighouse
+Todmorden
+Hebden Bridge
+Holmfirth
+Penistone
+Mexborough
+Worksop
+Retford
+Newark
+Hucknall
+Long Eaton
+Swadlincote
+Matlock
+Buxton
+Glossop
+Eyam
+Hinckley
+Melton Mowbray
+Oakham
+Stamford
+Spalding
+Sleaford
+Gainsborough
+Wisbech
+St Neots
+Royston
+Letchworth
+Hertford
+Harpenden
+Tring
+Berkhamsted
+Amersham
+Chesham
+Beaconsfield
+Marlow
+Henley
+Wantage
+Abingdon
+Witney
+Thame
+Wokingham
+Camberley
+Staines
+Weybridge
+Leatherhead
+Dorking
+Reigate
+Redhill
+Caterham
+Oxted
+East Grinstead
+Haywards Heath
+Burgess Hill
+Littlehampton
+Shoreham
+Seaford
+Bexhill
+Whitstable
+Faversham
+Hythe
+Tonbridge
+Edenbridge
+Swanscombe
+Northfleet
+Strood
+Snodland
+Totnes
+Newton Abbot
+Paignton
+Exmouth
+Tiverton
+Bideford
+Ilfracombe
+Okehampton
+Tavistock
+Launceston
+Bude
+Camborne
+Redruth
+Helston
+Liskeard
+Saltash
+Glastonbury
+Minehead
+Burnham-on-Sea
+Clevedon
+Portishead
+Keynsham
+Radstock
+Trowbridge
+Devizes
+Melksham
+Warminster
+Calne
+Marlborough
+Stroud
+Tewkesbury
+Cirencester
+Lydney
+Ledbury
+Leominster
+Ludlow
+Oswestry
+Market Drayton
+Leek
+Uttoxeter
+Rugeley
+Burntwood
+Kenilworth
+Stratford-upon-Avon
+Evesham
+Malvern
+Droitwich
+Halesowen
+Wednesfield
+Bilston
+Willenhall
+Darlaston
+Tipton
+Brownhills
+Aldridge
+Sutton Coldfield
+Northfield
+Selly Oak
+Kings Heath
+Acocks Green
+Digbeth
+Ladywood
+Nechells
+Saltley
+Ward End
+Hodge Hill
+Shard End
+Castle Vale
+Balsall Heath
+Edgbaston
+Harborne
+Royton
+Hillingdon
+Neasden
+Cranford
+Hanwell
+Greenford
+Acton
+Edgware
+Stanmore
+Pinner
+Wealdstone
+Southgate
+Palmers Green
+Muswell Hill
+Highgate
+Seven Sisters
+Clapton
+Homerton
+Canning Town
+Beckton
+Silvertown
+Lewisham
+Brockley
+Eltham
+Abbey Wood
+Charlton
+Kennington
+Norwood
+Gipsy Hill
+Herne Hill
+Balham
+Earlsfield
+Roehampton
+Colliers Wood
+Tolworth
+New Malden
+Purley
+Coulsdon
+Selhurst
+Hatton Cross
+Heathrow
+Gatwick
+Stansted
+Bluewater
+Blackhorse Road
+Green Park
+Oxford Circus
+Leicester Square
+Covent Garden
+Camden Market
+Notting Hill
+Bognor Regis
+Whixley
