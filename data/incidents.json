@@ -102,6 +102,120 @@
    "stage_tag": "Appeal"
   },
   {
+   "id": "2026-12-15-man-shouts-threats-at-people-at-outdoor-tables-on-f5c4d4",
+   "date": "2026-12-15",
+   "date_basis": "post date",
+   "reported_date": "2026-12-15",
+   "location": "Portobello Road, Notting Hill",
+   "region": "London",
+   "nation": "England",
+   "category": "public_disorder",
+   "tags": [
+    "public_disorder"
+   ],
+   "title": "Man shouts threats at people at outdoor tables on Portobello Road",
+   "summary": "Footage posted on Monday 14 December shows a man shouting threats at people at outdoor tables on Portobello Road, Notting Hill, before an older man pushes him back and others walk him away. The post says, citing UKNIP, that the Met is investigating it as a suspected racially aggravated assault. Source: X post by @UB1UB2; unverified social video.",
+   "stage": "Reported",
+   "sentence": null,
+   "verification_tier": "tier3_video_evidence",
+   "collected_by": "x-video-search",
+   "sources": [
+    {
+     "title": "Man shouts threats at people at outdoor tables on Portobello Road",
+     "publisher": "UB1UB2 West London (Southall) (@UB1UB2) on X",
+     "url": "https://x.com/UB1UB2/status/2132783195028648277",
+     "published_date": "2026-12-15"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "x",
+     "url": "https://x.com/UB1UB2/status/2132783195028648277",
+     "embed_url": null,
+     "title": "Video posted by UB1UB2 West London (Southall) (@UB1UB2) on X, 2026-12-15",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video (X API v2 media.type=video; syndication tweet-result mediaDetails type=video)",
+     "provider": "x",
+     "duration_s": 112,
+     "poster": "media/posters/6c7229f0197b86d5.webp",
+     "poster_w": 640,
+     "poster_h": 360
+    }
+   ],
+   "stage_tag": "Fresh",
+   "prosecution_status": "no_prosecution_known_at_post_date",
+   "image_url": "https://pbs.twimg.com/amplify_video_thumb/2132783056583036929/img/Z42XgQhjftWhZ7za.jpg",
+   "image_source": "https://x.com/UB1UB2/status/2132783195028648277",
+   "image_alt": "Man shouts threats at people at outdoor tables on Portobello Road",
+   "image_publisher": "UB1UB2 West London (Southall) (@UB1UB2) on X",
+   "has_embed": true,
+   "posted_at": "2026-12-15T10:21:53.000Z",
+   "x_post_id": "2132783195028648277",
+   "x_author_followers": 69388,
+   "videos_only": true
+  },
+  {
+   "id": "2026-12-15-man-knocked-to-the-ground-by-security-guard-outsid-8a037b",
+   "date": "2026-12-15",
+   "date_basis": "post date",
+   "reported_date": "2026-12-15",
+   "location": "Hayes, west London",
+   "region": "London",
+   "nation": "England",
+   "category": "violent_assault",
+   "tags": [
+    "violent_assault"
+   ],
+   "title": "Man knocked to the ground by security guard outside Sainsbury's in Hayes",
+   "summary": "Video shows a man being knocked onto his back outside a Sainsbury's in Hayes. The person who filmed it says the man had been smashing bottles inside the shop, a customer was nearly hit, and the other man is a security guard. Source: X post by @UB1UB2 (clip first posted by @therealmissjo); unverified social video.",
+   "stage": "Reported",
+   "sentence": null,
+   "verification_tier": "tier3_video_evidence",
+   "collected_by": "x-video-search",
+   "sources": [
+    {
+     "title": "Man knocked to the ground by security guard outside Sainsbury's in Hayes",
+     "publisher": "UB1UB2 West London (Southall) (@UB1UB2) on X",
+     "url": "https://x.com/UB1UB2/status/2132794725661032914",
+     "published_date": "2026-12-15"
+    },
+    {
+     "title": "Security guard response to bottle-smashing at Sainsbury's in Hayes",
+     "publisher": "Miss Jo (@therealmissjo) on X",
+     "url": "https://x.com/therealmissjo/status/2132747971536044190",
+     "published_date": "2026-12-15"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "x",
+     "url": "https://x.com/UB1UB2/status/2132794725661032914",
+     "embed_url": null,
+     "title": "Video posted by UB1UB2 West London (Southall) (@UB1UB2) on X, 2026-12-15",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video (X API v2 media.type=video; syndication tweet-result mediaDetails type=video)",
+     "provider": "x",
+     "duration_s": 24,
+     "poster": "media/posters/9c62826370d4f38b.webp",
+     "poster_w": 640,
+     "poster_h": 360
+    }
+   ],
+   "stage_tag": "Fresh",
+   "prosecution_status": "no_prosecution_known_at_post_date",
+   "image_url": "https://pbs.twimg.com/amplify_video_thumb/2132747921128898560/img/WAl1lG_fctM1Bonv.jpg",
+   "image_source": "https://x.com/UB1UB2/status/2132794725661032914",
+   "image_alt": "Man knocked to the ground by security guard outside Sainsbury's in Hayes",
+   "image_publisher": "UB1UB2 West London (Southall) (@UB1UB2) on X",
+   "has_embed": true,
+   "posted_at": "2026-12-15T11:07:42.000Z",
+   "x_post_id": "2132794725661032914",
+   "x_author_followers": 69388,
+   "videos_only": true
+  },
+  {
    "id": "2026-12-15-man-jailed-for-unprovoked-choke-hold-attack-in-tue-bc32c9",
    "date": "2026-12-15",
    "date_basis": "publication",
@@ -274,6 +388,60 @@
    "image_source": "https://www.thenorthernecho.co.uk/news/26816636.harrogate-driver-sentenced-a1-m-dangerous-driving",
    "image_alt": "Driver given suspended sentence for dangerous driving on A1(M)",
    "image_publisher": "The Northern Echo (Newsquest)"
+  },
+  {
+   "id": "2026-12-15-cctv-shows-man-taking-plant-pot-from-front-of-hous-cee723",
+   "date": "2026-12-15",
+   "date_basis": "post date",
+   "reported_date": "2026-12-15",
+   "location": "Derley Road, Southall",
+   "region": "London",
+   "nation": "England",
+   "category": "theft",
+   "tags": [
+    "theft"
+   ],
+   "title": "CCTV shows man taking plant pot from front of house in Southall",
+   "summary": "Driveway CCTV from Derley Road, Southall, shows a man in an orange hi-vis jacket walking in through an open gate at about 11:05pm on Sunday 13 December and carrying a topiary pot away down the road. The sender says the home belongs to an elderly, vulnerable resident. Source: X post by @UB1UB2; unverified social video.",
+   "stage": "Reported",
+   "sentence": null,
+   "verification_tier": "tier3_video_evidence",
+   "collected_by": "x-video-search",
+   "sources": [
+    {
+     "title": "CCTV shows man taking plant pot from front of house in Southall",
+     "publisher": "UB1UB2 West London (Southall) (@UB1UB2) on X",
+     "url": "https://x.com/UB1UB2/status/2132789334579577248",
+     "published_date": "2026-12-15"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "x",
+     "url": "https://x.com/UB1UB2/status/2132789334579577248",
+     "embed_url": null,
+     "title": "Video posted by UB1UB2 West London (Southall) (@UB1UB2) on X, 2026-12-15",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video (X API v2 media.type=video; syndication tweet-result mediaDetails type=video)",
+     "provider": "x",
+     "duration_s": 20,
+     "poster": "media/posters/ea9304fc608fa8e8.webp",
+     "poster_w": 640,
+     "poster_h": 360
+    }
+   ],
+   "stage_tag": "Fresh",
+   "prosecution_status": "no_prosecution_known_at_post_date",
+   "image_url": "https://pbs.twimg.com/amplify_video_thumb/2132789251796586498/img/pZB69cL8xf9ePOak.jpg",
+   "image_source": "https://x.com/UB1UB2/status/2132789334579577248",
+   "image_alt": "CCTV shows man taking plant pot from front of house in Southall",
+   "image_publisher": "UB1UB2 West London (Southall) (@UB1UB2) on X",
+   "has_embed": true,
+   "posted_at": "2026-12-15T10:46:17.000Z",
+   "x_post_id": "2132789334579577248",
+   "x_author_followers": 69388,
+   "videos_only": true
   },
   {
    "id": "2026-12-15-care-home-worker-who-cashed-elderly-resident-s-che-763a6d",
@@ -48529,5 +48697,5 @@
    "stage_tag": "Convicted"
   }
  ],
- "count": 1405
+ "count": 1408
 }
