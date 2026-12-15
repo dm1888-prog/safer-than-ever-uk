@@ -158,10 +158,12 @@ class DedupeSafety(unittest.TestCase):
         """
         doc = json.loads(DATA.read_text())
         before = {i['id']: copy.deepcopy(i) for i in doc['incidents']}
+        # Not the stored CrimeLdn post. The same X post id is one document and
+        # must still collapse; this fixture only checks the force name.
         row = clip(
             'clip-btp', '2026-12-15',
             'Bodycam shows boy, 15, found with large knife on Tube platform at Stratford',
-            '2132747489300377939', stage_tag='Convicted',
+            '9000000000000000111', stage_tag='Convicted',
         )
         row['stage'] = 'Sentenced'
         row['location'] = 'Stratford station, London'
