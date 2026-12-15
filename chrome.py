@@ -39,8 +39,7 @@ PAGES = [('feed', 'P100', 'index.html', 'Latest'), ('live', 'P150', 'live.html',
 THEME_BOOT = r'''<script>(function(){var t="dark";try{var s=localStorage.getItem("steuk_theme_v1");if(s==="light"||s==="dark"||s==="system")t=s;}catch(err){}var q=/[?&]theme=(light|dark|system)/.exec(location.search);if(q)t=q[1];var dark=t==="dark"||(t==="system"&&matchMedia("(prefers-color-scheme: dark)").matches);if(t==="system")dark=matchMedia("(prefers-color-scheme: dark)").matches;var r=document.documentElement;r.setAttribute("data-theme",dark?"dark":"light");r.setAttribute("data-theme-choice",t);r.style.colorScheme=dark?"dark":"light";r.style.background=dark?"#070B12":"#F3EFE2";var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",dark?"#070B12":"#F3EFE2");})();</script>'''
 RAIL_BOOT = r'''<script>(function(){var w=window.innerWidth||1024;var s=null;try{s=JSON.parse(localStorage.getItem("steuk_rails_v1")||"null");}catch(e){}var left=s&&typeof s.left==="boolean"?s.left:w>=1600;var right=s&&typeof s.right==="boolean"?s.right:w>=1600;var rel=s&&typeof s.related==="boolean"?s.related:true;var r=document.documentElement;if(!left)r.classList.add("rail-l-off");if(!right)r.classList.add("rail-r-off");if(!rel)r.classList.add("rail-rel-off");if(s&&s.sec){Object.keys(s.sec).forEach(function(k){if(s.sec[k]===false)r.classList.add("sec-off-"+k);});}})();</script>'''
 
-FONTS = '''<link rel="preload" href="{up}media/fonts/silkscreen-bold.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="{up}media/fonts/plex-sans-400.woff2" as="font" type="font/woff2" crossorigin>'''
+FONTS = '''<link rel="preload" href="{up}media/fonts/silkscreen-bold.woff2" as="font" type="font/woff2" crossorigin>'''
 
 
 def q(token):
@@ -162,11 +161,7 @@ def page(title, body, depth=0, active='', mode='', main_cls='', description=None
 <meta name="twitter:description" content="{e(og_desc)}">
 {FONTS.format(up=up)}
 <link rel="stylesheet" href="{up}styles.css{q(CSS_V)}">
-<link rel="prefetch" href="{up}index.html" as="document">
-<link rel="prefetch" href="{up}videos.html" as="document">
-<link rel="prefetch" href="{up}live.html" as="document">
-<link rel="prefetch" href="{up}map.html" as="document">
-<script type="speculationrules">{{"prerender":[{{"source":"document","where":{{"or":[{{"href_matches":"*/index.html"}},{{"href_matches":"*/videos.html"}},{{"href_matches":"*/live.html"}},{{"href_matches":"*/map.html"}}]}},"eagerness":"eager"}}],"prefetch":[{{"source":"document","where":{{"href_matches":"*/stories/*"}},"eagerness":"moderate"}}]}}</script>
+<script type="speculationrules">{{"prefetch":[{{"source":"document","where":{{"href_matches":"*/stories/*"}},"eagerness":"moderate"}}]}}</script>
 {extra_head}</head>
 <body class="tune" data-root="{up}" data-mode="{e(mode)}" data-v="{e(DATA_V)}" data-page="{code}" data-country="GB">
 <canvas id="void" aria-hidden="true"></canvas>
@@ -195,6 +190,7 @@ def page(title, body, depth=0, active='', mode='', main_cls='', description=None
 <nav class="fastext" aria-label="Fast text">{fastext(depth, active)}</nav>
 <button type="button" class="showtab showtab-l" data-rail="left" aria-label="Near panel"><span class="tabmark" aria-hidden="true"></span></button>
 <button type="button" class="showtab showtab-r" data-rail="right" aria-label="Side panel"><span class="tabmark" aria-hidden="true"></span></button>
+<div id="keys" hidden role="dialog" aria-label="Keyboard shortcuts"><p class="kicker">KEYS</p><ul><li><b>M</b><span>Mute</span></li><li><b>J / →</b><span>Next clip</span></li><li><b>K / ←</b><span>Previous clip</span></li><li><b>Space</b><span>Play or pause</span></li><li><b>[ ]</b><span>Side panels</span></li><li><b>T</b><span>Theatre</span></li><li><b>Esc</b><span>Close</span></li><li><b>?</b><span>This card</span></li></ul></div>
 {palette()}
 {'' if mode == 'watch' else f'<script src="{up}data/catalogue.js{q(DATA_V)}" defer></script>'}
 {('<script>window.STEUK_LAZY_CAT=1</script>' if mode == 'watch' else '')}
