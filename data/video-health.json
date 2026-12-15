@@ -1,6 +1,6 @@
 {
- "checked_x": 0,
- "count": 190,
+ "checked_x": 2,
+ "count": 192,
  "videos": {
   "https://x.com/CrimeLdn/status/2132254768655405342": {
    "ok": true,
@@ -1115,6 +1115,18 @@
    "reason": "video",
    "duration_s": 25,
    "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2132827669712502784/pu/img/u6GXZtVBoHAOkKeH.jpg"
+  },
+  "https://x.com/YappAppLtd/status/2132864298112196934": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 12,
+   "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2132864157544333312/pu/img/8UHcNM5jGIuw2MxQ.jpg"
+  },
+  "https://x.com/CrimeLdn/status/2132862241087148230": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 26,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2132862211571748864/img/FhkBBLu1-8Oh6iia.jpg"
   }
  }
 }

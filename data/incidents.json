@@ -4,6 +4,108 @@
  "sort": "newest first by date, then reported_date",
  "incidents": [
   {
+   "id": "2026-12-15-driver-arrested-after-serious-collision-in-pontefr-143827",
+   "date": "2026-12-15",
+   "date_basis": "post date",
+   "reported_date": "2026-12-15",
+   "location": "Pontefract",
+   "region": "UK-wide / unspecified",
+   "nation": "United Kingdom",
+   "category": "road_safety",
+   "tags": [
+    "road_safety"
+   ],
+   "title": "Driver arrested after serious collision in Pontefract leaves elderly man in hospital.",
+   "summary": "Yapp (@YappAppLtd) on X, captioned: \"Driver arrested after serious collision in Pontefract leaves elderly man in hospital. Police were called at 10:57am today to a road traffic collision on Ackworth Road, near the junction with Hardwick Court. It involved a pedestrian and a white MAN 7.5-tonne lorry. The\". Source: X post; unverified social video.",
+   "stage": "Arrested",
+   "sentence": null,
+   "verification_tier": "tier3_video_evidence",
+   "collected_by": "harvester:x-search",
+   "sources": [
+    {
+     "title": "Driver arrested after serious collision in Pontefract leaves elderly man in hospital.",
+     "publisher": "Yapp (@YappAppLtd) on X",
+     "url": "https://x.com/YappAppLtd/status/2132864298112196934",
+     "published_date": "2026-12-15"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "x",
+     "url": "https://x.com/YappAppLtd/status/2132864298112196934",
+     "embed_url": null,
+     "title": "Video posted by Yapp (@YappAppLtd) on X, 2026-12-15",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "X syndication tweet-result: public, mediaDetails type=video",
+     "provider": "x",
+     "duration_s": 12
+    }
+   ],
+   "stage_tag": "Fresh",
+   "has_embed": true,
+   "posted_at": "2026-12-15T15:44:10Z",
+   "prosecution_status": "no_prosecution_known_at_post_date",
+   "videos_only": true,
+   "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/2132864157544333312/pu/img/8UHcNM5jGIuw2MxQ.jpg",
+   "image_source": "https://x.com/YappAppLtd/status/2132864298112196934",
+   "image_alt": "Driver arrested after serious collision in Pontefract leaves elderly man in hospital.",
+   "image_publisher": "Yapp (@YappAppLtd) on X",
+   "x_post_id": "2132864298112196934",
+   "x_author_followers": 30957
+  },
+  {
+   "id": "2026-12-15-police-are-investigating-after-reports-of-three-gu-61794b",
+   "date": "2026-12-15",
+   "date_basis": "post date",
+   "reported_date": "2026-12-15",
+   "location": "Bristol",
+   "region": "South West",
+   "nation": "England",
+   "category": "other_serious",
+   "tags": [
+    "other_serious"
+   ],
+   "title": "Police are investigating after reports of three gunshots in St Paul’s Bristol The scene this afternoon has a heavily police presence,",
+   "summary": "London & UK Street News (@CrimeLdn) on X, captioned: \"#breaking Police are investigating after reports of three gunshots in St Paul’s Bristol The scene this afternoon has a heavily police presence,\". Source: X post; unverified social video.",
+   "stage": "Reported",
+   "sentence": null,
+   "verification_tier": "tier3_video_evidence",
+   "collected_by": "harvester:x-search",
+   "sources": [
+    {
+     "title": "Police are investigating after reports of three gunshots in St Paul’s Bristol The scene this afternoon has a heavily police presence,",
+     "publisher": "London & UK Street News (@CrimeLdn) on X",
+     "url": "https://x.com/CrimeLdn/status/2132862241087148230",
+     "published_date": "2026-12-15"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "x",
+     "url": "https://x.com/CrimeLdn/status/2132862241087148230",
+     "embed_url": null,
+     "title": "Video posted by London & UK Street News (@CrimeLdn) on X, 2026-12-15",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "X syndication tweet-result: public, mediaDetails type=video",
+     "provider": "x",
+     "duration_s": 26
+    }
+   ],
+   "stage_tag": "Fresh",
+   "has_embed": true,
+   "posted_at": "2026-12-15T15:35:59Z",
+   "prosecution_status": "no_prosecution_known_at_post_date",
+   "videos_only": true,
+   "image_url": "https://pbs.twimg.com/amplify_video_thumb/2132862211571748864/img/FhkBBLu1-8Oh6iia.jpg",
+   "image_source": "https://x.com/CrimeLdn/status/2132862241087148230",
+   "image_alt": "Police are investigating after reports of three gunshots in St Paul’s Bristol The scene this afternoon has a heavily police presence,",
+   "image_publisher": "London & UK Street News (@CrimeLdn) on X",
+   "x_post_id": "2132862241087148230",
+   "x_author_followers": 436359
+  },
+  {
    "id": "2026-12-15-thief-edged-car-into-merry-hill-staff-who-chased-h-ba563e",
    "date": "2026-12-15",
    "date_basis": "publication",
@@ -48756,5 +48858,5 @@
    "stage_tag": "Convicted"
   }
  ],
- "count": 1409
+ "count": 1411
 }
