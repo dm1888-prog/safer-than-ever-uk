@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """HTML chrome for the Safer Than Ever static site. build.py is still the build."""
-import html, json
+import html, json, re
 from pathlib import Path
 import providers
 
@@ -37,6 +37,7 @@ PAGES = [('feed', 'P100', 'index.html', 'Latest'), ('live', 'P150', 'live.html',
          ('twotier', 'P720', 'two-tier/index.html', 'Two-tier')]
 
 THEME_BOOT = r'''<script>(function(){var t="dark";try{var s=localStorage.getItem("steuk_theme_v1");if(s==="light"||s==="dark"||s==="system")t=s;}catch(err){}var q=/[?&]theme=(light|dark|system)/.exec(location.search);if(q)t=q[1];var dark=t==="dark"||(t==="system"&&matchMedia("(prefers-color-scheme: dark)").matches);if(t==="system")dark=matchMedia("(prefers-color-scheme: dark)").matches;var r=document.documentElement;r.setAttribute("data-theme",dark?"dark":"light");r.setAttribute("data-theme-choice",t);r.style.colorScheme=dark?"dark":"light";r.style.background=dark?"#070B12":"#F3EFE2";var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",dark?"#070B12":"#F3EFE2");})();</script>'''
+RAIL_BOOT = r'''<script>(function(){var w=window.innerWidth||1024;var s=null;try{s=JSON.parse(localStorage.getItem("steuk_rails_v1")||"null");}catch(e){}var left=s&&typeof s.left==="boolean"?s.left:w>=1600;var right=s&&typeof s.right==="boolean"?s.right:w>=1600;var rel=s&&typeof s.related==="boolean"?s.related:true;var r=document.documentElement;if(!left)r.classList.add("rail-l-off");if(!right)r.classList.add("rail-r-off");if(!rel)r.classList.add("rail-rel-off");if(s&&s.sec){Object.keys(s.sec).forEach(function(k){if(s.sec[k]===false)r.classList.add("sec-off-"+k);});}})();</script>'''
 
 FONTS = '''<link rel="preload" href="{up}media/fonts/silkscreen-bold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="{up}media/fonts/plex-sans-400.woff2" as="font" type="font/woff2" crossorigin>'''
@@ -138,6 +139,7 @@ def page(title, body, depth=0, active='', mode='', main_cls='', description=None
 <meta name="theme-color" content="#070B12">
 <meta name="color-scheme" content="dark light">
 {THEME_BOOT}
+{RAIL_BOOT}
 <link rel="icon" href="{up}favicon.ico" sizes="any">
 <link rel="icon" href="{up}assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="{up}assets/apple-touch-icon.png">
@@ -191,8 +193,11 @@ def page(title, body, depth=0, active='', mode='', main_cls='', description=None
 <p class="a2hs" id="a2hs" hidden>iPhone: Share, then bolt this deck to your Home Screen. It refills from the network and will not pretend an old edition is live.</p>
 </footer>
 <nav class="fastext" aria-label="Fast text">{fastext(depth, active)}</nav>
+<button type="button" class="showtab showtab-l" data-rail="left" aria-label="Show the left rail">◀</button>
+<button type="button" class="showtab showtab-r" data-rail="right" aria-label="Show the right rail">▶</button>
 {palette()}
-<script src="{up}data/catalogue.js{q(DATA_V)}" defer></script>
+{'' if mode == 'watch' else f'<script src="{up}data/catalogue.js{q(DATA_V)}" defer></script>'}
+{('<script>window.STEUK_LAZY_CAT=1</script>' if mode == 'watch' else '')}
 <script src="{up}data/threads.js{q(DATA_V)}" defer></script>
 <script src="{up}data/uk-grid.js{q(DATA_V)}" defer></script>
 <script src="{up}data/x-play.js{q(DATA_V)}" defer></script>
@@ -235,7 +240,7 @@ def facade(video, incident, depth=0, eager=False):
     load = 'eager' if eager else 'lazy'
     pri = ' fetchpriority="high"' if eager else ''
     if poster:
-        img = f'<img class="poster" src="{up}{e(poster)}" width="640" height="360" alt="" decoding="async" loading="{load}"{pri}>'
+        img = f'<img class="poster" src="{up}{e(poster)}" width="640" height="360" alt="" decoding="{"sync" if eager else "async"}" loading="{load}"{pri}>'
     else:
         img = '<span class="nopic">NO SIGNAL</span>'
     overlay = (f'<span class="cctv" aria-hidden="true"><span class="ts" data-when="{e(when)}"></span>'
@@ -246,6 +251,12 @@ def facade(video, incident, depth=0, eager=False):
     rec = '<span class="rec" hidden>REC</span>'
     dur_html = f'<span class="vdur">{e(dur)}</span>' if dur else ''
     src = providers.embed_src(video, autoplay=False)
+    shape = ' wide'
+    xid_for_shape = providers.x_status_id(video) if provider == 'x' else ''
+    shape_url = (XMAP.get(xid_for_shape) or '') + ' ' + (video.get('embed_url') or '') + ' ' + (video.get('url') or '')
+    dims = re.search(r'/(\d+)x(\d+)/', shape_url)
+    if dims and int(dims.group(2)) > int(dims.group(1)):
+        shape = ' tall'
     extra = ''
     if provider == 'youtube':
         yid = providers.yt_id(video)
@@ -261,10 +272,10 @@ def facade(video, incident, depth=0, eager=False):
     file_url = providers.file_src(video) if provider == 'file' else ''
     if provider == 'file' and file_url:
         poster_attr = f' poster="{up}{e(poster)}"' if poster else ''
-        return (f'<div class="vslot is-file" data-provider="file" data-autoplay="muted" data-title="{e(title)}">'
+        return (f'<div class="vslot is-file wide" data-provider="file" data-autoplay="muted" data-title="{e(title)}">'
                 f'<video class="xnative" controls playsinline webkit-playsinline preload="metadata"{poster_attr} width="{w}" height="{h}">'
                 f'<source src="{e(file_url)}" type="video/mp4"></video>{overlay}{pov}{rec}</div>')
-    return (f'<div class="vslot" data-provider="{e(provider)}" data-autoplay="{e(meta["autoplay"])}" '
+    return (f'<div class="vslot{shape}" data-provider="{e(provider)}" data-autoplay="{e(meta["autoplay"])}" '
             f'data-src="{e(src or video.get("url") or "")}" data-page="{e(video.get("url") or "")}" data-title="{e(title)}"{extra}>'
             f'<button type="button" class="facade" aria-label="Play video: {e(title)}">{img}'
             f'<span class="play" aria-hidden="true">▶</span>{dur_html}{overlay}</button>{pov}{rec}</div>')
