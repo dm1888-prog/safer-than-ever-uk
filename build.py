@@ -382,8 +382,8 @@ def main():
 <div class="deck"><div><b>{len(live_items) if live else n_all}</b><span>{"clips" if live else "records kept"}</span></div><div><b>{n_main}</b><span>on the main feed</span></div><div><b>{chg}%</b><span>charged, YE Jun 2026. Not a trend claim.</span></div></div>
 <p class="fine">{"Newest UK clips, official and social, by the time they were posted." if live else f"England and Wales outcomes, Home Office year ending June 2026: {chg}% charged or summonsed, {nos}% closed with no suspect identified."} <a href="{"videos.html" if live else "stats.html"}">{"All videos" if live else "The figures"}</a></p>
 {plats}
-<div class="layout"><aside class="side">
-<div class="sbar"><input id="q" type="search" placeholder="Place, force, keyword" aria-label="Search the archive" autocomplete="off" enterkeyhint="search"><button class="fbtn" id="fbtn" type="button" aria-expanded="false" aria-controls="drawer">Filters <b id="fcount"></b></button></div><div id="find-pop" hidden></div>
+<div class="layout"><div class="tools">
+<div class="sbar"><input id="q" type="search" placeholder="Place, force, keyword" aria-label="Search the archive" autocomplete="off" enterkeyhint="search"><button class="fbtn" id="fbtn" type="button" aria-expanded="false" aria-controls="drawer">Filters <b id="fcount"></b></button><button class="fbtn" id="wings-btn" type="button" aria-pressed="false" aria-controls="wing-l">Near</button></div><div id="find-pop" hidden></div>
 <div class="drawer" id="drawer" hidden>
 <div class="g2"><label>From<input id="f-from" type="date" min="{inc[-1]["date"]}" max="{inc[0]["date"]}"></label><label>To<input id="f-to" type="date" min="{inc[-1]["date"]}" max="{inc[0]["date"]}"></label></div>
 <label>Region<select id="f-region"><option value="">All of the UK</option>{opt((r, REGION_LABEL.get(r, r)) for r in regions)}</select></label>
@@ -393,7 +393,7 @@ def main():
 <label class="chk"><input id="f-video" type="checkbox"> Has video</label>
 <button class="btn ghost" id="clear" type="button">Clear</button>
 <p class="fine">Outcome rates are England and Wales only, and they are not counted per force.</p>
-</div></aside><div>
+</div></div><div>
 <div class="tabs" role="group" aria-label="Views"><button type="button" data-tab="latest" aria-pressed="true">All</button><button type="button" data-tab="fresh" aria-pressed="false">Live</button><button type="button" data-tab="convicted" aria-pressed="false">Convicted</button><button type="button" data-tab="saved" aria-pressed="false">Saved</button>{swipe}</div>
 <div class="status" id="status" aria-live="polite"></div>
 <div id="feed">{ssr(items, live)}</div><div id="sentinel"></div>
@@ -403,7 +403,10 @@ def main():
             return f'<div class="desk-grid">{wing_l}<div class="desk-main">{inner}</div>{wing_r}</div>'
         return inner
     providers_here = sorted({chrome.platform_code(i) for i in inc if chrome.platform_code(i)})
-    (ROOT / 'index.html').write_text(page('Latest', shell('feed'), 0, 'feed', mode='feed', extra_head=chrome.video_head(providers_here)))
+    hero_item = next((i for i in inc if i.get('has_embed')), None)
+    hero_poster = next((v.get('poster') for v in (hero_item or {}).get('videos') or [] if v.get('poster') and v.get('embeddable') and not v.get('unavailable')), '')
+    hero_preload = f'<link rel="preload" as="image" href="{e(hero_poster)}" fetchpriority="high">' if hero_poster else ''
+    (ROOT / 'index.html').write_text(page('Latest', shell('feed'), 0, 'feed', mode='feed', extra_head=hero_preload + chrome.video_head(providers_here)))
     (ROOT / 'live.html').write_text(page('Live', shell('live'), 0, 'live', mode='live', extra_head=chrome.video_head(providers_here)))
     (ROOT / 'videos.html').write_text(page('Videos', shell('videos'), 0, 'videos', mode='videos', extra_head=chrome.video_head(providers_here)))
     for k, d in enumerate(days):
@@ -432,7 +435,11 @@ def main():
     mi += '<h2 class="sec">Weekly editions</h2><ul class="mlist">' + ''.join(f'<li><a href="../weeks/{w}.html">{wk_label(w)}</a> <small>{len(by_week[w])}</small></li>' for w in wks) + '</ul>'
     (ROOT / 'months' / 'index.html').write_text(page('Editions', mi, 1, 'months'))
     build_stats(stats); build_method(stats, inc)
-    write_stories(inc, built_threads)
+    prison_pts = (stats.get('prison_trend') or {}).get('points') or []
+    story_wing = wings.panels(
+        inc, built_threads, {i['id']: i for i in inc}, chg, nos,
+        prison_pts[-1] if prison_pts else {}, regions, depth=1)[0]
+    write_stories(inc, built_threads, story_wing)
     write_map()
     write_cases(inc, built_threads)
     write_testcard()
@@ -532,7 +539,7 @@ def local_link_path(href):
     if not path: return None
     return path
 
-def write_stories(inc, built):
+def write_stories(inc, built, wing_l=''):
     by = {i['id']: i for i in inc}
     of = case_threads.thread_index(built)
     threads_by = {t['id']: t for t in built}
@@ -556,7 +563,7 @@ def write_stories(inc, built):
                         f'<p class="fine">These are separate records. Nothing here has been merged.</p>')
         newer = ids[n - 1] if n else ''
         older = ids[n + 1] if n + 1 < len(ids) else ''
-        nav = '<nav class="pn">' + (f'<a href="{e(newer)}.html">Newer</a>' if newer else '<span></span>') + '<a href="../index.html">Feed</a>' + (f'<a href="{e(older)}.html">Older</a>' if older else '<span></span>') + '</nav>'
+        nav = '<nav class="pn">' + (f'<a href="{e(newer)}.html">Newer</a>' if newer else '<span></span>') + '<a href="../index.html">Feed</a>' + (f'<a data-next href="{e(older)}.html">Older</a>' if older else '<span></span>') + '</nav>'
         facts = [('Date', i['date']), ('Place', ', '.join(x for x in [i.get('location'), i.get('region'), i.get('nation')] if x)),
                   ('Category', CAT.get(i.get('category'), i.get('category'))), ('Stage', i.get('stage_tag') or i.get('stage')),
                   ('Verification', 'Tier 3 social video' if i.get('videos_only') else TIER.get(i.get('verification_tier'), ''))]
@@ -566,7 +573,14 @@ def write_stories(inc, built):
         srcs = []
         for s in i.get('sources') or []:
             srcs.append(f'<li><a href="{e(s.get("url"))}" rel="noopener" target="_blank"><span><b>{e(s.get("publisher") or "Source")}</b><br>{e(s.get("title") or "")}</span><span>↗</span></a></li>')
-        vids = ''.join(chrome.facade(v, i, 1) for v in i.get('videos') or [])
+        vids = []
+        first_frame = True
+        for video in i.get('videos') or []:
+            bit = chrome.facade(video, i, 1, eager=first_frame)
+            if bit and 'class="vslot' in bit:
+                first_frame = False
+            vids.append(bit)
+        vids = ''.join(vids)
         related = []
         mine = of.get(i['id'])
         for o in inc:
@@ -598,13 +612,19 @@ def write_stories(inc, built):
         poster = next((v.get('poster') for v in i.get('videos') or [] if v.get('poster')), '')
         card = f'{chrome.ORIGIN}/media/og/{i["id"]}.png'
         image = card
-        watch = ''
-        if vids:
-            watch = (f'<div class="watch"><div class="stage" id="stage">{vids}</div>'
-                     f'<div class="watch-copy"><aside id="reality" class="reality" hidden data-cat="{e(i.get("category") or "")}" data-nation="{e(i.get("nation") or "")}"></aside></div></div>')
-        body = f'''<article class="sheet" data-watch="{e(i["id"])}" data-cat="{e(i.get("category") or "")}" data-nation="{e(i.get("nation") or "")}"><p class="kicker">{e(i["date"])} · {e(i.get("region") or "")}</p>
-{watch or vids}
-<h1>{e(i["title"])}</h1>{nav}
+        tier = 'Tier 3 social video' if i.get('videos_only') else TIER.get(i.get('verification_tier'), '')
+        place = i.get('location') or i.get('region') or ''
+        when = (i.get('posted_at') or i.get('date') or '')[:16].replace('T', ' ')
+        src0 = (i.get('sources') or [{}])[0]
+        head = (f'<header class="wf-head"><h1>{e(i["title"])}</h1>'
+                f'<p class="wf-meta"><a class="srcbadge" href="{e(src0.get("url") or "")}" rel="noopener" target="_blank">{e(src0.get("publisher") or "Source")}</a>'
+                f'<span>{e(tier)}</span><span>{e(place)}</span><time datetime="{e(i.get("posted_at") or i.get("date") or "")}">{e(when)}</time></p></header>')
+        stage = f'<div class="stage" id="stage">{vids}</div>' if vids else ''
+        watch = (f'<div class="watch-first">{head}{stage}<a class="wf-peek" href="#details">▼ DETAILS</a></div>' if vids else head)
+        body = f'''<article class="sheet" data-watch="{e(i["id"])}" data-cat="{e(i.get("category") or "")}" data-nation="{e(i.get("nation") or "")}">
+{wing_l}
+{watch}
+<section id="details" class="wf-details">{nav}
 <p class="stand">{e(i.get("summary") or "")}</p>
 <div class="actions"><button type="button" data-share="{e(i["id"])}" data-title="{e(i["title"])}">Share</button>
 <button type="button" data-card="{e(i["id"])}" data-title="{e(i["title"])}">Card</button>
@@ -612,12 +632,14 @@ def write_stories(inc, built):
 <button type="button" data-later="{e(i["id"])}">Watch later</button>
 <button type="button" data-sub="area:{e(i.get("location") or i.get("region") or "")}">Follow area</button>
 <button type="button" data-sub="cat:{e(i.get("category") or "")}">Follow category</button></div>
+<aside id="reality" class="reality" hidden data-cat="{e(i.get("category") or "")}" data-nation="{e(i.get("nation") or "")}"></aside>
 {timeline}
 <dl class="facts">{fact_html}</dl>
 <h2 class="sec">Sources</h2><ul class="srcs">{''.join(srcs)}</ul>
-<p class="fine">The summary restates the publisher. People who have been charged are presumed innocent unless a court has convicted them. J and K move through related records. Space plays. M mutes.</p>
-<section class="related upnext" id="related" data-for="{e(i["id"])}" aria-label="Related records">
-<h2 class="sec tag">Related</h2>
+<p class="fine">The summary restates the publisher. People who have been charged are presumed innocent unless a court has convicted them. J and K move through related records. [ and ] hide the side rails. T hides both. Space plays. M mutes.</p>
+</section>
+<section class="related upnext railsec" id="related" data-sec="related" data-for="{e(i["id"])}" aria-label="Related records">
+<h2 class="sec tag"><button type="button" class="sechide sec-r" data-sec="related" aria-pressed="false" aria-label="Hide related">▶</button>Related</h2>
 <div id="related-feed"></div>
 <div id="related-sentinel"></div>
 <noscript><ol>{up_next}</ol></noscript>
@@ -632,7 +654,8 @@ def write_stories(inc, built):
                 code = 'police'
             if code:
                 keys.append(code)
-        (folder / f'{i["id"]}.html').write_text(page(i['title'], body, 1, description=safe, og=og, extra_head=chrome.video_head(keys)))
+        preload = f'<link rel="preload" as="image" href="../{e(poster)}" fetchpriority="high">' if poster else ''
+        (folder / f'{i["id"]}.html').write_text(page(i['title'], body, 1, mode='watch', description=safe, og=og, extra_head=preload + chrome.video_head(keys)))
     print(f'stories: {len(inc)}')
 
 

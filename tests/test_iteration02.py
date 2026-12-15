@@ -155,6 +155,16 @@ class XMedia(unittest.TestCase):
             {'content_type': 'video/mp4', 'bitrate': 1000, 'url': 'https://evil.example/no.mp4'},
         ]}}]}
         self.assertEqual(xmedia.pick_mp4(doc), 'https://video.twimg.com/low.mp4')
+        doc2 = json.loads((ROOT / 'data' / 'incidents.json').read_text())
+        play = json.loads((ROOT / 'data' / 'x-play.json').read_text())['items']
+        missing = []
+        for inc in doc2['incidents']:
+            for video in inc.get('videos') or []:
+                if video.get('provider') == 'x' and video.get('embeddable') and not video.get('unavailable'):
+                    sid = xmedia.status_id(video.get('url') or '')
+                    if sid and sid not in play:
+                        missing.append(sid)
+        self.assertEqual(missing, [])
         self.assertEqual(xmedia.pick_mp4({'mediaDetails': []}), '')
         self.assertEqual(xmedia.status_id('https://x.com/met/status/99'), '99')
 
