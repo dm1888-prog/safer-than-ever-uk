@@ -190,7 +190,7 @@ def page(title, body, depth=0, active='', mode='', main_cls='', description=None
 <nav class="fastext" aria-label="Fast text">{fastext(depth, active)}</nav>
 <button type="button" class="showtab showtab-l" data-rail="left" aria-label="Near panel"><span class="tabmark" aria-hidden="true"></span></button>
 <button type="button" class="showtab showtab-r" data-rail="right" aria-label="Side panel"><span class="tabmark" aria-hidden="true"></span></button>
-<div id="keys" hidden role="dialog" aria-label="Keyboard shortcuts"><p class="kicker">KEYS</p><ul><li><b>M</b><span>Mute</span></li><li><b>J / →</b><span>Next clip</span></li><li><b>K / ←</b><span>Previous clip</span></li><li><b>Space</b><span>Play or pause</span></li><li><b>[ ]</b><span>Side panels</span></li><li><b>T</b><span>Theatre</span></li><li><b>Esc</b><span>Close</span></li><li><b>?</b><span>This card</span></li></ul></div>
+<div id="keys" hidden role="dialog" aria-label="Keyboard shortcuts"><p class="kicker">KEYS</p><ul><li><b>M</b><span>Mute</span></li><li><b>J / →</b><span>Next clip</span></li><li><b>←</b><span>Previous clip</span></li><li><b>K / Space</b><span>Play or pause</span></li><li><b>[ ]</b><span>Side panels</span></li><li><b>T</b><span>Theatre</span></li><li><b>Esc</b><span>Close</span></li><li><b>?</b><span>This card</span></li></ul></div>
 {palette()}
 {'' if mode == 'watch' else f'<script src="{up}data/catalogue.js{q(DATA_V)}" defer></script>'}
 {('<script>window.STEUK_LAZY_CAT=1</script>' if mode == 'watch' else '')}
@@ -199,6 +199,21 @@ def page(title, body, depth=0, active='', mode='', main_cls='', description=None
 <script src="{up}data/x-play.js{q(DATA_V)}" defer></script>
 <script src="{up}app.js{q(JS_V)}" defer></script>
 </body></html>'''
+
+
+def mute_button():
+    return (
+        '<button type="button" class="mutebtn" aria-pressed="true" aria-label="Muted">'
+        '<svg class="ico ico-muted" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M4 9h3.5L12 5v14l-4.5-4H4z"/>'
+        '<path d="M16 9.2l4.6 5.6M20.6 9.2l-4.6 5.6" stroke="currentColor" stroke-width="1.7" fill="none"/></svg>'
+        '<svg class="ico ico-sound" hidden viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M4 9h3.5L12 5v14l-4.5-4H4z"/>'
+        '<path d="M16 9.2a3.6 3.6 0 0 1 0 5.6M18.4 7a6.4 6.4 0 0 1 0 10" stroke="currentColor" stroke-width="1.7" fill="none"/></svg>'
+        '<span class="mute-label">Muted</span></button>'
+    )
+
+
+def hit_layer():
+    return '<button type="button" class="hit" aria-label="Play or pause"></button><span class="glyph" aria-hidden="true"></span>'
 
 
 def fmt_dur(seconds):
@@ -243,17 +258,21 @@ def facade(video, incident, depth=0, eager=False):
                f'<span class="bug">{e(place)}</span><span class="bug2">{e(bug)}</span></span>')
     pov = (f'<div class="pov"><a class="srcbadge" href="{e(video.get("url") or "")}" rel="noopener" target="_blank">{e(meta["label"])}</a>'
            f'<p class="pov-title">{e(title)}</p></div>')
-    mute = '<button type="button" class="mutebtn" aria-pressed="true" aria-label="Muted">Muted</button>'
+    mute = mute_button()
+    layer = hit_layer()
     rec = '<span class="rec" hidden>REC</span>'
     dur_html = f'<span class="vdur">{e(dur)}</span>' if dur else ''
     src = providers.embed_src(video, autoplay=False)
     shape = ' wide'
+    ar_style = ''
     xid_for_shape = providers.x_status_id(video) if provider == 'x' else ''
     shape_url = (XMAP.get(xid_for_shape) or '') + ' ' + (video.get('embed_url') or '') + ' ' + (video.get('url') or '')
     dims = re.search(r'/(\d+)x(\d+)/', shape_url)
     if dims:
         rw, rh = int(dims.group(1)), int(dims.group(2))
         ratio = rw / rh if rh else 1
+        if rh:
+            ar_style = f' style="--ar:{ratio:.4f}"'
         if 0.9 <= ratio <= 1.12:
             shape = ' square'
         elif rh > rw * 1.15:
@@ -275,13 +294,13 @@ def facade(video, incident, depth=0, eager=False):
     file_url = providers.file_src(video) if provider == 'file' else ''
     if provider == 'file' and file_url:
         poster_attr = f' poster="{up}{e(poster)}"' if poster else ''
-        return (f'<div class="vslot is-file wide" data-provider="file" data-autoplay="muted" data-title="{e(title)}">'
-                f'<video class="xnative" controls playsinline webkit-playsinline preload="metadata"{poster_attr} width="{w}" height="{h}">'
-                f'<source src="{e(file_url)}" type="video/mp4"></video>{overlay}{mute}{pov}{rec}</div>')
+        return (f'<div class="vslot is-file wide" data-provider="file" data-autoplay="muted" data-title="{e(title)}"{ar_style}>'
+                f'<video class="xnative" playsinline webkit-playsinline muted preload="metadata"{poster_attr} width="{w}" height="{h}">'
+                f'<source src="{e(file_url)}" type="video/mp4"></video>{overlay}{layer}{mute}{pov}{rec}</div>')
     return (f'<div class="vslot{shape}" data-provider="{e(provider)}" data-autoplay="{e(meta["autoplay"])}" '
-            f'data-src="{e(src or video.get("url") or "")}" data-page="{e(video.get("url") or "")}" data-title="{e(title)}"{extra}>'
+            f'data-src="{e(src or video.get("url") or "")}" data-page="{e(video.get("url") or "")}" data-title="{e(title)}"{extra}{ar_style}>'
             f'<button type="button" class="facade" aria-label="Play video: {e(title)}">{img}'
-            f'<span class="play" aria-hidden="true">▶</span>{dur_html}{overlay}</button>{mute}{pov}{rec}</div>')
+            f'<span class="play" aria-hidden="true">▶</span>{dur_html}{overlay}</button>{layer}{mute}{pov}{rec}</div>')
 
 
 PLAT = {'x': 'X', 'youtube': 'YouTube', 'reddit': 'Reddit', 'tiktok': 'TikTok', 'police': 'Police',
