@@ -1,6 +1,6 @@
 {
- "checked_x": 0,
- "count": 173,
+ "checked_x": 12,
+ "count": 185,
  "videos": {
   "https://x.com/CrimeLdn/status/2132254768655405342": {
    "ok": true,
@@ -1013,6 +1013,78 @@
   "https://www.youtube.com/watch?v=x7_zHsUP_hY": {
    "ok": true,
    "reason": "thumbnail"
+  },
+  "https://x.com/kent_police/status/2132441966327541852": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 59,
+   "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2132441929136701440/pu/img/u0_6zUb4d42EKYqM.jpg"
+  },
+  "https://x.com/YappAppLtd/status/2132587502179320229": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 3,
+   "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2132587355651379200/pu/img/go0S8Uj6v2Fe8ls7.jpg"
+  },
+  "https://x.com/Notguiltytv/status/2132505580312887656": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 138,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2132505446984392704/img/H2nwItVQqfgj85t-.jpg"
+  },
+  "https://x.com/YappAppLtd/status/2132484289493135543": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 12,
+   "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2132484151844462592/pu/img/dpscMm2jelBVJHCo.jpg"
+  },
+  "https://x.com/CrimeLdn/status/2132543384220745749": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 50,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2132543335084527616/img/zXkk-45LoHVDXV3N.jpg"
+  },
+  "https://x.com/CrimeLdn/status/2132558697654296715": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 126,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2132558677416566784/img/4vsTnX2DUXRNzr3T.jpg"
+  },
+  "https://x.com/UB1UB2/status/2132481602626191755": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 42,
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2132481424284336128/img/DSVOX_qD4JQyHAYP.jpg"
+  },
+  "https://x.com/NCA_UK/status/2132519143802810536": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 33,
+   "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2132519065918832640/pu/img/5pHahRENnkVKYLzm.jpg"
+  },
+  "https://x.com/YappAppLtd/status/2132573636435337407": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 3,
+   "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2132573502888628224/pu/img/LZKhXi5H-1PeZkME.jpg"
+  },
+  "https://x.com/YappAppLtd/status/2132092960221094024": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 12,
+   "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2132092822752727041/pu/img/yLQ7yNvqv4jDKQQW.jpg"
+  },
+  "https://x.com/YappAppLtd/status/2131724282392653857": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 11,
+   "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2131724143842246656/pu/img/CNYJl9ontdeoH5Xg.jpg"
+  },
+  "https://x.com/YappAppLtd/status/2131871499250204813": {
+   "ok": true,
+   "reason": "video",
+   "duration_s": 12,
+   "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2131871364638220288/pu/img/W_yjSigT7xNaHXqS.jpg"
   }
  }
 }

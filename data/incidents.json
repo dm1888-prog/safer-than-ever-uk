@@ -4,6 +4,380 @@
  "sort": "newest first by date, then reported_date",
  "incidents": [
   {
+   "id": "2026-12-15-thief-edged-car-into-merry-hill-staff-who-chased-h-ba563e",
+   "date": "2026-12-15",
+   "date_basis": "publication",
+   "reported_date": "2026-12-15",
+   "location": "Merry Hill, Brierley Hill (Dudley Magistrates' Court)",
+   "region": "West Midlands",
+   "nation": "England",
+   "category": "theft",
+   "tags": [
+    "theft"
+   ],
+   "title": "Thief edged car into Merry Hill staff who chased him from shopping centre",
+   "summary": "Camran Hussain, 36, pleaded guilty at Dudley Magistrates' Court to theft from JD Sports and two counts of common assault after slowly driving forward into two Merry Hill workers who stood in front of his car, making them jump backwards; he also admitted driving without a licence or insurance.",
+   "stage": "Convicted",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "birmingham-live-courts",
+   "sources": [
+    {
+     "title": "Thief 'edged car' towards workers who 'chased him out of shopping centre'",
+     "publisher": "BirminghamLive (Reach)",
+     "url": "https://www.birminghammail.co.uk/news/midlands-news/merry-hill-thief-edged-car-35039251",
+     "published_date": "2026-12-15",
+     "tier": "tier2_newsroom"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://i2-prod.birminghammail.co.uk/article35041765.ece/ALTERNATES/s1200d/0_KA_BEM_111226_merryhill.png",
+   "image_source": "https://www.birminghammail.co.uk/news/midlands-news/merry-hill-thief-edged-car-35039251",
+   "image_alt": "Thief edged car into Merry Hill staff who chased him from shopping centre",
+   "image_publisher": "BirminghamLive (Reach)"
+  },
+  {
+   "id": "2026-12-15-stalker-who-told-ex-partner-you-belong-to-me-given-b441e0",
+   "date": "2026-12-15",
+   "date_basis": "publication",
+   "reported_date": "2026-12-15",
+   "location": "Clifton, Nottingham (Nottingham Crown Court)",
+   "region": "East Midlands",
+   "nation": "England",
+   "category": "domestic_abuse",
+   "tags": [
+    "domestic_abuse"
+   ],
+   "title": "Stalker who told ex-partner 'you belong to me' given suspended sentence",
+   "summary": "Colin Hegney, 50, of Clifton, who bombarded his former partner with more than 100 cards, gifts and messages over six years and set up multiple Instagram and Facebook accounts to contact her after she blocked him, was given a 16-month sentence suspended for two years and a 10-year restraining order.",
+   "stage": "Sentenced",
+   "sentence": "16 months suspended for 2 years; 10-year restraining order",
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "nottingham-post-courts",
+   "sources": [
+    {
+     "title": "'Stalker told victim 'you belong to me' as he bombarded her with cards",
+     "publisher": "Nottingham Post (Reach)",
+     "url": "https://www.nottinghampost.com/news/nottingham-news/sinister-stalker-told-victim-you-11279584",
+     "published_date": "2026-12-15",
+     "tier": "tier2_newsroom"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://i2-prod.nottinghampost.com/article10227765.ece/ALTERNATES/s1200d/0_WhatsApp-Image-2025-05-30-at-51504-PMjpeg.jpg",
+   "image_source": "https://www.nottinghampost.com/news/nottingham-news/sinister-stalker-told-victim-you-11279584",
+   "image_alt": "Stalker who told ex-partner 'you belong to me' given suspended sentence",
+   "image_publisher": "Nottingham Post (Reach)"
+  },
+  {
+   "id": "2026-12-15-pedestrian-in-his-70s-killed-in-rochdale-collision-d2b544",
+   "date": "2026-12-15",
+   "date_basis": "publication",
+   "reported_date": "2026-12-15",
+   "location": "Yorkshire Street, Rochdale",
+   "region": "North West",
+   "nation": "England",
+   "category": "road_safety",
+   "tags": [
+    "road_safety"
+   ],
+   "title": "Pedestrian in his 70s killed in Rochdale collision; driver arrested",
+   "summary": "A pedestrian, a man in his 70s, died after a collision with a silver Volkswagen Golf on Yorkshire Street, Rochdale, at around 9.08pm on Sunday 13 December; the driver stayed at the scene and was arrested on suspicion of causing death by dangerous driving.",
+   "stage": "Arrested",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "gmp-newsroom",
+   "sources": [
+    {
+     "title": "Appeal for information after a fatal collision on Yorkshire Street, Rochdale",
+     "publisher": "Greater Manchester Police",
+     "url": "https://www.gmp.police.uk/news/greater-manchester/news/news/2026/december/our-serious-collision-investigation-unit-are-appealing-for-information-after-a-fatal-collision-on-yorkshire-street-rochdale/",
+     "published_date": "2026-12-15",
+     "tier": "tier1_official"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Appeal"
+  },
+  {
+   "id": "2026-12-15-man-jailed-for-unprovoked-choke-hold-attack-in-tue-bc32c9",
+   "date": "2026-12-15",
+   "date_basis": "publication",
+   "reported_date": "2026-12-15",
+   "location": "Tuebrook, Liverpool",
+   "region": "North West",
+   "nation": "England",
+   "category": "violent_assault",
+   "tags": [
+    "violent_assault"
+   ],
+   "title": "Man jailed for unprovoked choke-hold attack in Tuebrook hostel",
+   "summary": "Stephen Carr, 35, who punched and strangled a man 20 years older than him in the communal area of a Tuebrook hostel on 22 July, was sentenced to two years in prison after pleading guilty to grievous bodily harm and intentional strangulation.",
+   "stage": "Sentenced",
+   "sentence": "2 years",
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "liverpool-echo-courts",
+   "sources": [
+    {
+     "title": "Thug can't remember brutal attack but says it's 'the kind of thing he does'",
+     "publisher": "Liverpool Echo (Reach)",
+     "url": "https://www.liverpoolecho.co.uk/news/liverpool-news/thug-cant-remember-brutal-attack-35052460",
+     "published_date": "2026-12-15",
+     "tier": "tier2_newsroom"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://i2-prod.liverpoolecho.co.uk/article35052932.ece/ALTERNATES/s1200d/0_imgonline-com-ua-FrameBlurred-TyVGyCdLrRdmw.jpg",
+   "image_source": "https://www.liverpoolecho.co.uk/news/liverpool-news/thug-cant-remember-brutal-attack-35052460",
+   "image_alt": "Man jailed for unprovoked choke-hold attack in Tuebrook hostel",
+   "image_publisher": "Liverpool Echo (Reach)"
+  },
+  {
+   "id": "2026-12-15-man-charged-with-burglary-and-two-attempted-burgla-c045cc",
+   "date": "2026-12-15",
+   "date_basis": "publication",
+   "reported_date": "2026-12-15",
+   "location": "Heaton Chapel, Stockport",
+   "region": "North West",
+   "nation": "England",
+   "category": "theft",
+   "tags": [
+    "theft"
+   ],
+   "title": "Man charged with burglary and two attempted burglaries in Heaton Chapel",
+   "summary": "Thomas O'Neil, of Westholme Avenue, Heaton Chapel, was charged with one count of burglary and two counts of attempted burglary and remanded to appear at Stockport Magistrates' Court on 15 December.",
+   "stage": "Charged",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "gmp-newsroom",
+   "sources": [
+    {
+     "title": "Man charged with burglary offences in Heaton Chapel",
+     "publisher": "Greater Manchester Police",
+     "url": "https://www.gmp.police.uk/news/greater-manchester/news/news/2026/december/man-charged-with-burglary-offences-in-heaton-chapel/",
+     "published_date": "2026-12-15",
+     "tier": "tier1_official"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Charged"
+  },
+  {
+   "id": "2026-12-15-fleetwood-woman-jailed-for-total-of-five-years-ove-dab23a",
+   "date": "2026-12-15",
+   "date_basis": "publication",
+   "reported_date": "2026-12-15",
+   "location": "Broadwater Avenue, Fleetwood (Preston Crown Court)",
+   "region": "North West",
+   "nation": "England",
+   "category": "firearms_drugs",
+   "tags": [
+    "firearms_drugs"
+   ],
+   "title": "Fleetwood woman jailed for total of five years over drugs and cash",
+   "summary": "Maureen Pajak, 51, of Fleetwood, was sentenced at Preston Crown Court to three years and four months for possessing cannabis and amphetamine with intent to supply and possessing criminal property, with a further one year and eight months of a suspended sentence activated, making five years in total.",
+   "stage": "Sentenced",
+   "sentence": "5 years in total",
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "lancashire-telegraph-crime",
+   "sources": [
+    {
+     "title": "Fleetwood woman jailed for five years after drugs and cash found",
+     "publisher": "Lancashire Telegraph (Newsquest)",
+     "url": "https://www.lancashiretelegraph.co.uk/news/26816677.fleetwood-woman-jailed-drugs-offences",
+     "published_date": "2026-12-15",
+     "tier": "tier2_newsroom"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://www.lancashiretelegraph.co.uk/resources/images/21842977.jpg?type=og-image",
+   "image_source": "https://www.lancashiretelegraph.co.uk/news/26816677.fleetwood-woman-jailed-drugs-offences",
+   "image_alt": "Fleetwood woman jailed for total of five years over drugs and cash",
+   "image_publisher": "Lancashire Telegraph (Newsquest)"
+  },
+  {
+   "id": "2026-12-15-driver-jailed-over-death-of-nhs-worker-in-90mph-ra-20ed08",
+   "date": "2026-12-15",
+   "date_basis": "publication",
+   "reported_date": "2026-12-15",
+   "location": "Ballam Road, Lytham",
+   "region": "North West",
+   "nation": "England",
+   "category": "road_safety",
+   "tags": [
+    "road_safety"
+   ],
+   "title": "Driver jailed over death of NHS worker in 90mph race in Lytham",
+   "summary": "Thomas Boustead, 21, was jailed for causing the death by dangerous driving of NHS worker Thomas Pritchard, 29, who lost control of his Mini on Ballam Road, Lytham, on 23 April 2025 during a race at speeds above 90mph; Sean Griggs and Luis Williams, who admitted dangerous driving, received suspended sentences and driving bans.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "liverpool-echo-courts",
+   "sources": [
+    {
+     "title": "NHS worker died in crash after high-speed race with dangerous driver",
+     "publisher": "Liverpool Echo (Reach)",
+     "url": "https://www.liverpoolecho.co.uk/news/uk-world-news/nhs-worker-died-crash-after-35056227",
+     "published_date": "2026-12-15",
+     "tier": "tier2_newsroom"
+    },
+    {
+     "title": "'We will never recover'- Family's heartbreak as three sentenced over fatal crash",
+     "publisher": "Lancashire Telegraph (Newsquest)",
+     "url": "https://www.lancashiretelegraph.co.uk/news/26817814.three-men-sentenced-death-lytham-crash-case",
+     "published_date": "2026-12-14",
+     "tier": "tier2_newsroom"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://i2-prod.liverpoolecho.co.uk/article35055167.ece/ALTERNATES/s1200d/0_Thomas-Boustead.png",
+   "image_source": "https://www.liverpoolecho.co.uk/news/uk-world-news/nhs-worker-died-crash-after-35056227",
+   "image_alt": "Driver jailed over death of NHS worker in 90mph race in Lytham",
+   "image_publisher": "Liverpool Echo (Reach)",
+   "offence_period": "2025-04"
+  },
+  {
+   "id": "2026-12-15-driver-given-suspended-sentence-for-dangerous-driv-7353eb",
+   "date": "2026-12-15",
+   "date_basis": "publication",
+   "reported_date": "2026-12-15",
+   "location": "A1(M), County Durham (Peterlee Magistrates' Court)",
+   "region": "North East",
+   "nation": "England",
+   "category": "road_safety",
+   "tags": [
+    "road_safety"
+   ],
+   "title": "Driver given suspended sentence for dangerous driving on A1(M)",
+   "summary": "Jonathan Hodd, 54, of Harrogate, who pleaded guilty to driving a BMW dangerously on the southbound A1(M) between junctions 62 and 61 on 23 August, was sentenced at Peterlee Magistrates' Court on 11 December to 24 weeks in prison suspended for 12 months, and banned from driving.",
+   "stage": "Sentenced",
+   "sentence": "24 weeks suspended for 12 months; driving ban",
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "northern-echo-crime",
+   "sources": [
+    {
+     "title": "Harrogate driver given suspended sentence for dangerous driving on A1(M)",
+     "publisher": "The Northern Echo (Newsquest)",
+     "url": "https://www.thenorthernecho.co.uk/news/26816636.harrogate-driver-sentenced-a1-m-dangerous-driving",
+     "published_date": "2026-12-15",
+     "tier": "tier2_newsroom"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://www.thenorthernecho.co.uk/resources/images/20185751.jpg?type=og-image&yType=309",
+   "image_source": "https://www.thenorthernecho.co.uk/news/26816636.harrogate-driver-sentenced-a1-m-dangerous-driving",
+   "image_alt": "Driver given suspended sentence for dangerous driving on A1(M)",
+   "image_publisher": "The Northern Echo (Newsquest)"
+  },
+  {
+   "id": "2026-12-15-care-home-worker-who-cashed-elderly-resident-s-che-763a6d",
+   "date": "2026-12-15",
+   "date_basis": "publication",
+   "reported_date": "2026-12-15",
+   "location": "High Brake House care home, Clitheroe (Preston Crown Court)",
+   "region": "North West",
+   "nation": "England",
+   "category": "other_serious",
+   "tags": [
+    "other_serious"
+   ],
+   "title": "Care home worker who cashed elderly resident's cheques avoids immediate jail",
+   "summary": "Michelle Foster, 45, a weekend laundry assistant at a Clitheroe care home, who cashed two cheques worth £8,000 and £6,000 belonging to an elderly resident before the bank stopped a third for £10,000, avoided an immediate prison sentence at Preston Crown Court on 14 December after pleading guilty to three counts of fraud by false representation.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "lancashire-telegraph-crime",
+   "sources": [
+    {
+     "title": "Cruel care home worker attempted to steal £24,000 from vulnerable elderly resident",
+     "publisher": "Lancashire Telegraph (Newsquest)",
+     "url": "https://www.lancashiretelegraph.co.uk/news/26816427.worker-clitheroe-care-home-avoids-jail-fraud",
+     "published_date": "2026-12-15",
+     "tier": "tier2_newsroom"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://www.lancashiretelegraph.co.uk/resources/images/21842754.jpg?type=og-image",
+   "image_source": "https://www.lancashiretelegraph.co.uk/news/26816427.worker-clitheroe-care-home-avoids-jail-fraud",
+   "image_alt": "Care home worker who cashed elderly resident's cheques avoids immediate jail",
+   "image_publisher": "Lancashire Telegraph (Newsquest)"
+  },
+  {
+   "id": "2026-12-15-burglar-who-climbed-through-bedroom-window-and-thr-da70fb",
+   "date": "2026-12-15",
+   "date_basis": "publication",
+   "reported_date": "2026-12-15",
+   "location": "Grainger Park Road, Newcastle",
+   "region": "North East",
+   "nation": "England",
+   "category": "theft",
+   "tags": [
+    "theft"
+   ],
+   "title": "Burglar who climbed through bedroom window and threatened to kill woman jailed",
+   "summary": "Katrina Rye, of Byker, who climbed through the bedroom window of a woman living alone in supported housing on Grainger Park Road on 21 May, demanded money and threatened to kill her if she called police, was jailed for three years with a five-year restraining order after pleading guilty to burglary and attempted burglary.",
+   "stage": "Sentenced",
+   "sentence": "3 years; 5-year restraining order",
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "chroniclelive-courts",
+   "sources": [
+    {
+     "title": "Newcastle burglar climbed through bedroom window and threatened to kill woman",
+     "publisher": "ChronicleLive (Reach)",
+     "url": "https://www.chroniclelive.co.uk/news/north-east-news/newcastle-burglar-climbed-through-bedroom-35052705",
+     "published_date": "2026-12-15",
+     "tier": "tier2_newsroom"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://i2-prod.chroniclelive.co.uk/article35052856.ece/ALTERNATES/s1200d/0_RKR-141226katrinarye.jpg",
+   "image_source": "https://www.chroniclelive.co.uk/news/north-east-news/newcastle-burglar-climbed-through-bedroom-35052705",
+   "image_alt": "Burglar who climbed through bedroom window and threatened to kill woman jailed",
+   "image_publisher": "ChronicleLive (Reach)"
+  },
+  {
+   "id": "2026-12-15-blackburn-man-denies-gbh-with-intent-over-alleged-542a05",
+   "date": "2026-12-15",
+   "date_basis": "publication",
+   "reported_date": "2026-12-15",
+   "location": "Blackburn (Preston Crown Court)",
+   "region": "North West",
+   "nation": "England",
+   "category": "violent_assault",
+   "tags": [
+    "violent_assault"
+   ],
+   "title": "Blackburn man denies GBH with intent over alleged axe incident",
+   "summary": "Mohammed Patel, 40, of Preston New Road, Blackburn, denied charges including grievous bodily harm with intent, criminal damage to a BMW and possession of an offensive weapon over an alleged incident on 13 November, and was remanded in custody ahead of a trial listed for 12 May.",
+   "stage": "Charged",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "lancashire-telegraph-crime",
+   "sources": [
+    {
+     "title": "Blackburn man denies GBH with intent charge after alleged axe incident",
+     "publisher": "Lancashire Telegraph (Newsquest)",
+     "url": "https://www.lancashiretelegraph.co.uk/news/26817249.blackburn-man-denies-gbh-charge-faces-trial-next-year",
+     "published_date": "2026-12-15",
+     "tier": "tier2_newsroom"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Charged",
+   "image_url": "https://www.lancashiretelegraph.co.uk/resources/images/21096781.jpg?type=og-image",
+   "image_source": "https://www.lancashiretelegraph.co.uk/news/26817249.blackburn-man-denies-gbh-charge-faces-trial-next-year",
+   "image_alt": "Blackburn man denies GBH with intent over alleged axe incident",
+   "image_publisher": "Lancashire Telegraph (Newsquest)"
+  },
+  {
    "id": "2026-12-14-yt-f324c6cf",
    "date": "2026-12-14",
    "date_basis": "publication",
@@ -47,6 +421,40 @@
     }
    ],
    "has_embed": true
+  },
+  {
+   "id": "2026-12-14-woman-jailed-for-stealing-car-of-heart-transplant-5d316d",
+   "date": "2026-12-14",
+   "date_basis": "publication",
+   "reported_date": "2026-12-14",
+   "location": "New Barnsley, west Belfast",
+   "region": "Northern Ireland",
+   "nation": "Northern Ireland",
+   "category": "theft",
+   "tags": [
+    "theft"
+   ],
+   "title": "Woman jailed for stealing car of heart transplant child Daithi's father",
+   "summary": "Joelene Cush, 44, of New Barnsley Drive, who stole the car belonging to the father of heart transplant recipient Daithi MacGabhann and pleaded guilty to handling stolen goods including a child's wheelchair, was given a 12-month sentence, half in custody, but was expected to be released immediately having served a year on remand.",
+   "stage": "Sentenced",
+   "sentence": "12 months (6 months custody, 6 months licence)",
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "belfastlive-courts",
+   "sources": [
+    {
+     "title": "Woman jailed for stealing car belonging to Daithi's dad and child's wheelchair",
+     "publisher": "Belfast Live (Reach)",
+     "url": "https://www.belfastlive.co.uk/news/woman-jailed-stealing-car-belonging-35054424",
+     "published_date": "2026-12-14",
+     "tier": "tier2_newsroom"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://i2-prod.belfastlive.co.uk/article33088641.ece/ALTERNATES/s1200d/1_img_0810.jpg",
+   "image_source": "https://www.belfastlive.co.uk/news/woman-jailed-stealing-car-belonging-35054424",
+   "image_alt": "Woman jailed for stealing car of heart transplant child Daithi's father",
+   "image_publisher": "Belfast Live (Reach)"
   },
   {
    "id": "2026-12-14-witness-appeal-to-attempted-break-in-965654",
@@ -116,6 +524,264 @@
    "image_publisher": "ChronicleLive (Reach)"
   },
   {
+   "id": "2026-12-14-village-christmas-tree-stolen-from-dundrum-found-b-ff2866",
+   "date": "2026-12-14",
+   "date_basis": "publication",
+   "reported_date": "2026-12-14",
+   "location": "Main Street, Dundrum, County Down",
+   "region": "Northern Ireland",
+   "nation": "Northern Ireland",
+   "category": "theft",
+   "tags": [
+    "theft"
+   ],
+   "title": "Village Christmas tree stolen from Dundrum found badly damaged in Lisburn",
+   "summary": "A 3.5m artificial Christmas tree stolen from Main Street in Dundrum, County Down, late on Saturday night or early on Sunday was found abandoned and badly damaged on Drennan Road in Lisburn; anyone with information has been urged to contact police.",
+   "stage": "Reported",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "bbc-ni",
+   "sources": [
+    {
+     "title": "Northern Ireland: Stolen village christmas tree found badly damaged",
+     "publisher": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cq5y14d3v7mmo",
+     "published_date": "2026-12-14",
+     "tier": "tier2_newsroom"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Appeal",
+   "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f714/live/f93ee870-f706-11f1-b8dd-73060454b00e.jpg",
+   "image_source": "https://www.bbc.co.uk/news/articles/cq5y14d3v7mmo",
+   "image_alt": "Village Christmas tree stolen from Dundrum found badly damaged in Lisburn",
+   "image_publisher": "BBC News"
+  },
+  {
+   "id": "2026-12-14-van-stolen-in-bicester-burglary-recovered-after-po-8f697a",
+   "date": "2026-12-14",
+   "date_basis": "publication",
+   "reported_date": "2026-12-14",
+   "location": "Wincanton Road, Bicester",
+   "region": "South East",
+   "nation": "England",
+   "category": "theft",
+   "tags": [
+    "theft"
+   ],
+   "title": "Van stolen in Bicester burglary recovered after police appeal",
+   "summary": "Thames Valley Police appealed for information after a van was taken during a break-in on Wincanton Road, Bicester, between 2.30am and 4.30am on Thursday 10 December; the van was later recovered after a public appeal.",
+   "stage": "Reported",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "oxford-mail-crime",
+   "sources": [
+    {
+     "title": "Manhunt launched by police after van 'taken' in Bicester burglary",
+     "publisher": "Oxford Mail (Newsquest)",
+     "url": "https://www.oxfordmail.co.uk/news/26815991.manhunt-launched-van-taken-oxfordshire-burglary",
+     "published_date": "2026-12-14",
+     "tier": "tier2_newsroom"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Appeal",
+   "image_url": "https://www.oxfordmail.co.uk/resources/images/21841905.jpg?type=og-image",
+   "image_source": "https://www.oxfordmail.co.uk/news/26815991.manhunt-launched-van-taken-oxfordshire-burglary",
+   "image_alt": "Van stolen in Bicester burglary recovered after police appeal",
+   "image_publisher": "Oxford Mail (Newsquest)"
+  },
+  {
+   "id": "2026-12-14-unlicensed-driver-jailed-again-for-sixth-dangerous-a6ff02",
+   "date": "2026-12-14",
+   "date_basis": "publication",
+   "reported_date": "2026-12-14",
+   "location": "Nottingham Crown Court",
+   "region": "East Midlands",
+   "nation": "England",
+   "category": "road_safety",
+   "tags": [
+    "road_safety"
+   ],
+   "title": "Unlicensed driver jailed again for sixth dangerous driving conviction",
+   "summary": "Shaun Kennelly, 29, who has never held a licence, had 14 months added to his existing sentence and was disqualified from driving for seven years and four months at Nottingham Crown Court after his sixth dangerous driving conviction, in which he reversed into two cars trying to flee police.",
+   "stage": "Sentenced",
+   "sentence": "14 months; 7 years 4 months driving ban",
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "nottingham-post-courts",
+   "sources": [
+    {
+     "title": "Criminal with several dangerous driving convictions never held a licence",
+     "publisher": "Nottingham Post (Reach)",
+     "url": "https://www.nottinghampost.com/news/local-news/serial-nottinghamshire-criminal-several-dangerous-11279551",
+     "published_date": "2026-12-14",
+     "tier": "tier2_newsroom"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://i2-prod.nottinghampost.com/article11279560.ece/ALTERNATES/s1200d/0_Shaun-Kennelly.jpg",
+   "image_source": "https://www.nottinghampost.com/news/local-news/serial-nottinghamshire-criminal-several-dangerous-11279551",
+   "image_alt": "Unlicensed driver jailed again for sixth dangerous driving conviction",
+   "image_publisher": "Nottingham Post (Reach)"
+  },
+  {
+   "id": "2026-12-14-two-taken-to-hospital-after-stabbing-in-woolwich-eff9e6",
+   "date": "2026-12-14",
+   "date_basis": "publication",
+   "reported_date": "2026-12-14",
+   "location": "Plumstead Road, Woolwich",
+   "region": "London",
+   "nation": "England",
+   "category": "knife_crime",
+   "tags": [
+    "knife_crime"
+   ],
+   "title": "Two taken to hospital after stabbing in Woolwich",
+   "summary": "Two people were taken to hospital, one to a major trauma centre, after a stabbing on Plumstead Road, Woolwich, shortly after midday on 14 December; London's Air Ambulance was also sent to the scene.",
+   "stage": "Reported",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "mylondon",
+   "sources": [
+    {
+     "title": "Two injured in stabbing as air ambulance lands nearby",
+     "publisher": "MyLondon (Reach)",
+     "url": "https://www.mylondon.news/news/south-london-news/two-injured-woolwich-stabbing-air-35054909",
+     "published_date": "2026-12-14",
+     "tier": "tier2_newsroom"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Breaking",
+   "image_url": "https://i2-prod.mylondon.news/article35054891.ece/ALTERNATES/s1200d/0_HZf_YZ6W0AAgJK0jfif.jpg",
+   "image_source": "https://www.mylondon.news/news/south-london-news/two-injured-woolwich-stabbing-air-35054909",
+   "image_alt": "Two taken to hospital after stabbing in Woolwich",
+   "image_publisher": "MyLondon (Reach)"
+  },
+  {
+   "id": "2026-12-14-two-men-jailed-for-distraction-theft-targeting-pen-842cf0",
+   "date": "2026-12-14",
+   "date_basis": "publication",
+   "reported_date": "2026-12-14",
+   "location": "Week Street, Maidstone",
+   "region": "South East",
+   "nation": "England",
+   "category": "theft",
+   "tags": [
+    "theft"
+   ],
+   "title": "Two men jailed for distraction theft targeting pensioner at Maidstone cash machine",
+   "summary": "Florin Roman, 44, and Marius Calian, 45, of Ilford, who switched the bank card of a man in his 80s for a fake while he used a cash machine at a Week Street bank on 27 November, were each sentenced to 12 months' imprisonment after pleading guilty to theft and fraud at Sevenoaks Magistrates' Court on 7 December; Kent Police linked them to similar offences in Sevenoaks and Maidstone.",
+   "stage": "Sentenced",
+   "sentence": "12 months' imprisonment each",
+   "verification_tier": "tier1_official",
+   "collected_by": "kent-police-newsroom",
+   "sources": [
+    {
+     "title": "Fraudsters jailed for distraction theft in Maidstone",
+     "publisher": "Kent Police",
+     "url": "https://www.kent.police.uk/news/kent/latest/policing-news/fraudsters-jailed-for-distraction-theft-in-maidstone/",
+     "published_date": "2026-12-14",
+     "tier": "tier1_official"
+    },
+    {
+     "title": "Two fraudsters have been jailed within a fortnight of targeting a vulnerable pensioner during a distraction theft in Maidstone",
+     "publisher": "Kent Police (UK) (@kent_police) on X",
+     "url": "https://x.com/kent_police/status/2132441966327541852",
+     "published_date": "2026-12-14"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "x",
+     "url": "https://x.com/kent_police/status/2132441966327541852",
+     "embed_url": null,
+     "title": "Video posted by Kent Police (UK) (@kent_police) on X, 2026-12-14",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video (X API v2 media.type=video; syndication tweet-result mediaDetails type=video)",
+     "provider": "x",
+     "duration_s": 59,
+     "poster": "media/posters/5339e08725df63fd.webp",
+     "poster_w": 640,
+     "poster_h": 360
+    }
+   ],
+   "stage_tag": "Convicted",
+   "has_embed": true
+  },
+  {
+   "id": "2026-12-14-two-men-guilty-of-murdering-liam-woolford-22-in-rh-8e2bce",
+   "date": "2026-12-14",
+   "date_basis": "publication",
+   "reported_date": "2026-12-14",
+   "location": "Rhydyfelin, near Pontypridd (Merthyr Crown Court)",
+   "region": "Wales",
+   "nation": "Wales",
+   "category": "murder_homicide",
+   "tags": [
+    "murder_homicide",
+    "knife_crime"
+   ],
+   "title": "Two men guilty of murdering Liam Woolford, 22, in Rhydyfelin street knife fight",
+   "summary": "Jake Staples, 25, was found guilty of murder, attempted murder and violent disorder, and Jesse Wandera, 31, of murder and possessing a bladed article, at Merthyr Crown Court over the death of Liam Woolford, 22, who was stabbed in the chest during a knife fight in Rhydyfelin in September 2025.",
+   "stage": "Convicted",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "walesonline-courts",
+   "sources": [
+    {
+     "title": "Man, 22, murdered in chaotic street brawl",
+     "publisher": "WalesOnline (Reach)",
+     "url": "https://www.walesonline.co.uk/news/wales-news/pair-murdered-man-22-chaotic-35052843",
+     "published_date": "2026-12-14",
+     "tier": "tier2_newsroom"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://i2-prod.walesonline.co.uk/article35053015.ece/ALTERNATES/s1200d/1_Untitled-design-22.jpg",
+   "image_source": "https://www.walesonline.co.uk/news/wales-news/pair-murdered-man-22-chaotic-35052843",
+   "image_alt": "Two men guilty of murdering Liam Woolford, 22, in Rhydyfelin street knife fight",
+   "image_publisher": "WalesOnline (Reach)",
+   "offence_period": "2025-09"
+  },
+  {
+   "id": "2026-12-14-two-charged-after-500-000-cannabis-grow-found-in-g-60e884",
+   "date": "2026-12-14",
+   "date_basis": "publication",
+   "reported_date": "2026-12-14",
+   "location": "Victoria Street, Goole",
+   "region": "Yorkshire and the Humber",
+   "nation": "England",
+   "category": "firearms_drugs",
+   "tags": [
+    "firearms_drugs"
+   ],
+   "title": "Two charged after £500,000 cannabis grow found in Goole",
+   "summary": "Hassan Jalal Mardani, 37, of Rotherham, and Dritan Jaupaj, 24, were charged with being concerned in the production of cannabis and remanded after Humberside Police found plants estimated at £500,000 at a property on Victoria Street, Goole, on Saturday 12 December.",
+   "stage": "Charged",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "york-press-crime",
+   "sources": [
+    {
+     "title": "Two charged after police swoop on £500,000 cannabis grow",
+     "publisher": "The Press, York (Newsquest)",
+     "url": "https://www.yorkpress.co.uk/news/26817108.500-000-cannabis-grow-found-goole-humberside-police",
+     "published_date": "2026-12-14",
+     "tier": "tier2_newsroom"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Charged",
+   "image_url": "https://www.yorkpress.co.uk/resources/images/21021317.jpg?type=og-image",
+   "image_source": "https://www.yorkpress.co.uk/news/26817108.500-000-cannabis-grow-found-goole-humberside-police",
+   "image_alt": "Two charged after £500,000 cannabis grow found in Goole",
+   "image_publisher": "The Press, York (Newsquest)"
+  },
+  {
    "id": "2026-12-14-three-more-arrested-over-alleged-ford-transit-van-ebd5d5",
    "date": "2026-12-14",
    "date_basis": "publication",
@@ -147,6 +813,135 @@
    "image_source": "https://www.lancashiretelegraph.co.uk/news/26814681.three-arrested-alleged-blackpool-van-thefts/?ref=rss",
    "image_alt": "Three more arrested over alleged Ford Transit van thefts",
    "image_publisher": "Lancashire Telegraph (Newsquest)"
+  },
+  {
+   "id": "2026-12-14-teen-dealer-who-led-police-on-high-speed-chase-jai-25f8d4",
+   "date": "2026-12-14",
+   "date_basis": "publication",
+   "reported_date": "2026-12-14",
+   "location": "Clitheroe to Nelson, Lancashire",
+   "region": "North West",
+   "nation": "England",
+   "category": "firearms_drugs",
+   "tags": [
+    "firearms_drugs"
+   ],
+   "title": "Teen dealer who led police on high-speed chase jailed",
+   "summary": "Moazzam Sadiq, 19, of Nelson, who fled at high speed after police spotted a suspected drug deal in Clitheroe on 30 July and had drugs hidden on him, according to the report, was sentenced to three years and five months on 10 December and banned from driving for 25 months.",
+   "stage": "Sentenced",
+   "sentence": "3 years 5 months; 25-month driving ban",
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "lancashire-telegraph-crime",
+   "sources": [
+    {
+     "title": "Nelson dealer jailed after hiding drugs in his bottom and leading police on chase",
+     "publisher": "Lancashire Telegraph (Newsquest)",
+     "url": "https://www.lancashiretelegraph.co.uk/news/26815614.drug-dealer-jailed-chase-heroin-hidden-bottom",
+     "published_date": "2026-12-14",
+     "tier": "tier2_newsroom"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://www.lancashiretelegraph.co.uk/resources/images/21841314.jpg?type=og-image",
+   "image_source": "https://www.lancashiretelegraph.co.uk/news/26815614.drug-dealer-jailed-chase-heroin-hidden-bottom",
+   "image_alt": "Teen dealer who led police on high-speed chase jailed",
+   "image_publisher": "Lancashire Telegraph (Newsquest)"
+  },
+  {
+   "id": "2026-12-14-sisters-sentenced-for-200-000-romance-fraud-agains-016a99",
+   "date": "2026-12-14",
+   "date_basis": "publication",
+   "reported_date": "2026-12-14",
+   "location": "Pilning and Iron Acton (Bristol Crown Court)",
+   "region": "South West",
+   "nation": "England",
+   "category": "other_serious",
+   "tags": [
+    "other_serious"
+   ],
+   "title": "Sisters sentenced for £200,000 romance fraud against lonely 95-year-old man",
+   "summary": "Sisters Marie Larkin, 48, and Caroline Herne, 46, who were convicted of fraud by false representation after defrauding an elderly man of more than £200,000, were sentenced at Bristol Crown Court on 11 December: Larkin to three-and-a-half years in prison and Herne to two-and-a-half years suspended for three years, with a five-year restraining order.",
+   "stage": "Sentenced",
+   "sentence": "Larkin: 3 years 6 months; Herne: 2 years 6 months suspended for 3 years",
+   "verification_tier": "tier1_official",
+   "collected_by": "avon-somerset-police",
+   "sources": [
+    {
+     "title": "Sisters sentenced for £200,000 romance fraud",
+     "publisher": "Avon and Somerset Police",
+     "url": "https://www.avonandsomerset.police.uk/news/2026/12/sisters-sentenced-for-200000-romance-fraud/",
+     "published_date": "2026-12-14",
+     "tier": "tier1_official"
+    },
+    {
+     "title": "Sisters conned pensioner, age 95, out of £200k in twisted romance con",
+     "publisher": "Manchester Evening News (Reach)",
+     "url": "https://www.manchestereveningnews.co.uk/news/uk-news/cruel-sisters-preyed-lonely-pensioner-35054830",
+     "published_date": "2026-12-14",
+     "tier": "tier2_newsroom"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://media.aspolice.net/uploads/production/20261110124909/Caroline-Herne-left-and-Marie-Larkin-Wordpress-main.png",
+   "image_source": "https://www.avonandsomerset.police.uk/news/2026/12/sisters-sentenced-for-200000-romance-fraud/",
+   "image_alt": "Sisters sentenced for £200,000 romance fraud against lonely 95-year-old man",
+   "image_publisher": "Avon and Somerset Police"
+  },
+  {
+   "id": "2026-12-14-serious-collision-blocks-king-road-near-golden-acr-823008",
+   "date": "2026-12-14",
+   "date_basis": "post date",
+   "reported_date": "2026-12-14",
+   "location": "King Road, near Golden Acre Park, Leeds",
+   "region": "Yorkshire and the Humber",
+   "nation": "England",
+   "category": "road_safety",
+   "tags": [
+    "road_safety"
+   ],
+   "title": "Serious collision blocks King Road near Golden Acre Park, Leeds",
+   "summary": "YappAppLtd video, posted on the evening of Monday 14 December, shows large numbers of emergency services at a serious collision that blocked King Road behind Golden Acre Park in Leeds. Source: X post by @YappAppLtd; social video.",
+   "stage": "Reported",
+   "sentence": null,
+   "verification_tier": "tier3_video_evidence",
+   "collected_by": "x-video-search",
+   "sources": [
+    {
+     "title": "Serious collision blocks King Road near Golden Acre Park, Leeds",
+     "publisher": "Yapp (@YappAppLtd) on X",
+     "url": "https://x.com/YappAppLtd/status/2132587502179320229",
+     "published_date": "2026-12-14"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "x",
+     "url": "https://x.com/YappAppLtd/status/2132587502179320229",
+     "embed_url": null,
+     "title": "Video posted by Yapp (@YappAppLtd) on X, 2026-12-14",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video (X API v2 media.type=video; syndication tweet-result mediaDetails type=video)",
+     "provider": "x",
+     "duration_s": 3,
+     "poster": "media/posters/01407b677b47a591.webp",
+     "poster_w": 640,
+     "poster_h": 360
+    }
+   ],
+   "stage_tag": "Fresh",
+   "prosecution_status": "no_prosecution_known_at_post_date",
+   "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/2132587355651379200/pu/img/go0S8Uj6v2Fe8ls7.jpg",
+   "image_source": "https://x.com/YappAppLtd/status/2132587502179320229",
+   "image_alt": "Serious collision blocks King Road near Golden Acre Park, Leeds",
+   "image_publisher": "Yapp (@YappAppLtd) on X",
+   "has_embed": true,
+   "posted_at": "2026-12-14T21:24:16.000Z",
+   "x_post_id": "2132587502179320229",
+   "x_author_followers": 30954,
+   "videos_only": true
   },
   {
    "id": "2026-12-14-runcorn-man-who-groomed-girl-for-sex-is-son-of-twi-b80921",
@@ -182,6 +977,182 @@
    "image_publisher": "Liverpool Echo (Reach)"
   },
   {
+   "id": "2026-12-14-prolific-peterborough-burglar-jailed-for-four-year-309efc",
+   "date": "2026-12-14",
+   "date_basis": "post date",
+   "reported_date": "2026-12-14",
+   "location": "Peterborough",
+   "region": "East of England",
+   "nation": "England",
+   "category": "theft",
+   "tags": [
+    "theft"
+   ],
+   "title": "Prolific Peterborough burglar jailed for four years; police interview footage released",
+   "summary": "Post reports Jack Hilton, 24, has been jailed for four years after admitting a string of commercial burglaries across Peterborough, including at a barbers in Walton, an Iceland store and a bowling alley in Bretton and a medical practice, and shows police interview footage in which he explains his methods. Source: X post by @Notguiltytv; unverified social video.",
+   "stage": "Sentenced",
+   "sentence": "4 years",
+   "verification_tier": "tier3_video_evidence",
+   "collected_by": "x-video-search",
+   "sources": [
+    {
+     "title": "Prolific Peterborough burglar jailed for four years; police interview footage released",
+     "publisher": "Not Guilty TV (@Notguiltytv) on X",
+     "url": "https://x.com/Notguiltytv/status/2132505580312887656",
+     "published_date": "2026-12-14"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "x",
+     "url": "https://x.com/Notguiltytv/status/2132505580312887656",
+     "embed_url": null,
+     "title": "Video posted by Not Guilty TV (@Notguiltytv) on X, 2026-12-14",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video (X API v2 media.type=video; syndication tweet-result mediaDetails type=video)",
+     "provider": "x",
+     "duration_s": 138,
+     "poster": "media/posters/a8877cb327befd95.webp",
+     "poster_w": 640,
+     "poster_h": 360
+    }
+   ],
+   "stage_tag": "Convicted",
+   "image_url": "https://pbs.twimg.com/amplify_video_thumb/2132505446984392704/img/H2nwItVQqfgj85t-.jpg",
+   "image_source": "https://x.com/Notguiltytv/status/2132505580312887656",
+   "image_alt": "Prolific Peterborough burglar jailed for four years; police interview footage released",
+   "image_publisher": "Not Guilty TV (@Notguiltytv) on X",
+   "has_embed": true,
+   "posted_at": "2026-12-14T15:58:45.000Z",
+   "x_post_id": "2132505580312887656",
+   "x_author_followers": 28838,
+   "videos_only": true
+  },
+  {
+   "id": "2026-12-14-priest-jailed-for-five-years-after-admitting-109-s-d2fa90",
+   "date": "2026-12-14",
+   "date_basis": "publication",
+   "reported_date": "2026-12-14",
+   "location": "Londonderry Crown Court",
+   "region": "Northern Ireland",
+   "nation": "Northern Ireland",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences"
+   ],
+   "title": "Priest jailed for five years after admitting 109 sex offences",
+   "summary": "Edward Gallagher, 60, a priest who pleaded guilty to 109 offences committed between June 2023 and April 2025, including attempted sexual communication with a child and possessing indecent images of children, was sentenced at Londonderry Crown Court to five years, half in custody and half on licence, with a 10-year sexual offences prevention order.",
+   "stage": "Sentenced",
+   "sentence": "5 years (half custody, half licence); 10-year SOPO",
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "bbc-ni",
+   "sources": [
+    {
+     "title": "Edward Gallagher: Paedophile priest sentenced to five years",
+     "publisher": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cqvg23kzd1p9o",
+     "published_date": "2026-12-14",
+     "tier": "tier2_newsroom"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/862f/live/078ad5f0-f7d5-11f1-b390-bfacab8ed0b3.jpg",
+   "image_source": "https://www.bbc.co.uk/news/articles/cqvg23kzd1p9o",
+   "image_alt": "Priest jailed for five years after admitting 109 sex offences",
+   "image_publisher": "BBC News",
+   "offence_period": "2023-06"
+  },
+  {
+   "id": "2026-12-14-pedestrian-suffers-life-threatening-injuries-in-co-b23659",
+   "date": "2026-12-14",
+   "date_basis": "post date",
+   "reported_date": "2026-12-14",
+   "location": "Bradford Road (A638), Cleckheaton",
+   "region": "Yorkshire and the Humber",
+   "nation": "England",
+   "category": "road_safety",
+   "tags": [
+    "road_safety"
+   ],
+   "title": "Pedestrian suffers life-threatening injuries in collision with BMW near Cleckheaton",
+   "summary": "YappAppLtd video and post report that a 44-year-old pedestrian suffered life-threatening injuries in a collision with a BMW X3 on Bradford Road near Cleckheaton Rugby Club at 1.13am on Sunday; the post says a 34-year-old driver from Dewsbury was arrested on suspicion of causing serious injury by dangerous driving and bailed. Source: X post by @YappAppLtd; social video.",
+   "stage": "Arrested",
+   "sentence": null,
+   "verification_tier": "tier3_video_evidence",
+   "collected_by": "x-video-search",
+   "sources": [
+    {
+     "title": "Pedestrian suffers life-threatening injuries in collision with BMW near Cleckheaton",
+     "publisher": "Yapp (@YappAppLtd) on X",
+     "url": "https://x.com/YappAppLtd/status/2132484289493135543",
+     "published_date": "2026-12-14"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "x",
+     "url": "https://x.com/YappAppLtd/status/2132484289493135543",
+     "embed_url": null,
+     "title": "Video posted by Yapp (@YappAppLtd) on X, 2026-12-14",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video (X API v2 media.type=video; syndication tweet-result mediaDetails type=video)",
+     "provider": "x",
+     "duration_s": 12,
+     "poster": "media/posters/b37e48592856ec5c.webp",
+     "poster_w": 640,
+     "poster_h": 360
+    }
+   ],
+   "stage_tag": "Fresh",
+   "prosecution_status": "no_prosecution_known_at_post_date",
+   "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/2132484151844462592/pu/img/dpscMm2jelBVJHCo.jpg",
+   "image_source": "https://x.com/YappAppLtd/status/2132484289493135543",
+   "image_alt": "Pedestrian suffers life-threatening injuries in collision with BMW near Cleckheaton",
+   "image_publisher": "Yapp (@YappAppLtd) on X",
+   "has_embed": true,
+   "posted_at": "2026-12-14T14:34:08.000Z",
+   "x_post_id": "2132484289493135543",
+   "x_author_followers": 30954,
+   "videos_only": true
+  },
+  {
+   "id": "2026-12-14-north-yorkshire-man-jailed-for-six-years-for-sexua-eae4d0",
+   "date": "2026-12-14",
+   "date_basis": "publication",
+   "reported_date": "2026-12-14",
+   "location": "Nun Monkton, North Yorkshire (Bradford Crown Court)",
+   "region": "Yorkshire and the Humber",
+   "nation": "England",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences"
+   ],
+   "title": "North Yorkshire man jailed for six years for sexual offences against a child",
+   "summary": "Steven Nolson, 65, of Nun Monkton, was sentenced to six years in jail at Bradford Crown Court on 14 December after being convicted of 12 sexual offences, including ten counts of sexual assault.",
+   "stage": "Sentenced",
+   "sentence": "6 years",
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "york-press-crime",
+   "sources": [
+    {
+     "title": "North Yorkshire 'predator' jailed for six years after sexual offences against child",
+     "publisher": "The Press, York (Newsquest)",
+     "url": "https://www.yorkpress.co.uk/news/26817712.steven-nolson-sentenced-six-years-sexual-offences-child",
+     "published_date": "2026-12-14",
+     "tier": "tier2_newsroom"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://www.yorkpress.co.uk/resources/images/21844803.jpg?type=og-image",
+   "image_source": "https://www.yorkpress.co.uk/news/26817712.steven-nolson-sentenced-six-years-sexual-offences-child",
+   "image_alt": "North Yorkshire man jailed for six years for sexual offences against a child",
+   "image_publisher": "The Press, York (Newsquest)"
+  },
+  {
    "id": "2026-12-14-north-east-thug-stabbed-housemate-over-urinating-o-2aa8a4",
    "date": "2026-12-14",
    "date_basis": "publication",
@@ -215,6 +1186,1178 @@
    "image_publisher": "The Northern Echo (Newsquest)"
   },
   {
+   "id": "2026-12-14-navy-commander-jailed-and-dismissed-for-groping-ju-30d90c",
+   "date": "2026-12-14",
+   "date_basis": "publication",
+   "reported_date": "2026-12-14",
+   "location": "HMS Tyne, Lerwick, Shetland (Military Court Centre, Catterick)",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences"
+   ],
+   "title": "Navy commander jailed and dismissed for groping junior colleague on HMS Tyne",
+   "summary": "Lieutenant Commander Martyn Mayger, 40, found guilty of sexually assaulting a male junior officer by groping him twice while drunk on board HMS Tyne when it was docked in Lerwick in May 2025, was sentenced to four months in prison and dismissed from the Royal Navy at the Military Court Centre in Catterick.",
+   "stage": "Sentenced",
+   "sentence": "4 months; dismissed from the Royal Navy",
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "bbc-scotland",
+   "sources": [
+    {
+     "title": "Navy commander jailed after groping colleague on board ship",
+     "publisher": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cwy80zdke9p1o",
+     "published_date": "2026-12-14",
+     "tier": "tier2_newsroom"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/08f1/live/02fd72b0-f7e2-11f1-8f49-fb98da549395.jpg",
+   "image_source": "https://www.bbc.co.uk/news/articles/cwy80zdke9p1o",
+   "image_alt": "Navy commander jailed and dismissed for groping junior colleague on HMS Tyne",
+   "image_publisher": "BBC News",
+   "offence_period": "2025-05"
+  },
+  {
+   "id": "2026-12-14-man-shot-by-police-after-threatening-officers-with-4caef4",
+   "date": "2026-12-14",
+   "date_basis": "publication",
+   "reported_date": "2026-12-14",
+   "location": "St Edward Street, Newport",
+   "region": "Wales",
+   "nation": "Wales",
+   "category": "other_serious",
+   "tags": [
+    "other_serious"
+   ],
+   "title": "Man shot by police after threatening officers with crossbow jailed",
+   "summary": "Ben Bray, 21, who was shot by officers with a police-issued firearm at an address in Newport on 11 July after threatening to 'blow the brains out' of responding officers while claiming to have a crossbow, was sentenced on 14 December to 18 months in prison after pleading guilty to threatening a person with an offensive weapon and sending a threatening communication.",
+   "stage": "Sentenced",
+   "sentence": "18 months",
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "walesonline-courts",
+   "sources": [
+    {
+     "title": "Man brandishes crossbow at police - says ''I'm going to blow your brains out'",
+     "publisher": "WalesOnline (Reach)",
+     "url": "https://www.walesonline.co.uk/news/wales-news/man-brandishing-crossbow-welsh-police-35055562",
+     "published_date": "2026-12-14",
+     "tier": "tier2_newsroom"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://i2-prod.walesonline.co.uk/article35055616.ece/ALTERNATES/s1200d/0_Copy-of-TJ_MAI_141226_BRAY_01.jpg",
+   "image_source": "https://www.walesonline.co.uk/news/wales-news/man-brandishing-crossbow-welsh-police-35055562",
+   "image_alt": "Man shot by police after threatening officers with crossbow jailed",
+   "image_publisher": "WalesOnline (Reach)"
+  },
+  {
+   "id": "2026-12-14-man-jailed-over-100-plant-cannabis-farm-in-fenland-d4f697",
+   "date": "2026-12-14",
+   "date_basis": "post date",
+   "reported_date": "2026-12-14",
+   "location": "Fenland, Cambridgeshire",
+   "region": "East of England",
+   "nation": "England",
+   "category": "firearms_drugs",
+   "tags": [
+    "firearms_drugs"
+   ],
+   "title": "Man jailed over 100-plant cannabis farm in Fenland",
+   "summary": "Post reports Orgito Shohu, 22, has been jailed for 12 months over a cannabis farm of 100 plants worth over £100,000 at a property in Fenland. Source: X post by @CrimeLdn; unverified social video.",
+   "stage": "Sentenced",
+   "sentence": "12 months",
+   "verification_tier": "tier3_video_evidence",
+   "collected_by": "x-video-search",
+   "sources": [
+    {
+     "title": "Man jailed over 100-plant cannabis farm in Fenland",
+     "publisher": "London & UK Street News (@CrimeLdn) on X",
+     "url": "https://x.com/CrimeLdn/status/2132543384220745749",
+     "published_date": "2026-12-14"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "x",
+     "url": "https://x.com/CrimeLdn/status/2132543384220745749",
+     "embed_url": null,
+     "title": "Video posted by London & UK Street News (@CrimeLdn) on X, 2026-12-14",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video (X API v2 media.type=video; syndication tweet-result mediaDetails type=video)",
+     "provider": "x",
+     "duration_s": 50,
+     "poster": "media/posters/c872919b02d53084.webp",
+     "poster_w": 640,
+     "poster_h": 360
+    }
+   ],
+   "stage_tag": "Convicted",
+   "image_url": "https://pbs.twimg.com/amplify_video_thumb/2132543335084527616/img/zXkk-45LoHVDXV3N.jpg",
+   "image_source": "https://x.com/CrimeLdn/status/2132543384220745749",
+   "image_alt": "Man jailed over 100-plant cannabis farm in Fenland",
+   "image_publisher": "London & UK Street News (@CrimeLdn) on X",
+   "has_embed": true,
+   "posted_at": "2026-12-14T18:28:58.000Z",
+   "x_post_id": "2132543384220745749",
+   "x_author_followers": 436321,
+   "videos_only": true
+  },
+  {
+   "id": "2026-12-14-man-jailed-for-strangling-his-solicitor-unconsciou-729b68",
+   "date": "2026-12-14",
+   "date_basis": "publication",
+   "reported_date": "2026-12-14",
+   "location": "Newport police station",
+   "region": "Wales",
+   "nation": "Wales",
+   "category": "violent_assault",
+   "tags": [
+    "violent_assault"
+   ],
+   "title": "Man jailed for strangling his solicitor unconscious in police custody",
+   "summary": "Zafar Ali, 32, of Newport, who charged out of his custody cell and strangled the legal representative there to help him until she lost consciousness, leaving her with a fractured vertebra, was sentenced to six years in prison and given a lifelong restraining order.",
+   "stage": "Sentenced",
+   "sentence": "6 years; lifelong restraining order",
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "walesonline-courts",
+   "sources": [
+    {
+     "title": "Man's 'terrifying' attack in police cell on solicitor who was there to help him",
+     "publisher": "WalesOnline (Reach)",
+     "url": "https://www.walesonline.co.uk/news/wales-news/mans-terrifying-attack-police-cell-35052026",
+     "published_date": "2026-12-14",
+     "tier": "tier2_newsroom"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://i2-prod.walesonline.co.uk/article35054689.ece/ALTERNATES/s1200d/0_BFR_141226_ZafarAli.jpg",
+   "image_source": "https://www.walesonline.co.uk/news/wales-news/mans-terrifying-attack-police-cell-35052026",
+   "image_alt": "Man jailed for strangling his solicitor unconscious in police custody",
+   "image_publisher": "WalesOnline (Reach)"
+  },
+  {
+   "id": "2026-12-14-man-jailed-for-seven-years-for-raping-vulnerable-w-395834",
+   "date": "2026-12-14",
+   "date_basis": "publication",
+   "reported_date": "2026-12-14",
+   "location": "Swansea",
+   "region": "Wales",
+   "nation": "Wales",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences"
+   ],
+   "title": "Man jailed for seven years for raping vulnerable woman as she slept",
+   "summary": "Joaquim Pandu, 67, who denied raping a vulnerable woman as she slept in Swansea but was convicted at trial in October, was sentenced to seven years in prison at Swansea Crown Court and put on the sex offenders register for life.",
+   "stage": "Sentenced",
+   "sentence": "7 years",
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "walesonline-courts",
+   "sources": [
+    {
+     "title": "Man raped vulnerable woman as she slept",
+     "publisher": "WalesOnline (Reach)",
+     "url": "https://www.walesonline.co.uk/news/wales-news/man-raped-vulnerable-woman-slept-35054775",
+     "published_date": "2026-12-14",
+     "tier": "tier2_newsroom"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://i2-prod.walesonline.co.uk/article35054905.ece/ALTERNATES/s1200d/0_SWEP_JE_JoaqimPandu.jpg",
+   "image_source": "https://www.walesonline.co.uk/news/wales-news/man-raped-vulnerable-woman-slept-35054775",
+   "image_alt": "Man jailed for seven years for raping vulnerable woman as she slept",
+   "image_publisher": "WalesOnline (Reach)"
+  },
+  {
+   "id": "2026-12-14-man-jailed-for-running-revived-bill-and-ben-drugs-f4ad01",
+   "date": "2026-12-14",
+   "date_basis": "publication",
+   "reported_date": "2026-12-14",
+   "location": "Blackpool",
+   "region": "North West",
+   "nation": "England",
+   "category": "firearms_drugs",
+   "tags": [
+    "firearms_drugs"
+   ],
+   "title": "Man jailed for running revived 'Bill and Ben' drugs line in Blackpool",
+   "summary": "Robert Armstrong, 34, who ran the 'Bill and Ben' line supplying crack cocaine and heroin in Blackpool after it became active again, was sentenced to six years in prison on 10 December after pleading guilty.",
+   "stage": "Sentenced",
+   "sentence": "6 years",
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "lancashire-telegraph-crime",
+   "sources": [
+    {
+     "title": "Blackpool drug dealer jailed after notorious supply line reopens again",
+     "publisher": "Lancashire Telegraph (Newsquest)",
+     "url": "https://www.lancashiretelegraph.co.uk/news/26815440.blackpool-drugs-line-operator-jailed-six-years-plea",
+     "published_date": "2026-12-14",
+     "tier": "tier2_newsroom"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://www.lancashiretelegraph.co.uk/resources/images/21841017.jpg?type=og-image",
+   "image_source": "https://www.lancashiretelegraph.co.uk/news/26815440.blackpool-drugs-line-operator-jailed-six-years-plea",
+   "image_alt": "Man jailed for running revived 'Bill and Ben' drugs line in Blackpool",
+   "image_publisher": "Lancashire Telegraph (Newsquest)"
+  },
+  {
+   "id": "2026-12-14-man-jailed-for-posting-death-threats-against-senio-731033",
+   "date": "2026-12-14",
+   "date_basis": "sentencing remarks",
+   "reported_date": "2026-12-14",
+   "location": "Wimbledon Magistrates' Court",
+   "region": "London",
+   "nation": "England",
+   "category": "other_serious",
+   "tags": [
+    "other_serious"
+   ],
+   "title": "Man jailed for posting death threats against senior judges on X",
+   "summary": "Philip Mason, 61, who pleaded guilty to four offences of sending menacing messages over a public communications network after posting death threats on X aimed at senior judges in Scotland and England and Wales, was sentenced to 10 weeks' imprisonment on each charge, to run concurrently, at Wimbledon Magistrates' Court on 14 December.",
+   "stage": "Sentenced",
+   "sentence": "10 weeks' imprisonment on each of four charges, concurrent",
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-uk-sentencing-remarks",
+   "sources": [
+    {
+     "title": "R -v- Philip Mason",
+     "publisher": "Judiciary of England and Wales",
+     "url": "https://www.judiciary.uk/judgments/r-v-philip-mason",
+     "published_date": "2026-12-14",
+     "tier": "tier1_official"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted"
+  },
+  {
+   "id": "2026-12-14-man-jailed-for-nine-years-for-tying-14-year-old-gi-862863",
+   "date": "2026-12-14",
+   "date_basis": "publication",
+   "reported_date": "2026-12-14",
+   "location": "Swansea Crown Court",
+   "region": "Wales",
+   "nation": "Wales",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences"
+   ],
+   "title": "Man jailed for nine years for tying 14-year-old girl's hands and raping her",
+   "summary": "Rhys Evans, now 23, who tied a 14-year-old girl's hands together with rope and raped her when he was 21, then threatened to kill her, was sentenced to nine years in prison at Swansea Crown Court and placed on the sex offenders register for life.",
+   "stage": "Sentenced",
+   "sentence": "9 years",
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "walesonline-courts",
+   "sources": [
+    {
+     "title": "Man tied 14-year-old's hands together and raped her",
+     "publisher": "WalesOnline (Reach)",
+     "url": "https://www.walesonline.co.uk/news/wales-news/man-tied-14-year-olds-35037406",
+     "published_date": "2026-12-14",
+     "tier": "tier2_newsroom"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://i2-prod.walesonline.co.uk/article35054800.ece/ALTERNATES/s1200d/0_BFR_141226_RhysEvans.jpg",
+   "image_source": "https://www.walesonline.co.uk/news/wales-news/man-tied-14-year-olds-35037406",
+   "image_alt": "Man jailed for nine years for tying 14-year-old girl's hands and raping her",
+   "image_publisher": "WalesOnline (Reach)"
+  },
+  {
+   "id": "2026-12-14-man-jailed-for-knifepoint-robbery-at-staple-hill-b-5e4890",
+   "date": "2026-12-14",
+   "date_basis": "publication",
+   "reported_date": "2026-12-14",
+   "location": "High Street, Staple Hill (Bristol)",
+   "region": "South West",
+   "nation": "England",
+   "category": "robbery",
+   "tags": [
+    "robbery",
+    "knife_crime"
+   ],
+   "title": "Man jailed for knifepoint robbery at Staple Hill bookmaker",
+   "summary": "Nigel Changeur, 41, of Staple Hill, who threatened a betting shop manager with an eight-inch knife and demanded money from the till and safe as the premises was being locked up on 3 February 2025, was jailed for four years after being identified by distinctive tattoos on his hand.",
+   "stage": "Sentenced",
+   "sentence": "4 years",
+   "verification_tier": "tier1_official",
+   "collected_by": "avon-somerset-police",
+   "sources": [
+    {
+     "title": "Man jailed for knifepoint robbery at bookmaker",
+     "publisher": "Avon and Somerset Police",
+     "url": "https://www.avonandsomerset.police.uk/news/2026/12/man-jailed-for-knifepoint-robbery-at-bookmaker/",
+     "published_date": "2026-12-14",
+     "tier": "tier1_official"
+    },
+    {
+     "title": "Man threatened betting shop manager with eight-inch knife",
+     "publisher": "Bristol Post (Reach)",
+     "url": "https://www.bristolpost.co.uk/news/bristol-news/man-threatened-betting-shop-manager-11280006",
+     "published_date": "2026-12-14",
+     "tier": "tier2_newsroom"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://media.aspolice.net/uploads/production/20261211163636/Nigel-CHANGEUR-Wordpress.png",
+   "image_source": "https://www.avonandsomerset.police.uk/news/2026/12/man-jailed-for-knifepoint-robbery-at-bookmaker/",
+   "image_alt": "Man jailed for knifepoint robbery at Staple Hill bookmaker",
+   "image_publisher": "Avon and Somerset Police",
+   "offence_period": "2025-02"
+  },
+  {
+   "id": "2026-12-14-man-jailed-for-islamophobic-graffiti-attacks-on-ea-5e6c5d",
+   "date": "2026-12-14",
+   "date_basis": "publication",
+   "reported_date": "2026-12-14",
+   "location": "Snaresbrook Crown Court (offences in Stratford, Leyton and Newham)",
+   "region": "London",
+   "nation": "England",
+   "category": "other_serious",
+   "tags": [
+    "other_serious"
+   ],
+   "title": "Man jailed for Islamophobic graffiti attacks on east London mosques",
+   "summary": "Illia Bilyk, 21, of Newham, was jailed for 16 months at Snaresbrook Crown Court on 14 December and given an indefinite restraining order after admitting five counts of racially and religiously aggravated criminal damage for spraying abusive graffiti on mosques, an Islamic school and other Muslim organisations' buildings in east London in January 2025.",
+   "stage": "Sentenced",
+   "sentence": "16 months",
+   "verification_tier": "tier1_official",
+   "collected_by": "met-newsroom",
+   "sources": [
+    {
+     "title": "Man jailed for criminal damage incidents targeting Muslim community in east London",
+     "publisher": "Metropolitan Police",
+     "url": "https://news.met.police.uk/news/man-jailed-for-criminal-damage-incidents-targeting-muslim-community-in-east-london-516114",
+     "published_date": "2026-12-14",
+     "tier": "tier1_official"
+    },
+    {
+     "title": "Ukrainian man jailed for Islamophobic attacks on east London mosques",
+     "publisher": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/c63egqxd358no",
+     "published_date": "2026-12-14",
+     "tier": "tier2_newsroom"
+    },
+    {
+     "title": "Ukrainian man jailed for spraying mosques in Newham",
+     "publisher": "London & UK Street News (@CrimeLdn) on X",
+     "url": "https://x.com/CrimeLdn/status/2132558697654296715",
+     "published_date": "2026-12-14"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "x",
+     "url": "https://x.com/CrimeLdn/status/2132558697654296715",
+     "embed_url": null,
+     "title": "Video posted by London & UK Street News (@CrimeLdn) on X, 2026-12-14",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video (X API v2 media.type=video; syndication tweet-result mediaDetails type=video)",
+     "provider": "x",
+     "duration_s": 126,
+     "poster": "media/posters/01a7357faa46370d.webp",
+     "poster_w": 640,
+     "poster_h": 360
+    }
+   ],
+   "stage_tag": "Convicted",
+   "image_url": "https://mnd-assets.mynewsdesk.com/image/upload/b_auto,c_pad,f_jpeg,h_630,q_auto:good,w_1200/gckveqlscp0kykkt9j8hij",
+   "image_source": "https://news.met.police.uk/news/man-jailed-for-criminal-damage-incidents-targeting-muslim-community-in-east-london-516114",
+   "image_alt": "Man jailed for Islamophobic graffiti attacks on east London mosques",
+   "image_publisher": "Metropolitan Police",
+   "has_embed": true,
+   "offence_period": "2025-01"
+  },
+  {
+   "id": "2026-12-14-man-jailed-after-strangling-one-ex-partner-and-thr-39bef8",
+   "date": "2026-12-14",
+   "date_basis": "publication",
+   "reported_date": "2026-12-14",
+   "location": "Exeter Crown Court",
+   "region": "South West",
+   "nation": "England",
+   "category": "domestic_abuse",
+   "tags": [
+    "domestic_abuse"
+   ],
+   "title": "Man jailed after strangling one ex-partner and threatening to petrol bomb another",
+   "summary": "Declan Blake, 25, who strangled and beat one former partner, threatened to petrol bomb another's home with her children inside and cheated a third woman out of thousands of pounds, was jailed for three and a half years at Exeter Crown Court after admitting several charges.",
+   "stage": "Sentenced",
+   "sentence": "3 years 6 months",
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "birmingham-live-courts",
+   "sources": [
+    {
+     "title": "He strangled one partner, threatened to bomb another's home and conned a student",
+     "publisher": "BirminghamLive (Reach)",
+     "url": "https://www.birminghammail.co.uk/news/uk-news/boyfriend-who-threatened-blow-up-35055457",
+     "published_date": "2026-12-14",
+     "tier": "tier2_newsroom"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://i2-prod.birminghammail.co.uk/article35055450.ece/ALTERNATES/s1200d/2_Screenshot-2026-12-14-at-173338.jpg",
+   "image_source": "https://www.birminghammail.co.uk/news/uk-news/boyfriend-who-threatened-blow-up-35055457",
+   "image_alt": "Man jailed after strangling one ex-partner and threatening to petrol bomb another",
+   "image_publisher": "BirminghamLive (Reach)"
+  },
+  {
+   "id": "2026-12-14-man-jailed-after-pushing-partner-so-hard-both-fell-d13f67",
+   "date": "2026-12-14",
+   "date_basis": "publication",
+   "reported_date": "2026-12-14",
+   "location": "Llys Catwg, Talbot Green",
+   "region": "Wales",
+   "nation": "Wales",
+   "category": "domestic_abuse",
+   "tags": [
+    "domestic_abuse"
+   ],
+   "title": "Man jailed after pushing partner so hard both fell from upstairs window",
+   "summary": "Ceri Jenkins, 27, who threatened to kill his partner and pushed her with such force at their Talbot Green home on 2 August that they both fell from a first-floor window, was sentenced to 21 months after pleading guilty to unlawful wounding and given a seven-year restraining order.",
+   "stage": "Sentenced",
+   "sentence": "21 months; 7-year restraining order",
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "walesonline-courts",
+   "sources": [
+    {
+     "title": "Man pushed partner out of upstairs window so hard he fell out after her",
+     "publisher": "WalesOnline (Reach)",
+     "url": "https://www.walesonline.co.uk/news/wales-news/man-pushed-partner-out-upstairs-35045479",
+     "published_date": "2026-12-14",
+     "tier": "tier2_newsroom"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://i2-prod.walesonline.co.uk/article35054265.ece/ALTERNATES/s1200d/0_TJ_MAI_141226_CERI.jpg",
+   "image_source": "https://www.walesonline.co.uk/news/wales-news/man-pushed-partner-out-upstairs-35045479",
+   "image_alt": "Man jailed after pushing partner so hard both fell from upstairs window",
+   "image_publisher": "WalesOnline (Reach)"
+  },
+  {
+   "id": "2026-12-14-man-jailed-after-200-plant-cannabis-farm-found-in-126ce5",
+   "date": "2026-12-14",
+   "date_basis": "publication",
+   "reported_date": "2026-12-14",
+   "location": "Victoria Road, Abertillery",
+   "region": "Wales",
+   "nation": "Wales",
+   "category": "firearms_drugs",
+   "tags": [
+    "firearms_drugs"
+   ],
+   "title": "Man jailed after 200-plant cannabis farm found in Abertillery house",
+   "summary": "Hekuran Korreshi, 39, was sentenced to two years' imprisonment at Cardiff Crown Court on 10 December after admitting being concerned in the production of cannabis, following the discovery of more than 200 plants worth up to £63,600 at a house on Victoria Road, Abertillery.",
+   "stage": "Sentenced",
+   "sentence": "2 years",
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "walesonline-courts",
+   "sources": [
+    {
+     "title": "Cannabis factory with more than 200 plants in valleys terrace uncovered",
+     "publisher": "WalesOnline (Reach)",
+     "url": "https://www.walesonline.co.uk/news/wales-news/cannabis-factory-more-200-plants-35055345",
+     "published_date": "2026-12-14",
+     "tier": "tier2_newsroom"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://i2-prod.walesonline.co.uk/article35055446.ece/ALTERNATES/s1200d/0_TJ_MAI_141226_POLICE.jpg",
+   "image_source": "https://www.walesonline.co.uk/news/wales-news/cannabis-factory-more-200-plants-35055345",
+   "image_alt": "Man jailed after 200-plant cannabis farm found in Abertillery house",
+   "image_publisher": "WalesOnline (Reach)"
+  },
+  {
+   "id": "2026-12-14-man-found-guilty-of-raping-young-woman-on-brighton-c42eee",
+   "date": "2026-12-14",
+   "date_basis": "publication",
+   "reported_date": "2026-12-14",
+   "location": "Brighton beach (Hove Crown Court)",
+   "region": "South East",
+   "nation": "England",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences"
+   ],
+   "title": "Man found guilty of raping young woman on Brighton beach",
+   "summary": "Bilal Alkadour, 36, was found guilty by a jury at Hove Crown Court of rape, assault by penetration and two counts of sexual assault against a 21-year-old woman on Brighton beach in the early hours of 3 May 2026.",
+   "stage": "Convicted",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "nottingham-post-courts",
+   "sources": [
+    {
+     "title": "Man raped victim in 'absolute worst nightmare' attack on beach",
+     "publisher": "Nottingham Post (Reach)",
+     "url": "https://www.nottinghampost.com/news/local-news/nottinghamshire-man-raped-victim-absolute-11279233",
+     "published_date": "2026-12-14",
+     "tier": "tier2_newsroom"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://i2-prod.nottinghampost.com/article11279231.ece/ALTERNATES/s1200d/0_Hove-Crown-Court-Hove-Trial-Centre-Entrance.jpg",
+   "image_source": "https://www.nottinghampost.com/news/local-news/nottinghamshire-man-raped-victim-absolute-11279233",
+   "image_alt": "Man found guilty of raping young woman on Brighton beach",
+   "image_publisher": "Nottingham Post (Reach)",
+   "offence_period": "2026-05"
+  },
+  {
+   "id": "2026-12-14-man-filmed-going-head-first-through-range-rover-wi-ae8e88",
+   "date": "2026-12-14",
+   "date_basis": "post date",
+   "reported_date": "2026-12-14",
+   "location": "Southall, Ealing",
+   "region": "London",
+   "nation": "England",
+   "category": "theft",
+   "tags": [
+    "theft"
+   ],
+   "title": "Man filmed going head-first through Range Rover window in Southall",
+   "summary": "UB1UB2 video, captioned as showing a man going head first through the window of a Range Rover in Southall at about 2:45am on Sunday 13 December and failing to start the vehicle; the post says the owner credited extra security. Source: X post by @UB1UB2; social video.",
+   "stage": "Reported",
+   "sentence": null,
+   "verification_tier": "tier3_video_evidence",
+   "collected_by": "x-video-search",
+   "sources": [
+    {
+     "title": "Man filmed going head-first through Range Rover window in Southall",
+     "publisher": "UB1UB2 West London (Southall) (@UB1UB2) on X",
+     "url": "https://x.com/UB1UB2/status/2132481602626191755",
+     "published_date": "2026-12-14"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "x",
+     "url": "https://x.com/UB1UB2/status/2132481602626191755",
+     "embed_url": null,
+     "title": "Video posted by UB1UB2 West London (Southall) (@UB1UB2) on X, 2026-12-14",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video (X API v2 media.type=video; syndication tweet-result mediaDetails type=video)",
+     "provider": "x",
+     "duration_s": 42,
+     "poster": "media/posters/2bf9abc11a9576d5.webp",
+     "poster_w": 640,
+     "poster_h": 360
+    }
+   ],
+   "stage_tag": "Fresh",
+   "prosecution_status": "no_prosecution_known_at_post_date",
+   "image_url": "https://pbs.twimg.com/amplify_video_thumb/2132481424284336128/img/DSVOX_qD4JQyHAYP.jpg",
+   "image_source": "https://x.com/UB1UB2/status/2132481602626191755",
+   "image_alt": "Man filmed going head-first through Range Rover window in Southall",
+   "image_publisher": "UB1UB2 West London (Southall) (@UB1UB2) on X",
+   "has_embed": true,
+   "posted_at": "2026-12-14T14:23:28.000Z",
+   "x_post_id": "2132481602626191755",
+   "x_author_followers": 69384,
+   "videos_only": true
+  },
+  {
+   "id": "2026-12-14-man-charged-with-arson-with-intent-to-endanger-lif-e9531c",
+   "date": "2026-12-14",
+   "date_basis": "publication",
+   "reported_date": "2026-12-14",
+   "location": "Marlborough Street, Hartlepool",
+   "region": "North East",
+   "nation": "England",
+   "category": "other_serious",
+   "tags": [
+    "other_serious"
+   ],
+   "title": "Man charged with arson with intent to endanger life after Hartlepool caravan fire",
+   "summary": "A 32-year-old man was charged with arson with intent to endanger life after a caravan outside a property on Marlborough Street, Hartlepool, caught fire shortly before 5.20pm on Sunday 13 December, forcing evacuations and road closures.",
+   "stage": "Charged",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "northern-echo-crime",
+   "sources": [
+    {
+     "title": "Man, 32, charged with arson with intent to endanger life after caravan blaze",
+     "publisher": "The Northern Echo (Newsquest)",
+     "url": "https://www.thenorthernecho.co.uk/news/26817512.32-year-old-charged-hartlepool-caravan-arson-attack",
+     "published_date": "2026-12-14",
+     "tier": "tier2_newsroom"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Charged",
+   "image_url": "https://www.thenorthernecho.co.uk/resources/images/21841523.jpg?type=og-image&xType=0&yType=20",
+   "image_source": "https://www.thenorthernecho.co.uk/news/26817512.32-year-old-charged-hartlepool-caravan-arson-attack",
+   "image_alt": "Man charged with arson with intent to endanger life after Hartlepool caravan fire",
+   "image_publisher": "The Northern Echo (Newsquest)"
+  },
+  {
+   "id": "2026-12-14-man-arrested-on-suspicion-of-arson-after-fire-at-8-07c6c7",
+   "date": "2026-12-14",
+   "date_basis": "publication",
+   "reported_date": "2026-12-14",
+   "location": "St Giles' Church, Noke, Oxfordshire",
+   "region": "South East",
+   "nation": "England",
+   "category": "other_serious",
+   "tags": [
+    "other_serious"
+   ],
+   "title": "Man arrested on suspicion of arson after fire at 800-year-old Noke church",
+   "summary": "A 35-year-old man was arrested on suspicion of arson after a fire at the 800-year-old St Giles' Church in Noke, reported just after 7am on Sunday 13 December; four fire engines were sent.",
+   "stage": "Arrested",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "oxford-mail-crime",
+   "sources": [
+    {
+     "title": "Police make arrest for suspicion of arson in connection with historic church fire",
+     "publisher": "Oxford Mail (Newsquest)",
+     "url": "https://www.oxfordmail.co.uk/news/26817737.noke-medieval-church-fire---police-make-arrest-arson",
+     "published_date": "2026-12-14",
+     "tier": "tier2_newsroom"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Breaking",
+   "image_url": "https://www.oxfordmail.co.uk/resources/images/21844851.jpg?type=og-image",
+   "image_source": "https://www.oxfordmail.co.uk/news/26817737.noke-medieval-church-fire---police-make-arrest-arson",
+   "image_alt": "Man arrested on suspicion of arson after fire at 800-year-old Noke church",
+   "image_publisher": "Oxford Mail (Newsquest)"
+  },
+  {
+   "id": "2026-12-14-man-arrested-after-punch-leaves-victim-hurt-on-see-fa1183",
+   "date": "2026-12-14",
+   "date_basis": "publication",
+   "reported_date": "2026-12-14",
+   "location": "Seel Street, Liverpool city centre",
+   "region": "North West",
+   "nation": "England",
+   "category": "violent_assault",
+   "tags": [
+    "violent_assault"
+   ],
+   "title": "Man arrested after punch leaves victim hurt on Seel Street pavement",
+   "summary": "A man in his 20s went to hospital after being punched in the face and hitting his head on the pavement on Seel Street at around 2.35am on Monday 14 December; a 30-year-old man from Huyton was arrested on suspicion of section 18 grievous bodily harm with intent.",
+   "stage": "Arrested",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "merseyside-police-newsroom",
+   "sources": [
+    {
+     "title": "Suspect arrested following assault on Seel Street, Liverpool city centre",
+     "publisher": "Merseyside Police",
+     "url": "https://www.merseyside.police.uk/news/merseyside/news/2026/december/suspect-arrested-following-assault-on-seel-street-liverpool-city-centre/",
+     "published_date": "2026-12-14",
+     "tier": "tier1_official"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Breaking"
+  },
+  {
+   "id": "2026-12-14-liverpool-to-newport-drug-gang-that-recruited-fami-e59687",
+   "date": "2026-12-14",
+   "date_basis": "publication",
+   "reported_date": "2026-12-14",
+   "location": "Walton, Liverpool and Newport",
+   "region": "North West",
+   "nation": "England",
+   "category": "firearms_drugs",
+   "tags": [
+    "firearms_drugs"
+   ],
+   "title": "Liverpool-to-Newport drug gang that recruited family members jailed",
+   "summary": "Members of a gang led by Ellis Purnell, 34, and Joseph Patterson, 44, which brought family members in to manage class A drug supply from Liverpool to Newport, were jailed, with Purnell sentenced to 20 years after being convicted of conspiracy to supply heroin and cocaine.",
+   "stage": "Sentenced",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "liverpool-echo-courts",
+   "sources": [
+    {
+     "title": "Liverpool drug gang recruited family in 'poor quality' gear plot",
+     "publisher": "Liverpool Echo (Reach)",
+     "url": "https://www.liverpoolecho.co.uk/news/liverpool-news/liverpool-drug-gang-recruited-family-35052898",
+     "published_date": "2026-12-14",
+     "tier": "tier2_newsroom"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://i2-prod.liverpoolecho.co.uk/article35053121.ece/ALTERNATES/s1200d/0_image-5.jpg",
+   "image_source": "https://www.liverpoolecho.co.uk/news/liverpool-news/liverpool-drug-gang-recruited-family-35052898",
+   "image_alt": "Liverpool-to-Newport drug gang that recruited family members jailed",
+   "image_publisher": "Liverpool Echo (Reach)"
+  },
+  {
+   "id": "2026-12-14-intruder-jailed-after-trying-to-climb-into-bedroom-0989bc",
+   "date": "2026-12-14",
+   "date_basis": "publication",
+   "reported_date": "2026-12-14",
+   "location": "Brixton, south London (sentenced at Liverpool Crown Court)",
+   "region": "London",
+   "nation": "England",
+   "category": "theft",
+   "tags": [
+    "theft"
+   ],
+   "title": "Intruder jailed after trying to climb into bedroom where father slept with baby",
+   "summary": "Abuzar Mumand, 22, who was found half way through the first-floor bedroom window of a Brixton home in the early hours of 31 May while the occupant slept with his newborn, and was fought off before being detained nearby, was jailed for two years and four months at Liverpool Crown Court.",
+   "stage": "Sentenced",
+   "sentence": "2 years 4 months",
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "liverpool-echo-courts",
+   "sources": [
+    {
+     "title": "Dad found him climbing through bedroom window as baby slept",
+     "publisher": "Liverpool Echo (Reach)",
+     "url": "https://www.liverpoolecho.co.uk/news/liverpool-news/dad-woke-find-burglar-climbing-35053276",
+     "published_date": "2026-12-14",
+     "tier": "tier2_newsroom"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://i2-prod.liverpoolecho.co.uk/article35053618.ece/ALTERNATES/s1200d/0_Abuzar-Mumand-edit.jpg",
+   "image_source": "https://www.liverpoolecho.co.uk/news/liverpool-news/dad-woke-find-burglar-climbing-35053276",
+   "image_alt": "Intruder jailed after trying to climb into bedroom where father slept with baby",
+   "image_publisher": "Liverpool Echo (Reach)"
+  },
+  {
+   "id": "2026-12-14-hma-v-matthew-richardson-63ccf9",
+   "date": "2026-12-14",
+   "date_basis": "sentencing statement",
+   "reported_date": "2026-12-14",
+   "location": "Edinburgh",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences",
+    "violent_assault"
+   ],
+   "title": "HMA v Matthew Richardson",
+   "summary": "At Edinburgh Sheriff Court, Sheriff Thomson sentenced Matthew Richardson to five years imprisonment, after the offender was found guilty of multiple charges including lewd, indecent or libidinous practice or behaviour and assaults against children. He will also be subject to non-harassment orders for each of the complainers for an indefinite period.",
+   "stage": "Sentenced",
+   "sentence": "5 years imprisonment",
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v Matthew Richardson",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2026/12/14/hma-v-matthew-richardson",
+     "published_date": "2026-12-14",
+     "tier": "tier1_official"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted"
+  },
+  {
+   "id": "2026-12-14-hma-v-david-goldsworthy-541963",
+   "date": "2026-12-14",
+   "date_basis": "sentencing statement",
+   "reported_date": "2026-12-14",
+   "location": "Glasgow",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences",
+    "domestic_abuse"
+   ],
+   "title": "HMA v David Goldsworthy",
+   "summary": "At the High Court in Glasgow, Lord Arthurson imposed a 20-year extended sentence on David Goldsworthy, after the offender pled guilty to multiple charges including rape and assault. He will spend 14 years in custody and a further 6 years under supervision in the community, and was given indefinite non-harassment orders for each of the complainers.",
+   "stage": "Sentenced",
+   "sentence": "Extended sentence of 20 years (14 years custody, 6 years extension)",
+   "verification_tier": "tier1_official",
+   "collected_by": "judiciary-scot-archive",
+   "sources": [
+    {
+     "title": "HMA v David Goldsworthy",
+     "publisher": "Judiciary of Scotland",
+     "url": "https://judiciary.scot/home/sentences-judgments/sentences-and-opinions/2026/12/14/hma-v-david-goldsworthy",
+     "published_date": "2026-12-14",
+     "tier": "tier1_official"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted"
+  },
+  {
+   "id": "2026-12-14-handsworth-man-jailed-for-strangling-woman-and-cal-68efa8",
+   "date": "2026-12-14",
+   "date_basis": "publication",
+   "reported_date": "2026-12-14",
+   "location": "Lichfield area (Stafford Crown Court)",
+   "region": "West Midlands",
+   "nation": "England",
+   "category": "domestic_abuse",
+   "tags": [
+    "domestic_abuse"
+   ],
+   "title": "Handsworth man jailed for strangling woman and calling her 144 times in a day",
+   "summary": "Mohammed Ali, 26, of Handsworth, who pushed and strangled a woman and then called, messaged and emailed her daily, including 144 calls in one day, was jailed for two years and six months at Stafford Crown Court on 10 December after admitting controlling or coercive behaviour and intentional strangulation.",
+   "stage": "Sentenced",
+   "sentence": "2 years 6 months",
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "birmingham-live-courts",
+   "sources": [
+    {
+     "title": "Abuser strangled woman and called her 144 times in a single day",
+     "publisher": "BirminghamLive (Reach)",
+     "url": "https://www.birminghammail.co.uk/news/midlands-news/handsworth-abuser-strangled-woman-called-35054483",
+     "published_date": "2026-12-14",
+     "tier": "tier2_newsroom"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://i2-prod.birminghammail.co.uk/article35054468.ece/ALTERNATES/s1200d/1_download.png",
+   "image_source": "https://www.birminghammail.co.uk/news/midlands-news/handsworth-abuser-strangled-woman-called-35054483",
+   "image_alt": "Handsworth man jailed for strangling woman and calling her 144 times in a day",
+   "image_publisher": "BirminghamLive (Reach)"
+  },
+  {
+   "id": "2026-12-14-granddaughter-given-hospital-order-for-manslaughte-b9a653",
+   "date": "2026-12-14",
+   "date_basis": "publication",
+   "reported_date": "2026-12-14",
+   "location": "Gatley, Cheadle (Manchester Crown Court)",
+   "region": "North West",
+   "nation": "England",
+   "category": "murder_homicide",
+   "tags": [
+    "murder_homicide"
+   ],
+   "title": "Granddaughter given hospital order for manslaughter of grandmother, 93, in Gatley",
+   "summary": "Amelia Ali, 40, of Hyde, who admitted the manslaughter of her 93-year-old grandmother Judy Zussman on the grounds of diminished responsibility, was given a hospital order with restrictions under the Mental Health Act at Manchester Crown Court; Mrs Zussman was found with unsurvivable injuries at her Altrincham Road home in April 2025.",
+   "stage": "Sentenced",
+   "sentence": "Hospital order (s37) with restriction order (s41)",
+   "verification_tier": "tier1_official",
+   "collected_by": "gmp-newsroom",
+   "sources": [
+    {
+     "title": "Woman sentenced to hospital order for manslaughter of grandmother in Gatley",
+     "publisher": "Greater Manchester Police",
+     "url": "https://www.gmp.police.uk/news/greater-manchester/news/news/2026/december/woman-sentenced-to-hospital-order-for-manslaughter-of-grandmother-in-gatley/",
+     "published_date": "2026-12-14",
+     "tier": "tier1_official"
+    },
+    {
+     "title": "Great-grandmother, 93, killed by her own granddaughter",
+     "publisher": "Manchester Evening News (Reach)",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/great-grandmother-93-found-dead-35055550",
+     "published_date": "2026-12-14",
+     "tier": "tier2_newsroom"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://i2-prod.manchestereveningnews.co.uk/article33229436.ece/ALTERNATES/s1200d/1_Judy-Zussman-death.jpg",
+   "image_source": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/great-grandmother-93-found-dead-35055550",
+   "image_alt": "Granddaughter given hospital order for manslaughter of grandmother, 93, in Gatley",
+   "image_publisher": "Manchester Evening News (Reach)",
+   "offence_period": "2025-04"
+  },
+  {
+   "id": "2026-12-14-four-nursery-staff-admit-offences-after-girl-2-die-ae5969",
+   "date": "2026-12-14",
+   "date_basis": "publication",
+   "reported_date": "2026-12-14",
+   "location": "Radlett, Hertfordshire (Stevenage Magistrates' Court)",
+   "region": "East of England",
+   "nation": "England",
+   "category": "other_serious",
+   "tags": [
+    "other_serious"
+   ],
+   "title": "Four nursery staff admit offences after girl, 2, died choking on lunch",
+   "summary": "Four staff members at Mini Learners Nursery in Radlett pleaded guilty to health and safety offences at Stevenage Magistrates' Court over the death of two-year-old Sadie Salt, who choked on her lunch at the nursery in November 2020; they were bailed ahead of sentencing in May.",
+   "stage": "Convicted",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "liverpool-echo-courts",
+   "sources": [
+    {
+     "title": "Parents' heartbreak as four nursery staff admit offences over daughter's death",
+     "publisher": "Liverpool Echo (Reach)",
+     "url": "https://www.liverpoolecho.co.uk/news/uk-world-news/nursery-staff-plead-guilty-after-35055802",
+     "published_date": "2026-12-14",
+     "tier": "tier2_newsroom"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://i2-prod.liverpoolecho.co.uk/article35055775.ece/ALTERNATES/s1200d/2_Charges-brought-in-case-of-girl-two-who-died-after-choking-on-sausage.jpg",
+   "image_source": "https://www.liverpoolecho.co.uk/news/uk-world-news/nursery-staff-plead-guilty-after-35055802",
+   "image_alt": "Four nursery staff admit offences after girl, 2, died choking on lunch",
+   "image_publisher": "Liverpool Echo (Reach)",
+   "offence_period": "2020-11"
+  },
+  {
+   "id": "2026-12-14-four-gang-members-convicted-over-channel-small-boa-dd382e",
+   "date": "2026-12-14",
+   "date_basis": "publication",
+   "reported_date": "2026-12-14",
+   "location": "Brighton Law Courts (crossings from France to Kent, 2017-2018)",
+   "region": "South East",
+   "nation": "England",
+   "category": "other_serious",
+   "tags": [
+    "other_serious"
+   ],
+   "title": "Four gang members convicted over Channel small-boat crossings",
+   "summary": "Four members of a gang that bought rigid-hull inflatable boats in the UK and took them to France to bring people across the Channel illegally on two occasions in 2017 and 2018 were found guilty of conspiracy to assist unlawful immigration at Brighton Law Courts on Monday 14 December, following a National Crime Agency investigation.",
+   "stage": "Convicted",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "nca-news",
+   "sources": [
+    {
+     "title": "Gang members convicted over Channel boat crossings",
+     "publisher": "National Crime Agency",
+     "url": "https://www.nationalcrimeagency.gov.uk/news/gang-members-convicted-over-channel-boat-crossings",
+     "published_date": "2026-12-14",
+     "tier": "tier1_official"
+    },
+    {
+     "title": "Four members of a gang who used small boats to bring people to the UK from France illegally have been convicted",
+     "publisher": "National Crime Agency (NCA) (@NCA_UK) on X",
+     "url": "https://x.com/NCA_UK/status/2132519143802810536",
+     "published_date": "2026-12-14"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "x",
+     "url": "https://x.com/NCA_UK/status/2132519143802810536",
+     "embed_url": null,
+     "title": "Video posted by National Crime Agency (NCA) (@NCA_UK) on X, 2026-12-14",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video (X API v2 media.type=video; syndication tweet-result mediaDetails type=video)",
+     "provider": "x",
+     "duration_s": 33,
+     "poster": "media/posters/3fde90f7a900a479.webp",
+     "poster_w": 640,
+     "poster_h": 360
+    }
+   ],
+   "stage_tag": "Convicted",
+   "image_url": "https://www.nationalcrimeagency.gov.uk/images/December_2026/OIC%20Web%20size%20.png#joomlaImage://local-images/December_2026/OIC Web size .png?width=380&height=225",
+   "image_source": "https://www.nationalcrimeagency.gov.uk/news/gang-members-convicted-over-channel-boat-crossings",
+   "image_alt": "Four gang members convicted over Channel small-boat crossings",
+   "image_publisher": "National Crime Agency",
+   "has_embed": true
+  },
+  {
+   "id": "2026-12-14-former-taxi-driver-jailed-for-sexually-assaulting-c50de3",
+   "date": "2026-12-14",
+   "date_basis": "sentencing",
+   "reported_date": "2026-12-14",
+   "location": "West End, Glasgow (sentenced at the High Court in Edinburgh)",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences"
+   ],
+   "title": "Former taxi driver jailed for sexually assaulting injured woman, 77, in her Glasgow home",
+   "summary": "Robert Johnston, 63, who helped a 77-year-old woman home after she fell outside her close and returned minutes later to force his way in and sexually assault her, was jailed for five years and six months at the High Court in Edinburgh on Monday 14 December.",
+   "stage": "Sentenced",
+   "sentence": "5 years 6 months",
+   "verification_tier": "tier1_official",
+   "collected_by": "police-scotland-newsroom",
+   "sources": [
+    {
+     "title": "Man jailed for sexual assault on woman in Glasgow",
+     "publisher": "Police Scotland",
+     "url": "https://www.scotland.police.uk/what-s-happening/news/2026/december/man-jailed-for-sexual-assault-on-woman-in-glasgow/",
+     "published_date": "2026-12-14",
+     "tier": "tier1_official"
+    },
+    {
+     "title": "Man sexually assaulted injured woman, 77, after helping her home",
+     "publisher": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cmwy0zkddpgpo",
+     "published_date": "2026-12-14",
+     "tier": "tier2_newsroom"
+    },
+    {
+     "title": "Man jailed for 'traumatic' sex assault of stranger in Glasgow",
+     "publisher": "Daily Record (Reach)",
+     "url": "https://www.dailyrecord.co.uk/news/scottish-news/man-jailed-traumatic-sex-assault-37976546",
+     "published_date": "2026-12-14",
+     "tier": "tier2_newsroom"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8799/live/c07da000-f7d1-11f1-b95c-91d88a434df7.jpg",
+   "image_source": "https://www.bbc.co.uk/news/articles/cmwy0zkddpgpo",
+   "image_alt": "Former taxi driver jailed for sexually assaulting injured woman, 77, in her Glasgow home",
+   "image_publisher": "BBC News"
+  },
+  {
+   "id": "2026-12-14-former-lifeboatman-jailed-for-sexually-assaulting-2bd8dc",
+   "date": "2026-12-14",
+   "date_basis": "publication",
+   "reported_date": "2026-12-14",
+   "location": "St Ives, Cornwall",
+   "region": "South West",
+   "nation": "England",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences"
+   ],
+   "title": "Former lifeboatman jailed for sexually assaulting sleeping woman in her home",
+   "summary": "Mason McClary, a former RNLI lifeboatman, who walked into a woman's home in St Ives through an unlocked door after drinking and sexually assaulted her as she slept while her daughter slept in the next room, was sentenced to four and a half years in prison.",
+   "stage": "Sentenced",
+   "sentence": "4 years 6 months",
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "cornwalllive-courts",
+   "sources": [
+    {
+     "title": "Former lifeboat man sexually assaulted woman while she slept in her home",
+     "publisher": "CornwallLive (Reach)",
+     "url": "https://www.cornwalllive.com/news/cornwall-news/former-lifeboat-man-snuck-womans-11278837",
+     "published_date": "2026-12-14",
+     "tier": "tier2_newsroom"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://i2-prod.cornwalllive.com/article11279880.ece/ALTERNATES/s1200d/0_074926-McClary-Mason-150101.jpg",
+   "image_source": "https://www.cornwalllive.com/news/cornwall-news/former-lifeboat-man-snuck-womans-11278837",
+   "image_alt": "Former lifeboatman jailed for sexually assaulting sleeping woman in her home",
+   "image_publisher": "CornwallLive (Reach)"
+  },
+  {
+   "id": "2026-12-14-five-charged-with-more-than-20-offences-after-shop-a7c5c5",
+   "date": "2026-12-14",
+   "date_basis": "publication",
+   "reported_date": "2026-12-14",
+   "location": "East Cleveland",
+   "region": "North East",
+   "nation": "England",
+   "category": "theft",
+   "tags": [
+    "theft"
+   ],
+   "title": "Five charged with more than 20 offences after shoplifting raids in East Cleveland",
+   "summary": "Four men aged 22 to 41 and a 35-year-old woman were arrested in early-morning raids on Saturday 12 December targeting suspected prolific shoplifters in East Cleveland, and charged with more than 20 offences.",
+   "stage": "Charged",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "northern-echo-crime",
+   "sources": [
+    {
+     "title": "Five arrested and more than 20 charges after homes raided in shoplifting crackdown",
+     "publisher": "The Northern Echo (Newsquest)",
+     "url": "https://www.thenorthernecho.co.uk/news/26817227.five-arrested-east-cleveland-shoplifting-crackdown",
+     "published_date": "2026-12-14",
+     "tier": "tier2_newsroom"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Charged",
+   "image_url": "https://www.thenorthernecho.co.uk/resources/images/21844181.jpg?type=og-image",
+   "image_source": "https://www.thenorthernecho.co.uk/news/26817227.five-arrested-east-cleveland-shoplifting-crackdown",
+   "image_alt": "Five charged with more than 20 offences after shoplifting raids in East Cleveland",
+   "image_publisher": "The Northern Echo (Newsquest)"
+  },
+  {
+   "id": "2026-12-14-e-fit-released-after-three-linked-sexual-assaults-589446",
+   "date": "2026-12-14",
+   "date_basis": "publication",
+   "reported_date": "2026-12-14",
+   "location": "Abbey Wood, south-east London",
+   "region": "London",
+   "nation": "England",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences"
+   ],
+   "title": "E-fit released after three linked sexual assaults on women in Abbey Wood",
+   "summary": "Police released an e-fit of a man they want to speak to over three linked incidents in Abbey Wood in which women were followed or approached and sexually assaulted, two on the night of Friday 19 June in Blithdale Road and Smithies Road and one on Sunday 18 October in Myra Street.",
+   "stage": "Reported",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "met-newsroom",
+   "sources": [
+    {
+     "title": "E-fit released following Abbey Wood sexual assaults",
+     "publisher": "Metropolitan Police",
+     "url": "https://news.met.police.uk/news/e-fit-released-following-abbey-wood-sexual-assaults-516118",
+     "published_date": "2026-12-14",
+     "tier": "tier1_official"
+    },
+    {
+     "title": "Police release e-fit after series of sexual assaults in Abbey Wood",
+     "publisher": "Evening Standard",
+     "url": "https://www.standard.co.uk/news/crime/met-police-e-fit-sexual-assault-abbey-wood-b1309034.html",
+     "published_date": "2026-12-14",
+     "tier": "tier2_newsroom"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Appeal",
+   "image_url": "https://mnd-assets.mynewsdesk.com/image/upload/b_auto,c_pad,f_jpeg,h_630,q_auto:good,w_1200/urxvmv2dnzq6ms9fk9gy90",
+   "image_source": "https://news.met.police.uk/news/e-fit-released-following-abbey-wood-sexual-assaults-516118",
+   "image_alt": "E-fit released after three linked sexual assaults on women in Abbey Wood",
+   "image_publisher": "Metropolitan Police"
+  },
+  {
+   "id": "2026-12-14-drug-gang-boss-ordered-to-pay-back-350-000-dfedc2",
+   "date": "2026-12-14",
+   "date_basis": "publication",
+   "reported_date": "2026-12-14",
+   "location": "Swansea Crown Court",
+   "region": "Wales",
+   "nation": "Wales",
+   "category": "firearms_drugs",
+   "tags": [
+    "firearms_drugs"
+   ],
+   "title": "Drug gang boss ordered to pay back £350,000",
+   "summary": "Aaron Richards, also known as Lucas Bale, who was jailed for 53 months last year as head of an organised crime group dealing cocaine and cannabis, was ordered to pay back £350,000 at a proceeds of crime hearing at Swansea Crown Court.",
+   "stage": "Sentenced",
+   "sentence": "Confiscation order £350,000",
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "walesonline-courts",
+   "sources": [
+    {
+     "title": "Cocky criminal who boasted he earns more than police ordered to pay £350,000",
+     "publisher": "WalesOnline (Reach)",
+     "url": "https://www.walesonline.co.uk/news/wales-news/cocky-criminal-who-boasted-earns-35054182",
+     "published_date": "2026-12-14",
+     "tier": "tier2_newsroom"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://i2-prod.walesonline.co.uk/article35054509.ece/ALTERNATES/s1200d/1_SWEP_JE_CannabisAaronRichardsJPG.jpg",
+   "image_source": "https://www.walesonline.co.uk/news/wales-news/cocky-criminal-who-boasted-earns-35054182",
+   "image_alt": "Drug gang boss ordered to pay back £350,000",
+   "image_publisher": "WalesOnline (Reach)"
+  },
+  {
    "id": "2026-12-14-county-durham-thug-ploughed-his-4x4-car-into-three-652338",
    "date": "2026-12-14",
    "date_basis": "publication",
@@ -246,6 +2389,128 @@
    "image_source": "https://www.thenorthernecho.co.uk/news/26810852.wingate-punter-ploughed-three-people-row-boozer/?ref=rss",
    "image_alt": "County Durham thug ploughed his 4x4 car into three people after row in pub",
    "image_publisher": "The Northern Echo (Newsquest)"
+  },
+  {
+   "id": "2026-12-14-cctv-appeal-after-man-in-his-sixties-seriously-inj-2d147d",
+   "date": "2026-12-14",
+   "date_basis": "publication",
+   "reported_date": "2026-12-14",
+   "location": "King Street, Bath",
+   "region": "South West",
+   "nation": "England",
+   "category": "violent_assault",
+   "tags": [
+    "violent_assault"
+   ],
+   "title": "CCTV appeal after man in his sixties seriously injured in Bath assault",
+   "summary": "Police released images of two people they want to speak to after two unknown offenders assaulted a man in his sixties in King Street, Bath, at around 10.15pm on Wednesday 3 June, inflicting grievous bodily harm.",
+   "stage": "Reported",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "avon-somerset-police",
+   "sources": [
+    {
+     "title": "CCTV appeal following assault in Bath",
+     "publisher": "Avon and Somerset Police",
+     "url": "https://www.avonandsomerset.police.uk/news/2026/12/cctv-appeal-following-assault-in-bath/",
+     "published_date": "2026-12-14",
+     "tier": "tier1_official"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Appeal",
+   "image_url": "https://media.aspolice.net/uploads/production/20261214102627/Bath-CCTV-5226153331-wordpress.png",
+   "image_source": "https://www.avonandsomerset.police.uk/news/2026/12/cctv-appeal-following-assault-in-bath/",
+   "image_alt": "CCTV appeal after man in his sixties seriously injured in Bath assault",
+   "image_publisher": "Avon and Somerset Police"
+  },
+  {
+   "id": "2026-12-14-car-drives-into-building-on-dewsbury-road-beeston-8d7b6e",
+   "date": "2026-12-14",
+   "date_basis": "post date",
+   "reported_date": "2026-12-14",
+   "location": "Dewsbury Road, Beeston, Leeds",
+   "region": "Yorkshire and the Humber",
+   "nation": "England",
+   "category": "road_safety",
+   "tags": [
+    "road_safety"
+   ],
+   "title": "Car drives into building on Dewsbury Road, Beeston",
+   "summary": "YappAppLtd video shows firefighters, police and ambulance crews at the scene on Dewsbury Road in Beeston, Leeds, near The Spinning Wheel, after a car drove into a building on Monday 14 December. Source: X post by @YappAppLtd; social video.",
+   "stage": "Reported",
+   "sentence": null,
+   "verification_tier": "tier3_video_evidence",
+   "collected_by": "x-video-search",
+   "sources": [
+    {
+     "title": "Car drives into building on Dewsbury Road, Beeston",
+     "publisher": "Yapp (@YappAppLtd) on X",
+     "url": "https://x.com/YappAppLtd/status/2132573636435337407",
+     "published_date": "2026-12-14"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "x",
+     "url": "https://x.com/YappAppLtd/status/2132573636435337407",
+     "embed_url": null,
+     "title": "Video posted by Yapp (@YappAppLtd) on X, 2026-12-14",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video (X API v2 media.type=video; syndication tweet-result mediaDetails type=video)",
+     "provider": "x",
+     "duration_s": 3,
+     "poster": "media/posters/ee6a24b2769388bb.webp",
+     "poster_w": 640,
+     "poster_h": 360
+    }
+   ],
+   "stage_tag": "Fresh",
+   "prosecution_status": "no_prosecution_known_at_post_date",
+   "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/2132573502888628224/pu/img/LZKhXi5H-1PeZkME.jpg",
+   "image_source": "https://x.com/YappAppLtd/status/2132573636435337407",
+   "image_alt": "Car drives into building on Dewsbury Road, Beeston",
+   "image_publisher": "Yapp (@YappAppLtd) on X",
+   "has_embed": true,
+   "posted_at": "2026-12-14T20:29:10.000Z",
+   "x_post_id": "2132573636435337407",
+   "x_author_followers": 30954,
+   "videos_only": true
+  },
+  {
+   "id": "2026-12-14-burglar-jailed-for-stealing-sentimental-watch-from-a91d77",
+   "date": "2026-12-14",
+   "date_basis": "publication",
+   "reported_date": "2026-12-14",
+   "location": "Heber Street, Redfield, Bristol",
+   "region": "South West",
+   "nation": "England",
+   "category": "theft",
+   "tags": [
+    "theft"
+   ],
+   "title": "Burglar jailed for stealing sentimental watch from ill 80-year-old's home",
+   "summary": "Barrington Powell, 52, who broke into the Redfield home of an 80-year-old woman who had moved into a nursing home after hospital treatment and stole a watch of great sentimental value on 25 August, was sentenced to three years at Bristol Crown Court on 10 December.",
+   "stage": "Sentenced",
+   "sentence": "3 years",
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "bristol-post-courts",
+   "sources": [
+    {
+     "title": "Cruel burglar ransacked pensioner's home and stole precious item",
+     "publisher": "Bristol Post (Reach)",
+     "url": "https://www.bristolpost.co.uk/news/bristol-news/cruel-burglar-ransacked-bristol-pensioners-11276324",
+     "published_date": "2026-12-14",
+     "tier": "tier2_newsroom"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://i2-prod.bristolpost.co.uk/article11276339.ece/ALTERNATES/s1200d/0_AMR_111226_BarringtonPowell.jpg",
+   "image_source": "https://www.bristolpost.co.uk/news/bristol-news/cruel-burglar-ransacked-bristol-pensioners-11276324",
+   "image_alt": "Burglar jailed for stealing sentimental watch from ill 80-year-old's home",
+   "image_publisher": "Bristol Post (Reach)"
   },
   {
    "id": "2026-12-14-boy-attacked-man-in-street-leaving-him-with-broken-6518e1",
@@ -312,6 +2577,104 @@
    "image_source": "https://www.lancashiretelegraph.co.uk/news/26808578.blackburn-man-admits-making-26-indecent-images-children/?ref=rss",
    "image_alt": "Blackburn paedophile admits making 26 indecent images of children",
    "image_publisher": "Lancashire Telegraph (Newsquest)"
+  },
+  {
+   "id": "2026-12-14-banbury-man-found-guilty-of-sexual-activity-with-a-b5a08d",
+   "date": "2026-12-14",
+   "date_basis": "publication",
+   "reported_date": "2026-12-14",
+   "location": "Banbury (Oxford Crown Court)",
+   "region": "South East",
+   "nation": "England",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences"
+   ],
+   "title": "Banbury man found guilty of sexual activity with a teenage girl",
+   "summary": "Adam Garrett, 27, of Causeway, Banbury, was found guilty at Oxford Crown Court on 10 December of six offences of sexual activity with a child and was remanded in custody to be sentenced on 1 February.",
+   "stage": "Convicted",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "oxford-mail-crime",
+   "sources": [
+    {
+     "title": "Man in his 20s guilty of sexual offences against teenage girl",
+     "publisher": "Oxford Mail (Newsquest)",
+     "url": "https://www.oxfordmail.co.uk/news/26811785.banbury---man-20s-guilty-sexual-offences-teen-girl",
+     "published_date": "2026-12-14",
+     "tier": "tier2_newsroom"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://www.oxfordmail.co.uk/resources/images/20881261.jpg?type=og-image",
+   "image_source": "https://www.oxfordmail.co.uk/news/26811785.banbury---man-20s-guilty-sexual-offences-teen-girl",
+   "image_alt": "Banbury man found guilty of sexual activity with a teenage girl",
+   "image_publisher": "Oxford Mail (Newsquest)"
+  },
+  {
+   "id": "2026-12-14-appeal-after-teenage-boy-injured-in-alleged-assaul-123722",
+   "date": "2026-12-14",
+   "date_basis": "publication",
+   "reported_date": "2026-12-14",
+   "location": "Hawthorn Terrace, New Earswick, York",
+   "region": "Yorkshire and the Humber",
+   "nation": "England",
+   "category": "violent_assault",
+   "tags": [
+    "violent_assault"
+   ],
+   "title": "Appeal after teenage boy injured in alleged assault by man and woman in York",
+   "summary": "North Yorkshire Police appealed for information after a teenage boy suffered facial injuries in an alleged assault by a man and a woman, believed to have been driving a white van, off Hawthorn Terrace in New Earswick between 8.50pm and 9.05pm on 27 November.",
+   "stage": "Reported",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "york-press-crime",
+   "sources": [
+    {
+     "title": "Teenager suffers injuries after alleged assault involving man and woman in York",
+     "publisher": "The Press, York (Newsquest)",
+     "url": "https://www.yorkpress.co.uk/news/26817580.teenage-boy-injured-alleged-assault-new-earswick-york",
+     "published_date": "2026-12-14",
+     "tier": "tier2_newsroom"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Appeal",
+   "image_url": "https://www.yorkpress.co.uk/resources/images/21820707.jpg?type=og-image",
+   "image_source": "https://www.yorkpress.co.uk/news/26817580.teenage-boy-injured-alleged-assault-new-earswick-york",
+   "image_alt": "Appeal after teenage boy injured in alleged assault by man and woman in York",
+   "image_publisher": "The Press, York (Newsquest)"
+  },
+  {
+   "id": "2026-12-14-appeal-after-deliberate-fire-at-derelict-building-191c5f",
+   "date": "2026-12-14",
+   "date_basis": "publication",
+   "reported_date": "2026-12-14",
+   "location": "Albert Road, Southport",
+   "region": "North West",
+   "nation": "England",
+   "category": "other_serious",
+   "tags": [
+    "other_serious"
+   ],
+   "title": "Appeal after deliberate fire at derelict building in Southport",
+   "summary": "Detectives are appealing for information after a fire found to have been started deliberately damaged a derelict building on Albert Road, Southport, at around 12.20pm on Sunday 13 December; nobody was injured.",
+   "stage": "Reported",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "merseyside-police-newsroom",
+   "sources": [
+    {
+     "title": "Detective appeal following arson in Southport",
+     "publisher": "Merseyside Police",
+     "url": "https://www.merseyside.police.uk/news/merseyside/news/2026/december/detective-appeal-following-arson-in-southport/",
+     "published_date": "2026-12-14",
+     "tier": "tier1_official"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Appeal"
   },
   {
    "id": "2026-12-14-accrington-thug-jailed-after-three-hour-attack-lef-bbd58b",
@@ -446,6 +2809,60 @@
    "image_publisher": "Manchester Evening News (Reach)"
   },
   {
+   "id": "2026-12-13-stinger-deployed-on-batley-street-after-car-fails-3a24f1",
+   "date": "2026-12-13",
+   "date_basis": "post date",
+   "reported_date": "2026-12-13",
+   "location": "Fountains Avenue, Batley",
+   "region": "Yorkshire and the Humber",
+   "nation": "England",
+   "category": "road_safety",
+   "tags": [
+    "road_safety"
+   ],
+   "title": "Stinger deployed on Batley street after car fails to stop for police",
+   "summary": "YappAppLtd video, captioned as showing a vehicle that failed to stop for police in the Dewsbury area on Sunday 13 December; officers used a stinger on Fountains Avenue in Batley with a police helicopter overhead, and one person who ran was detained after a foot chase. Source: X post by @YappAppLtd; social video.",
+   "stage": "Arrested",
+   "sentence": null,
+   "verification_tier": "tier3_video_evidence",
+   "collected_by": "x-video-search",
+   "sources": [
+    {
+     "title": "Stinger deployed on Batley street after car fails to stop for police",
+     "publisher": "Yapp (@YappAppLtd) on X",
+     "url": "https://x.com/YappAppLtd/status/2132092960221094024",
+     "published_date": "2026-12-13"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "x",
+     "url": "https://x.com/YappAppLtd/status/2132092960221094024",
+     "embed_url": null,
+     "title": "Video posted by Yapp (@YappAppLtd) on X, 2026-12-13",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video (X API v2 media.type=video; syndication tweet-result mediaDetails type=video)",
+     "provider": "x",
+     "duration_s": 12,
+     "poster": "media/posters/7c31dfdac2007c43.webp",
+     "poster_w": 640,
+     "poster_h": 360
+    }
+   ],
+   "stage_tag": "Fresh",
+   "prosecution_status": "no_prosecution_known_at_post_date",
+   "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/2132092822752727041/pu/img/yLQ7yNvqv4jDKQQW.jpg",
+   "image_source": "https://x.com/YappAppLtd/status/2132092960221094024",
+   "image_alt": "Stinger deployed on Batley street after car fails to stop for police",
+   "image_publisher": "Yapp (@YappAppLtd) on X",
+   "has_embed": true,
+   "posted_at": "2026-12-13T12:39:08.000Z",
+   "x_post_id": "2132092960221094024",
+   "x_author_followers": 30954,
+   "videos_only": true
+  },
+  {
    "id": "2026-12-13-spennymoor-mum-fears-man-could-have-killed-son-in-011f53",
    "date": "2026-12-13",
    "date_basis": "publication",
@@ -477,6 +2894,74 @@
    "image_source": "https://www.thenorthernecho.co.uk/news/26796240.spennymoor-mum-says-son-could-killed/?ref=rss",
    "image_alt": "Spennymoor mum fears man ‘could have killed’ son in brutal attack over football",
    "image_publisher": "The Northern Echo (Newsquest)"
+  },
+  {
+   "id": "2026-12-13-son-accused-of-defrauding-elderly-mother-of-80-000-d265c7",
+   "date": "2026-12-13",
+   "date_basis": "publication",
+   "reported_date": "2026-12-13",
+   "location": "Gateshead (Newcastle Magistrates' Court)",
+   "region": "North East",
+   "nation": "England",
+   "category": "other_serious",
+   "tags": [
+    "other_serious"
+   ],
+   "title": "Son accused of defrauding elderly mother of £80,000 while neglecting her",
+   "summary": "Stephen Hooker, 60, of Gateshead, appeared at Newcastle Magistrates' Court charged with fraud by abuse of position and wilful neglect of a person without capacity, accused of taking £80,710 from his mother and severely neglecting her while acting as her sole carer; he did not enter pleas.",
+   "stage": "Charged",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "chroniclelive-courts",
+   "sources": [
+    {
+     "title": "Son allegedly defrauded elderly mum out of £80k whilst subjecting her to neglect",
+     "publisher": "ChronicleLive (Reach)",
+     "url": "https://www.chroniclelive.co.uk/news/north-east-news/son-allegedly-defrauded-elderly-mum-35025506",
+     "published_date": "2026-12-13",
+     "tier": "tier2_newsroom"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Charged",
+   "image_url": "https://i2-prod.chroniclelive.co.uk/article23973480.ece/ALTERNATES/s1200d/1_Newcastle-Crown.jpg",
+   "image_source": "https://www.chroniclelive.co.uk/news/north-east-news/son-allegedly-defrauded-elderly-mum-35025506",
+   "image_alt": "Son accused of defrauding elderly mother of £80,000 while neglecting her",
+   "image_publisher": "ChronicleLive (Reach)"
+  },
+  {
+   "id": "2026-12-13-pub-boss-who-used-six-false-identities-to-dodge-2-022e34",
+   "date": "2026-12-13",
+   "date_basis": "publication",
+   "reported_date": "2026-12-13",
+   "location": "Birmingham Crown Court (pubs across Birmingham and Wolverhampton)",
+   "region": "West Midlands",
+   "nation": "England",
+   "category": "other_serious",
+   "tags": [
+    "other_serious"
+   ],
+   "title": "Pub boss who used six false identities to dodge £2.5m debts jailed",
+   "summary": "Terence Kelly, who ran nearly 50 pubs and created six fake identities to avoid paying about £2.5m in debts to HMRC, councils, utility companies and breweries, was jailed for 10 years and nine months at Birmingham Crown Court on 11 December and banned as a company director for 15 years, after pleading guilty to fraudulent trading, perverting the course of justice and acting as a director while bankrupt.",
+   "stage": "Sentenced",
+   "sentence": "10 years 9 months; 15-year director ban",
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "birmingham-live-courts",
+   "sources": [
+    {
+     "title": "6 false identities that pub boss used to fleece £2.5m - and went to court under",
+     "publisher": "BirminghamLive (Reach)",
+     "url": "https://www.birminghammail.co.uk/news/midlands-news/6-false-identities-birmingham-pub-35048770",
+     "published_date": "2026-12-13",
+     "tier": "tier2_newsroom"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://i2-prod.birminghammail.co.uk/article35046221.ece/ALTERNATES/s1200d/0_terrence-kelly.jpg",
+   "image_source": "https://www.birminghammail.co.uk/news/midlands-news/6-false-identities-birmingham-pub-35048770",
+   "image_alt": "Pub boss who used six false identities to dodge £2.5m debts jailed",
+   "image_publisher": "BirminghamLive (Reach)"
   },
   {
    "id": "2026-12-13-prolific-burglar-jailed-after-met-solves-crime-spr-994ade",
@@ -913,6 +3398,40 @@
    "image_alt": "East London stabbing sees boy, 17, rushed to hospital",
    "image_publisher": "MyLondon (Reach)",
    "has_embed": true
+  },
+  {
+   "id": "2026-12-13-driver-used-stolen-licence-to-pin-four-speeding-of-2d0d24",
+   "date": "2026-12-13",
+   "date_basis": "publication",
+   "reported_date": "2026-12-13",
+   "location": "Cornwall",
+   "region": "South West",
+   "nation": "England",
+   "category": "other_serious",
+   "tags": [
+    "other_serious"
+   ],
+   "title": "Driver used stolen licence to pin four speeding offences on another man",
+   "summary": "Jorge Batista Simoes, 46, who admitted perverting the course of justice by falsely nominating another man, whose driving licence had been stolen at Bodmin skatepark, as the driver for four speeding offences in 2024, was given 15 months suspended for two years.",
+   "stage": "Sentenced",
+   "sentence": "15 months suspended for 2 years",
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "cornwalllive-courts",
+   "sources": [
+    {
+     "title": "Victim of identity theft had to do own detective work",
+     "publisher": "CornwallLive (Reach)",
+     "url": "https://www.cornwalllive.com/news/cornwall-news/driver-stole-mans-identity-avoid-11274691",
+     "published_date": "2026-12-13",
+     "tier": "tier2_newsroom"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://i2-prod.cornwalllive.com/article11240861.ece/ALTERNATES/s1200d/1_GettyImages-1178111240.jpg",
+   "image_source": "https://www.cornwalllive.com/news/cornwall-news/driver-stole-mans-identity-avoid-11274691",
+   "image_alt": "Driver used stolen licence to pin four speeding offences on another man",
+   "image_publisher": "CornwallLive (Reach)"
   },
   {
    "id": "2026-12-13-driver-unaware-viable-device-attached-to-van-winds-1495f3",
@@ -1474,6 +3993,66 @@
    "image_publisher": "BirminghamLive (Reach)"
   },
   {
+   "id": "2026-12-12-three-seriously-injured-in-tractor-car-and-van-cra-f67766",
+   "date": "2026-12-12",
+   "date_basis": "incident (publication date not shown on page)",
+   "reported_date": "2026-12-12",
+   "location": "A90 at Drumlithie junction, Aberdeenshire",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "road_safety",
+   "tags": [
+    "road_safety"
+   ],
+   "title": "Three seriously injured in tractor, car and van crash on A90",
+   "summary": "A tractor, a car and a van collided on the A90 at the Drumlithie junction at around 4.35pm on Saturday 12 December; the car driver and passenger, both 31, and the 56-year-old van driver were taken to Aberdeen Royal Infirmary with serious injuries.",
+   "stage": "Reported",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "police-scotland-newsroom",
+   "sources": [
+    {
+     "title": "Appeal following three-vehicle crash on the A90",
+     "publisher": "Police Scotland",
+     "url": "https://www.scotland.police.uk/what-s-happening/news/2026/december/appeal-following-three-vehicle-crash-on-the-a90/",
+     "published_date": "2026-12-12",
+     "tier": "tier1_official"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Appeal"
+  },
+  {
+   "id": "2026-12-12-teenage-girl-sexually-assaulted-by-man-on-bike-in-e90558",
+   "date": "2026-12-12",
+   "date_basis": "incident (publication date not shown on page)",
+   "reported_date": "2026-12-12",
+   "location": "Gilmour Street, Paisley",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "sexual_offences",
+   "tags": [
+    "sexual_offences"
+   ],
+   "title": "Teenage girl sexually assaulted by man on bike in Paisley lane",
+   "summary": "A 17-year-old girl walking in a lane off Gilmour Street, Paisley, at around 1.40am on Saturday 12 December was approached by a man on a pedal bike who sexually assaulted her by touching her inappropriately and exposed himself; detectives are appealing for information.",
+   "stage": "Reported",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "police-scotland-newsroom",
+   "sources": [
+    {
+     "title": "Enquiries are ongoing following a sexual assault in Paisley",
+     "publisher": "Police Scotland",
+     "url": "https://www.scotland.police.uk/what-s-happening/news/2026/december/enquiries-are-ongoing-following-a-sexual-assault-in-paisley/",
+     "published_date": "2026-12-12",
+     "tier": "tier1_official"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Appeal"
+  },
+  {
    "id": "2026-12-12-shoplifter-in-peckham-today-4c0750",
    "date": "2026-12-12",
    "date_basis": "post date",
@@ -1525,6 +4104,60 @@
    "posted_at": "2026-12-12T20:13:54.000Z",
    "x_post_id": "2131845015014109656",
    "x_author_followers": 435816,
+   "videos_only": true
+  },
+  {
+   "id": "2026-12-12-serious-collision-at-lawnswood-roundabout-leeds-c8d233",
+   "date": "2026-12-12",
+   "date_basis": "post date",
+   "reported_date": "2026-12-12",
+   "location": "Lawnswood roundabout (Ring Road / Otley Road), Leeds",
+   "region": "Yorkshire and the Humber",
+   "nation": "England",
+   "category": "road_safety",
+   "tags": [
+    "road_safety"
+   ],
+   "title": "Serious collision at Lawnswood roundabout, Leeds",
+   "summary": "YappAppLtd video, posted on Saturday 12 December, shows police, firefighters and ambulances at a serious collision at the Lawnswood roundabout, the junction of the Ring Road and Otley Road in north Leeds. Source: X post by @YappAppLtd; social video.",
+   "stage": "Reported",
+   "sentence": null,
+   "verification_tier": "tier3_video_evidence",
+   "collected_by": "x-video-search",
+   "sources": [
+    {
+     "title": "Serious collision at Lawnswood roundabout, Leeds",
+     "publisher": "Yapp (@YappAppLtd) on X",
+     "url": "https://x.com/YappAppLtd/status/2131724282392653857",
+     "published_date": "2026-12-12"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "x",
+     "url": "https://x.com/YappAppLtd/status/2131724282392653857",
+     "embed_url": null,
+     "title": "Video posted by Yapp (@YappAppLtd) on X, 2026-12-12",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video (X API v2 media.type=video; syndication tweet-result mediaDetails type=video)",
+     "provider": "x",
+     "duration_s": 11,
+     "poster": "media/posters/851de20993340b21.webp",
+     "poster_w": 640,
+     "poster_h": 360
+    }
+   ],
+   "stage_tag": "Fresh",
+   "prosecution_status": "no_prosecution_known_at_post_date",
+   "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/2131724143842246656/pu/img/CNYJl9ontdeoH5Xg.jpg",
+   "image_source": "https://x.com/YappAppLtd/status/2131724282392653857",
+   "image_alt": "Serious collision at Lawnswood roundabout, Leeds",
+   "image_publisher": "Yapp (@YappAppLtd) on X",
+   "has_embed": true,
+   "posted_at": "2026-12-12T12:14:09.000Z",
+   "x_post_id": "2131724282392653857",
+   "x_author_followers": 30954,
    "videos_only": true
   },
   {
@@ -1625,6 +4258,40 @@
    "image_source": "https://www.chroniclelive.co.uk/news/north-east-news/byker-paedophile-found-out-after-35039651",
    "image_alt": "Paedophile found out after email address linked to indecent photos of children",
    "image_publisher": "ChronicleLive (Reach)"
+  },
+  {
+   "id": "2026-12-12-man-who-smuggled-drugs-into-hmp-liverpool-after-th-b3df4e",
+   "date": "2026-12-12",
+   "date_basis": "publication",
+   "reported_date": "2026-12-12",
+   "location": "HMP Liverpool",
+   "region": "North West",
+   "nation": "England",
+   "category": "firearms_drugs",
+   "tags": [
+    "firearms_drugs"
+   ],
+   "title": "Man who smuggled drugs into HMP Liverpool after threats to brother given suspended sentence",
+   "summary": "Steven Harrison, 57, who smuggled crack cocaine and cannabis into HMP Liverpool after criminals put pressure on his younger brother, was sentenced to 20 months in prison suspended for 18 months.",
+   "stage": "Sentenced",
+   "sentence": "20 months suspended for 18 months",
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "liverpool-echo-courts",
+   "sources": [
+    {
+     "title": "Man smuggled drugs into Walton after 'murderers' threatened brother",
+     "publisher": "Liverpool Echo (Reach)",
+     "url": "https://www.liverpoolecho.co.uk/news/liverpool-news/exploited-man-smuggled-drugs-hmp-35043188",
+     "published_date": "2026-12-12",
+     "tier": "tier2_newsroom"
+    }
+   ],
+   "videos": [],
+   "stage_tag": "Convicted",
+   "image_url": "https://i2-prod.liverpoolecho.co.uk/article35043352.ece/ALTERNATES/s1200d/0_steve-harrison.jpg",
+   "image_source": "https://www.liverpoolecho.co.uk/news/liverpool-news/exploited-man-smuggled-drugs-hmp-35043188",
+   "image_alt": "Man who smuggled drugs into HMP Liverpool after threats to brother given suspended sentence",
+   "image_publisher": "Liverpool Echo (Reach)"
   },
   {
    "id": "2026-12-12-man-who-left-partner-with-black-eye-and-burst-lip-526453",
@@ -1778,6 +4445,60 @@
    "image_source": "https://www.nottinghampost.com/news/nottingham-news/mans-skull-fractured-after-hit-11277312",
    "image_alt": "Man's skull fractured by baseball bat as brawl breaks out at retail park",
    "image_publisher": "Nottingham Post (Reach)"
+  },
+  {
+   "id": "2026-12-12-man-fighting-for-his-life-after-car-hits-wall-on-h-900f35",
+   "date": "2026-12-12",
+   "date_basis": "post date",
+   "reported_date": "2026-12-12",
+   "location": "Hall Lane, Bradford",
+   "region": "Yorkshire and the Humber",
+   "nation": "England",
+   "category": "road_safety",
+   "tags": [
+    "road_safety"
+   ],
+   "title": "Man fighting for his life after car hits wall on Hall Lane, Bradford",
+   "summary": "YappAppLtd video and post report that police were called at 6.03am on Saturday 12 December after a car crashed into a wall on Hall Lane in Bradford; two men from the car were taken to hospital and one was described as fighting for his life. Source: X post by @YappAppLtd; social video.",
+   "stage": "Reported",
+   "sentence": null,
+   "verification_tier": "tier3_video_evidence",
+   "collected_by": "x-video-search",
+   "sources": [
+    {
+     "title": "Man fighting for his life after car hits wall on Hall Lane, Bradford",
+     "publisher": "Yapp (@YappAppLtd) on X",
+     "url": "https://x.com/YappAppLtd/status/2131871499250204813",
+     "published_date": "2026-12-12"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "x",
+     "url": "https://x.com/YappAppLtd/status/2131871499250204813",
+     "embed_url": null,
+     "title": "Video posted by Yapp (@YappAppLtd) on X, 2026-12-12",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video (X API v2 media.type=video; syndication tweet-result mediaDetails type=video)",
+     "provider": "x",
+     "duration_s": 12,
+     "poster": "media/posters/e17f767462f67aef.webp",
+     "poster_w": 640,
+     "poster_h": 360
+    }
+   ],
+   "stage_tag": "Fresh",
+   "prosecution_status": "no_prosecution_known_at_post_date",
+   "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/2131871364638220288/pu/img/W_yjSigT7xNaHXqS.jpg",
+   "image_source": "https://x.com/YappAppLtd/status/2131871499250204813",
+   "image_alt": "Man fighting for his life after car hits wall on Hall Lane, Bradford",
+   "image_publisher": "Yapp (@YappAppLtd) on X",
+   "has_embed": true,
+   "posted_at": "2026-12-12T21:59:08.000Z",
+   "x_post_id": "2131871499250204813",
+   "x_author_followers": 30954,
+   "videos_only": true
   },
   {
    "id": "2026-12-12-man-24-arrested-over-alleged-attempted-abduction-o-e06aef",
@@ -45748,5 +48469,5 @@
    "stage_tag": "Convicted"
   }
  ],
- "count": 1332
+ "count": 1404
 }
