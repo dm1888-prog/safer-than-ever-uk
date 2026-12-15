@@ -55,6 +55,7 @@ def panels(inc, threads, by_id, charged, nos, prison, regions, depth=0):
         f'<div class="heatstrip">{"".join(heat)}</div>'
     )
     left = f'''<aside class="wing wing-l" id="wing-l">
+<button type="button" class="rail-x" data-rail="left" aria-label="Close Near">×</button>
 {_sec("near", "Near", "l", near)}
 {_sec("volume", "Volume", "l", volume)}
 </aside>'''
@@ -91,6 +92,7 @@ def panels(inc, threads, by_id, charged, nos, prison, regions, depth=0):
     now = _sec('now', 'Now', 'r', f'<ol class="now">{_rundown(live, 6, up)}</ol>')
     cases = _sec('cases', 'Cases', 'r', ''.join(case_bits) or '<p class="fine">No multi-record thread in this cut.</p>')
     right = f'''<aside class="wing wing-r" id="wing-r">
+<button type="button" class="rail-x" data-rail="right" aria-label="Close this panel">×</button>
 {now}{cases}{outcomes}{gauge}
 </aside>'''
     return left, right

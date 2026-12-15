@@ -619,7 +619,10 @@ def write_stories(inc, built, wing_l=''):
         head = (f'<header class="wf-head"><h1>{e(i["title"])}</h1>'
                 f'<p class="wf-meta"><a class="srcbadge" href="{e(src0.get("url") or "")}" rel="noopener" target="_blank">{e(src0.get("publisher") or "Source")}</a>'
                 f'<span>{e(tier)}</span><span>{e(place)}</span><time datetime="{e(i.get("posted_at") or i.get("date") or "")}">{e(when)}</time></p></header>')
-        stage = f'<div class="stage" id="stage">{vids}</div>' if vids else ''
+        prev_btn = (f'<button type="button" class="stage-nav stage-prev" data-href="{e(newer)}.html" aria-label="Previous video">‹</button>' if newer else '<button type="button" class="stage-nav stage-prev" disabled aria-label="Previous video">‹</button>')
+        next_btn = (f'<button type="button" class="stage-nav stage-next" data-href="{e(older)}.html" aria-label="Next video">›</button>' if older else '<button type="button" class="stage-nav stage-next" disabled aria-label="Next video">›</button>')
+        cap = (f'<p class="vcap">Video posted by <a href="{e(src0.get("url") or "")}" rel="noopener" target="_blank">{e(src0.get("publisher") or "the source")}</a></p>' if vids else '')
+        stage = (f'<div class="stage" id="stage"><div class="vframe">{vids}{prev_btn}{next_btn}</div>{cap}</div>' if vids else '')
         watch = (f'<div class="watch-first">{head}{stage}<a class="wf-peek" href="#details">▼ DETAILS</a></div>' if vids else head)
         body = f'''<article class="sheet" data-watch="{e(i["id"])}" data-cat="{e(i.get("category") or "")}" data-nation="{e(i.get("nation") or "")}">
 {wing_l}
