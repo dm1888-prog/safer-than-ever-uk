@@ -28,7 +28,8 @@ CAT = {
 }
 TIER = {'tier1_official': 'Tier 1 Official', 'tier2_newsroom': 'Tier 2 Press', 'tier3_video_evidence': 'Tier 3 Video'}
 VIOLENT = {'murder_homicide', 'knife_crime', 'violent_assault', 'firearms_drugs'}
-PAGES = [('feed', 'P100', 'index.html', 'Latest'), ('videos', 'P200', 'videos.html', 'Videos'),
+PAGES = [('feed', 'P100', 'index.html', 'Latest'), ('live', 'P150', 'live.html', 'Live'),
+         ('videos', 'P200', 'videos.html', 'Videos'),
          ('map', 'P300', 'map.html', 'Map'), ('stats', 'P400', 'stats.html', 'Stats'),
          ('cases', 'P500', 'cases.html', 'Cases')]
 
@@ -47,7 +48,7 @@ def asset(depth, name):
 
 
 def page_code(active):
-    return {'feed': 'P100', 'videos': 'P200', 'map': 'P300', 'stats': 'P400', 'cases': 'P500', 'method': 'P600', 'test': 'P000'}.get(active, 'P101')
+    return {'feed': 'P100', 'live': 'P150', 'videos': 'P200', 'map': 'P300', 'stats': 'P400', 'cases': 'P500', 'method': 'P600', 'test': 'P000'}.get(active, 'P101')
 
 
 def nav(depth, active):
@@ -143,6 +144,8 @@ def page(title, body, depth=0, active='', mode='', main_cls='', description=None
 <link rel="stylesheet" href="{up}styles.css{q(CSS_V)}">
 {extra_head}</head>
 <body data-root="{up}" data-mode="{e(mode)}" data-v="{e(DATA_V)}" data-page="{code}">
+<canvas id="void" aria-hidden="true"></canvas>
+<div id="scrim" aria-hidden="true"></div>
 <a class="skip" href="#main">Skip to content</a>
 <div class="colourbar" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
 <header class="mast"><div class="mast-row">
@@ -222,15 +225,35 @@ def facade(video, incident, depth=0):
             f'<span class="play" aria-hidden="true">▶</span>{dur_html}{overlay}</button>{rec}</div>')
 
 
-def card(i, depth=0):
+PLAT = {'x': 'X', 'youtube': 'YouTube', 'reddit': 'Reddit', 'tiktok': 'TikTok', 'police': 'Police',
+        'vimeo': 'Vimeo', 'dailymotion': 'Dailymotion', 'streamable': 'Streamable',
+        'instagram': 'Instagram', 'facebook': 'Facebook', 'iframe': 'Player'}
+
+
+def platform_code(incident):
+    for video in incident.get('videos') or []:
+        if video.get('unavailable'):
+            continue
+        provider = video.get('provider') or providers.detect(video)
+        if provider in ('file', 'mynewsdesk'):
+            return 'police'
+        if provider:
+            return provider
+    return ''
+
+
+def card(i, depth=0, live=False):
     up = '../' * depth
     href = f'{up}stories/{e(i["id"])}.html'
     tier = 'Tier 3 social video' if i.get('videos_only') else TIER.get(i.get('verification_tier'), '')
     tier_cls = ' t1' if i.get('verification_tier') == 'tier1_official' and not i.get('videos_only') else (' t3' if i.get('videos_only') or i.get('verification_tier') == 'tier3_video_evidence' else '')
     violent = ' violent' if i.get('category') in VIOLENT else ''
     stage = i.get('stage_tag') or 'Fresh'
-    when = i.get('date') or ''
+    posted = i.get('posted_at') or ''
+    when = posted or i.get('date') or ''
     loc = i.get('location') or i.get('region') or ''
+    code = platform_code(i) if live else ''
+    badge = f'<span class="plat plat-{e(code)}">{e(PLAT.get(code, code or "Video"))}</span>' if live and code else ''
     emb = next((v for v in i.get('videos') or [] if v.get('embeddable') and not v.get('unavailable')), None)
     media = facade(emb, i, depth) if emb else ''
     if not emb and i.get('videos'):
@@ -243,7 +266,7 @@ def card(i, depth=0):
     n = len(i.get('sources') or [])
     src = (i.get('sources') or [{}])[0]
     return f'''<article class="story{violent}" data-id="{e(i["id"])}" data-region="{e(i.get("region") or "")}">
-<p class="bugrow"><span class="stag st-{e(stage)}">{e(stage)}</span><span class="tier{tier_cls}">{e(tier)}</span><span class="where">{e(loc)}</span><time datetime="{e(when)}">{e(when)}</time></p>
+<p class="bugrow"><span class="stag st-{e(stage)}">{e(stage)}</span>{badge}<span class="tier{tier_cls}">{e(tier)}</span><span class="where">{e(loc)}</span><time datetime="{e(when)}"{" data-posted=\"" + e(posted) + "\"" if posted else ""}>{e(when)}</time></p>
 <h3 class="hed"><a href="{href}">{e(i.get("title"))}</a></h3>
 <p class="stand">{e(i.get("summary") or "")}</p>
 {media}{photo}

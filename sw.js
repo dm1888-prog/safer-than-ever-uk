@@ -1,6 +1,6 @@
 /* CEEFAX 2077 service worker. HTML and data are network-first so a new edition cannot be paired with a stale feed. */
-const VERSION = 'steuk-baa135c64722';
-const SHELL = ['./offline.html', './styles.css?v=33cc7bf5f7d9', './app.js?v=152c9b33b1b0', './assets/favicon.svg', './assets/icon-192.png'];
+const VERSION = 'steuk-8f842d967aaf-f67a8d47ed25-ab7a8d7dcbbd';
+const SHELL = ['./offline.html', './styles.css?v=f67a8d47ed25', './app.js?v=ab7a8d7dcbbd', './assets/favicon.svg', './assets/icon-192.png'];
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(VERSION).then((cache) => cache.addAll(SHELL)).then(() => self.skipWaiting()));
 });

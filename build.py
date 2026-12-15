@@ -222,9 +222,19 @@ def main():
     built_threads = case_threads.build_threads(inc)
     (DATA / 'threads.js').write_text('window.STEUK_THREADS=' + json.dumps({'threads': built_threads}, ensure_ascii=False, separators=(',', ':')) + ';')
     (DATA / 'uk-grid.js').write_text('window.STEUK_GRID=' + json.dumps(json.loads((DATA / 'uk-grid.json').read_text()), separators=(',', ':')) + ';')
-    idx = [{'i': i['id'], 'd': i['date'], 't': i['title'], 'c': i['category'], 'n': i['nation'], 'r': i['region'], 'g': i.get('stage_tag', 'Fresh'), 'v': i['verification_tier'],
-            'x': 1 if i.get('videos') else 0, 'e': 1 if i.get('has_embed') else 0, 'o': 1 if i.get('videos_only') else 0,
-            'l': i.get('location') or '', 'k': (i.get('summary') or '')[:90]} for i in inc]
+    def media_code(item):
+        return chrome.platform_code(item)
+    idx = []
+    for i in inc:
+        row = {'i': i['id'], 'd': i['date'], 't': i['title'], 'c': i['category'], 'n': i['nation'], 'r': i['region'], 'g': i.get('stage_tag', 'Fresh'), 'v': i['verification_tier'],
+               'x': 1 if i.get('videos') else 0, 'e': 1 if i.get('has_embed') else 0, 'o': 1 if i.get('videos_only') else 0,
+               'l': i.get('location') or '', 'k': (i.get('summary') or '')[:90]}
+        if i.get('posted_at'):
+            row['a'] = i['posted_at']
+        code = media_code(i)
+        if code:
+            row['m'] = code
+        idx.append(row)
     (DATA / 'catalogue.js').write_text('window.STEUK_CAT=' + json.dumps({'latest': inc[0]['date'] if inc else '', 'rows': idx}, ensure_ascii=False, separators=(',', ':')) + ';')
     old_index = DATA / 'search-index.js'
     if old_index.exists():
@@ -258,6 +268,9 @@ def main():
                 '<button class="tab" id="tab-filters">Region &amp; filters</button></nav>')
     feed_items = [i for i in inc if not i.get('videos_only')]
     vid_items = [i for i in inc if i.get('has_embed')]
+    def live_stamp(i):
+        return i.get('posted_at') or (i['date'] + 'T12:00:00Z')
+    live_items = sorted([i for i in inc if i.get('videos')], key=live_stamp, reverse=True)
     feed_month, vid_month = {}, {}
     for i in feed_items: feed_month[i['date'][:7]] = feed_month.get(i['date'][:7], 0) + 1
     for i in vid_items: vid_month[i['date'][:7]] = vid_month.get(i['date'][:7], 0) + 1
@@ -268,21 +281,26 @@ def main():
     years = sorted({i['date'][:4] for i in inc}, reverse=True)
     led = chrome.led_svg()
     chrome.TICKER_ITEMS = [(i['id'], f'{fmt_short(i["date"])} {i["title"]}') for i in feed_items[:14]]
-    def ssr(items):
+    def ssr(items, live=False):
         html_bits, last = [], None
         for i in items[:4]:
-            if i['date'] != last:
+            if not live and i['date'] != last:
                 html_bits.append(f'<h2 class="dh" data-d="{i["date"]}"><span>{fmt(i["date"])}</span></h2>')
                 last = i['date']
-            html_bits.append(chrome.card(i, 0))
+            html_bits.append(chrome.card(i, 0, live=live))
         return ''.join(html_bits)
     def shell(mode):
         vid = mode == 'videos'
-        items = vid_items if vid else feed_items
+        live = mode == 'live'
+        items = live_items if live else vid_items if vid else feed_items
         n_main, n_all = len(feed_items), len(inc)
-        return f'''<h1 class="ed">{"P200 Videos" if vid else "P100 Latest"}</h1>
-<div class="deck"><div><b>{n_all}</b><span>records kept</span></div><div><b>{n_main}</b><span>on the main feed</span></div><div><b>{chg}%</b><span>charged, YE Jun 2026. Not a trend claim.</span></div></div>
-<p class="fine">England and Wales outcomes, Home Office year ending June 2026: {chg}% charged or summonsed, {nos}% closed with no suspect identified. <a href="stats.html">The figures</a></p>
+        heading = 'P150 Live' if live else 'P200 Videos' if vid else 'P100 Latest'
+        pip = '<span class="livepip" aria-hidden="true"></span>' if live else ''
+        plats = '''<div class="plats" role="group" aria-label="Platform"><button type="button" data-plat="" aria-pressed="true">All</button><button type="button" data-plat="x">X</button><button type="button" data-plat="youtube">YouTube</button><button type="button" data-plat="police">Police</button><button type="button" data-plat="reddit">Reddit</button><button type="button" data-plat="tiktok">TikTok</button></div>''' if live else ''
+        return f'''<h1 class="ed">{pip}{heading}</h1>
+<div class="deck"><div><b>{len(live_items) if live else n_all}</b><span>{"clips" if live else "records kept"}</span></div><div><b>{n_main}</b><span>on the main feed</span></div><div><b>{chg}%</b><span>charged, YE Jun 2026. Not a trend claim.</span></div></div>
+<p class="fine">{"Newest UK clips, official and social, by the time they were posted." if live else f"England and Wales outcomes, Home Office year ending June 2026: {chg}% charged or summonsed, {nos}% closed with no suspect identified."} <a href="{"videos.html" if live else "stats.html"}">{"All videos" if live else "The figures"}</a></p>
+{plats}
 <div class="layout"><aside class="side">
 <div class="sbar"><input id="q" type="search" placeholder="Names, places, offences" aria-label="Search the archive" autocomplete="off" enterkeyhint="search"><button class="fbtn" id="fbtn" type="button" aria-expanded="false" aria-controls="drawer">Filters <b id="fcount"></b></button></div>
 <div class="drawer" id="drawer" hidden>
@@ -297,10 +315,11 @@ def main():
 </div></aside><div>
 <div class="tabs" role="group" aria-label="Views"><button type="button" data-tab="latest" aria-pressed="true">All</button><button type="button" data-tab="fresh" aria-pressed="false">Live</button><button type="button" data-tab="convicted" aria-pressed="false">Convicted</button><button type="button" data-tab="saved" aria-pressed="false">Saved</button>{'<button type="button" id="reel-open">Reel</button>' if vid else ''}</div>
 <div class="status" id="status" aria-live="polite"></div>
-<div id="feed">{ssr(items)}</div><div id="sentinel"></div>
+<div id="feed">{ssr(items, live)}</div><div id="sentinel"></div>
 {'<div id="reel" hidden><button type="button" id="reel-close">Close</button><div id="reel-map"></div><div id="reel-scroller"></div></div>' if vid else ''}
 </div></div>'''
     (ROOT / 'index.html').write_text(page('Latest', shell('feed'), 0, 'feed', mode='feed'))
+    (ROOT / 'live.html').write_text(page('Live', shell('live'), 0, 'live', mode='live', extra_head=chrome.video_head()))
     (ROOT / 'videos.html').write_text(page('Videos', shell('videos'), 0, 'videos', mode='videos', extra_head=chrome.video_head()))
     for k, d in enumerate(days):
         nav = '<nav class="pn">' + (f'<a href="{days[k+1]}.html">&larr; {fmt_short(days[k+1])}</a>' if k + 1 < len(days) else '<span></span>') + f'<a href="../weeks/{wk(d)}.html">Week</a><a href="../months/{d[:7]}.html">Month</a>' + (f'<a href="{days[k-1]}.html">{fmt_short(days[k-1])} &rarr;</a>' if k else '<span></span>') + '</nav>'
@@ -566,7 +585,7 @@ def write_manifest():
 
 
 def write_worker():
-    version = DATA_V or 'dev'
+    version = f'{DATA_V}-{CSS_V}-{JS_V}'
     (ROOT / 'sw.js').write_text(f'''/* CEEFAX 2077 service worker. HTML and data are network-first so a new edition cannot be paired with a stale feed. */
 const VERSION = 'steuk-{version}';
 const SHELL = ['./offline.html', './styles.css?v={CSS_V}', './app.js?v={JS_V}', './assets/favicon.svg', './assets/icon-192.png'];
