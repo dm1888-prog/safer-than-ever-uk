@@ -53,6 +53,29 @@ def news(id, date, title, url, stage='Reported', stage_tag='Fresh'):
     }
 
 
+# Three false clusters on the 15 Dec 2026 archive (4 distinct rows dropped).
+# Each group must stay as separate stories.
+FALSE_CLUSTERS = [
+    # "Newton Aycliffe" extracted as a person name (sim 0.18). Same day, different offences.
+    (
+        '2026-12-13-darlington-woman-given-suspended-sentence-for-carr-b384b5',
+        '2026-12-13-dangerous-newton-aycliffe-predator-sexually-abused-899156',
+    ),
+    # "Bishop Auckland" extracted as a person name (sim 0.31). Same day, different offences.
+    (
+        '2026-12-12-bishop-auckland-shoplifter-crashed-into-pensioner-c7001a',
+        '2026-12-12-bishop-auckland-man-convicted-of-attempting-sexual-bbe69b',
+    ),
+    # Fuzzy title (sim 0.68) and same-region/offence (sim 0.41) across different quantities:
+    # 26 images in Blackburn, 406 images in Blackburn, 8,000 images in the South East.
+    (
+        '2026-12-14-blackburn-paedophile-admits-making-26-indecent-ima-5cc8e8',
+        '2026-12-12-italian-paedophile-jailed-after-downloading-more-t-788a55',
+        '2026-12-11-blackburn-man-admits-making-406-indecent-images-of-8eb320',
+    ),
+]
+
+
 class DedupeSafety(unittest.TestCase):
     def test_archive_reprocess_keeps_every_clip_and_row(self):
         doc = json.loads(DATA.read_text())
@@ -113,6 +136,97 @@ class DedupeSafety(unittest.TestCase):
         self.assertEqual(set(by), {'old', 'new', 'clip'})
         self.assertEqual(by['old'], stored)
         self.assertEqual(by['clip']['stage_tag'], 'Fresh')
+
+    def test_false_clusters_stay_distinct(self):
+        doc = json.loads(DATA.read_text())
+        before = {i['id']: copy.deepcopy(i) for i in doc['incidents']}
+        merged, multi, _, _ = dedupe.process(doc, audit_since='0000-01-01', out=io.StringIO())
+        after = {i['id']: i for i in merged}
+        self.assertEqual(len(merged), len(before))
+        self.assertEqual(multi, [])
+        for group in FALSE_CLUSTERS:
+            for iid in group:
+                self.assertIn(iid, before)
+                self.assertEqual(after[iid], before[iid])
+
+    def test_convicted_clip_is_not_cross_linked_by_force_name(self):
+        """'British Transport Police' is a force, not a person.
+
+        A convicted Stratford knife clip must not gain original_fresh_id /
+        linked_story_ids pointing at unrelated BTP stories, and reprocessing
+        must not write those fields onto rows already in the archive.
+        """
+        doc = json.loads(DATA.read_text())
+        before = {i['id']: copy.deepcopy(i) for i in doc['incidents']}
+        row = clip(
+            'clip-btp', '2026-12-15',
+            'Bodycam shows boy, 15, found with large knife on Tube platform at Stratford',
+            '2132747489300377939', stage_tag='Convicted',
+        )
+        row['stage'] = 'Sentenced'
+        row['location'] = 'Stratford station, London'
+        row['category'] = 'knife_crime'
+        row['tags'] = ['knife_crime']
+        row['summary'] = (
+            'British Transport Police bodycam footage shows officers finding a large knife '
+            'concealed in the waistband of a 15-year-old boy on a Tube platform at Stratford station.'
+        )
+        stored = copy.deepcopy(row)
+        doc['incidents'] = [row] + doc['incidents']
+        merged, multi, _, _ = dedupe.process(doc, audit_since='0000-01-01', out=io.StringIO())
+        after = {i['id']: i for i in merged}
+        self.assertEqual(multi, [])
+        self.assertEqual(len(merged), len(before) + 1)
+        self.assertEqual(after['clip-btp'], stored)
+        self.assertNotIn('original_fresh_id', after['clip-btp'])
+        self.assertNotIn('linked_story_ids', after['clip-btp'])
+        for iid, prev in before.items():
+            self.assertEqual(after[iid], prev)
+
+    def test_alternate_url_forms_still_collapse(self):
+        title = 'Phone theft caught on camera in London'
+        rows = [
+            news('a', '2026-12-06', title, 'https://www.example.com/story/phone/?utm_source=rss'),
+            news('b', '2026-12-06', title, 'http://example.com/story/phone'),
+            news('c', '2026-12-06', title, 'https://example.com/story/phone/'),
+            news('d', '2026-12-06', title, 'https://example.com/story/phone/amp'),
+        ]
+        merged, multi, _, _ = dedupe.process({'incidents': rows}, out=io.StringIO())
+        self.assertEqual(len(merged), 1)
+        self.assertEqual(len(multi), 1)
+        self.assertEqual(len(merged[0]['sources']), 1)
+
+    def test_twitter_and_x_hosts_still_collapse(self):
+        a = clip('clip-a', '2026-12-06', 'Phone theft caught on camera in London', '3001')
+        b = clip('clip-b', '2026-12-06', 'A different headline for the same post', '3001')
+        b['sources'][0]['url'] = 'https://twitter.com/example/status/3001'
+        b['videos'][0]['url'] = 'https://mobile.twitter.com/example/status/3001?s=20'
+        merged, multi, _, _ = dedupe.process({'incidents': [a, b]}, out=io.StringIO())
+        self.assertEqual(len(merged), 1)
+        self.assertEqual(len(multi), 1)
+        self.assertEqual(merged[0]['x_post_id'], '3001')
+
+    def test_same_media_id_still_collapses(self):
+        a = clip('clip-a', '2026-12-06', 'Phone theft caught on camera in Stratford', '111')
+        b = clip('clip-b', '2026-12-01', 'Boy stopped with a knife at Brixton', '222')
+        thumb = 'https://pbs.twimg.com/amplify_video_thumb/2132668030643511296/img/abc.jpg'
+        a['image_url'] = thumb
+        b['image_url'] = 'https://pbs.twimg.com/amplify_video_thumb/2132668030643511296/img/other.jpg'
+        merged, multi, _, _ = dedupe.process({'incidents': [a, b]}, out=io.StringIO())
+        self.assertEqual(len(merged), 1)
+        self.assertEqual(len(multi), 1)
+        yt_a = news('yt-a', '2026-12-06', 'Footage of a robbery in Camden', 'https://www.youtube.com/watch?v=dQw4w9WgXcQ&t=12')
+        yt_b = news('yt-b', '2026-12-08', 'Camden robbery video', 'https://youtu.be/dQw4w9WgXcQ')
+        merged, multi, _, _ = dedupe.process({'incidents': [yt_a, yt_b]}, out=io.StringIO())
+        self.assertEqual(len(merged), 1)
+        self.assertEqual(len(multi), 1)
+
+    def test_shared_person_name_still_merges(self):
+        a = news('a', '2026-12-01', 'Charlotte Lane jailed for robbery in Camden', 'https://example.com/lane-a')
+        b = news('b', '2026-12-02', 'Charlotte Lane sentenced over Camden robbery', 'https://example.com/lane-b')
+        merged, multi, _, _ = dedupe.process({'incidents': [a, b]}, out=io.StringIO())
+        self.assertEqual(len(merged), 1)
+        self.assertEqual(len(multi), 1)
 
 
 if __name__ == '__main__':
