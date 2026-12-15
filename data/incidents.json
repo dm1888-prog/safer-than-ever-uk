@@ -4,6 +4,61 @@
  "sort": "newest first by date, then reported_date",
  "incidents": [
   {
+   "id": "2026-12-15-bodycam-shows-boy-15-found-with-large-knife-on-tube-202074",
+   "date": "2026-12-15",
+   "date_basis": "post date",
+   "reported_date": "2026-12-15",
+   "location": "Stratford station, London",
+   "region": "London",
+   "nation": "England",
+   "category": "knife_crime",
+   "tags": [
+    "knife_crime"
+   ],
+   "title": "Bodycam shows boy, 15, found with large knife on Tube platform at Stratford",
+   "summary": "British Transport Police bodycam footage shows officers finding a large knife concealed in the waistband of a 15-year-old boy on a Tube platform at Stratford station in May 2026. The Standard reports he has since been charged and given a youth referral order; the arrest was one of more than 125 under BTP's Operation Command. The boy is not named. Source: X post by @CrimeLdn sharing BTP-released footage; Tier 3 social video.",
+   "stage": "Sentenced",
+   "sentence": "Youth referral order (as reported by The Standard)",
+   "verification_tier": "tier3_video_evidence",
+   "collected_by": "x-video-search",
+   "sources": [
+    {
+     "title": "Bodycam shows boy, 15, found with large knife on Tube platform at Stratford",
+     "publisher": "London & UK Street News (@CrimeLdn) on X",
+     "url": "https://x.com/CrimeLdn/status/2132747489300377939",
+     "published_date": "2026-12-15"
+    },
+    {
+     "title": "Moment boy, 15, found carrying huge knife at Tube station as police launch major crime crackdown",
+     "publisher": "The Standard",
+     "url": "https://www.standard.co.uk/news/crime/machete-arrested-knife-tube-police-crime-b1309014.html",
+     "published_date": "2026-12-14"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "x",
+     "url": "https://x.com/CrimeLdn/status/2132747489300377939",
+     "embed_url": null,
+     "title": "Video posted by London & UK Street News (@CrimeLdn) on X, 2026-12-15",
+     "embeddable": true,
+     "embed_type": "x",
+     "embed_check": "media: video (X API v2 media.type=video; syndication tweet-result mediaDetails type=video)"
+    }
+   ],
+   "stage_tag": "Convicted",
+   "image_url": "https://pbs.twimg.com/amplify_video_thumb/2132668030643511296/img/Hmf9jr9L-xX2_Qgv.jpg",
+   "image_source": "https://x.com/CrimeLdn/status/2132747489300377939",
+   "image_alt": "Bodycam shows boy, 15, found with large knife on Tube platform at Stratford",
+   "image_publisher": "London & UK Street News (@CrimeLdn) on X",
+   "has_embed": true,
+   "posted_at": "2026-12-15T08:00:00.000Z",
+   "x_post_id": "2132747489300377939",
+   "x_author_followers": 436329,
+   "videos_only": true,
+   "offence_period": "2026-05"
+  },
+  {
    "id": "2026-12-14-witness-appeal-to-attempted-break-in-965654",
    "date": "2026-12-14",
    "date_basis": "publication",
@@ -44435,5 +44490,5 @@
    "stage_tag": "Convicted"
   }
  ],
- "count": 1321
+ "count": 1322
 }
