@@ -1700,7 +1700,7 @@
     var last = 0;
     function loop(now) {
       requestAnimationFrame(loop);
-      if (document.hidden || document.body.classList.contains('reel-on')) return;
+      if (window.STEUK_FIELD_PAUSE || document.hidden || document.body.classList.contains('reel-on')) return;
       if (now - last < 33) return;
       last = now;
       var t0 = performance.now();
@@ -2043,5 +2043,38 @@
     ev.preventDefault();
     slides[next].scrollIntoView({ behavior: reduced() ? 'auto' : 'smooth', block: 'start' });
   });
+
+  (function loadSignalWorld() {
+    if (MODE === 'watch') return;
+    var started = false;
+    function go() {
+      if (started) return;
+      started = true;
+      var s = document.createElement('script');
+      s.src = withVersion(ROOT + 'signal-world.js');
+      s.async = true;
+      s.onload = function () { if (window.STEUK_BOOT_SIGNAL) window.STEUK_BOOT_SIGNAL(); };
+      document.head.appendChild(s);
+    }
+    function afterLcp() {
+      var kick = function () {
+        if (window.requestIdleCallback) requestIdleCallback(go, { timeout: 1800 });
+        else setTimeout(go, 700);
+      };
+      if (document.readyState === 'complete') setTimeout(kick, 4000);
+      else window.addEventListener('load', function () { setTimeout(kick, 4000); });
+    }
+    if ('PerformanceObserver' in window) {
+      try {
+        var seen = false;
+        var po = new PerformanceObserver(function (list) {
+          if (seen) return;
+          if (list.getEntries().length) { seen = true; po.disconnect(); afterLcp(); }
+        });
+        po.observe({ type: 'largest-contentful-paint', buffered: true });
+        setTimeout(function () { if (!seen) { seen = true; try { po.disconnect(); } catch (e) {} afterLcp(); } }, 2500);
+      } catch (e) { afterLcp(); }
+    } else afterLcp();
+  })();
 
 })();

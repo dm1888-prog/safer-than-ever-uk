@@ -112,3 +112,17 @@ Motto, scored 0–5: innovative 4, fun 4, informative 5, convenient 4, habit-for
 Craft: fabrication 5, tiers 5, embed only 5 (X is the platform's own URL, not a copy), records byte-identical 5, dedupe tests 5, reduced motion 5, AA aimed at both themes 4, Lighthouse 5 on this head, shelves and watch page 5, local-only habits 5, no dark patterns 5.
 
 Watch-first. A story opens with a two-line headline, one meta line, and the video filling the rest of the first screen. Details sit under a small peek. Search and filters live in the header strip from 801px up, and `/` still opens the palette. The Near wing and the Now wing are drawers under 1600px and columns from 1600px. Each block (Near, volume, Now, cases, charge rate, prison gauge, related) has a teletext hide key. `[` and `]` toggle the left and right rails, `T` hides both, and a coloured tab on the edge brings a hidden rail back. The choice is kept in `localStorage` `steuk_rails_v1`. The column eases open and shut, and that motion is off when the reader asks for reduced motion. P700 Articles and P720 Two-tier stay in the header strip.
+
+### 03 — Signal World
+
+Branch `cursor/iteration-03-signal-world-7602`. Thirteen new video rows were appended by id. The 1,413 records already on `main` stayed byte-identical. `collect.py` and `dedupe.py` were not run over the archive.
+
+Signal World. After LCP and a short idle, a lazy WebGL2 voxel UK rises behind the teletext pages. Town placement comes from `data/place-coords.json`, built by `geocode_places.py` from postcodes.io `/places` (OS Open Names), capped at town centroid. Duplicate names use the record region; Newport resolves to Casnewydd. Northern Ireland `/places` returned no rows here, so those records fall back to a region centroid tagged `region-level`. The saucer camera follows the story in view on P100/P150/P200. Hover or in-view of a clip snaps a cyan scan lock and the HUD reads the real date, region, stage and precision. Last-24h pulses use `posted_at` when present, otherwise the report day. Arrival strikes use the existing last-visit clock and the HUD says `N NEW SINCE HH:MM`, or first docking. The legend toggle separates data from decoration. Captions say archive volume, not crime rate, and note that Scotland is heavily represented because of the Judiciary of Scotland feed. Reduced motion draws one pre-lit frame and tap-to-focus, with no camera flight. X clips still wait for a gesture. The 2D field remains the first frame and the fallback. P700 and P720 stay blank searching screens.
+
+New rows this pass: 13. By platform: YouTube 13. By tier: Tier 1 official 11, Tier 2 newsroom 2, Tier 3 0. Archive totals after the append: 1,426 records; video objects YouTube 24, X 183, Met newsroom 3, news 3; tiers Tier 1 1,068, Tier 2 218, Tier 3 140.
+
+Lighthouse mobile on this head: Index 98 (LCP 2.2s, CLS 0.014, TBT 0) and Videos 99 (LCP 2.0s, CLS 0.035, TBT 0). The 3D bundle and `place-coords.js` stay off the critical path.
+
+Motto, scored 0–5: innovative 5, fun 4, informative 5, convenient 4, habit-forming with no dark patterns 4, mesmerising 5, jaw-dropping 5, shareable 4, broad appeal 3. Broad appeal stays at 3 because the subject is still UK incidents. Fun stays at 4 because the world is playful and the story cards stay plain.
+
+Craft: fabrication 5, tiers 5, embed only 5, records byte-identical 5, dedupe tests 5, AA both themes 5, reduced motion 5, Lighthouse 5 on this head, shelves and watch page 5, local-only habits 5, no dark patterns 5, never conservative 5.

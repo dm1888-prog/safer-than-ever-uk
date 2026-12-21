@@ -236,13 +236,17 @@ def main():
     built_threads = case_threads.build_threads(inc)
     (DATA / 'threads.js').write_text('window.STEUK_THREADS=' + json.dumps({'threads': built_threads}, ensure_ascii=False, separators=(',', ':')) + ';')
     (DATA / 'uk-grid.js').write_text('window.STEUK_GRID=' + json.dumps(json.loads((DATA / 'uk-grid.json').read_text()), separators=(',', ':')) + ';')
+    coords_path = DATA / 'place-coords.json'
+    if coords_path.exists():
+        (DATA / 'place-coords.js').write_text('window.STEUK_PLACES=' + json.dumps(json.loads(coords_path.read_text()), ensure_ascii=False, separators=(',', ':')) + ';')
     def media_code(item):
         return chrome.platform_code(item)
     idx = []
     for i in inc:
         row = {'i': i['id'], 'd': i['date'], 't': i['title'], 'c': i['category'], 'n': i['nation'], 'r': i['region'], 'g': i.get('stage_tag', 'Fresh'), 'v': i['verification_tier'],
                'x': 1 if i.get('videos') else 0, 'e': 1 if i.get('has_embed') else 0, 'o': 1 if i.get('videos_only') else 0,
-               'l': i.get('location') or '', 'k': (i.get('summary') or '')[:90], 's': len(i.get('sources') or [])}
+               'l': i.get('location') or '', 'k': (i.get('summary') or '')[:90], 's': len(i.get('sources') or []),
+               'st': i.get('stage') or '', 'rd': i.get('reported_date') or i['date']}
         if i.get('posted_at'):
             row['a'] = i['posted_at']
         code = media_code(i)
@@ -273,8 +277,8 @@ def main():
     print(f'indexes: find rows will follow, reality panels {n_panels}, spoken {n_spoken}')
     global CSS_V, JS_V, DATA_V
     CSS_V = content_hash(ROOT / 'styles.css')
-    JS_V = content_hash(ROOT / 'app.js')
-    DATA_V = manifest_hash([DATA / 'incidents.json', DATA / 'catalogue.js', DATA / 'threads.js', DATA / 'uk-grid.js', DATA / 'x-play.js', DATA / 'find.js', DATA / 'reality.js', DATA / 'spoken.js', *(DATA / 'incidents').glob('*.json')])
+    JS_V = manifest_hash([ROOT / 'app.js', ROOT / 'signal-world.js'])
+    DATA_V = manifest_hash([DATA / 'incidents.json', DATA / 'catalogue.js', DATA / 'threads.js', DATA / 'uk-grid.js', DATA / 'place-coords.js', DATA / 'x-play.js', DATA / 'find.js', DATA / 'reality.js', DATA / 'spoken.js', *(DATA / 'incidents').glob('*.json')])
     print(f'cache bust: css {CSS_V} / js {JS_V} / data {DATA_V}')
     g = stats.get('outcomes_gap', {}); ov = g.get('overall_volumes_ye_jun_2026', {})
     chg = round(100 * ov['charged_summonsed'] / ov['total_offences'], 1) if ov else None
@@ -767,7 +771,7 @@ self.addEventListener('activate', (event) => {{
   event.waitUntil(caches.keys().then((keys) => Promise.all(keys.filter((k) => k !== VERSION).map((k) => caches.delete(k)))).then(() => self.clients.claim()));
 }});
 function isData(url) {{
-  return /\\/(data\\/|feed\\.|videos\\.(xml|atom|json)|catalogue\\.js|threads\\.js|uk-grid\\.js)/.test(url.pathname) || url.pathname.endsWith('.json');
+  return /\\/(data\\/|feed\\.|videos\\.(xml|atom|json)|catalogue\\.js|threads\\.js|uk-grid\\.js|place-coords\\.js)/.test(url.pathname) || url.pathname.endsWith('.json');
 }}
 async function networkFirst(request) {{
   const cache = await caches.open(VERSION);

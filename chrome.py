@@ -165,7 +165,21 @@ def page(title, body, depth=0, active='', mode='', main_cls='', description=None
 {extra_head}</head>
 <body class="tune" data-root="{up}" data-mode="{e(mode)}" data-v="{e(DATA_V)}" data-page="{code}" data-country="GB">
 <canvas id="void" aria-hidden="true"></canvas>
+<canvas id="signal" aria-hidden="true"></canvas>
 <div id="scrim" aria-hidden="true"></div>
+<aside id="signal-hud" hidden>
+<p class="kicker">SIGNAL WORLD</p>
+<p class="sw-lock" id="sw-lock">UK ARCHIVE</p>
+<p class="sw-meta" id="sw-meta">Town-level saucer cam. No street pins.</p>
+<p class="sw-arrive" id="sw-arrive" hidden></p>
+<p class="fine">Pulse field: archive volume, not crime rate. Last 24 hours of records in this archive.</p>
+<p class="fine">Scotland is heavily represented because many rows come from the Judiciary of Scotland sentencing feed. That is coverage, not a crime rate.</p>
+<button type="button" class="sw-legbtn" id="sw-legend" aria-expanded="false">Decorative vs data</button>
+<div class="sw-legend" id="sw-legend-box" hidden>
+<p><b>DATA</b> voxel height and pulse = last-24h archive volume by region. Scan beam and HUD = the record in view. Arrival strikes = records since your last visit.</p>
+<p><b>DECORATIVE</b> starfield, sun angle, saucer silhouette, voxel colour by region. Not a danger score.</p>
+</div>
+</aside>
 <svg class="defs" width="0" height="0" aria-hidden="true"><filter id="spray"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.4"/></filter></svg>
 <div id="flash" class="flash" aria-hidden="true"></div>
 <div id="mission" class="mission" hidden><p class="kicker">CHANNEL</p><p class="mission-title" id="mission-title"></p></div>
