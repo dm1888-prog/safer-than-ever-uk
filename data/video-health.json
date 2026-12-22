@@ -1,6 +1,6 @@
 {
  "checked_x": 0,
- "count": 207,
+ "count": 229,
  "videos": {
   "https://x.com/CrimeLdn/status/2132254768655405342": {
    "ok": true,
@@ -1189,6 +1189,94 @@
    "reason": "thumbnail"
   },
   "https://www.youtube.com/watch?v=K21900A-w30": {
+   "ok": true,
+   "reason": "thumbnail"
+  },
+  "https://www.youtube.com/watch?v=Y9fjDzFDQsk": {
+   "ok": true,
+   "reason": "thumbnail"
+  },
+  "https://www.youtube.com/watch?v=QqWXnelztFc": {
+   "ok": true,
+   "reason": "thumbnail"
+  },
+  "https://www.youtube.com/watch?v=uBx_f9MIzqc": {
+   "ok": true,
+   "reason": "thumbnail"
+  },
+  "https://www.youtube.com/watch?v=MZkqlQ-N2VA": {
+   "ok": true,
+   "reason": "thumbnail"
+  },
+  "https://www.youtube.com/watch?v=ITYtVOO1SMw": {
+   "ok": true,
+   "reason": "thumbnail"
+  },
+  "https://www.youtube.com/watch?v=qOu7xYie4cQ": {
+   "ok": true,
+   "reason": "thumbnail"
+  },
+  "https://www.youtube.com/watch?v=XAH3ZXw7tms": {
+   "ok": true,
+   "reason": "thumbnail"
+  },
+  "https://www.youtube.com/watch?v=0IzIu6CqGEc": {
+   "ok": true,
+   "reason": "thumbnail"
+  },
+  "https://www.youtube.com/watch?v=QlJFCZdo3Yk": {
+   "ok": true,
+   "reason": "thumbnail"
+  },
+  "https://www.youtube.com/watch?v=uX3o2Cnv_JY": {
+   "ok": true,
+   "reason": "thumbnail"
+  },
+  "https://www.youtube.com/watch?v=gzwIuI5T6qU": {
+   "ok": true,
+   "reason": "thumbnail"
+  },
+  "https://www.youtube.com/watch?v=MsLUR1uyv38": {
+   "ok": true,
+   "reason": "thumbnail"
+  },
+  "https://www.youtube.com/watch?v=zvz-RlxvrOU": {
+   "ok": true,
+   "reason": "thumbnail"
+  },
+  "https://www.youtube.com/watch?v=jzJ6q-FeMnk": {
+   "ok": true,
+   "reason": "thumbnail"
+  },
+  "https://www.youtube.com/watch?v=L7VWg1OMKpY": {
+   "ok": true,
+   "reason": "thumbnail"
+  },
+  "https://www.youtube.com/watch?v=8Jfmq4pSTRQ": {
+   "ok": true,
+   "reason": "thumbnail"
+  },
+  "https://www.youtube.com/watch?v=20jZbSUnbvY": {
+   "ok": true,
+   "reason": "thumbnail"
+  },
+  "https://www.youtube.com/watch?v=aaHJaTnbMXY": {
+   "ok": true,
+   "reason": "thumbnail"
+  },
+  "https://www.youtube.com/watch?v=fW-xc37lt-Q": {
+   "ok": true,
+   "reason": "thumbnail"
+  },
+  "https://www.youtube.com/watch?v=dsxS92LiNWo": {
+   "ok": true,
+   "reason": "thumbnail"
+  },
+  "https://www.youtube.com/watch?v=8m1BmlOUBVU": {
+   "ok": true,
+   "reason": "thumbnail"
+  },
+  "https://www.youtube.com/watch?v=mVcNia3iopc": {
    "ok": true,
    "reason": "thumbnail"
   }

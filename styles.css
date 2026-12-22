@@ -557,6 +557,23 @@ html.rail-rel-slim:not(.rail-rel-off){--col-rel:200px}
   html.rail-l-slim:not(.rail-l-off) .wing-l{width:min(200px,78vw)}
   html.rail-r-slim:not(.rail-r-off) .wing-r{width:min(220px,78vw)}
 }
+.ob-launch{margin:8px 0 12px;padding:10px 12px;border:2px solid var(--yellow);background:var(--bg);display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.ob-launch span{font:13px/1.35 var(--sans);color:var(--mut)}
+.ob-launch.is-new,.fastrow a.is-new,.fastext a.is-new{box-shadow:0 0 0 2px var(--cyan)}
+.briefing{max-width:52rem}
+.ob-hud{margin:12px 0;padding:12px;border:2px solid var(--cyan);background:var(--bg)}
+.ob-lock{margin:0;font:700 22px/1.15 var(--tele);color:var(--yellow)}
+.ob-meta{margin:6px 0;font:14px/1.35 var(--mono)}
+.ob-keys{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.ob-list{list-style:none;padding:0;margin:12px 0}
+.ob-stop{padding:10px 0;border-top:1px solid var(--line)}
+.ob-stop.is-on{background:color-mix(in srgb,var(--cyan) 12%,transparent)}
+.ob-stop h2{margin:4px 0;font:600 18px/1.3 var(--sans)}
+.ob-river,.ob-stat{margin:16px 0;padding:12px;border:2px solid var(--yellow);background:var(--bg)}
+.ob-shareline{font:700 16px/1.3 var(--tele);color:var(--cyan)}
+body[data-mode="briefing"] #signal-hud{display:none}
+body[data-mode="briefing"] main{background:color-mix(in srgb,var(--bg) 82%,transparent)}
+body.ob-2d #signal{opacity:.35}
 @media (prefers-reduced-motion:reduce){
   html{scroll-snap-type:none}
   .chrome-top{transition:none}

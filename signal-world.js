@@ -349,6 +349,31 @@
     document.body.classList.add('signal-on');
     window.STEUK_SIGNAL_LIVE = true;
     window.STEUK_SIGNAL_LAND = land.length;
+    window.STEUK_SIGNAL = {
+      flyGrid: function (grid, instant) {
+        if (!grid) return;
+        var w = { x: grid[0] - cols / 2, z: grid[1] - rowsN / 2 };
+        goal.tx = w.x; goal.tz = w.z; goal.ty = 0.8;
+        goal.x = w.x + 7; goal.y = 16; goal.z = w.z + 18;
+        lock.x = w.x; lock.z = w.z; lock.on = 1;
+        if (instant || still) {
+          cam.x = goal.x; cam.y = goal.y; cam.z = goal.z;
+          cam.tx = goal.tx; cam.ty = goal.ty; cam.tz = goal.tz;
+        }
+      },
+      river: function () {
+        goal.tx = 0; goal.tz = 8; goal.ty = 0.2;
+        goal.x = 0; goal.y = 10; goal.z = 28;
+        lock.on = 1; lock.x = 0; lock.z = 8;
+        if (still) { cam.x = goal.x; cam.y = goal.y; cam.z = goal.z; cam.tx = goal.tx; cam.ty = goal.ty; cam.tz = goal.tz; }
+      },
+      home: function () {
+        goal.x = 0; goal.y = 38; goal.z = 52; goal.tx = 0; goal.ty = 0; goal.tz = 0;
+        lock.on = 0;
+        if (still) { cam.x = goal.x; cam.y = goal.y; cam.z = goal.z; cam.tx = 0; cam.ty = 0; cam.tz = 0; }
+      }
+    };
+    try { document.dispatchEvent(new Event('steuk-signal-ready')); } catch (e) {}
 
     var last = 0;
     function loop(nowMs) {
@@ -369,6 +394,10 @@
     document.addEventListener('visibilitychange', function () { if (!document.hidden && still) draw(performance.now()); });
 
     var follow = mode === 'feed' || mode === 'live' || mode === 'videos' || mode === '';
+    if (mode === 'briefing') {
+      var hudHide = document.getElementById('signal-hud');
+      if (hudHide) hudHide.hidden = true;
+    }
     function rowFrom(el) {
       if (!el) return null;
       var host = el.closest('[data-id]');

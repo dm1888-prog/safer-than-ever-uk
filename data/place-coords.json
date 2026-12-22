@@ -4,9 +4,9 @@
  "precision_cap": "town centroid",
  "note": "Town centres only. No street or incident pin. Duplicate names use the record region; unresolved names use a region centroid tagged region-level.",
  "records_unchanged": true,
- "place_count": 396,
- "town_count": 332,
- "region_level_count": 64,
+ "place_count": 409,
+ "town_count": 339,
+ "region_level_count": 70,
  "places": {
   "A1(M), County Durham (Peterlee Magistrates' Court)": {
    "name": "Durham",
@@ -245,6 +245,20 @@
     66
    ],
    "location": "Bedford"
+  },
+  "Bedfordshire": {
+   "location": "Bedfordshire",
+   "name": "Bedfordshire",
+   "region": "East of England",
+   "nation": "England",
+   "precision": "region-level",
+   "query": null,
+   "lat": 52.05513,
+   "lon": 0.14476,
+   "grid": [
+    51,
+    66
+   ]
   },
   "Belfast": {
    "location": "Belfast",
@@ -559,6 +573,21 @@
     71
    ],
    "location": "Bristol"
+  },
+  "Brixton": {
+   "name": "Brixton",
+   "local_type": "Suburban Area",
+   "lat": 51.46104,
+   "lon": -0.11115,
+   "region": "London",
+   "nation": "England",
+   "precision": "town",
+   "query": "Brixton",
+   "grid": [
+    49,
+    71
+   ],
+   "location": "Brixton"
   },
   "Brixton Underground station, London": {
    "name": "Brixton",
@@ -979,6 +1008,21 @@
    ],
    "location": "City of London"
   },
+  "Clacton": {
+   "name": "Clacton-on-Sea",
+   "local_type": "Town",
+   "lat": 51.78992,
+   "lon": 1.15347,
+   "region": "East of England",
+   "nation": "England",
+   "precision": "town",
+   "query": "Clacton",
+   "grid": [
+    57,
+    68
+   ],
+   "location": "Clacton"
+  },
   "Clapham": {
    "name": "Clapham",
    "local_type": "Other Settlement",
@@ -1031,8 +1075,8 @@
    "nation": "England",
    "precision": "region-level",
    "query": null,
-   "lat": 51.51036,
-   "lon": -0.11634,
+   "lat": 51.50983,
+   "lon": -0.11629,
    "grid": [
     49,
     71
@@ -1305,6 +1349,21 @@
    ],
    "location": "Didcot"
   },
+  "Doncaster": {
+   "name": "Doncaster",
+   "local_type": "City",
+   "lat": 53.52272,
+   "lon": -1.13235,
+   "region": "Yorkshire and the Humber",
+   "nation": "England",
+   "precision": "town",
+   "query": "Doncaster",
+   "grid": [
+    44,
+    55
+   ],
+   "location": "Doncaster"
+  },
   "Dorset": {
    "location": "Dorset",
    "name": "Dorset",
@@ -1458,8 +1517,8 @@
    "nation": "England",
    "precision": "region-level",
    "query": null,
-   "lat": 52.06747,
-   "lon": 0.11542,
+   "lat": 52.05513,
+   "lon": 0.14476,
    "grid": [
     51,
     66
@@ -1502,8 +1561,8 @@
    "nation": "England",
    "precision": "region-level",
    "query": null,
-   "lat": 53.00472,
-   "lon": -2.22306,
+   "lat": 53.00186,
+   "lon": -2.21837,
    "grid": [
     38,
     59
@@ -1516,11 +1575,25 @@
    "nation": "England",
    "precision": "region-level",
    "query": null,
-   "lat": 53.00472,
-   "lon": -2.22306,
+   "lat": 53.00186,
+   "lon": -2.21837,
    "grid": [
     38,
     59
+   ]
+  },
+  "Enniskillen": {
+   "location": "Enniskillen",
+   "name": "Enniskillen",
+   "region": "Northern Ireland",
+   "nation": "Northern Ireland",
+   "precision": "region-level",
+   "query": null,
+   "lat": 54.63526,
+   "lon": -6.7387,
+   "grid": [
+    11,
+    47
    ]
   },
   "Essex": {
@@ -1530,8 +1603,8 @@
    "nation": "England",
    "precision": "region-level",
    "query": null,
-   "lat": 52.06747,
-   "lon": 0.11542,
+   "lat": 52.05513,
+   "lon": 0.14476,
    "grid": [
     51,
     66
@@ -1664,8 +1737,8 @@
    "nation": "England",
    "precision": "region-level",
    "query": null,
-   "lat": 52.06747,
-   "lon": 0.11542,
+   "lat": 52.05513,
+   "lon": 0.14476,
    "grid": [
     51,
     66
@@ -2030,6 +2103,21 @@
    ],
    "location": "Hackney Wick, London"
   },
+  "Halesowen": {
+   "name": "Halesowen",
+   "local_type": "Town",
+   "lat": 52.45341,
+   "lon": -2.06091,
+   "region": "West Midlands",
+   "nation": "England",
+   "precision": "town",
+   "query": "Halesowen",
+   "grid": [
+    39,
+    63
+   ],
+   "location": "Halesowen"
+  },
   "Halifax Golf Club, Halifax": {
    "name": "Halifax",
    "local_type": "Town",
@@ -2082,8 +2170,8 @@
    "nation": "England",
    "precision": "region-level",
    "query": null,
-   "lat": 51.21638,
-   "lon": -0.69179,
+   "lat": 51.2229,
+   "lon": -0.68298,
    "grid": [
     47,
     73
@@ -2194,6 +2282,20 @@
    ],
    "location": "Hayes, west London"
   },
+  "Heathrow": {
+   "location": "Heathrow",
+   "name": "Heathrow",
+   "region": "London",
+   "nation": "England",
+   "precision": "region-level",
+   "query": null,
+   "lat": 51.50983,
+   "lon": -0.11629,
+   "grid": [
+    49,
+    71
+   ]
+  },
   "Heaton Chapel, Stockport": {
    "name": "Stockport",
    "local_type": "Town",
@@ -2223,6 +2325,20 @@
     71
    ],
    "location": "Heber Street, Redfield, Bristol"
+  },
+  "Hertfordshire": {
+   "location": "Hertfordshire",
+   "name": "Hertfordshire",
+   "region": "East of England",
+   "nation": "England",
+   "precision": "region-level",
+   "query": null,
+   "lat": 52.05513,
+   "lon": 0.14476,
+   "grid": [
+    51,
+    66
+   ]
   },
   "High Brake House care home, Clitheroe (Preston Crown Court)": {
    "name": "Clitheroe",
@@ -2576,8 +2692,8 @@
    "nation": "England",
    "precision": "region-level",
    "query": null,
-   "lat": 51.51036,
-   "lon": -0.11634,
+   "lat": 51.50983,
+   "lon": -0.11629,
    "grid": [
     49,
     71
@@ -2799,8 +2915,8 @@
    "nation": "England",
    "precision": "region-level",
    "query": null,
-   "lat": 51.51036,
-   "lon": -0.11634,
+   "lat": 51.50983,
+   "lon": -0.11629,
    "grid": [
     49,
     71
@@ -2858,8 +2974,8 @@
    "nation": "England",
    "precision": "region-level",
    "query": null,
-   "lat": 52.52532,
-   "lon": -1.99314,
+   "lat": 52.50553,
+   "lon": -1.98544,
    "grid": [
     39,
     63
@@ -3176,6 +3292,21 @@
    ],
    "location": "Manchester"
   },
+  "March": {
+   "name": "March",
+   "local_type": "Town",
+   "lat": 52.54749,
+   "lon": 0.08733,
+   "region": "East of England",
+   "nation": "England",
+   "precision": "town",
+   "query": "March",
+   "grid": [
+    51,
+    63
+   ],
+   "location": "March"
+  },
   "Market Street, Falmouth": {
    "name": "Falmouth",
    "local_type": "Town",
@@ -3302,8 +3433,8 @@
    "nation": "England",
    "precision": "region-level",
    "query": null,
-   "lat": 52.52532,
-   "lon": -1.99314,
+   "lat": 52.50553,
+   "lon": -1.98544,
    "grid": [
     39,
     63
@@ -3480,8 +3611,8 @@
    "nation": "England",
    "precision": "region-level",
    "query": null,
-   "lat": 52.06747,
-   "lon": 0.11542,
+   "lat": 52.05513,
+   "lon": 0.14476,
    "grid": [
     51,
     66
@@ -3522,11 +3653,11 @@
    "nation": "England",
    "precision": "region-level",
    "query": null,
-   "lat": 53.76999,
-   "lon": -1.44428,
+   "lat": 53.76175,
+   "lon": -1.43389,
    "grid": [
     42,
-    53
+    54
    ]
   },
   "Northamptonshire": {
@@ -3683,8 +3814,8 @@
    "nation": "England",
    "precision": "region-level",
    "query": null,
-   "lat": 51.51036,
-   "lon": -0.11634,
+   "lat": 51.50983,
+   "lon": -0.11629,
    "grid": [
     49,
     71
@@ -3757,8 +3888,8 @@
    "nation": "England",
    "precision": "region-level",
    "query": null,
-   "lat": 51.21638,
-   "lon": -0.69179,
+   "lat": 51.2229,
+   "lon": -0.68298,
    "grid": [
     47,
     73
@@ -3905,8 +4036,8 @@
    "nation": "United Kingdom",
    "precision": "region-level",
    "query": null,
-   "lat": 53.00472,
-   "lon": -2.22306,
+   "lat": 53.00186,
+   "lon": -2.21837,
    "grid": [
     38,
     59
@@ -3979,8 +4110,8 @@
    "nation": "United Kingdom",
    "precision": "region-level",
    "query": null,
-   "lat": 53.00472,
-   "lon": -2.22306,
+   "lat": 53.00186,
+   "lon": -2.21837,
    "grid": [
     38,
     59
@@ -4015,6 +4146,20 @@
     54
    ],
    "location": "Preston"
+  },
+  "Quinton": {
+   "location": "Quinton",
+   "name": "Quinton",
+   "region": "West Midlands",
+   "nation": "England",
+   "precision": "region-level",
+   "query": null,
+   "lat": 52.50553,
+   "lon": -1.98544,
+   "grid": [
+    39,
+    63
+   ]
   },
   "Radford, Nottingham": {
    "name": "Nottingham",
@@ -4367,8 +4512,8 @@
    "nation": "England",
    "precision": "region-level",
    "query": null,
-   "lat": 52.52532,
-   "lon": -1.99314,
+   "lat": 52.50553,
+   "lon": -1.98544,
    "grid": [
     39,
     63
@@ -4515,8 +4660,8 @@
    "nation": "England",
    "precision": "region-level",
    "query": null,
-   "lat": 51.21638,
-   "lon": -0.69179,
+   "lat": 51.2229,
+   "lon": -0.68298,
    "grid": [
     47,
     73
@@ -4857,8 +5002,8 @@
    "nation": "England",
    "precision": "region-level",
    "query": null,
-   "lat": 52.52532,
-   "lon": -1.99314,
+   "lat": 52.50553,
+   "lon": -1.98544,
    "grid": [
     39,
     63
@@ -4983,6 +5128,21 @@
    ],
    "location": "Streatham, London"
   },
+  "Sunbury": {
+   "name": "Sunbury-on-Thames",
+   "local_type": "Town",
+   "lat": 51.41872,
+   "lon": -0.41839,
+   "region": "South East",
+   "nation": "England",
+   "precision": "town",
+   "query": "Sunbury",
+   "grid": [
+    48,
+    72
+   ],
+   "location": "Sunbury"
+  },
   "Sunderland": {
    "name": "Sunderland",
    "local_type": "City",
@@ -5005,8 +5165,8 @@
    "nation": "England",
    "precision": "region-level",
    "query": null,
-   "lat": 51.21638,
-   "lon": -0.69179,
+   "lat": 51.2229,
+   "lon": -0.68298,
    "grid": [
     47,
     73
@@ -5019,11 +5179,25 @@
    "nation": "England",
    "precision": "region-level",
    "query": null,
-   "lat": 51.21638,
-   "lon": -0.69179,
+   "lat": 51.2229,
+   "lon": -0.68298,
    "grid": [
     47,
     73
+   ]
+  },
+  "Sutton": {
+   "location": "Sutton",
+   "name": "Sutton",
+   "region": "London",
+   "nation": "England",
+   "precision": "region-level",
+   "query": null,
+   "lat": 51.50983,
+   "lon": -0.11629,
+   "grid": [
+    49,
+    71
    ]
   },
   "Sutton Coldfield": {
@@ -5240,8 +5414,8 @@
    "nation": "England",
    "precision": "region-level",
    "query": null,
-   "lat": 51.51036,
-   "lon": -0.11634,
+   "lat": 51.50983,
+   "lon": -0.11629,
    "grid": [
     49,
     71
@@ -5314,8 +5488,8 @@
    "nation": "United Kingdom",
    "precision": "region-level",
    "query": null,
-   "lat": 53.00472,
-   "lon": -2.22306,
+   "lat": 53.00186,
+   "lon": -2.21837,
    "grid": [
     38,
     59
@@ -5328,8 +5502,8 @@
    "nation": "United Kingdom",
    "precision": "region-level",
    "query": null,
-   "lat": 53.00472,
-   "lon": -2.22306,
+   "lat": 53.00186,
+   "lon": -2.21837,
    "grid": [
     38,
     59
@@ -5423,6 +5597,21 @@
     56
    ],
    "location": "Walton, Liverpool and Newport"
+  },
+  "Watford": {
+   "name": "Watford",
+   "local_type": "Town",
+   "lat": 51.65512,
+   "lon": -0.39576,
+   "region": "East of England",
+   "nation": "England",
+   "precision": "town",
+   "query": "Watford",
+   "grid": [
+    48,
+    69
+   ],
+   "location": "Watford"
   },
   "Week Street, Maidstone": {
    "name": "Maidstone",
@@ -5521,8 +5710,8 @@
    "nation": "England",
    "precision": "region-level",
    "query": null,
-   "lat": 52.52532,
-   "lon": -1.99314,
+   "lat": 52.50553,
+   "lon": -1.98544,
    "grid": [
     39,
     63
@@ -5535,11 +5724,11 @@
    "nation": "England",
    "precision": "region-level",
    "query": null,
-   "lat": 53.76999,
-   "lon": -1.44428,
+   "lat": 53.76175,
+   "lon": -1.43389,
    "grid": [
     42,
-    53
+    54
    ]
   },
   "Westminster": {
@@ -5877,11 +6066,11 @@
    "nation": "England",
    "precision": "region-level",
    "query": null,
-   "lat": 53.76999,
-   "lon": -1.44428,
+   "lat": 53.76175,
+   "lon": -1.43389,
    "grid": [
     42,
-    53
+    54
    ]
   }
  },
@@ -5897,24 +6086,24 @@
    "from_towns": 24
   },
   "Yorkshire and the Humber": {
-   "lat": 53.76999,
-   "lon": -1.44428,
+   "lat": 53.76175,
+   "lon": -1.43389,
    "precision": "region-level",
    "grid": [
     42,
-    53
+    54
    ],
-   "from_towns": 29
+   "from_towns": 30
   },
   "London": {
-   "lat": 51.51036,
-   "lon": -0.11634,
+   "lat": 51.50983,
+   "lon": -0.11629,
    "precision": "region-level",
    "grid": [
     49,
     71
    ],
-   "from_towns": 91
+   "from_towns": 92
   },
   "Scotland": {
    "lat": 56.17339,
@@ -5937,34 +6126,34 @@
    "from_towns": 45
   },
   "South East": {
-   "lat": 51.21638,
-   "lon": -0.69179,
+   "lat": 51.2229,
+   "lon": -0.68298,
    "precision": "region-level",
    "grid": [
     47,
     73
    ],
-   "from_towns": 30
+   "from_towns": 31
   },
   "East of England": {
-   "lat": 52.06747,
-   "lon": 0.11542,
+   "lat": 52.05513,
+   "lon": 0.14476,
    "precision": "region-level",
    "grid": [
     51,
     66
    ],
-   "from_towns": 14
+   "from_towns": 17
   },
   "West Midlands": {
-   "lat": 52.52532,
-   "lon": -1.99314,
+   "lat": 52.50553,
+   "lon": -1.98544,
    "precision": "region-level",
    "grid": [
     39,
     63
    ],
-   "from_towns": 22
+   "from_towns": 24
   },
   "East Midlands": {
    "lat": 52.93994,
@@ -6008,14 +6197,14 @@
    "note": "uk-grid NI land-cell mean; postcodes.io /places returned no NI rows"
   },
   "UK-wide / unspecified": {
-   "lat": 53.00472,
-   "lon": -2.22306,
+   "lat": 53.00186,
+   "lon": -2.21837,
    "precision": "region-level",
    "grid": [
     38,
     59
    ],
-   "from_towns": 332
+   "from_towns": 340
   }
  }
 }

@@ -4,6 +4,948 @@
  "sort": "newest first by date, then reported_date",
  "incidents": [
   {
+   "id": "2026-12-21-yt-Y9fjDzFD",
+   "date": "2026-12-21",
+   "date_basis": "publication",
+   "reported_date": "2026-12-21",
+   "location": "Heathrow",
+   "region": "London",
+   "nation": "England",
+   "category": "theft",
+   "tags": [
+    "theft"
+   ],
+   "title": "Watch moment smugglers caught at Heathrow Airport",
+   "summary": "The Crown Prosecution Service published footage of two men caught trying to smuggle stolen laptops, phones and luxury items from the UK to Algeria. Bilal Aggoune and Mokhtar Laiche pleaded guilty on day 2 of their trial. At Isleworth Crown Court, Aggoune was sentenced to five years and eight months' imprisonment and Laiche to five years and six months. The CPS said the pair were apprehended at Heathrow Airport on 28 November 2025.",
+   "stage": "Sentenced",
+   "stage_tag": "Convicted",
+   "sentence": "5 years 8 months; 5 years 6 months",
+   "verification_tier": "tier1_official",
+   "collected_by": "youtube-official-rss",
+   "sources": [
+    {
+     "title": "Watch moment smugglers caught at Heathrow Airport",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.youtube.com/watch?v=Y9fjDzFDQsk",
+     "published_date": "2026-12-21",
+     "tier": "tier1_official"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "provider": "youtube",
+     "url": "https://www.youtube.com/watch?v=Y9fjDzFDQsk",
+     "embed_url": "https://www.youtube-nocookie.com/embed/Y9fjDzFDQsk",
+     "embeddable": true,
+     "embed_type": "youtube",
+     "title": "Watch moment smugglers caught at Heathrow Airport",
+     "embed_check": "official channel RSS; oembed 200"
+    }
+   ],
+   "has_embed": true,
+   "posted_at": "2026-12-21T15:52:39Z"
+  },
+  {
+   "id": "2026-12-21-yt-QqWXnelz",
+   "date": "2026-12-21",
+   "date_basis": "publication",
+   "reported_date": "2026-12-21",
+   "location": "Winchester",
+   "region": "South East",
+   "nation": "England",
+   "category": "other_serious",
+   "tags": [
+    "other_serious"
+   ],
+   "title": "Drone footage shows aftermath of fire deliberately started by café owner in Winchester",
+   "summary": "The Crown Prosecution Service published drone footage of the aftermath of a fire deliberately started by a café owner in Winchester. Philip Simmonds was jailed for four and a half years after causing more than £1.5m of damage.",
+   "stage": "Sentenced",
+   "stage_tag": "Convicted",
+   "sentence": "4 years 6 months",
+   "verification_tier": "tier1_official",
+   "collected_by": "youtube-official-rss",
+   "sources": [
+    {
+     "title": "Drone footage shows aftermath of fire deliberately started by café owner in Winchester",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.youtube.com/watch?v=QqWXnelztFc",
+     "published_date": "2026-12-21",
+     "tier": "tier1_official"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "provider": "youtube",
+     "url": "https://www.youtube.com/watch?v=QqWXnelztFc",
+     "embed_url": "https://www.youtube-nocookie.com/embed/QqWXnelztFc",
+     "embeddable": true,
+     "embed_type": "youtube",
+     "title": "Drone footage shows aftermath of fire deliberately started by café owner in Winchester",
+     "embed_check": "official channel RSS; oembed 200"
+    }
+   ],
+   "has_embed": true,
+   "posted_at": "2026-12-21T12:12:51Z"
+  },
+  {
+   "id": "2026-12-21-yt-uBx_f9MI",
+   "date": "2026-12-21",
+   "date_basis": "publication",
+   "reported_date": "2026-12-21",
+   "location": "Watford",
+   "region": "East of England",
+   "nation": "England",
+   "category": "murder_homicide",
+   "tags": [
+    "murder_homicide"
+   ],
+   "title": "Murder of Watford woman Brenda Raymond: Police appeal",
+   "summary": "Hertfordshire Police issued an appeal as detectives continue to investigate the murder of Watford woman Brenda Raymond. The force said petrol was sprayed over an 80-year-old woman and she was set on fire.",
+   "stage": "Reported",
+   "stage_tag": "Fresh",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "youtube-official-rss",
+   "sources": [
+    {
+     "title": "Murder of Watford woman Brenda Raymond: Police appeal",
+     "publisher": "Hertfordshire Police",
+     "url": "https://www.youtube.com/watch?v=uBx_f9MIzqc",
+     "published_date": "2026-12-21",
+     "tier": "tier1_official"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "provider": "youtube",
+     "url": "https://www.youtube.com/watch?v=uBx_f9MIzqc",
+     "embed_url": "https://www.youtube-nocookie.com/embed/uBx_f9MIzqc",
+     "embeddable": true,
+     "embed_type": "youtube",
+     "title": "Murder of Watford woman Brenda Raymond: Police appeal",
+     "embed_check": "official channel RSS; oembed 200"
+    }
+   ],
+   "has_embed": true,
+   "posted_at": "2026-12-21T17:27:19Z"
+  },
+  {
+   "id": "2026-12-21-yt-MZkqlQ-N",
+   "date": "2026-12-21",
+   "date_basis": "publication",
+   "reported_date": "2026-12-21",
+   "location": "Surrey",
+   "region": "South East",
+   "nation": "England",
+   "category": "theft",
+   "tags": [
+    "theft"
+   ],
+   "title": "Three men sentenced following five-week rural Surrey crime spree",
+   "summary": "Surrey Police said three men have been sentenced following an investigation into more than 30 offences, including burglaries and vehicle thefts targeting rural communities across Surrey. The force named Shane Hubbard, 30, from Kent, Reggie King, 18, from Great Bookham, and Danny Stevens, 18, of Effingham.",
+   "stage": "Sentenced",
+   "stage_tag": "Convicted",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "youtube-official-rss",
+   "sources": [
+    {
+     "title": "Three men sentenced following five-week rural Surrey crime spree",
+     "publisher": "Surrey Police",
+     "url": "https://www.youtube.com/watch?v=MZkqlQ-N2VA",
+     "published_date": "2026-12-21",
+     "tier": "tier1_official"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "provider": "youtube",
+     "url": "https://www.youtube.com/watch?v=MZkqlQ-N2VA",
+     "embed_url": "https://www.youtube-nocookie.com/embed/MZkqlQ-N2VA",
+     "embeddable": true,
+     "embed_type": "youtube",
+     "title": "Three men sentenced following five-week rural Surrey crime spree",
+     "embed_check": "official channel RSS; oembed 200"
+    }
+   ],
+   "has_embed": true,
+   "posted_at": "2026-12-21T08:57:13Z"
+  },
+  {
+   "id": "2026-12-21-yt-ITYtVOO1",
+   "date": "2026-12-21",
+   "date_basis": "publication",
+   "reported_date": "2026-12-21",
+   "location": "Bedfordshire",
+   "region": "East of England",
+   "nation": "England",
+   "category": "theft",
+   "tags": [
+    "theft"
+   ],
+   "title": "Wanted man hides in kitchen cupboard",
+   "summary": "Bedfordshire Police published footage of officers attending an address linked to Nicholas O'Driscoll, who was wanted on recall to prison and in connection with multiple thefts from shops. The force said he was found hiding in a kitchen cupboard.",
+   "stage": "Arrested",
+   "stage_tag": "Arrested",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "youtube-official-rss",
+   "sources": [
+    {
+     "title": "#COOKED | Wanted man hides in kitchen cupboard",
+     "publisher": "Bedfordshire Police",
+     "url": "https://www.youtube.com/watch?v=ITYtVOO1SMw",
+     "published_date": "2026-12-21",
+     "tier": "tier1_official"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "provider": "youtube",
+     "url": "https://www.youtube.com/watch?v=ITYtVOO1SMw",
+     "embed_url": "https://www.youtube-nocookie.com/embed/ITYtVOO1SMw",
+     "embeddable": true,
+     "embed_type": "youtube",
+     "title": "Wanted man hides in kitchen cupboard",
+     "embed_check": "official channel RSS; oembed 200"
+    }
+   ],
+   "has_embed": true,
+   "posted_at": "2026-12-21T11:44:16Z"
+  },
+  {
+   "id": "2026-12-21-yt-qOu7xYie",
+   "date": "2026-12-21",
+   "date_basis": "publication",
+   "reported_date": "2026-12-21",
+   "location": "March",
+   "region": "East of England",
+   "nation": "England",
+   "category": "theft",
+   "tags": [
+    "theft"
+   ],
+   "title": "Burglar falls through ceiling",
+   "summary": "Cambridgeshire Police published footage of March burglar Robert Fiztjohn, 47, falling through a ceiling as he broke into a shop. The force said he was later found hiding in a bush and has now been jailed.",
+   "stage": "Sentenced",
+   "stage_tag": "Convicted",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "youtube-official-rss",
+   "sources": [
+    {
+     "title": "Burglar falls through ceiling",
+     "publisher": "Cambridgeshire Police",
+     "url": "https://www.youtube.com/watch?v=qOu7xYie4cQ",
+     "published_date": "2026-12-21",
+     "tier": "tier1_official"
+    },
+    {
+     "title": "Burglar fell through ceiling during break-in",
+     "publisher": "Cambridgeshire Constabulary",
+     "url": "https://www.cambs.police.uk/news/cambridgeshire/news/2026/december/burglar-fell-through-ceiling-during-break-in/",
+     "published_date": "2026-12-21",
+     "tier": "tier1_official"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "provider": "youtube",
+     "url": "https://www.youtube.com/watch?v=qOu7xYie4cQ",
+     "embed_url": "https://www.youtube-nocookie.com/embed/qOu7xYie4cQ",
+     "embeddable": true,
+     "embed_type": "youtube",
+     "title": "Burglar falls through ceiling",
+     "embed_check": "official channel RSS; oembed 200"
+    }
+   ],
+   "has_embed": true,
+   "posted_at": "2026-12-21T13:32:28Z"
+  },
+  {
+   "id": "2026-12-21-yt-XAH3ZXw7",
+   "date": "2026-12-21",
+   "date_basis": "publication",
+   "reported_date": "2026-12-21",
+   "location": "Halesowen",
+   "region": "West Midlands",
+   "nation": "England",
+   "category": "robbery",
+   "tags": [
+    "robbery"
+   ],
+   "title": "Purse snatch in Halesowen",
+   "summary": "West Midlands Police issued an appeal after a vulnerable elderly woman had her purse snatched in Halesowen.",
+   "stage": "Reported",
+   "stage_tag": "Fresh",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "youtube-official-rss",
+   "sources": [
+    {
+     "title": "Purse snatch in Halesowen",
+     "publisher": "West Midlands Police",
+     "url": "https://www.youtube.com/watch?v=XAH3ZXw7tms",
+     "published_date": "2026-12-21",
+     "tier": "tier1_official"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "provider": "youtube",
+     "url": "https://www.youtube.com/watch?v=XAH3ZXw7tms",
+     "embed_url": "https://www.youtube-nocookie.com/embed/XAH3ZXw7tms",
+     "embeddable": true,
+     "embed_type": "youtube",
+     "title": "Purse snatch in Halesowen",
+     "embed_check": "official channel RSS; oembed 200"
+    }
+   ],
+   "has_embed": true,
+   "posted_at": "2026-12-21T15:14:03Z"
+  },
+  {
+   "id": "2026-12-20-yt-0IzIu6Cq",
+   "date": "2026-12-20",
+   "date_basis": "publication",
+   "reported_date": "2026-12-20",
+   "location": "Brixton",
+   "region": "London",
+   "nation": "England",
+   "category": "firearms_drugs",
+   "tags": [
+    "firearms_drugs"
+   ],
+   "title": "Police drug raids in Brixton",
+   "summary": "The Metropolitan Police said 50 officers carried out coordinated raids in Brixton targeting suspected organised drug supply, resulting in arrests and the seizure of drugs and cash.",
+   "stage": "Arrested",
+   "stage_tag": "Arrested",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "youtube-official-rss",
+   "sources": [
+    {
+     "title": "All Bets Are Off! Police Drug Raids in Brixton",
+     "publisher": "Metropolitan Police",
+     "url": "https://www.youtube.com/watch?v=0IzIu6CqGEc",
+     "published_date": "2026-12-20",
+     "tier": "tier1_official"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "provider": "youtube",
+     "url": "https://www.youtube.com/watch?v=0IzIu6CqGEc",
+     "embed_url": "https://www.youtube-nocookie.com/embed/0IzIu6CqGEc",
+     "embeddable": true,
+     "embed_type": "youtube",
+     "title": "Police drug raids in Brixton",
+     "embed_check": "official channel RSS; oembed 200"
+    }
+   ],
+   "has_embed": true,
+   "posted_at": "2026-12-20T22:23:24Z"
+  },
+  {
+   "id": "2026-12-17-yt-QlJFCZdo",
+   "date": "2026-12-17",
+   "date_basis": "publication",
+   "reported_date": "2026-12-17",
+   "location": "Hertfordshire",
+   "region": "East of England",
+   "nation": "England",
+   "category": "theft",
+   "tags": [
+    "theft",
+    "road_safety"
+   ],
+   "title": "Suspected stolen-vehicle driver found in a storm drain",
+   "summary": "Hertfordshire Police published footage of a person who failed to stop in a suspected stolen vehicle, made off on foot, and hid in a storm drain. The force said he was arrested on suspicion of vehicle theft, careless driving, failing to stop for police, driving without insurance and possession of Class B drugs, and has a court appearance in the new year. A person who has been arrested is presumed innocent unless a court convicts them.",
+   "stage": "Arrested",
+   "stage_tag": "Arrested",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "youtube-official-rss",
+   "sources": [
+    {
+     "title": "You can run, you can hide… but you can't escape the nose!",
+     "publisher": "Hertfordshire Police",
+     "url": "https://www.youtube.com/watch?v=QlJFCZdo3Yk",
+     "published_date": "2026-12-17",
+     "tier": "tier1_official"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "provider": "youtube",
+     "url": "https://www.youtube.com/watch?v=QlJFCZdo3Yk",
+     "embed_url": "https://www.youtube-nocookie.com/embed/QlJFCZdo3Yk",
+     "embeddable": true,
+     "embed_type": "youtube",
+     "title": "Suspected stolen-vehicle driver found in a storm drain",
+     "embed_check": "official channel RSS; oembed 200"
+    }
+   ],
+   "has_embed": true,
+   "posted_at": "2026-12-17T12:03:19Z"
+  },
+  {
+   "id": "2026-12-15-yt-uX3o2Cnv",
+   "date": "2026-12-15",
+   "date_basis": "publication",
+   "reported_date": "2026-12-15",
+   "location": "London",
+   "region": "London",
+   "nation": "England",
+   "category": "theft",
+   "tags": [
+    "theft"
+   ],
+   "title": "Range Rover theft: police helicopter locates man in woodland",
+   "summary": "The Metropolitan Police published footage of a man who stole a Range Rover, failed to stop for police, and ran into woodland. The force said police helicopters used thermal imaging cameras and that he did not stay hidden for long.",
+   "stage": "Reported",
+   "stage_tag": "Fresh",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "youtube-official-rss",
+   "sources": [
+    {
+     "title": "He Stole a Range Rover… Then THIS Happened",
+     "publisher": "Metropolitan Police",
+     "url": "https://www.youtube.com/watch?v=uX3o2Cnv_JY",
+     "published_date": "2026-12-15",
+     "tier": "tier1_official"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "provider": "youtube",
+     "url": "https://www.youtube.com/watch?v=uX3o2Cnv_JY",
+     "embed_url": "https://www.youtube-nocookie.com/embed/uX3o2Cnv_JY",
+     "embeddable": true,
+     "embed_type": "youtube",
+     "title": "Range Rover theft: police helicopter locates man in woodland",
+     "embed_check": "official channel RSS; oembed 200"
+    }
+   ],
+   "has_embed": true,
+   "posted_at": "2026-12-15T10:04:45Z"
+  },
+  {
+   "id": "2026-12-12-yt-gzwIuI5T",
+   "date": "2026-12-12",
+   "date_basis": "publication",
+   "reported_date": "2026-12-12",
+   "location": "Croydon",
+   "region": "London",
+   "nation": "England",
+   "category": "theft",
+   "tags": [
+    "theft"
+   ],
+   "title": "Prolific burglar caught in the act",
+   "summary": "The Metropolitan Police said Robert Williamson received 6 years and 4 months in prison for burglaries targeting homes, schools and businesses across Croydon. Officers connected 23 offences between March and August 2025 in which more than £15,000 worth of property was stolen, and later arrested Williamson while responding to a burglary in progress.",
+   "stage": "Sentenced",
+   "stage_tag": "Convicted",
+   "sentence": "6 years 4 months",
+   "verification_tier": "tier1_official",
+   "collected_by": "youtube-official-rss",
+   "sources": [
+    {
+     "title": "Prolific burglar caught in the act",
+     "publisher": "Metropolitan Police",
+     "url": "https://www.youtube.com/watch?v=gzwIuI5T6qU",
+     "published_date": "2026-12-12",
+     "tier": "tier1_official"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "provider": "youtube",
+     "url": "https://www.youtube.com/watch?v=gzwIuI5T6qU",
+     "embed_url": "https://www.youtube-nocookie.com/embed/gzwIuI5T6qU",
+     "embeddable": true,
+     "embed_type": "youtube",
+     "title": "Prolific burglar caught in the act",
+     "embed_check": "official channel RSS; oembed 200"
+    }
+   ],
+   "has_embed": true,
+   "posted_at": "2026-12-12T10:00:47Z"
+  },
+  {
+   "id": "2026-12-12-yt-MsLUR1uy",
+   "date": "2026-12-12",
+   "date_basis": "publication",
+   "reported_date": "2026-12-12",
+   "location": "Sutton",
+   "region": "London",
+   "nation": "England",
+   "category": "road_safety",
+   "tags": [
+    "road_safety",
+    "theft"
+   ],
+   "title": "One pursuit. Two forces. Nowhere to go.",
+   "summary": "Surrey Police published footage of a pursuit that began after a Ford Kuga failed to stop. The force said the driver sped through the streets of Sutton, running red lights. Billy Smith, 21, from Croydon, was arrested. Surrey Police said screwdrivers were found in the vehicle, the Ford was displaying a false licence plate, and Smith held only a provisional driving licence and was uninsured. He appeared at Guildford. A person facing a court appearance is presumed innocent unless a court convicts them.",
+   "stage": "Arrested",
+   "stage_tag": "Arrested",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "youtube-official-rss",
+   "sources": [
+    {
+     "title": "One pursuit. Two forces. Nowhere to go.",
+     "publisher": "Surrey Police",
+     "url": "https://www.youtube.com/watch?v=MsLUR1uyv38",
+     "published_date": "2026-12-12",
+     "tier": "tier1_official"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "provider": "youtube",
+     "url": "https://www.youtube.com/watch?v=MsLUR1uyv38",
+     "embed_url": "https://www.youtube-nocookie.com/embed/MsLUR1uyv38",
+     "embeddable": true,
+     "embed_type": "youtube",
+     "title": "One pursuit. Two forces. Nowhere to go.",
+     "embed_check": "official channel RSS; oembed 200"
+    }
+   ],
+   "has_embed": true,
+   "posted_at": "2026-12-12T10:04:07Z"
+  },
+  {
+   "id": "2026-12-11-yt-zvz-Rlxv",
+   "date": "2026-12-11",
+   "date_basis": "publication",
+   "reported_date": "2026-12-11",
+   "location": "Sunbury",
+   "region": "South East",
+   "nation": "England",
+   "category": "road_safety",
+   "tags": [
+    "road_safety"
+   ],
+   "title": "Dangerous moped rider apprehended in Sunbury",
+   "summary": "Surrey Police said that just after 1am on 8 November, officers sighted a moped coming from a car meet in Sunbury with no rear plate displayed. The rider failed to stop and was later apprehended. Cameron Crombie, 19, appeared in court charged with dangerous driving, failing to stop for police, failing to display a registration plate and driving otherwise than in accordance with a licence. The force said he has now been fined £500 and banned from driving for 12 months.",
+   "stage": "Sentenced",
+   "stage_tag": "Convicted",
+   "sentence": "£500 fine; 12-month ban",
+   "verification_tier": "tier1_official",
+   "collected_by": "youtube-official-rss",
+   "sources": [
+    {
+     "title": "\"I run for a living!\" - Dangerous moped rider apprehended",
+     "publisher": "Surrey Police",
+     "url": "https://www.youtube.com/watch?v=zvz-RlxvrOU",
+     "published_date": "2026-12-11",
+     "tier": "tier1_official"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "provider": "youtube",
+     "url": "https://www.youtube.com/watch?v=zvz-RlxvrOU",
+     "embed_url": "https://www.youtube-nocookie.com/embed/zvz-RlxvrOU",
+     "embeddable": true,
+     "embed_type": "youtube",
+     "title": "Dangerous moped rider apprehended in Sunbury",
+     "embed_check": "official channel RSS; oembed 200"
+    }
+   ],
+   "has_embed": true,
+   "posted_at": "2026-12-11T15:11:26Z"
+  },
+  {
+   "id": "2026-12-10-yt-jzJ6q-Fe",
+   "date": "2026-12-10",
+   "date_basis": "publication",
+   "reported_date": "2026-12-10",
+   "location": "Peterborough",
+   "region": "East of England",
+   "nation": "England",
+   "category": "road_safety",
+   "tags": [
+    "road_safety"
+   ],
+   "title": "Driver crashes into traffic lights in Peterborough",
+   "summary": "Cambridgeshire Police published dashcam and body-worn footage of a driver crashing into traffic lights during a pursuit in Peterborough, and the subsequent arrests of the driver and the passenger. People who have been arrested are presumed innocent unless a court convicts them.",
+   "stage": "Arrested",
+   "stage_tag": "Arrested",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "youtube-official-rss",
+   "sources": [
+    {
+     "title": "Driver crashes into traffic lights in Peterborough",
+     "publisher": "Cambridgeshire Police",
+     "url": "https://www.youtube.com/watch?v=jzJ6q-FeMnk",
+     "published_date": "2026-12-10",
+     "tier": "tier1_official"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "provider": "youtube",
+     "url": "https://www.youtube.com/watch?v=jzJ6q-FeMnk",
+     "embed_url": "https://www.youtube-nocookie.com/embed/jzJ6q-FeMnk",
+     "embeddable": true,
+     "embed_type": "youtube",
+     "title": "Driver crashes into traffic lights in Peterborough",
+     "embed_check": "official channel RSS; oembed 200"
+    }
+   ],
+   "has_embed": true,
+   "posted_at": "2026-12-10T13:41:13Z"
+  },
+  {
+   "id": "2026-12-08-yt-L7VWg1OM",
+   "date": "2026-12-08",
+   "date_basis": "publication",
+   "reported_date": "2026-12-08",
+   "location": "London",
+   "region": "London",
+   "nation": "England",
+   "category": "theft",
+   "tags": [
+    "theft"
+   ],
+   "title": "Suspect found hiding in a bin after fuel theft investigation",
+   "summary": "The Metropolitan Police said that after identifying a vehicle linked to a fuel theft, officers used CCTV and investigative tools to uncover a string of offences connected to Steven Palmer. The force said he was arrested within hours and has since been convicted of multiple motoring offences.",
+   "stage": "Convicted",
+   "stage_tag": "Convicted",
+   "sentence": null,
+   "verification_tier": "tier1_official",
+   "collected_by": "youtube-official-rss",
+   "sources": [
+    {
+     "title": "Another Suspect Found Hiding in a Bin.",
+     "publisher": "Metropolitan Police",
+     "url": "https://www.youtube.com/watch?v=L7VWg1OMKpY",
+     "published_date": "2026-12-08",
+     "tier": "tier1_official"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "provider": "youtube",
+     "url": "https://www.youtube.com/watch?v=L7VWg1OMKpY",
+     "embed_url": "https://www.youtube-nocookie.com/embed/L7VWg1OMKpY",
+     "embeddable": true,
+     "embed_type": "youtube",
+     "title": "Suspect found hiding in a bin after fuel theft investigation",
+     "embed_check": "official channel RSS; oembed 200"
+    }
+   ],
+   "has_embed": true,
+   "posted_at": "2026-12-08T11:04:44Z"
+  },
+  {
+   "id": "2026-12-07-yt-8Jfmq4pS",
+   "date": "2026-12-07",
+   "date_basis": "publication",
+   "reported_date": "2026-12-07",
+   "location": "Clacton",
+   "region": "East of England",
+   "nation": "England",
+   "category": "firearms_drugs",
+   "tags": [
+    "firearms_drugs"
+   ],
+   "title": "Essex drug gang takedown: When your own CCTV becomes police evidence",
+   "summary": "Essex Police said an organised crime group supplying cocaine and cannabis across Clacton has been dismantled. Detectives said the gang used vehicles linked to a local car wash to store and distribute drugs, and that CCTV from the gang's own premises helped the investigation. Seven men have now been jailed for a combined total of more than 50 years.",
+   "stage": "Sentenced",
+   "stage_tag": "Convicted",
+   "sentence": "combined more than 50 years",
+   "verification_tier": "tier1_official",
+   "collected_by": "youtube-official-rss",
+   "sources": [
+    {
+     "title": "Essex drug gang takedown: When your own CCTV becomes police evidence",
+     "publisher": "Essex Police",
+     "url": "https://www.youtube.com/watch?v=8Jfmq4pSTRQ",
+     "published_date": "2026-12-07",
+     "tier": "tier1_official"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "provider": "youtube",
+     "url": "https://www.youtube.com/watch?v=8Jfmq4pSTRQ",
+     "embed_url": "https://www.youtube-nocookie.com/embed/8Jfmq4pSTRQ",
+     "embeddable": true,
+     "embed_type": "youtube",
+     "title": "Essex drug gang takedown: When your own CCTV becomes police evidence",
+     "embed_check": "official channel RSS; oembed 200"
+    }
+   ],
+   "has_embed": true,
+   "posted_at": "2026-12-07T12:04:55Z"
+  },
+  {
+   "id": "2026-12-21-three-arrested-after-pedestrian-died-in-quinton-crash",
+   "date": "2026-12-21",
+   "date_basis": "post date",
+   "reported_date": "2026-12-21",
+   "location": "Quinton",
+   "region": "West Midlands",
+   "nation": "England",
+   "category": "road_safety",
+   "tags": [
+    "road_safety",
+    "murder_homicide"
+   ],
+   "title": "Three arrested after pedestrian died in Quinton crash",
+   "summary": "Birmingham Live on YouTube, captioned: \"Three arrested after pedestrian died in Quinton crash. Three people have been arrested after a pedestrian died in a Quinton crash. Two men, aged 29 and 62, and a 59-year-old woman were arrested on suspicion of causing death by dangerous driving. West Midlands Police responded to reports that a Corsa had struck three people on the pavement on West Boulevard, in Quinton, at around 3pm on Sunday, December 20.\" Source: YouTube post; newsroom video. People who have been arrested are presumed innocent unless a court convicts them.",
+   "stage": "Arrested",
+   "stage_tag": "Arrested",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "youtube-newsroom-rss",
+   "sources": [
+    {
+     "title": "Three arrested after pedestrian died in Quinton crash",
+     "publisher": "Birmingham Live on YouTube",
+     "url": "https://www.youtube.com/watch?v=20jZbSUnbvY",
+     "published_date": "2026-12-21"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "url": "https://www.youtube.com/watch?v=20jZbSUnbvY",
+     "embed_url": "https://www.youtube-nocookie.com/embed/20jZbSUnbvY",
+     "title": "Three arrested after pedestrian died in Quinton crash",
+     "embeddable": true,
+     "embed_type": "youtube",
+     "embed_check": "YouTube oEmbed 200 (embedding allowed)",
+     "provider": "youtube"
+    }
+   ],
+   "has_embed": true,
+   "posted_at": "2026-12-21T12:45:39Z",
+   "image_url": "https://i.ytimg.com/vi/20jZbSUnbvY/hqdefault.jpg",
+   "image_source": "https://www.youtube.com/watch?v=20jZbSUnbvY",
+   "image_alt": "Three arrested after pedestrian died in Quinton crash",
+   "image_publisher": "Birmingham Live on YouTube"
+  },
+  {
+   "id": "2026-12-21-man-struck-gran-admitted-murder-glasgow",
+   "date": "2026-12-21",
+   "date_basis": "post date",
+   "reported_date": "2026-12-21",
+   "location": "Glasgow",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "murder_homicide",
+   "tags": [
+    "murder_homicide",
+    "knife_crime"
+   ],
+   "title": "Man struck gran 21 times with knife in 'brutal and frenzied' murder",
+   "summary": "STV News on YouTube, captioned: \"A convicted sex offender who went on the run after a 'frenzied and brutal' attack on his gran has today admitted to murder. Grant McKinnon faces life in jail for stabbing 82-year-old Elizabeth Colligan - known as Betty - at least 21 times outside her Glasgow home in April this year.\" Source: YouTube post; newsroom video.",
+   "stage": "Convicted",
+   "stage_tag": "Convicted",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "youtube-newsroom-rss",
+   "sources": [
+    {
+     "title": "Man struck gran 21 times with knife in 'brutal and frenzied' murder",
+     "publisher": "STV News on YouTube",
+     "url": "https://www.youtube.com/watch?v=aaHJaTnbMXY",
+     "published_date": "2026-12-21"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "url": "https://www.youtube.com/watch?v=aaHJaTnbMXY",
+     "embed_url": "https://www.youtube-nocookie.com/embed/aaHJaTnbMXY",
+     "title": "Man struck gran 21 times with knife in 'brutal and frenzied' murder",
+     "embeddable": true,
+     "embed_type": "youtube",
+     "embed_check": "YouTube oEmbed 200 (embedding allowed)",
+     "provider": "youtube"
+    }
+   ],
+   "has_embed": true,
+   "posted_at": "2026-12-21T19:17:10Z",
+   "image_url": "https://i.ytimg.com/vi/aaHJaTnbMXY/hqdefault.jpg",
+   "image_source": "https://www.youtube.com/watch?v=aaHJaTnbMXY",
+   "image_alt": "Man struck gran 21 times with knife in 'brutal and frenzied' murder",
+   "image_publisher": "STV News on YouTube"
+  },
+  {
+   "id": "2026-12-20-midlands-arsonist-jailed-asylum-hotel-fire",
+   "date": "2026-12-20",
+   "date_basis": "post date",
+   "reported_date": "2026-12-20",
+   "location": "Staffordshire",
+   "region": "West Midlands",
+   "nation": "England",
+   "category": "other_serious",
+   "tags": [
+    "other_serious"
+   ],
+   "title": "Moment Midlands arsonist falls over fence before setting fire to asylum seeker hotel",
+   "summary": "Birmingham Live on YouTube, captioned: \"CCTV footage has captured the moment a Staffordshire man set fire to a hotel housing asylum seekers. Jake Holder, 28, of Ashwood, Staffordshire, was jailed for the racist attack, which he carried out while serving a suspended sentence for targeting the same building a year earlier.\" Source: YouTube post; newsroom video.",
+   "stage": "Sentenced",
+   "stage_tag": "Convicted",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "youtube-newsroom-rss",
+   "sources": [
+    {
+     "title": "Moment Midlands arsonist falls over fence before setting fire to asylum seeker hotel",
+     "publisher": "Birmingham Live on YouTube",
+     "url": "https://www.youtube.com/watch?v=fW-xc37lt-Q",
+     "published_date": "2026-12-20"
+    },
+    {
+     "title": "Moment Midlands arsonist falls over fence before setting fire to asylum seeker hotel",
+     "publisher": "Birmingham Live",
+     "url": "https://www.birminghammail.co.uk/news/midlands-news/moment-midlands-arsonist-falls-over-35073217",
+     "published_date": "2026-12-20"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "url": "https://www.youtube.com/watch?v=fW-xc37lt-Q",
+     "embed_url": "https://www.youtube-nocookie.com/embed/fW-xc37lt-Q",
+     "title": "Moment Midlands arsonist falls over fence before setting fire to asylum seeker hotel",
+     "embeddable": true,
+     "embed_type": "youtube",
+     "embed_check": "YouTube oEmbed 200 (embedding allowed)",
+     "provider": "youtube"
+    }
+   ],
+   "has_embed": true,
+   "posted_at": "2026-12-20T12:30:29Z",
+   "image_url": "https://i.ytimg.com/vi/fW-xc37lt-Q/hqdefault.jpg",
+   "image_source": "https://www.youtube.com/watch?v=fW-xc37lt-Q",
+   "image_alt": "Moment Midlands arsonist falls over fence before setting fire to asylum seeker hotel",
+   "image_publisher": "Birmingham Live on YouTube"
+  },
+  {
+   "id": "2026-12-20-stefan-wheeler-jailed-life-doncaster",
+   "date": "2026-12-20",
+   "date_basis": "post date",
+   "reported_date": "2026-12-20",
+   "location": "Doncaster",
+   "region": "Yorkshire and the Humber",
+   "nation": "England",
+   "category": "murder_homicide",
+   "tags": [
+    "murder_homicide",
+    "road_safety"
+   ],
+   "title": "Killer who bragged about running man over is jailed",
+   "summary": "Liverpool Echo on YouTube, captioned: \"Stefan Wheeler intentionally struck 26-year-old Najib Maghsodi with his car in April 2026. Wheeler fled in his vehicle, travelling the wrong way down a one-way street and led police officers on a dangerous chase. He was sentenced on Monday, December 14, to life imprisonment with a minimum of 23 years to be served.\" BBC News reported the collision was on Prince's Street in Doncaster and that Wheeler was sentenced at Sheffield Crown Court. Source: YouTube post; newsroom video.",
+   "stage": "Sentenced",
+   "stage_tag": "Convicted",
+   "sentence": "life, minimum 23 years",
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "youtube-newsroom-rss",
+   "sources": [
+    {
+     "title": "Killer who bragged about running man over is jailed",
+     "publisher": "Liverpool Echo on YouTube",
+     "url": "https://www.youtube.com/watch?v=dsxS92LiNWo",
+     "published_date": "2026-12-20"
+    },
+    {
+     "title": "Man sentenced to life for hit-and-run murder in Doncaster",
+     "publisher": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/c6e3d0e75d7po",
+     "published_date": "2026-12-14"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "url": "https://www.youtube.com/watch?v=dsxS92LiNWo",
+     "embed_url": "https://www.youtube-nocookie.com/embed/dsxS92LiNWo",
+     "title": "Killer who bragged about running man over is jailed",
+     "embeddable": true,
+     "embed_type": "youtube",
+     "embed_check": "YouTube oEmbed 200 (embedding allowed)",
+     "provider": "youtube"
+    }
+   ],
+   "has_embed": true,
+   "posted_at": "2026-12-20T16:15:11Z",
+   "image_url": "https://i.ytimg.com/vi/dsxS92LiNWo/hqdefault.jpg",
+   "image_source": "https://www.youtube.com/watch?v=dsxS92LiNWo",
+   "image_alt": "Killer who bragged about running man over is jailed",
+   "image_publisher": "Liverpool Echo on YouTube"
+  },
+  {
+   "id": "2026-12-18-enniskillen-suspect-package-psni-station",
+   "date": "2026-12-18",
+   "date_basis": "post date",
+   "reported_date": "2026-12-18",
+   "location": "Enniskillen",
+   "region": "Northern Ireland",
+   "nation": "Northern Ireland",
+   "category": "other_serious",
+   "tags": [
+    "other_serious"
+   ],
+   "title": "Suspect package which ignited at Royal Mail sorting office was intended for Enniskillen PSNI station",
+   "summary": "Belfast Telegraph on YouTube, captioned: \"A suspect package that ignited at a Royal Mail sorting office in Co Fermanagh was intended to be delivered to Enniskillen police station, the PSNI has said. The security alert was sparked on Thursday after the PSNI received a report that a suspicious package had ignited at a postal sorting office on the Old Tempo Road in Enniskillen.\" Source: YouTube post; newsroom video.",
+   "stage": "Reported",
+   "stage_tag": "Fresh",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "youtube-newsroom-rss",
+   "sources": [
+    {
+     "title": "Suspect package which ignited at Royal Mail sorting office was intended for Enniskillen PSNI station",
+     "publisher": "Belfast Telegraph on YouTube",
+     "url": "https://www.youtube.com/watch?v=8m1BmlOUBVU",
+     "published_date": "2026-12-18"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "url": "https://www.youtube.com/watch?v=8m1BmlOUBVU",
+     "embed_url": "https://www.youtube-nocookie.com/embed/8m1BmlOUBVU",
+     "title": "Suspect package which ignited at Royal Mail sorting office was intended for Enniskillen PSNI station",
+     "embeddable": true,
+     "embed_type": "youtube",
+     "embed_check": "YouTube oEmbed 200 (embedding allowed)",
+     "provider": "youtube"
+    }
+   ],
+   "has_embed": true,
+   "posted_at": "2026-12-18T16:57:19Z",
+   "image_url": "https://i.ytimg.com/vi/8m1BmlOUBVU/hqdefault.jpg",
+   "image_source": "https://www.youtube.com/watch?v=8m1BmlOUBVU",
+   "image_alt": "Suspect package which ignited at Royal Mail sorting office was intended for Enniskillen PSNI station",
+   "image_publisher": "Belfast Telegraph on YouTube"
+  },
+  {
    "id": "2026-12-20-shoplifter-uses-improvised-flamethrower-against-su-eaed8c",
    "date": "2026-12-20",
    "date_basis": "post date",
@@ -49588,5 +50530,5 @@
    "stage_tag": "Convicted"
   }
  ],
- "count": 1426
+ "count": 1447
 }

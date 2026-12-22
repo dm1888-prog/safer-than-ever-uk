@@ -29,7 +29,8 @@ CAT = {
 }
 TIER = {'tier1_official': 'Tier 1 Official', 'tier2_newsroom': 'Tier 2 Press', 'tier3_video_evidence': 'Tier 3 Video'}
 VIOLENT = {'murder_homicide', 'knife_crime', 'violent_assault', 'firearms_drugs'}
-PAGES = [('feed', 'P100', 'index.html', 'Latest'), ('live', 'P150', 'live.html', 'Live'),
+PAGES = [('feed', 'P100', 'index.html', 'Latest'), ('brief', 'P101', 'briefing.html', 'Briefing'),
+         ('live', 'P150', 'live.html', 'Live'),
          ('videos', 'P200', 'videos.html', 'Videos'),
          ('map', 'P300', 'map.html', 'Map'), ('stats', 'P400', 'stats.html', 'Stats'),
          ('cases', 'P500', 'cases.html', 'Cases'),
@@ -51,10 +52,10 @@ def asset(depth, name):
 
 
 def page_code(active):
-    return {'feed': 'P100', 'live': 'P150', 'videos': 'P200', 'map': 'P300', 'stats': 'P400', 'cases': 'P500', 'method': 'P600', 'test': 'P000', 'articles': 'P700', 'twotier': 'P720'}.get(active, 'P101')
+    return {'feed': 'P100', 'brief': 'P101', 'live': 'P150', 'videos': 'P200', 'map': 'P300', 'stats': 'P400', 'cases': 'P500', 'method': 'P600', 'test': 'P000', 'articles': 'P700', 'twotier': 'P720', 'recap': 'P110'}.get(active, 'P101')
 
 
-NAV_INK = {'feed': 'fk-red', 'live': 'fk-green', 'videos': 'fk-yellow', 'map': 'fk-cyan', 'stats': 'fk-magenta', 'cases': 'fk-white', 'articles': 'fk-magenta', 'twotier': 'fk-white'}
+NAV_INK = {'feed': 'fk-red', 'brief': 'fk-yellow', 'live': 'fk-green', 'videos': 'fk-yellow', 'map': 'fk-cyan', 'stats': 'fk-magenta', 'cases': 'fk-white', 'articles': 'fk-magenta', 'twotier': 'fk-white'}
 
 
 def nav(depth, active):
@@ -69,8 +70,8 @@ def nav(depth, active):
 
 def fastext(depth, active):
     up = '../' * depth
-    keys = [('k-red', 'feed', 'P100', 'index.html', 'Latest'), ('k-green', 'videos', 'P200', 'videos.html', 'Videos'),
-            ('k-yellow', 'map', 'P300', 'map.html', 'Map'), ('k-cyan', 'stats', 'P400', 'stats.html', 'Stats'),
+    keys = [('k-red', 'feed', 'P100', 'index.html', 'Latest'), ('k-green', 'brief', 'P101', 'briefing.html', 'Briefing'),
+            ('k-yellow', 'videos', 'P200', 'videos.html', 'Videos'), ('k-cyan', 'map', 'P300', 'map.html', 'Map'),
             ('k-magenta', 'articles', 'P700', 'articles/index.html', 'Articles'),
             ('k-white', 'twotier', 'P720', 'two-tier/index.html', 'Two-tier')]
     bits = []
@@ -110,7 +111,7 @@ def palette():
             '<form id="palette-form"><label class="kicker" for="palette-q">Jump</label>'
             '<input id="palette-q" type="search" placeholder="P100, a town, a case, a date" autocomplete="off" enterkeyhint="go">'
             '</form><ul id="palette-list" role="listbox"></ul>'
-            '<p class="fine">Esc docks. Enter launches. Try P000, or type calm, standard, madd.</p></div>')
+            '<p class="fine">Esc docks. Enter launches. Try P101, P000, or type calm, standard, madd.</p></div>')
 
 
 def page(title, body, depth=0, active='', mode='', main_cls='', description=None, og=None, extra_head=''):
@@ -198,7 +199,7 @@ def page(title, body, depth=0, active='', mode='', main_cls='', description=None
 </div>
 <div id="case-banner" class="banner" hidden></div>
 <main id="main" class="{e(main_cls)}">{body}</main>
-<footer class="colophon"><p>Every story links to a public source. Summaries restate the publisher. Nothing here is a crime statistic. <a href="{up}methodology.html">Method</a> · <a href="{up}months/index.html">Editions</a> · <a href="{up}recap.html">Today</a> · <a href="{up}quiz.html">Quiz</a> · <a href="{up}embed.html">Embed</a> · <a href="{up}feed.xml">RSS</a></p>
+<footer class="colophon"><p>Every story links to a public source. Summaries restate the publisher. Nothing here is a crime statistic. <a href="{up}briefing.html">P101 Briefing</a> · <a href="{up}methodology.html">Method</a> · <a href="{up}months/index.html">Editions</a> · <a href="{up}recap.html">Today</a> · <a href="{up}quiz.html">Quiz</a> · <a href="{up}embed.html">Embed</a> · <a href="{up}feed.xml">RSS</a></p>
 <p class="a2hs" id="a2hs" hidden>iPhone: Share, then bolt this deck to your Home Screen. It refills from the network and will not pretend an old edition is live.</p>
 </footer>
 <nav class="fastext" aria-label="Fast text">{fastext(depth, active)}</nav>

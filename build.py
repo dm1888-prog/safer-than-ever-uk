@@ -7,7 +7,7 @@ max-age=600 cannot keep a fresh HTML page paired with stale CSS, JS, or JSON.
 import hashlib, json, re, html, sys, datetime as dt, shutil
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
-import chrome, providers, threads as case_threads, media_cache, pages_extra, wings, xmedia, copytext
+import chrome, providers, threads as case_threads, media_cache, pages_extra, wings, xmedia, copytext, briefing
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / 'data'
 SITE = 'Safer Than Ever UK'
@@ -193,7 +193,7 @@ def main():
     if len(ids) != len(set(ids)): errors.append('duplicate ids: ' + ', '.join(sorted({x for x in ids if ids.count(x) > 1})))
     if errors:
         print('VALIDATION ERRORS:'); [print(' -', x) for x in errors[:50]]; sys.exit(1)
-    frozen = {i['id'] for i in inc if i.get('collected_by') != 'youtube-official-rss'}
+    frozen = {i['id'] for i in inc if i.get('collected_by') not in ('youtube-official-rss', 'youtube-newsroom-rss')}
     media_cache.prepare(inc, freeze_ids=frozen)
     for i in inc:
         for v in i.get('videos') or []:
@@ -275,10 +275,11 @@ def main():
     (DATA / 'x-play.js').write_text('window.STEUK_X=' + json.dumps(xitems, ensure_ascii=False, separators=(',', ':')) + ';')
     n_find, n_panels, n_spoken = pages_extra.write_indexes(inc, stats, DATA)
     print(f'indexes: find rows will follow, reality panels {n_panels}, spoken {n_spoken}')
+    briefing.write_briefing(inc, stats)
     global CSS_V, JS_V, DATA_V
     CSS_V = content_hash(ROOT / 'styles.css')
-    JS_V = manifest_hash([ROOT / 'app.js', ROOT / 'signal-world.js'])
-    DATA_V = manifest_hash([DATA / 'incidents.json', DATA / 'catalogue.js', DATA / 'threads.js', DATA / 'uk-grid.js', DATA / 'place-coords.js', DATA / 'x-play.js', DATA / 'find.js', DATA / 'reality.js', DATA / 'spoken.js', *(DATA / 'incidents').glob('*.json')])
+    JS_V = manifest_hash([ROOT / 'app.js', ROOT / 'signal-world.js', ROOT / 'orbital-briefing.js'])
+    DATA_V = manifest_hash([DATA / 'incidents.json', DATA / 'catalogue.js', DATA / 'threads.js', DATA / 'uk-grid.js', DATA / 'place-coords.js', DATA / 'x-play.js', DATA / 'find.js', DATA / 'reality.js', DATA / 'spoken.js', DATA / 'briefing.js', *(DATA / 'incidents').glob('*.json')])
     print(f'cache bust: css {CSS_V} / js {JS_V} / data {DATA_V}')
     g = stats.get('outcomes_gap', {}); ov = g.get('overall_volumes_ye_jun_2026', {})
     chg = round(100 * ov['charged_summonsed'] / ov['total_offences'], 1) if ov else None
@@ -365,6 +366,9 @@ def main():
                     + rail('cat', 'P100 · CAT', 'By category', 'One rail. Pick a frequency.', [i for i in clips if i['category'] == (cats[0] if cats else '')][:8], f'<div class="chips" data-chips="c">{cat_btns}</div>')
                     + rail('region', 'P100 · MAP', 'By region', 'Same clips, another cut.', [i for i in clips if i.get('region') == (regs[0] if regs else '')][:8], f'<div class="chips" data-chips="r">{reg_btns}</div>')
                     + '</div><h2 class="ed tag tape">The tape</h2>')
+        brief_chip = ''
+        if mode == 'feed':
+            brief_chip = '<p class="ob-launch"><a class="btn" href="briefing.html" data-page="P101">P101 Orbital Briefing</a> <span>A 60-second saucer fly-through of one archive day. No streaks.</span></p>'
         hero = ''
         if mode == 'feed':
             hero_item = next((i for i in inc if i.get('has_embed')), None)
@@ -382,7 +386,7 @@ def main():
             prison_pts = (stats.get('prison_trend') or {}).get('points') or []
             wing_l, wing_r = wings.panels(inc, built_threads, {i['id']: i for i in inc}, chg, nos, prison_pts[-1] if prison_pts else {}, regions)
         swipe = '<button type="button" id="reel-open">Swipe</button>' if mode in ('feed', 'videos', 'live') else ''
-        inner = f'''{hero}{desk}<h1 class="ed tag">{pip}{heading}</h1>
+        inner = f'''{brief_chip}{hero}{desk}<h1 class="ed tag">{pip}{heading}</h1>
 <div class="deck"><div><b>{len(live_items) if live else n_all}</b><span>{"clips" if live else "records kept"}</span></div><div><b>{n_main}</b><span>on the main feed</span></div><div><b>{chg}%</b><span>charged, YE Jun 2026. Not a trend claim.</span></div></div>
 <p class="fine">{"Newest UK clips, official and social, by the time they were posted." if live else f"England and Wales outcomes, Home Office year ending June 2026: {chg}% charged or summonsed, {nos}% closed with no suspect identified."} <a href="{"videos.html" if live else "stats.html"}">{"All videos" if live else "The figures"}</a></p>
 {plats}
@@ -454,7 +458,12 @@ def main():
     pages_extra.write_cards(inc, CAT)
     latest_day = inc[0]['date'] if inc else ''
     sample = [{'id': i['id'], 'date': i['date'], 'line': copytext.safe_headline(i)} for i in inc if i['date'] == latest_day][:12]
-    (ROOT / 'recap.html').write_text(page('Sixty seconds', pages_extra.recap_body(latest_day, sample), 0, extra_head=''))
+    (ROOT / 'recap.html').write_text(page('Sixty seconds', pages_extra.recap_body(latest_day, sample), 0, 'recap', extra_head=''))
+    brief_payload = json.loads((DATA / 'briefing.json').read_text())
+    (ROOT / 'briefing.html').write_text(page(
+        'Orbital Briefing', pages_extra.briefing_body(brief_payload), 0, 'brief', mode='briefing',
+        description='A 60-second saucer fly-through of one day of verified UK archive records. Archive volume, not crime rate.',
+        extra_head='<script src="data/briefing.js' + asset_query(DATA_V) + '" defer></script>'))
     (ROOT / 'quiz.html').write_text(page('Tables quiz', pages_extra.quiz_body(stats), 0))
     spoken_items = [{'id': i['id'], 'date': i['date'], 'line': copytext.safe_headline(i)} for i in inc[:8]]
     (ROOT / 'widget.html').write_text(pages_extra.widget_html(spoken_items, chrome.ORIGIN))
@@ -771,7 +780,7 @@ self.addEventListener('activate', (event) => {{
   event.waitUntil(caches.keys().then((keys) => Promise.all(keys.filter((k) => k !== VERSION).map((k) => caches.delete(k)))).then(() => self.clients.claim()));
 }});
 function isData(url) {{
-  return /\\/(data\\/|feed\\.|videos\\.(xml|atom|json)|catalogue\\.js|threads\\.js|uk-grid\\.js|place-coords\\.js)/.test(url.pathname) || url.pathname.endsWith('.json');
+  return /\\/(data\\/|feed\\.|videos\\.(xml|atom|json)|catalogue\\.js|threads\\.js|uk-grid\\.js|place-coords\\.js|briefing\\.js)/.test(url.pathname) || url.pathname.endsWith('.json');
 }}
 async function networkFirst(request) {{
   const cache = await caches.open(VERSION);
@@ -793,7 +802,7 @@ self.addEventListener('fetch', (event) => {{
   const url = new URL(event.request.url);
   if (url.origin !== self.location.origin || event.request.method !== 'GET') return;
   const doc = event.request.mode === 'navigate' || url.pathname.endsWith('.html') || url.pathname.endsWith('/');
-  const section = /\\/(index|live|videos|map|stats|cases|methodology|quiz|recap|embed)\\.html$/.test(url.pathname) || /\\/$/.test(url.pathname);
+  const section = /\\/(index|live|videos|map|stats|cases|methodology|quiz|recap|briefing|embed)\\.html$/.test(url.pathname) || /\\/$/.test(url.pathname);
   const poster = /\\/media\\/(posters|fonts|og)\\//.test(url.pathname);
   if (poster || section) event.respondWith(caches.open(VERSION).then(async (cache) => {{
     const hit = await cache.match(event.request);

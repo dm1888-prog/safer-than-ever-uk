@@ -44,6 +44,7 @@ class Iteration03(unittest.TestCase):
         self.assertIn('#signal-hud', css)
         self.assertIn('SEARCHING', (ROOT / 'articles' / 'index.html').read_text(encoding='utf-8'))
         self.assertIn('SEARCHING', (ROOT / 'two-tier' / 'index.html').read_text(encoding='utf-8'))
+        self.assertIn('flyGrid', js)
 
     def test_geocode_script_does_not_write_incidents(self):
         src = (ROOT / 'geocode_places.py').read_text(encoding='utf-8')
