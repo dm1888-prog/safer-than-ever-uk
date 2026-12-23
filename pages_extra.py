@@ -96,6 +96,79 @@ def quiz_body(stats):
 </script>'''
 
 
+def briefing_body(payload):
+    day = payload.get('default_day') or ''
+    pack = (payload.get('days') or {}).get(day) or {'records': 0, 'sentences': 0, 'stops': [], 'share': '', 'stat': {}, 'quiet': True}
+    fallback = payload.get('fallback')
+    note = 'Yesterday had no archive rows, so this transmission flies the latest day that does.' if fallback else 'Yesterday in this archive. Archive volume, not crime rate.'
+    items = []
+    for stop in pack.get('stops') or []:
+        when = stop.get('when') or stop.get('day') or ''
+        items.append(
+            '<li class="ob-stop" data-id="{id}">'
+            '<p class="kicker">{town} · {prec}</p>'
+            '<h2><a href="{href}">{line}</a></h2>'
+            '<p class="ob-meta">{cat} · {stage} · {tier}</p>'
+            '<p class="fine">{when} · {region}. <a href="{url}" rel="noopener" target="_blank">{source}</a></p>'
+            '</li>'.format(
+                id=_esc(stop.get('id')),
+                town=_esc(stop.get('town')),
+                prec=_esc(stop.get('precision')),
+                href=_esc(stop.get('href')),
+                line=_esc(stop.get('line')),
+                cat=_esc(stop.get('cat')),
+                stage=_esc(stop.get('stage')),
+                tier=_esc(stop.get('tier')),
+                when=_esc(when),
+                region=_esc(stop.get('region')),
+                url=_esc(stop.get('url')),
+                source=_esc(stop.get('source')),
+            )
+        )
+    listing = ''.join(items) or '<li>No archive rows on this day. A quiet flight.</li>'
+    stat = pack.get('stat') or {}
+    share = pack.get('share') or ''
+    return f'''<article id="briefing" class="briefing" data-day="{_esc(day)}">
+<p class="kicker">P101 · ORBITAL BRIEFING</p>
+<h1 class="ed tag">Daily transmission</h1>
+<p class="sub" id="ob-deck">{_esc(note)} {_esc(str(pack.get("records") or 0))} records · {_esc(str(pack.get("sentences") or 0))} sentences. Times stay day-level unless a posted time exists.</p>
+<p class="fine">Scotland is heavily represented in this archive because of the Judiciary of Scotland sentencing feed. That is coverage, not a crime rate. Captions stay neutral. Victims are never ranked.</p>
+<div class="ob-hud" id="ob-hud">
+<p class="kicker" id="ob-phase">SAUCER CAM</p>
+<p class="ob-lock" id="ob-lock">UK ARCHIVE</p>
+<p class="ob-meta" id="ob-cap">Town-level fly-through. No street pins.</p>
+<p class="fine" id="ob-honest">Archive volume, not crime rate.</p>
+</div>
+<div class="row ob-keys">
+<button type="button" class="btn" id="ob-play">Play the flight</button>
+<button type="button" class="btn ghost" id="ob-pause">Pause</button>
+<button type="button" class="btn ghost" id="ob-skip">Skip</button>
+<button type="button" class="btn ghost" id="ob-list">List instead</button>
+<button type="button" class="btn" id="ob-share">Share card</button>
+<a class="btn ghost" id="ob-daylink" href="briefing.html?d={_esc(day)}">This day</a>
+<a class="btn ghost" href="recap.html?d={_esc(day)}">Sixty seconds</a>
+</div>
+<ol id="ob-list" class="ob-list">{listing}</ol>
+<section class="ob-river" id="ob-river" hidden>
+<p class="kicker">JUSTICE RIVER</p>
+<p class="fine">Outcomes that landed in this archive that day. Not a ranking of harm.</p>
+<ol id="ob-river-list"></ol>
+</section>
+<section class="ob-stat" id="ob-stat">
+<p class="kicker">ONE HONEST STAT</p>
+<p id="ob-stat-line">{_esc(stat.get("line") or "")}</p>
+<p class="fine"><a href="{_esc(stat.get("url") or "stats.html")}" rel="noopener" target="_blank">{_esc(stat.get("source") or "Source")}</a>. Archive volume, not crime rate.</p>
+</section>
+<p class="ob-shareline" id="ob-shareline">{_esc(share)}</p>
+<p class="fine">People who have been charged are presumed innocent unless a court has convicted them. Every stop links to its sources. X clips still wait for a tap.</p>
+</article>'''
+
+
+def _esc(value):
+    import html as _html
+    return _html.escape(str(value if value is not None else ''), quote=True)
+
+
 def recap_body(latest_day, sample):
     links = ''.join(
         f'<li><a href="stories/{item["id"]}.html"><b>{item["date"]}</b> {item["line"]}</a></li>'

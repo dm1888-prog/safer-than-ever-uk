@@ -160,7 +160,7 @@
     $$('[data-follow]').forEach(function (b) {
       var on = !!follows()[b.getAttribute('data-follow')];
       b.setAttribute('aria-pressed', String(on));
-      b.textContent = on ? 'Following' : 'Follow case';
+      b.textContent = on ? 'Following' : (b.getAttribute('data-follow-label') || (document.body.getAttribute('data-mode') === 'cases' ? 'Follow constellation' : 'Follow case'));
     });
     $$('[data-case]').forEach(function (el) {
       var t = THREADS.filter(function (x) { return x.id === el.getAttribute('data-case'); })[0];
@@ -225,6 +225,7 @@
     x.fillStyle = '#F4F7FB'; x.fillText(String(opts.url || '').replace(/^https?:\/\//, '').slice(0, 90), 48, 608);
     return new Promise(function (resolve) { c.toBlob(function (b) { resolve(b); }, 'image/png'); });
   }
+  window.STEUK_DRAW_CARD = drawCard;
   function shareBlob(blob, name, title) {
     var file = new File([blob], name, { type: 'image/png' });
     if (navigator.canShare && navigator.canShare({ files: [file] }) && navigator.share) {
@@ -234,6 +235,7 @@
     download(blob, name);
   }
   function download(blob, name) { var a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name; a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); }, 2000); toast('Card printed'); }
+  window.STEUK_SHARE_BLOB = shareBlob;
 
   document.addEventListener('click', function (ev) {
     var s = ev.target.closest('[data-save]'); if (s) { ev.preventDefault(); toggleSave(s.getAttribute('data-save')); return; }
@@ -593,8 +595,8 @@
   }
   document.addEventListener('visibilitychange', function () { if (document.hidden) $$('.vslot[data-live="1"]').forEach(function (s) { var v = $('video', s); if (v) { try { v.pause(); } catch (e) {} } }); });
 
-  var pages = [
-    ['P100', 'Latest', 'index.html'], ['P150', 'Live', 'live.html'], ['P200', 'Videos', 'videos.html'], ['P300', 'Map', 'map.html'],
+    var pages = [
+    ['P100', 'Latest', 'index.html'], ['P101', 'Briefing', 'briefing.html'], ['P150', 'Live', 'live.html'], ['P200', 'Videos', 'videos.html'], ['P300', 'Map', 'map.html'],
     ['P400', 'Stats', 'stats.html'], ['P500', 'Cases', 'cases.html'], ['P600', 'Method', 'methodology.html'],
     ['P700', 'Articles', 'articles/index.html'], ['P720', 'Two-tier', 'two-tier/index.html'],
     ['P000', 'Test card', 'p000.html']
@@ -1700,7 +1702,7 @@
     var last = 0;
     function loop(now) {
       requestAnimationFrame(loop);
-      if (document.hidden || document.body.classList.contains('reel-on')) return;
+      if (window.STEUK_FIELD_PAUSE || document.hidden || document.body.classList.contains('reel-on')) return;
       if (now - last < 33) return;
       last = now;
       var t0 = performance.now();
@@ -1921,6 +1923,7 @@
   }
   needCatalogue(sinceVisit);
   function followBanner() {
+    if (window.STEUK_BELL) return;
     var banner = $('#case-banner'); if (!banner) return;
     var hits = [];
     THREADS.forEach(function (t) {
@@ -2043,5 +2046,73 @@
     ev.preventDefault();
     slides[next].scrollIntoView({ behavior: reduced() ? 'auto' : 'smooth', block: 'start' });
   });
+
+  (function briefingBadge() {
+    if (MODE === 'briefing') return;
+    var last = '';
+    try { last = localStorage.getItem('steuk_brief_v1') || ''; } catch (e) {}
+    var today = new Date().toISOString().slice(0, 10);
+    if (last === today) return;
+    var launch = document.querySelector('.ob-launch');
+    if (launch) launch.classList.add('is-new');
+    var key = document.querySelector('.fastext a[data-page="P101"], .fastrow a[data-page="P101"]');
+    if (key) key.classList.add('is-new');
+  })();
+  (function loadBriefing2d() {
+    if (MODE !== 'briefing') return;
+    var s = document.createElement('script');
+    s.src = withVersion(ROOT + 'orbital-briefing.js');
+    s.defer = true;
+    s.setAttribute('data-brief', '1');
+    s.onload = function () { if (window.STEUK_BOOT_BRIEF) window.STEUK_BOOT_BRIEF(); };
+    document.head.appendChild(s);
+  })();
+  (function loadSignalWorld() {
+    if (MODE === 'watch') return;
+    var started = false;
+    function go() {
+      if (started) return;
+      started = true;
+      var s = document.createElement('script');
+      s.src = withVersion(ROOT + 'signal-world.js');
+      s.async = true;
+      s.onload = function () {
+        if (window.STEUK_BOOT_SIGNAL) window.STEUK_BOOT_SIGNAL();
+        var sky = document.createElement('script');
+        sky.src = withVersion(ROOT + 'signal-constellations.js');
+        sky.async = true;
+        sky.onload = function () { if (window.STEUK_BOOT_SKY) window.STEUK_BOOT_SKY(); };
+        document.head.appendChild(sky);
+        if (MODE === 'briefing' && !document.querySelector('script[data-brief]')) {
+          var b = document.createElement('script');
+          b.src = withVersion(ROOT + 'orbital-briefing.js');
+          b.async = true;
+          b.setAttribute('data-brief', '1');
+          b.onload = function () { if (window.STEUK_BOOT_BRIEF) window.STEUK_BOOT_BRIEF(); };
+          document.head.appendChild(b);
+        }
+      };
+      document.head.appendChild(s);
+    }
+    function afterLcp() {
+      var kick = function () {
+        if (window.requestIdleCallback) requestIdleCallback(go, { timeout: 1800 });
+        else setTimeout(go, 700);
+      };
+      if (document.readyState === 'complete') setTimeout(kick, 4000);
+      else window.addEventListener('load', function () { setTimeout(kick, 4000); });
+    }
+    if ('PerformanceObserver' in window) {
+      try {
+        var seen = false;
+        var po = new PerformanceObserver(function (list) {
+          if (seen) return;
+          if (list.getEntries().length) { seen = true; po.disconnect(); afterLcp(); }
+        });
+        po.observe({ type: 'largest-contentful-paint', buffered: true });
+        setTimeout(function () { if (!seen) { seen = true; try { po.disconnect(); } catch (e) {} afterLcp(); } }, 2500);
+      } catch (e) { afterLcp(); }
+    } else afterLcp();
+  })();
 
 })();

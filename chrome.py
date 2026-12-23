@@ -29,7 +29,8 @@ CAT = {
 }
 TIER = {'tier1_official': 'Tier 1 Official', 'tier2_newsroom': 'Tier 2 Press', 'tier3_video_evidence': 'Tier 3 Video'}
 VIOLENT = {'murder_homicide', 'knife_crime', 'violent_assault', 'firearms_drugs'}
-PAGES = [('feed', 'P100', 'index.html', 'Latest'), ('live', 'P150', 'live.html', 'Live'),
+PAGES = [('feed', 'P100', 'index.html', 'Latest'), ('brief', 'P101', 'briefing.html', 'Briefing'),
+         ('live', 'P150', 'live.html', 'Live'),
          ('videos', 'P200', 'videos.html', 'Videos'),
          ('map', 'P300', 'map.html', 'Map'), ('stats', 'P400', 'stats.html', 'Stats'),
          ('cases', 'P500', 'cases.html', 'Cases'),
@@ -51,10 +52,10 @@ def asset(depth, name):
 
 
 def page_code(active):
-    return {'feed': 'P100', 'live': 'P150', 'videos': 'P200', 'map': 'P300', 'stats': 'P400', 'cases': 'P500', 'method': 'P600', 'test': 'P000', 'articles': 'P700', 'twotier': 'P720'}.get(active, 'P101')
+    return {'feed': 'P100', 'brief': 'P101', 'live': 'P150', 'videos': 'P200', 'map': 'P300', 'stats': 'P400', 'cases': 'P500', 'method': 'P600', 'test': 'P000', 'articles': 'P700', 'twotier': 'P720', 'recap': 'P110'}.get(active, 'P101')
 
 
-NAV_INK = {'feed': 'fk-red', 'live': 'fk-green', 'videos': 'fk-yellow', 'map': 'fk-cyan', 'stats': 'fk-magenta', 'cases': 'fk-white', 'articles': 'fk-magenta', 'twotier': 'fk-white'}
+NAV_INK = {'feed': 'fk-red', 'brief': 'fk-yellow', 'live': 'fk-green', 'videos': 'fk-yellow', 'map': 'fk-cyan', 'stats': 'fk-magenta', 'cases': 'fk-white', 'articles': 'fk-magenta', 'twotier': 'fk-white'}
 
 
 def nav(depth, active):
@@ -69,8 +70,8 @@ def nav(depth, active):
 
 def fastext(depth, active):
     up = '../' * depth
-    keys = [('k-red', 'feed', 'P100', 'index.html', 'Latest'), ('k-green', 'videos', 'P200', 'videos.html', 'Videos'),
-            ('k-yellow', 'map', 'P300', 'map.html', 'Map'), ('k-cyan', 'stats', 'P400', 'stats.html', 'Stats'),
+    keys = [('k-red', 'feed', 'P100', 'index.html', 'Latest'), ('k-green', 'brief', 'P101', 'briefing.html', 'Briefing'),
+            ('k-yellow', 'videos', 'P200', 'videos.html', 'Videos'), ('k-cyan', 'map', 'P300', 'map.html', 'Map'),
             ('k-magenta', 'articles', 'P700', 'articles/index.html', 'Articles'),
             ('k-white', 'twotier', 'P720', 'two-tier/index.html', 'Two-tier')]
     bits = []
@@ -110,7 +111,7 @@ def palette():
             '<form id="palette-form"><label class="kicker" for="palette-q">Jump</label>'
             '<input id="palette-q" type="search" placeholder="P100, a town, a case, a date" autocomplete="off" enterkeyhint="go">'
             '</form><ul id="palette-list" role="listbox"></ul>'
-            '<p class="fine">Esc docks. Enter launches. Try P000, or type calm, standard, madd.</p></div>')
+            '<p class="fine">Esc docks. Enter launches. Try P101, P000, or type calm, standard, madd.</p></div>')
 
 
 def page(title, body, depth=0, active='', mode='', main_cls='', description=None, og=None, extra_head=''):
@@ -165,7 +166,22 @@ def page(title, body, depth=0, active='', mode='', main_cls='', description=None
 {extra_head}</head>
 <body class="tune" data-root="{up}" data-mode="{e(mode)}" data-v="{e(DATA_V)}" data-page="{code}" data-country="GB">
 <canvas id="void" aria-hidden="true"></canvas>
+<canvas id="signal" aria-hidden="true"></canvas>
 <div id="scrim" aria-hidden="true"></div>
+<aside id="signal-hud" hidden>
+<p class="kicker">SIGNAL WORLD</p>
+<p class="sw-lock" id="sw-lock">UK ARCHIVE</p>
+<p class="sw-meta" id="sw-meta">Town-level saucer cam. No street pins.</p>
+<p class="sw-arrive" id="sw-arrive" hidden></p>
+<p class="fine">Pulse field: archive volume, not crime rate. Last 24 hours of records in this archive.</p>
+<p class="fine">Scotland is heavily represented because many rows come from the Judiciary of Scotland sentencing feed. That is coverage, not a crime rate.</p>
+<button type="button" class="sw-legbtn" id="sw-legend" aria-expanded="false">Decorative vs data</button>
+<div class="sw-legend" id="sw-legend-box" hidden>
+<p><b>DATA</b> voxel height and pulse = last-24h archive volume by region. Scan beam and HUD = the record in view. Arrival strikes = records since your last visit. Constellation stars = real records in a linked case thread.</p>
+<p><b>DECORATIVE</b> starfield, sun angle, saucer silhouette, voxel colour by region, constellation star positions. Not a danger score.</p>
+<p><a href="{up}cases.html">P500 Case Constellations</a> · sky filling: only linked threads light the sky.</p>
+</div>
+</aside>
 <svg class="defs" width="0" height="0" aria-hidden="true"><filter id="spray"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.4"/></filter></svg>
 <div id="flash" class="flash" aria-hidden="true"></div>
 <div id="mission" class="mission" hidden><p class="kicker">CHANNEL</p><p class="mission-title" id="mission-title"></p></div>
@@ -184,7 +200,7 @@ def page(title, body, depth=0, active='', mode='', main_cls='', description=None
 </div>
 <div id="case-banner" class="banner" hidden></div>
 <main id="main" class="{e(main_cls)}">{body}</main>
-<footer class="colophon"><p>Every story links to a public source. Summaries restate the publisher. Nothing here is a crime statistic. <a href="{up}methodology.html">Method</a> · <a href="{up}months/index.html">Editions</a> · <a href="{up}recap.html">Today</a> · <a href="{up}quiz.html">Quiz</a> · <a href="{up}embed.html">Embed</a> · <a href="{up}feed.xml">RSS</a></p>
+<footer class="colophon"><p>Every story links to a public source. Summaries restate the publisher. Nothing here is a crime statistic. <a href="{up}briefing.html">P101 Briefing</a> · <a href="{up}methodology.html">Method</a> · <a href="{up}months/index.html">Editions</a> · <a href="{up}recap.html">Today</a> · <a href="{up}quiz.html">Quiz</a> · <a href="{up}embed.html">Embed</a> · <a href="{up}feed.xml">RSS</a></p>
 <p class="a2hs" id="a2hs" hidden>iPhone: Share, then bolt this deck to your Home Screen. It refills from the network and will not pretend an old edition is live.</p>
 </footer>
 <nav class="fastext" aria-label="Fast text">{fastext(depth, active)}</nav>
@@ -197,6 +213,7 @@ def page(title, body, depth=0, active='', mode='', main_cls='', description=None
 <script src="{up}data/threads.js{q(DATA_V)}" defer></script>
 <script src="{up}data/uk-grid.js{q(DATA_V)}" defer></script>
 <script src="{up}data/x-play.js{q(DATA_V)}" defer></script>
+<script src="{up}constellations.js{q(JS_V)}" defer></script>
 <script src="{up}app.js{q(JS_V)}" defer></script>
 </body></html>'''
 

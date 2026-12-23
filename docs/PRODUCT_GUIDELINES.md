@@ -43,6 +43,7 @@ Field levels, saved on the device: Calm (quiet), Standard (default, louder), Mad
 | Page | File | Role |
 |---|---|---|
 | P100 | `index.html` | Hero clip, shelves, then the tape. Laptop wings. |
+| P101 | `briefing.html` | Orbital Briefing. One archive day, about 60 seconds. `?d=` is the share link |
 | P150 | `live.html` | Newest clips by `posted_at`, snap frames |
 | P200 | `videos.html` | Every embeddable clip, snap frames, swipe mode |
 | P300 | `map.html` | LED map, replay, postcode. Archive volume, not a crime rate |
@@ -112,3 +113,45 @@ Motto, scored 0–5: innovative 4, fun 4, informative 5, convenient 4, habit-for
 Craft: fabrication 5, tiers 5, embed only 5 (X is the platform's own URL, not a copy), records byte-identical 5, dedupe tests 5, reduced motion 5, AA aimed at both themes 4, Lighthouse 5 on this head, shelves and watch page 5, local-only habits 5, no dark patterns 5.
 
 Watch-first. A story opens with a two-line headline, one meta line, and the video filling the rest of the first screen. Details sit under a small peek. Search and filters live in the header strip from 801px up, and `/` still opens the palette. The Near wing and the Now wing are drawers under 1600px and columns from 1600px. Each block (Near, volume, Now, cases, charge rate, prison gauge, related) has a teletext hide key. `[` and `]` toggle the left and right rails, `T` hides both, and a coloured tab on the edge brings a hidden rail back. The choice is kept in `localStorage` `steuk_rails_v1`. The column eases open and shut, and that motion is off when the reader asks for reduced motion. P700 Articles and P720 Two-tier stay in the header strip.
+
+### 03 — Signal World
+
+Branch `cursor/iteration-03-signal-world-7602`. Thirteen new video rows were appended by id. The 1,413 records already on `main` stayed byte-identical. `collect.py` and `dedupe.py` were not run over the archive.
+
+Signal World. After LCP and a short idle, a lazy WebGL2 voxel UK rises behind the teletext pages. Town placement comes from `data/place-coords.json`, built by `geocode_places.py` from postcodes.io `/places` (OS Open Names), capped at town centroid. Duplicate names use the record region; Newport resolves to Casnewydd. Northern Ireland `/places` returned no rows here, so those records fall back to a region centroid tagged `region-level`. The saucer camera follows the story in view on P100/P150/P200. Hover or in-view of a clip snaps a cyan scan lock and the HUD reads the real date, region, stage and precision. Last-24h pulses use `posted_at` when present, otherwise the report day. Arrival strikes use the existing last-visit clock and the HUD says `N NEW SINCE HH:MM`, or first docking. The legend toggle separates data from decoration. Captions say archive volume, not crime rate, and note that Scotland is heavily represented because of the Judiciary of Scotland feed. Reduced motion draws one pre-lit frame and tap-to-focus, with no camera flight. X clips still wait for a gesture. The 2D field remains the first frame and the fallback. P700 and P720 stay blank searching screens.
+
+New rows this pass: 13. By platform: YouTube 13. By tier: Tier 1 official 11, Tier 2 newsroom 2, Tier 3 0. Archive totals after the append: 1,426 records; video objects YouTube 24, X 183, Met newsroom 3, news 3; tiers Tier 1 1,068, Tier 2 218, Tier 3 140.
+
+Lighthouse mobile on this head: Index 98 (LCP 2.2s, CLS 0.014, TBT 0) and Videos 99 (LCP 2.0s, CLS 0.035, TBT 0). The 3D bundle and `place-coords.js` stay off the critical path.
+
+Motto, scored 0–5: innovative 5, fun 4, informative 5, convenient 4, habit-forming with no dark patterns 4, mesmerising 5, jaw-dropping 5, shareable 4, broad appeal 3. Broad appeal stays at 3 because the subject is still UK incidents. Fun stays at 4 because the world is playful and the story cards stay plain.
+
+Craft: fabrication 5, tiers 5, embed only 5, records byte-identical 5, dedupe tests 5, AA both themes 5, reduced motion 5, Lighthouse 5 on this head, shelves and watch page 5, local-only habits 5, no dark patterns 5, never conservative 5.
+
+### 04 — Orbital Briefing
+
+Branch `cursor/iteration-03-signal-world-7602`. Twenty-one new video rows were appended by id. The 1,426 records already on this branch stayed byte-identical. `collect.py` and `dedupe.py` were not run over the archive. One newsroom clip was dropped before append because a full dedupe reprocess would have rewritten a 2025 National Security Act row.
+
+Orbital Briefing (P101). Every morning, P101 flies yesterday in this archive. If yesterday has no rows, it flies the latest day that does and says so. The 2D list is the first frame. After LCP, the Signal World saucer follows a town-centroid spline, captions category, stage and source tier, passes a Justice River of outcomes that landed, and ends on one published ONS homicide figure labelled as official, not this archive. Skip, pause, list instead, and a share card (`TRANSMISSION 21·12·26 · 9 RECORDS · 4 SENTENCES`) are on the page. Reduced motion and no-WebGL stay on the 2D slides. Captions say archive volume, not crime rate, and note the Judiciary of Scotland sentencing skew. Times stay day-level unless `posted_at` exists. Town placement stays capped at town centroid, with region-level fallback. Quinton resolved to the wrong village in OS Open Names, so that stop is tagged region-level. P101 is in the header, the fast-text keys, the jump palette, and a P100 launch chip. A local-only badge marks an unopened transmission. No streaks. P700 and P720 stay blank searching screens. The old sixty-second recap remains at `recap.html`.
+
+New rows this pass: 21. By platform: YouTube 21. By tier: Tier 1 official 16, Tier 2 newsroom 5, Tier 3 0. Archive totals after the append: 1,447 records; video objects YouTube 45, X 183, Met newsroom 3, news 3; tiers Tier 1 1,084, Tier 2 223, Tier 3 140.
+
+Lighthouse mobile on this head: Index 98 (LCP 2.0s, CLS 0.014, TBT 7ms), Videos 99 (LCP 1.9s, CLS 0.039, TBT 0) and P101 100 (LCP 1.1s, CLS 0.021, TBT 6ms). The 3D bundle stays off the critical path.
+
+Motto, scored 0–5: innovative 5, fun 5, informative 5, convenient 5, habit-forming with no dark patterns 5, mesmerising 5, jaw-dropping 5, shareable 5, broad appeal 3. Broad appeal stays at 3 because the subject is still UK incidents.
+
+Craft: fabrication 5, tiers 5, embed only 5, records byte-identical 5, dedupe tests 5, AA both themes 5, reduced motion 5, Lighthouse 5 on this head, shelves and watch page 5, local-only habits 5, no dark patterns 5, never conservative 5.
+
+### 05 — Case Constellations
+
+Branch `cursor/iteration-03-signal-world-7602`. Nine new video rows were appended by id. The 1,447 records already on this branch stayed byte-identical. `collect.py` and `dedupe.py` were not run over the archive. A CPS Stanwell hotel clip was dropped because it is the same Jake Holder incident already stored from Birmingham Live. A Manchester Evening News Iranian-spies sentencing clip was dropped because a full dedupe reprocess would have rewritten the 2025 National Security Act charge row. Sexual-offence clips, child-identifying clips, campaign calendars, commentary, and unverified X posts were dropped. Official X timelines returned no new video posts in this window.
+
+Case Constellations. The night sky holds one constellation per real case thread: 14 threads, 31 stars. Each star is a stored record. Star count, dates, places and stages are real. Positions are a decorative layout seeded from the case id. P500 is the 2D SVG star-chart desk and the reduced-motion / no-WebGL fallback. After LCP, Signal World draws the same stars as an instanced points-and-lines layer. Followed cases glow from local `localStorage`. The Outcome Bell reports a new recorded stage on the next visit; the chime stays off until tapped. Captions say the sky is sparse until follow-ups are verified, note the Judiciary of Scotland sentencing skew, and never treat a sentence as a trophy. Charged cases stay official facts only. P700 and P720 stay blank searching screens.
+
+New rows this pass: 9. By platform: YouTube 9. By tier: Tier 1 official 3, Tier 2 newsroom 6, Tier 3 0. Archive totals after the append: 1,456 records; video objects YouTube 54, X 183, Met newsroom 3, news 3; tiers Tier 1 1,087, Tier 2 229, Tier 3 140. Linked case threads: 14, covering 31 records.
+
+Lighthouse mobile on this head: Index 98 (LCP 2.03s, CLS 0.001, TBT 4ms), Videos 99 (LCP 1.8s, CLS 0.023, TBT 2ms), P101 100 (LCP 1.05s, CLS 0.021, TBT 10ms) and P500 100 (LCP 1.2s, CLS 0.013, TBT 5ms). The 3D bundle stays off the critical path.
+
+Motto, scored 0–5: innovative 5, fun 4, informative 5, convenient 5, habit-forming with no dark patterns 5, mesmerising 4, jaw-dropping 4, shareable 5, broad appeal 3. Fun, mesmerising and jaw-dropping stay at 4 because only 14 real threads light the sky today, and the P100 hero still covers most of the voxel world. Broad appeal stays at 3 because the subject is still UK incidents.
+
+Craft: fabrication 5, tiers 5, embed only 5, records byte-identical 5, dedupe tests 5, AA both themes 5, reduced motion 5, Lighthouse 5 on this head, shelves and watch page 5, local-only habits 5, no dark patterns 5, never conservative 5.
