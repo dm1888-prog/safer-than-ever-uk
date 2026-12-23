@@ -141,3 +141,17 @@ Lighthouse mobile on this head: Index 98 (LCP 2.0s, CLS 0.014, TBT 7ms), Videos 
 Motto, scored 0–5: innovative 5, fun 5, informative 5, convenient 5, habit-forming with no dark patterns 5, mesmerising 5, jaw-dropping 5, shareable 5, broad appeal 3. Broad appeal stays at 3 because the subject is still UK incidents.
 
 Craft: fabrication 5, tiers 5, embed only 5, records byte-identical 5, dedupe tests 5, AA both themes 5, reduced motion 5, Lighthouse 5 on this head, shelves and watch page 5, local-only habits 5, no dark patterns 5, never conservative 5.
+
+### 05 — Case Constellations
+
+Branch `cursor/iteration-03-signal-world-7602`. Nine new video rows were appended by id. The 1,447 records already on this branch stayed byte-identical. `collect.py` and `dedupe.py` were not run over the archive. A CPS Stanwell hotel clip was dropped because it is the same Jake Holder incident already stored from Birmingham Live. A Manchester Evening News Iranian-spies sentencing clip was dropped because a full dedupe reprocess would have rewritten the 2025 National Security Act charge row. Sexual-offence clips, child-identifying clips, campaign calendars, commentary, and unverified X posts were dropped. Official X timelines returned no new video posts in this window.
+
+Case Constellations. The night sky holds one constellation per real case thread: 14 threads, 31 stars. Each star is a stored record. Star count, dates, places and stages are real. Positions are a decorative layout seeded from the case id. P500 is the 2D SVG star-chart desk and the reduced-motion / no-WebGL fallback. After LCP, Signal World draws the same stars as an instanced points-and-lines layer. Followed cases glow from local `localStorage`. The Outcome Bell reports a new recorded stage on the next visit; the chime stays off until tapped. Captions say the sky is sparse until follow-ups are verified, note the Judiciary of Scotland sentencing skew, and never treat a sentence as a trophy. Charged cases stay official facts only. P700 and P720 stay blank searching screens.
+
+New rows this pass: 9. By platform: YouTube 9. By tier: Tier 1 official 3, Tier 2 newsroom 6, Tier 3 0. Archive totals after the append: 1,456 records; video objects YouTube 54, X 183, Met newsroom 3, news 3; tiers Tier 1 1,087, Tier 2 229, Tier 3 140. Linked case threads: 14, covering 31 records.
+
+Lighthouse mobile on this head: Index 98 (LCP 2.03s, CLS 0.001, TBT 4ms), Videos 99 (LCP 1.8s, CLS 0.023, TBT 2ms), P101 100 (LCP 1.05s, CLS 0.021, TBT 10ms) and P500 100 (LCP 1.2s, CLS 0.013, TBT 5ms). The 3D bundle stays off the critical path.
+
+Motto, scored 0–5: innovative 5, fun 4, informative 5, convenient 5, habit-forming with no dark patterns 5, mesmerising 4, jaw-dropping 4, shareable 5, broad appeal 3. Fun, mesmerising and jaw-dropping stay at 4 because only 14 real threads light the sky today, and the P100 hero still covers most of the voxel world. Broad appeal stays at 3 because the subject is still UK incidents.
+
+Craft: fabrication 5, tiers 5, embed only 5, records byte-identical 5, dedupe tests 5, AA both themes 5, reduced motion 5, Lighthouse 5 on this head, shelves and watch page 5, local-only habits 5, no dark patterns 5, never conservative 5.

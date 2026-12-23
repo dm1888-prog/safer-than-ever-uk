@@ -177,8 +177,9 @@ def page(title, body, depth=0, active='', mode='', main_cls='', description=None
 <p class="fine">Scotland is heavily represented because many rows come from the Judiciary of Scotland sentencing feed. That is coverage, not a crime rate.</p>
 <button type="button" class="sw-legbtn" id="sw-legend" aria-expanded="false">Decorative vs data</button>
 <div class="sw-legend" id="sw-legend-box" hidden>
-<p><b>DATA</b> voxel height and pulse = last-24h archive volume by region. Scan beam and HUD = the record in view. Arrival strikes = records since your last visit.</p>
-<p><b>DECORATIVE</b> starfield, sun angle, saucer silhouette, voxel colour by region. Not a danger score.</p>
+<p><b>DATA</b> voxel height and pulse = last-24h archive volume by region. Scan beam and HUD = the record in view. Arrival strikes = records since your last visit. Constellation stars = real records in a linked case thread.</p>
+<p><b>DECORATIVE</b> starfield, sun angle, saucer silhouette, voxel colour by region, constellation star positions. Not a danger score.</p>
+<p><a href="{up}cases.html">P500 Case Constellations</a> · sky filling: only linked threads light the sky.</p>
 </div>
 </aside>
 <svg class="defs" width="0" height="0" aria-hidden="true"><filter id="spray"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.4"/></filter></svg>
@@ -212,6 +213,7 @@ def page(title, body, depth=0, active='', mode='', main_cls='', description=None
 <script src="{up}data/threads.js{q(DATA_V)}" defer></script>
 <script src="{up}data/uk-grid.js{q(DATA_V)}" defer></script>
 <script src="{up}data/x-play.js{q(DATA_V)}" defer></script>
+<script src="{up}constellations.js{q(JS_V)}" defer></script>
 <script src="{up}app.js{q(JS_V)}" defer></script>
 </body></html>'''
 

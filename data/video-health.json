@@ -1,6 +1,6 @@
 {
  "checked_x": 0,
- "count": 229,
+ "count": 239,
  "videos": {
   "https://x.com/CrimeLdn/status/2132254768655405342": {
    "ok": true,
@@ -1277,6 +1277,46 @@
    "reason": "thumbnail"
   },
   "https://www.youtube.com/watch?v=mVcNia3iopc": {
+   "ok": true,
+   "reason": "thumbnail"
+  },
+  "https://www.youtube.com/watch?v=0K4vUftg-pQ": {
+   "ok": true,
+   "reason": "thumbnail"
+  },
+  "https://www.youtube.com/watch?v=TjqjYYotP-g": {
+   "ok": true,
+   "reason": "thumbnail"
+  },
+  "https://www.youtube.com/watch?v=1tTjEBohhbU": {
+   "ok": true,
+   "reason": "thumbnail"
+  },
+  "https://www.youtube.com/watch?v=01IxqlG3g40": {
+   "ok": true,
+   "reason": "thumbnail"
+  },
+  "https://www.youtube.com/watch?v=wq4yuCVHkCw": {
+   "ok": true,
+   "reason": "thumbnail"
+  },
+  "https://www.youtube.com/watch?v=_j2FKZYSLsM": {
+   "ok": true,
+   "reason": "thumbnail"
+  },
+  "https://www.youtube.com/watch?v=XgVqbRAO0_w": {
+   "ok": true,
+   "reason": "thumbnail"
+  },
+  "https://www.youtube.com/watch?v=ugF9MuARDRk": {
+   "ok": true,
+   "reason": "thumbnail"
+  },
+  "https://www.youtube.com/watch?v=G0w-l2zdLos": {
+   "ok": true,
+   "reason": "thumbnail"
+  },
+  "https://www.youtube.com/watch?v=Rl1TpZOI_oM": {
    "ok": true,
    "reason": "thumbnail"
   }

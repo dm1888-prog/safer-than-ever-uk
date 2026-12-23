@@ -4,6 +4,388 @@
  "sort": "newest first by date, then reported_date",
  "incidents": [
   {
+   "id": "2026-12-22-yt-0K4vUftg",
+   "date": "2026-12-22",
+   "date_basis": "publication",
+   "reported_date": "2026-12-22",
+   "location": "Leasowe",
+   "region": "North West",
+   "nation": "England",
+   "category": "theft",
+   "tags": [
+    "theft",
+    "road_safety"
+   ],
+   "title": "Stolen car smashes through train barriers trying to escape police",
+   "summary": "Merseyside Police published footage of a stolen car in a 15-minute pursuit. The force said the driver smashed through a railway crossing barrier, narrowly avoiding a passing train, drove on the wrong side of the road and put lives at risk. The car had been stolen during a burglary. The offender has been jailed for 27 months for burglary, theft and dangerous driving, and disqualified from driving for 25 months. Place corroborated as the Reeds Lane crossing near Leasowe station.",
+   "stage": "Sentenced",
+   "stage_tag": "Convicted",
+   "sentence": "27 months; disqualified 25 months",
+   "verification_tier": "tier1_official",
+   "collected_by": "youtube-official-rss",
+   "sources": [
+    {
+     "title": "Stolen car smashes through train barriers trying to escape police | Merseyside Police",
+     "publisher": "Merseyside Police",
+     "url": "https://www.youtube.com/watch?v=0K4vUftg-pQ",
+     "published_date": "2026-12-22",
+     "tier": "tier1_official"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "provider": "youtube",
+     "url": "https://www.youtube.com/watch?v=0K4vUftg-pQ",
+     "embed_url": "https://www.youtube-nocookie.com/embed/0K4vUftg-pQ",
+     "embeddable": true,
+     "embed_type": "youtube",
+     "title": "Stolen car smashes through train barriers trying to escape police | Merseyside Police",
+     "embed_check": "official channel RSS; oembed 200"
+    }
+   ],
+   "has_embed": true,
+   "posted_at": "2026-12-22T15:53:29Z"
+  },
+  {
+   "id": "2026-12-22-yt-TjqjYYot",
+   "date": "2026-12-22",
+   "date_basis": "publication",
+   "reported_date": "2026-12-22",
+   "location": "Tadworth",
+   "region": "South East",
+   "nation": "England",
+   "category": "firearms_drugs",
+   "tags": [
+    "firearms_drugs"
+   ],
+   "title": "I'm clean - let's check that then",
+   "summary": "Surrey Police published footage of a stop in Tadworth. Officers found cash, plastic baggies, phones and an offensive weapon, then crack cocaine, heroin and CS gas. On 21 December, Vithusan Balamurali, 30, from Mitcham, was sentenced to 3 years after being found guilty of being concerned in the supply of cocaine and heroin, possession of cannabis and possession of a weapon for the discharge of a noxious gas.",
+   "stage": "Sentenced",
+   "stage_tag": "Convicted",
+   "sentence": "3 years",
+   "verification_tier": "tier1_official",
+   "collected_by": "youtube-official-rss",
+   "sources": [
+    {
+     "title": "\"I'm clean\" - let's check that then",
+     "publisher": "Surrey Police",
+     "url": "https://www.youtube.com/watch?v=TjqjYYotP-g",
+     "published_date": "2026-12-22",
+     "tier": "tier1_official"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "provider": "youtube",
+     "url": "https://www.youtube.com/watch?v=TjqjYYotP-g",
+     "embed_url": "https://www.youtube-nocookie.com/embed/TjqjYYotP-g",
+     "embeddable": true,
+     "embed_type": "youtube",
+     "title": "\"I'm clean\" - let's check that then",
+     "embed_check": "official channel RSS; oembed 200"
+    }
+   ],
+   "has_embed": true,
+   "posted_at": "2026-12-22T12:18:28Z"
+  },
+  {
+   "id": "2026-12-19-yt-1tTjEBoh",
+   "date": "2026-12-19",
+   "date_basis": "publication",
+   "reported_date": "2026-12-19",
+   "location": "Isle of Wight",
+   "region": "South East",
+   "nation": "England",
+   "category": "theft",
+   "tags": [
+    "theft"
+   ],
+   "title": "WATCH: Moment man steals giant Nutcracker doll from TX Maxx",
+   "summary": "The Crown Prosecution Service published footage of a man stealing a giant Nutcracker doll from TX Maxx on the Isle of Wight. Ross Smith, 48, of East Cowes, pleaded guilty and was ordered to pay £250 in compensation.",
+   "stage": "Sentenced",
+   "stage_tag": "Convicted",
+   "sentence": "£250 compensation",
+   "verification_tier": "tier1_official",
+   "collected_by": "youtube-official-rss",
+   "sources": [
+    {
+     "title": "WATCH: Moment man steals giant Nutcracker doll from TX Maxx",
+     "publisher": "Crown Prosecution Service",
+     "url": "https://www.youtube.com/watch?v=1tTjEBohhbU",
+     "published_date": "2026-12-19",
+     "tier": "tier1_official"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "provider": "youtube",
+     "url": "https://www.youtube.com/watch?v=1tTjEBohhbU",
+     "embed_url": "https://www.youtube-nocookie.com/embed/1tTjEBohhbU",
+     "embeddable": true,
+     "embed_type": "youtube",
+     "title": "WATCH: Moment man steals giant Nutcracker doll from TX Maxx",
+     "embed_check": "official channel RSS; oembed 200"
+    }
+   ],
+   "has_embed": true,
+   "posted_at": "2026-12-19T07:00:34Z"
+  },
+  {
+   "id": "2026-12-22-yt-wq4yuCVH",
+   "date": "2026-12-22",
+   "date_basis": "publication",
+   "reported_date": "2026-12-22",
+   "location": "Woolton",
+   "region": "North West",
+   "nation": "England",
+   "category": "theft",
+   "tags": [
+    "theft"
+   ],
+   "title": "A precious collection of silver trophies were stolen after a masked gang broke into a clubhouse",
+   "summary": "Liverpool Echo on YouTube published CCTV of four hooded intruders breaking into Woolton Golf Club on Speke Road at around 9.15pm on 17 December. The report said a glass cabinet was smashed and between 30 and 40 trophies were stolen.",
+   "stage": "Reported",
+   "stage_tag": "Fresh",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "youtube-newsroom-rss",
+   "sources": [
+    {
+     "title": "A precious collection of silver trophies were stolen after a masked gang broke into a clubhouse.",
+     "publisher": "Liverpool Echo on YouTube",
+     "url": "https://www.youtube.com/watch?v=wq4yuCVHkCw",
+     "published_date": "2026-12-22"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "provider": "youtube",
+     "url": "https://www.youtube.com/watch?v=wq4yuCVHkCw",
+     "embed_url": "https://www.youtube-nocookie.com/embed/wq4yuCVHkCw",
+     "embeddable": true,
+     "embed_type": "youtube",
+     "title": "A precious collection of silver trophies were stolen after a masked gang broke into a clubhouse.",
+     "embed_check": "YouTube oEmbed 200 (embedding allowed)"
+    }
+   ],
+   "has_embed": true,
+   "posted_at": "2026-12-22T12:00:34Z"
+  },
+  {
+   "id": "2026-12-22-yt-j2FKZYSLsM",
+   "date": "2026-12-22",
+   "date_basis": "publication",
+   "reported_date": "2026-12-22",
+   "location": "Liverpool",
+   "region": "North West",
+   "nation": "England",
+   "category": "violent_assault",
+   "tags": [
+    "violent_assault"
+   ],
+   "title": "A man in his 30s suffered a broken jaw and is currently in hospital",
+   "summary": "Liverpool Echo on YouTube reported a serious assault on Brunswick Street. Police said a man in his 30s suffered a broken jaw and was in hospital, and that detectives believed four suspects fled towards Mann Island. Witness enquiries and forensic examinations were carried out.",
+   "stage": "Reported",
+   "stage_tag": "Fresh",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "youtube-newsroom-rss",
+   "sources": [
+    {
+     "title": "A man in his 30s suffered a broken jaw and is currently in hospital",
+     "publisher": "Liverpool Echo on YouTube",
+     "url": "https://www.youtube.com/watch?v=_j2FKZYSLsM",
+     "published_date": "2026-12-22"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "provider": "youtube",
+     "url": "https://www.youtube.com/watch?v=_j2FKZYSLsM",
+     "embed_url": "https://www.youtube-nocookie.com/embed/_j2FKZYSLsM",
+     "embeddable": true,
+     "embed_type": "youtube",
+     "title": "A man in his 30s suffered a broken jaw and is currently in hospital",
+     "embed_check": "YouTube oEmbed 200 (embedding allowed)"
+    }
+   ],
+   "has_embed": true,
+   "posted_at": "2026-12-22T13:00:25Z"
+  },
+  {
+   "id": "2026-12-22-yt-XgVqbRAO",
+   "date": "2026-12-22",
+   "date_basis": "publication",
+   "reported_date": "2026-12-22",
+   "location": "Glasgow",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "category": "firearms_drugs",
+   "tags": [
+    "firearms_drugs"
+   ],
+   "title": "Gunman shot 78-year-old victim in targeted attack as he stood outside sister's home",
+   "summary": "STV News reported that Arron Graham, 28, shot a 78-year-old man in the leg as he stood outside his sister's home in Glasgow's Springburn on 28 May. The victim survived. Graham later admitted guilt and was jailed for nine years at the High Court in Glasgow.",
+   "stage": "Sentenced",
+   "stage_tag": "Convicted",
+   "sentence": "9 years",
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "youtube-newsroom-rss",
+   "sources": [
+    {
+     "title": "Gunman shot 78-year-old victim in targeted attack as he stood outside sister's home",
+     "publisher": "STV News on YouTube",
+     "url": "https://www.youtube.com/watch?v=XgVqbRAO0_w",
+     "published_date": "2026-12-22"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "provider": "youtube",
+     "url": "https://www.youtube.com/watch?v=XgVqbRAO0_w",
+     "embed_url": "https://www.youtube-nocookie.com/embed/XgVqbRAO0_w",
+     "embeddable": true,
+     "embed_type": "youtube",
+     "title": "Gunman shot 78-year-old victim in targeted attack as he stood outside sister's home",
+     "embed_check": "YouTube oEmbed 200 (embedding allowed)"
+    }
+   ],
+   "has_embed": true,
+   "posted_at": "2026-12-22T13:57:18Z"
+  },
+  {
+   "id": "2026-12-19-yt-ugF9MuAR",
+   "date": "2026-12-19",
+   "date_basis": "publication",
+   "reported_date": "2026-12-19",
+   "location": "Derry",
+   "region": "Northern Ireland",
+   "nation": "Northern Ireland",
+   "category": "other_serious",
+   "tags": [
+    "other_serious"
+   ],
+   "title": "Three dead following major overnight house fire in Derry",
+   "summary": "Belfast Telegraph reported that three people died and two others were in hospital after an overnight house fire on Marlborough Avenue in Derry. Firefighters and ambulance crews were called to reports of people trapped at around 1.45am.",
+   "stage": "Reported",
+   "stage_tag": "Fresh",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "youtube-newsroom-rss",
+   "sources": [
+    {
+     "title": "Three dead following major overnight house fire in Derry",
+     "publisher": "Belfast Telegraph on YouTube",
+     "url": "https://www.youtube.com/watch?v=ugF9MuARDRk",
+     "published_date": "2026-12-19"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "provider": "youtube",
+     "url": "https://www.youtube.com/watch?v=ugF9MuARDRk",
+     "embed_url": "https://www.youtube-nocookie.com/embed/ugF9MuARDRk",
+     "embeddable": true,
+     "embed_type": "youtube",
+     "title": "Three dead following major overnight house fire in Derry",
+     "embed_check": "YouTube oEmbed 200 (embedding allowed)"
+    }
+   ],
+   "has_embed": true,
+   "posted_at": "2026-12-19T12:04:22Z"
+  },
+  {
+   "id": "2026-12-22-yt-G0w-l2zd",
+   "date": "2026-12-22",
+   "date_basis": "publication",
+   "reported_date": "2026-12-22",
+   "location": "Sandringham",
+   "region": "East of England",
+   "nation": "England",
+   "category": "other_serious",
+   "tags": [
+    "other_serious"
+   ],
+   "title": "Man who chased Andrew Mountbatten-Windsor leaves court after being found guilty",
+   "summary": "GB News published footage of Alex Jenkinson leaving court after being found guilty of causing Andrew Mountbatten-Windsor to fear violence. The report said the chase happened on 6 May on the Sandringham estate in Norfolk.",
+   "stage": "Convicted",
+   "stage_tag": "Convicted",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "youtube-newsroom-rss",
+   "sources": [
+    {
+     "title": "Man who chased Andrew Mountbatten-Windsor leaves court after being found guilty | GB News",
+     "publisher": "GB News on YouTube",
+     "url": "https://www.youtube.com/watch?v=G0w-l2zdLos",
+     "published_date": "2026-12-22"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "provider": "youtube",
+     "url": "https://www.youtube.com/watch?v=G0w-l2zdLos",
+     "embed_url": "https://www.youtube-nocookie.com/embed/G0w-l2zdLos",
+     "embeddable": true,
+     "embed_type": "youtube",
+     "title": "Man who chased Andrew Mountbatten-Windsor leaves court after being found guilty | GB News",
+     "embed_check": "YouTube oEmbed 200 (embedding allowed)"
+    }
+   ],
+   "has_embed": true,
+   "posted_at": "2026-12-22T19:10:53Z"
+  },
+  {
+   "id": "2026-12-18-yt-Rl1TpZOI",
+   "date": "2026-12-18",
+   "date_basis": "publication",
+   "reported_date": "2026-12-18",
+   "location": "Woodford Green",
+   "region": "London",
+   "nation": "England",
+   "category": "other_serious",
+   "tags": [
+    "other_serious"
+   ],
+   "title": "Landowner faces huge clean-up bill after woodland fly-tip",
+   "summary": "BBC London reported that about 400 tonnes of rubbish, including fridges, mattresses and bathtubs, had been illegally dumped in private woodland in Woodford Green. Redbridge Council said it was thought to be one of the biggest fly-tips in its history. One man has been arrested. A person who has been arrested is presumed innocent unless a court convicts them.",
+   "stage": "Arrested",
+   "stage_tag": "Arrested",
+   "sentence": null,
+   "verification_tier": "tier2_newsroom",
+   "collected_by": "youtube-newsroom-rss",
+   "sources": [
+    {
+     "title": "Landowner faces huge clean-up bill after woodland fly-tip",
+     "publisher": "BBC London on YouTube",
+     "url": "https://www.youtube.com/watch?v=Rl1TpZOI_oM",
+     "published_date": "2026-12-18"
+    }
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "provider": "youtube",
+     "url": "https://www.youtube.com/watch?v=Rl1TpZOI_oM",
+     "embed_url": "https://www.youtube-nocookie.com/embed/Rl1TpZOI_oM",
+     "embeddable": true,
+     "embed_type": "youtube",
+     "title": "Landowner faces huge clean-up bill after woodland fly-tip",
+     "embed_check": "YouTube oEmbed 200 (embedding allowed)"
+    }
+   ],
+   "has_embed": true,
+   "posted_at": "2026-12-18T13:00:01Z"
+  },
+  {
    "id": "2026-12-21-yt-Y9fjDzFD",
    "date": "2026-12-21",
    "date_basis": "publication",
@@ -50530,5 +50912,5 @@
    "stage_tag": "Convicted"
   }
  ],
- "count": 1447
+ "count": 1456
 }

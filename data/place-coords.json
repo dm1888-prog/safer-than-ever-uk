@@ -4,8 +4,8 @@
  "precision_cap": "town centroid",
  "note": "Town centres only. No street or incident pin. Duplicate names use the record region; unresolved names use a region centroid tagged region-level.",
  "records_unchanged": true,
- "place_count": 409,
- "town_count": 339,
+ "place_count": 416,
+ "town_count": 346,
  "region_level_count": 70,
  "places": {
   "A1(M), County Durham (Peterlee Magistrates' Court)": {
@@ -253,10 +253,10 @@
    "nation": "England",
    "precision": "region-level",
    "query": null,
-   "lat": 52.05513,
-   "lon": 0.14476,
+   "lat": 52.09811,
+   "lon": 0.16483,
    "grid": [
-    51,
+    52,
     66
    ]
   },
@@ -896,8 +896,8 @@
    "nation": "England",
    "precision": "region-level",
    "query": null,
-   "lat": 53.55644,
-   "lon": -2.54597,
+   "lat": 53.54955,
+   "lon": -2.56476,
    "grid": [
     36,
     55
@@ -1075,8 +1075,8 @@
    "nation": "England",
    "precision": "region-level",
    "query": null,
-   "lat": 51.50983,
-   "lon": -0.11629,
+   "lat": 51.51083,
+   "lon": -0.11466,
    "grid": [
     49,
     71
@@ -1319,6 +1319,20 @@
    ],
    "location": "Derley Road, Southall"
   },
+  "Derry": {
+   "location": "Derry",
+   "name": "Derry",
+   "region": "Northern Ireland",
+   "nation": "Northern Ireland",
+   "precision": "region-level",
+   "query": null,
+   "lat": 54.63526,
+   "lon": -6.7387,
+   "grid": [
+    11,
+    47
+   ]
+  },
   "Dewsbury Road, Beeston, Leeds": {
    "name": "Dewsbury",
    "local_type": "Town",
@@ -1517,10 +1531,10 @@
    "nation": "England",
    "precision": "region-level",
    "query": null,
-   "lat": 52.05513,
-   "lon": 0.14476,
+   "lat": 52.09811,
+   "lon": 0.16483,
    "grid": [
-    51,
+    52,
     66
    ]
   },
@@ -1561,8 +1575,8 @@
    "nation": "England",
    "precision": "region-level",
    "query": null,
-   "lat": 53.00186,
-   "lon": -2.21837,
+   "lat": 53.00493,
+   "lon": -2.21426,
    "grid": [
     38,
     59
@@ -1575,8 +1589,8 @@
    "nation": "England",
    "precision": "region-level",
    "query": null,
-   "lat": 53.00186,
-   "lon": -2.21837,
+   "lat": 53.00493,
+   "lon": -2.21426,
    "grid": [
     38,
     59
@@ -1603,10 +1617,10 @@
    "nation": "England",
    "precision": "region-level",
    "query": null,
-   "lat": 52.05513,
-   "lon": 0.14476,
+   "lat": 52.09811,
+   "lon": 0.16483,
    "grid": [
-    51,
+    52,
     66
    ]
   },
@@ -1737,10 +1751,10 @@
    "nation": "England",
    "precision": "region-level",
    "query": null,
-   "lat": 52.05513,
-   "lon": 0.14476,
+   "lat": 52.09811,
+   "lon": 0.16483,
    "grid": [
-    51,
+    52,
     66
    ]
   },
@@ -2170,8 +2184,8 @@
    "nation": "England",
    "precision": "region-level",
    "query": null,
-   "lat": 51.2229,
-   "lon": -0.68298,
+   "lat": 51.22268,
+   "lon": -0.63663,
    "grid": [
     47,
     73
@@ -2289,8 +2303,8 @@
    "nation": "England",
    "precision": "region-level",
    "query": null,
-   "lat": 51.50983,
-   "lon": -0.11629,
+   "lat": 51.51083,
+   "lon": -0.11466,
    "grid": [
     49,
     71
@@ -2333,10 +2347,10 @@
    "nation": "England",
    "precision": "region-level",
    "query": null,
-   "lat": 52.05513,
-   "lon": 0.14476,
+   "lat": 52.09811,
+   "lon": 0.16483,
    "grid": [
-    51,
+    52,
     66
    ]
   },
@@ -2535,6 +2549,21 @@
    ],
    "location": "Irvine"
   },
+  "Isle of Wight": {
+   "name": "Isle of Wight",
+   "local_type": "Suburban Area",
+   "lat": 51.14689,
+   "lon": 0.39889,
+   "region": "South East",
+   "nation": "England",
+   "precision": "town",
+   "query": "Isle of Wight",
+   "grid": [
+    53,
+    73
+   ],
+   "location": "Isle of Wight"
+  },
   "Isleworth": {
    "name": "Isleworth",
    "local_type": "Other Settlement",
@@ -2692,8 +2721,8 @@
    "nation": "England",
    "precision": "region-level",
    "query": null,
-   "lat": 51.50983,
-   "lon": -0.11629,
+   "lat": 51.51083,
+   "lon": -0.11466,
    "grid": [
     49,
     71
@@ -2863,6 +2892,21 @@
    ],
    "location": "Leamington"
   },
+  "Leasowe": {
+   "name": "Leasowe",
+   "local_type": "Suburban Area",
+   "lat": 53.41476,
+   "lon": -3.10616,
+   "region": "North West",
+   "nation": "England",
+   "precision": "town",
+   "query": "Leasowe",
+   "grid": [
+    33,
+    56
+   ],
+   "location": "Leasowe"
+  },
   "Leeds": {
    "name": "Leeds",
    "local_type": "City",
@@ -2915,8 +2959,8 @@
    "nation": "England",
    "precision": "region-level",
    "query": null,
-   "lat": 51.50983,
-   "lon": -0.11629,
+   "lat": 51.51083,
+   "lon": -0.11466,
    "grid": [
     49,
     71
@@ -3374,8 +3418,8 @@
    "nation": "England",
    "precision": "region-level",
    "query": null,
-   "lat": 53.55644,
-   "lon": -2.54597,
+   "lat": 53.54955,
+   "lon": -2.56476,
    "grid": [
     36,
     55
@@ -3611,10 +3655,10 @@
    "nation": "England",
    "precision": "region-level",
    "query": null,
-   "lat": 52.05513,
-   "lon": 0.14476,
+   "lat": 52.09811,
+   "lon": 0.16483,
    "grid": [
-    51,
+    52,
     66
    ]
   },
@@ -3639,8 +3683,8 @@
    "nation": "England",
    "precision": "region-level",
    "query": null,
-   "lat": 53.55644,
-   "lon": -2.54597,
+   "lat": 53.54955,
+   "lon": -2.56476,
    "grid": [
     36,
     55
@@ -3814,8 +3858,8 @@
    "nation": "England",
    "precision": "region-level",
    "query": null,
-   "lat": 51.50983,
-   "lon": -0.11629,
+   "lat": 51.51083,
+   "lon": -0.11466,
    "grid": [
     49,
     71
@@ -3888,8 +3932,8 @@
    "nation": "England",
    "precision": "region-level",
    "query": null,
-   "lat": 51.2229,
-   "lon": -0.68298,
+   "lat": 51.22268,
+   "lon": -0.63663,
    "grid": [
     47,
     73
@@ -4036,8 +4080,8 @@
    "nation": "United Kingdom",
    "precision": "region-level",
    "query": null,
-   "lat": 53.00186,
-   "lon": -2.21837,
+   "lat": 53.00493,
+   "lon": -2.21426,
    "grid": [
     38,
     59
@@ -4110,8 +4154,8 @@
    "nation": "United Kingdom",
    "precision": "region-level",
    "query": null,
-   "lat": 53.00186,
-   "lon": -2.21837,
+   "lat": 53.00493,
+   "lon": -2.21426,
    "grid": [
     38,
     59
@@ -4148,18 +4192,19 @@
    "location": "Preston"
   },
   "Quinton": {
-   "location": "Quinton",
-   "name": "Quinton",
+   "name": "Lower Quinton",
+   "local_type": "Village",
+   "lat": 52.12233,
+   "lon": -1.74064,
    "region": "West Midlands",
    "nation": "England",
-   "precision": "region-level",
-   "query": null,
-   "lat": 52.50553,
-   "lon": -1.98544,
+   "precision": "town",
+   "query": "Quinton",
    "grid": [
-    39,
-    63
-   ]
+    40,
+    66
+   ],
+   "location": "Quinton"
   },
   "Radford, Nottingham": {
    "name": "Nottingham",
@@ -4400,6 +4445,21 @@
     74
    ],
    "location": "Salisbury"
+  },
+  "Sandringham": {
+   "name": "Sandringham",
+   "local_type": "Village",
+   "lat": 52.82885,
+   "lon": 0.50604,
+   "region": "East of England",
+   "nation": "England",
+   "precision": "town",
+   "query": "Sandringham",
+   "grid": [
+    54,
+    61
+   ],
+   "location": "Sandringham"
   },
   "Sandwell": {
    "name": "Sandwell",
@@ -4660,8 +4720,8 @@
    "nation": "England",
    "precision": "region-level",
    "query": null,
-   "lat": 51.2229,
-   "lon": -0.68298,
+   "lat": 51.22268,
+   "lon": -0.63663,
    "grid": [
     47,
     73
@@ -5165,8 +5225,8 @@
    "nation": "England",
    "precision": "region-level",
    "query": null,
-   "lat": 51.2229,
-   "lon": -0.68298,
+   "lat": 51.22268,
+   "lon": -0.63663,
    "grid": [
     47,
     73
@@ -5179,8 +5239,8 @@
    "nation": "England",
    "precision": "region-level",
    "query": null,
-   "lat": 51.2229,
-   "lon": -0.68298,
+   "lat": 51.22268,
+   "lon": -0.63663,
    "grid": [
     47,
     73
@@ -5193,8 +5253,8 @@
    "nation": "England",
    "precision": "region-level",
    "query": null,
-   "lat": 51.50983,
-   "lon": -0.11629,
+   "lat": 51.51083,
+   "lon": -0.11466,
    "grid": [
     49,
     71
@@ -5274,6 +5334,21 @@
     70
    ],
    "location": "Swansea Enterprise Park, Swansea"
+  },
+  "Tadworth": {
+   "name": "Tadworth",
+   "local_type": "Village",
+   "lat": 51.29137,
+   "lon": -0.23531,
+   "region": "South East",
+   "nation": "England",
+   "precision": "town",
+   "query": "Tadworth",
+   "grid": [
+    49,
+    73
+   ],
+   "location": "Tadworth"
   },
   "Teesside": {
    "location": "Teesside",
@@ -5414,8 +5489,8 @@
    "nation": "England",
    "precision": "region-level",
    "query": null,
-   "lat": 51.50983,
-   "lon": -0.11629,
+   "lat": 51.51083,
+   "lon": -0.11466,
    "grid": [
     49,
     71
@@ -5488,8 +5563,8 @@
    "nation": "United Kingdom",
    "precision": "region-level",
    "query": null,
-   "lat": 53.00186,
-   "lon": -2.21837,
+   "lat": 53.00493,
+   "lon": -2.21426,
    "grid": [
     38,
     59
@@ -5502,8 +5577,8 @@
    "nation": "United Kingdom",
    "precision": "region-level",
    "query": null,
-   "lat": 53.00186,
-   "lon": -2.21837,
+   "lat": 53.00493,
+   "lon": -2.21426,
    "grid": [
     38,
     59
@@ -5969,6 +6044,36 @@
    ],
    "location": "Wood Green"
   },
+  "Woodford Green": {
+   "name": "Woodford Green",
+   "local_type": "Suburban Area",
+   "lat": 51.60322,
+   "lon": 0.03474,
+   "region": "London",
+   "nation": "England",
+   "precision": "town",
+   "query": "Woodford Green",
+   "grid": [
+    51,
+    71
+   ],
+   "location": "Woodford Green"
+  },
+  "Woolton": {
+   "name": "Woolton",
+   "local_type": "Suburban Area",
+   "lat": 53.37426,
+   "lon": -2.8693,
+   "region": "North West",
+   "nation": "England",
+   "precision": "town",
+   "query": "Woolton",
+   "grid": [
+    34,
+    56
+   ],
+   "location": "Woolton"
+  },
   "Woolwich": {
    "name": "Woolwich",
    "local_type": "Other Settlement",
@@ -6096,14 +6201,14 @@
    "from_towns": 30
   },
   "London": {
-   "lat": 51.50983,
-   "lon": -0.11629,
+   "lat": 51.51083,
+   "lon": -0.11466,
    "precision": "region-level",
    "grid": [
     49,
     71
    ],
-   "from_towns": 92
+   "from_towns": 93
   },
   "Scotland": {
    "lat": 56.17339,
@@ -6116,34 +6221,34 @@
    "from_towns": 25
   },
   "North West": {
-   "lat": 53.55644,
-   "lon": -2.54597,
+   "lat": 53.54955,
+   "lon": -2.56476,
    "precision": "region-level",
    "grid": [
     36,
     55
    ],
-   "from_towns": 45
+   "from_towns": 47
   },
   "South East": {
-   "lat": 51.2229,
-   "lon": -0.68298,
+   "lat": 51.22268,
+   "lon": -0.63663,
    "precision": "region-level",
    "grid": [
     47,
     73
    ],
-   "from_towns": 31
+   "from_towns": 33
   },
   "East of England": {
-   "lat": 52.05513,
-   "lon": 0.14476,
+   "lat": 52.09811,
+   "lon": 0.16483,
    "precision": "region-level",
    "grid": [
-    51,
+    52,
     66
    ],
-   "from_towns": 17
+   "from_towns": 18
   },
   "West Midlands": {
    "lat": 52.50553,
@@ -6197,14 +6302,14 @@
    "note": "uk-grid NI land-cell mean; postcodes.io /places returned no NI rows"
   },
   "UK-wide / unspecified": {
-   "lat": 53.00186,
-   "lon": -2.21837,
+   "lat": 53.00493,
+   "lon": -2.21426,
    "precision": "region-level",
    "grid": [
     38,
     59
    ],
-   "from_towns": 340
+   "from_towns": 346
   }
  }
 }

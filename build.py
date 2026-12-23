@@ -7,7 +7,7 @@ max-age=600 cannot keep a fresh HTML page paired with stale CSS, JS, or JSON.
 import hashlib, json, re, html, sys, datetime as dt, shutil
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
-import chrome, providers, threads as case_threads, media_cache, pages_extra, wings, xmedia, copytext, briefing
+import chrome, providers, threads as case_threads, media_cache, pages_extra, wings, xmedia, copytext, briefing, constellations
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / 'data'
 SITE = 'Safer Than Ever UK'
@@ -235,6 +235,7 @@ def main():
         (shard / f'{m}.json').write_text(json.dumps({'month': m, 'count': len(by_month[m]), 'incidents': by_month[m]}, ensure_ascii=False, separators=(',', ':')))
     built_threads = case_threads.build_threads(inc)
     (DATA / 'threads.js').write_text('window.STEUK_THREADS=' + json.dumps({'threads': built_threads}, ensure_ascii=False, separators=(',', ':')) + ';')
+    sky = constellations.write_constellations(inc, built_threads)
     (DATA / 'uk-grid.js').write_text('window.STEUK_GRID=' + json.dumps(json.loads((DATA / 'uk-grid.json').read_text()), separators=(',', ':')) + ';')
     coords_path = DATA / 'place-coords.json'
     if coords_path.exists():
@@ -278,8 +279,8 @@ def main():
     briefing.write_briefing(inc, stats)
     global CSS_V, JS_V, DATA_V
     CSS_V = content_hash(ROOT / 'styles.css')
-    JS_V = manifest_hash([ROOT / 'app.js', ROOT / 'signal-world.js', ROOT / 'orbital-briefing.js'])
-    DATA_V = manifest_hash([DATA / 'incidents.json', DATA / 'catalogue.js', DATA / 'threads.js', DATA / 'uk-grid.js', DATA / 'place-coords.js', DATA / 'x-play.js', DATA / 'find.js', DATA / 'reality.js', DATA / 'spoken.js', DATA / 'briefing.js', *(DATA / 'incidents').glob('*.json')])
+    JS_V = manifest_hash([ROOT / 'app.js', ROOT / 'signal-world.js', ROOT / 'orbital-briefing.js', ROOT / 'constellations.js', ROOT / 'signal-constellations.js'])
+    DATA_V = manifest_hash([DATA / 'incidents.json', DATA / 'catalogue.js', DATA / 'threads.js', DATA / 'constellations.js', DATA / 'uk-grid.js', DATA / 'place-coords.js', DATA / 'x-play.js', DATA / 'find.js', DATA / 'reality.js', DATA / 'spoken.js', DATA / 'briefing.js', *(DATA / 'incidents').glob('*.json')])
     print(f'cache bust: css {CSS_V} / js {JS_V} / data {DATA_V}')
     g = stats.get('outcomes_gap', {}); ov = g.get('overall_volumes_ye_jun_2026', {})
     chg = round(100 * ov['charged_summonsed'] / ov['total_offences'], 1) if ov else None
@@ -368,7 +369,9 @@ def main():
                     + '</div><h2 class="ed tag tape">The tape</h2>')
         brief_chip = ''
         if mode == 'feed':
-            brief_chip = '<p class="ob-launch"><a class="btn" href="briefing.html" data-page="P101">P101 Orbital Briefing</a> <span>A 60-second saucer fly-through of one archive day. No streaks.</span></p>'
+            brief_chip = '<p class="ob-launch"><a class="btn" href="briefing.html" data-page="P101">P101 Orbital Briefing</a> <span>A 60-second saucer fly-through of one archive day. No streaks.</span></p><p class="ob-launch sky-launch"><a class="btn" href="cases.html" data-page="P500">P500 Case Constellations</a> <span>Night-sky chart of real case threads. Sparse until follow-ups are verified.</span></p>'
+        elif mode in ('live', 'videos'):
+            brief_chip = '<p class="ob-launch sky-launch"><a class="btn" href="cases.html" data-page="P500">P500 Case Constellations</a> <span>Follow a real thread. The Outcome Bell stays on this deck.</span></p>'
         hero = ''
         if mode == 'feed':
             hero_item = next((i for i in inc if i.get('has_embed')), None)
@@ -695,15 +698,34 @@ def write_map():
 
 def write_cases(inc, built):
     by = {i['id']: i for i in inc}
+    sky = constellations.build_constellations(inc, built)
     items = []
     for t in built:
-        rows = ''.join(f'<li><a href="stories/{e(sid)}.html"><b>{e(by[sid]["date"])} · {e(by[sid].get("stage_tag") or "")}</b> {e(by[sid]["title"])}</a></li>' for sid in t['story_ids'] if sid in by)
-        items.append(f'<li id="{e(t["id"])}" data-case="{e(t["id"])}"><button type="button" data-follow="{e(t["id"])}">Follow case</button><h2 class="sec">{e(t["title"])}</h2><ol class="timeline">{rows}</ol></li>')
-    body = f'''<h1 class="ed">P500 Cases</h1>
-<p class="sub">{len(built)} threads. Each line is still its own record.</p>
+        rows = ''.join(
+            f'<li><a href="stories/{e(sid)}.html"><b>{e(by[sid]["date"])} · {e(by[sid].get("stage") or by[sid].get("stage_tag") or "")}</b> {e(by[sid]["title"])}</a></li>'
+            for sid in t['story_ids'] if sid in by
+        )
+        items.append(
+            f'<li id="{e(t["id"])}" data-case="{e(t["id"])}">'
+            f'<button type="button" data-follow="{e(t["id"])}">Follow constellation</button>'
+            f'<button type="button" class="btn ghost" data-share-case="{e(t["id"])}">Share</button>'
+            f'<h2 class="sec"><a href="cases.html?c={e(t["id"])}#{e(t["id"])}">{e(t["title"])}</a></h2>'
+            f'<ol class="timeline">{rows}</ol></li>'
+        )
+    body = f'''<h1 class="ed">P500 Case Constellations</h1>
+<p class="sub">{sky["threads"]} constellations · {sky["stars"]} real records. Each line is still its own record.</p>
+<p class="fine">{e(sky["note"])}</p>
+{constellations.legend_html()}
+<div class="sky-keys">
 <button type="button" class="btn ghost" id="following-only" aria-pressed="false">Following</button>
+<button type="button" class="btn ghost" id="sky-layout" aria-pressed="false">Real data order</button>
+<button type="button" class="btn" id="sky-share">Share sky card</button>
+</div>
+<figure class="sky-desk">{constellations.svg_chart(sky)}
+<figcaption class="fine">Decorative layout seeded from each case id. Star count, dates, places and stages are real. Charged cases stay official facts only. A person is presumed innocent unless a court has convicted.</figcaption>
+</figure>
 <ul class="pc-list" id="case-list">{''.join(items)}</ul>'''
-    (ROOT / 'cases.html').write_text(page('Cases', body, 0, 'cases', mode='cases'))
+    (ROOT / 'cases.html').write_text(page('Case Constellations', body, 0, 'cases', mode='cases'))
 
 
 def write_testcard():
@@ -772,7 +794,7 @@ def write_worker():
     version = f'{DATA_V}-{CSS_V}-{JS_V}'
     (ROOT / 'sw.js').write_text(f'''/* Safer Than Ever service worker. Section pages are stale-while-revalidate so a channel change can paint from cache. Stories and data stay network-first. */
 const VERSION = 'steuk-{version}';
-const SHELL = ['./offline.html', './index.html', './videos.html', './live.html', './map.html', './stats.html', './styles.css?v={CSS_V}', './app.js?v={JS_V}', './assets/favicon.svg', './assets/icon-192.png', './assets/icon-512.png', './manifest.webmanifest'];
+const SHELL = ['./offline.html', './index.html', './briefing.html', './videos.html', './live.html', './map.html', './stats.html', './cases.html', './styles.css?v={CSS_V}', './app.js?v={JS_V}', './constellations.js?v={JS_V}', './assets/favicon.svg', './assets/icon-192.png', './assets/icon-512.png', './manifest.webmanifest'];
 self.addEventListener('install', (event) => {{
   event.waitUntil(caches.open(VERSION).then((cache) => cache.addAll(SHELL)).then(() => self.skipWaiting()));
 }});
@@ -780,7 +802,7 @@ self.addEventListener('activate', (event) => {{
   event.waitUntil(caches.keys().then((keys) => Promise.all(keys.filter((k) => k !== VERSION).map((k) => caches.delete(k)))).then(() => self.clients.claim()));
 }});
 function isData(url) {{
-  return /\\/(data\\/|feed\\.|videos\\.(xml|atom|json)|catalogue\\.js|threads\\.js|uk-grid\\.js|place-coords\\.js|briefing\\.js)/.test(url.pathname) || url.pathname.endsWith('.json');
+  return /\\/(data\\/|feed\\.|videos\\.(xml|atom|json)|catalogue\\.js|threads\\.js|constellations\\.js|uk-grid\\.js|place-coords\\.js|briefing\\.js)/.test(url.pathname) || url.pathname.endsWith('.json');
 }}
 async function networkFirst(request) {{
   const cache = await caches.open(VERSION);

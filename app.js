@@ -160,7 +160,7 @@
     $$('[data-follow]').forEach(function (b) {
       var on = !!follows()[b.getAttribute('data-follow')];
       b.setAttribute('aria-pressed', String(on));
-      b.textContent = on ? 'Following' : 'Follow case';
+      b.textContent = on ? 'Following' : (b.getAttribute('data-follow-label') || (document.body.getAttribute('data-mode') === 'cases' ? 'Follow constellation' : 'Follow case'));
     });
     $$('[data-case]').forEach(function (el) {
       var t = THREADS.filter(function (x) { return x.id === el.getAttribute('data-case'); })[0];
@@ -1923,6 +1923,7 @@
   }
   needCatalogue(sinceVisit);
   function followBanner() {
+    if (window.STEUK_BELL) return;
     var banner = $('#case-banner'); if (!banner) return;
     var hits = [];
     THREADS.forEach(function (t) {
@@ -2077,6 +2078,11 @@
       s.async = true;
       s.onload = function () {
         if (window.STEUK_BOOT_SIGNAL) window.STEUK_BOOT_SIGNAL();
+        var sky = document.createElement('script');
+        sky.src = withVersion(ROOT + 'signal-constellations.js');
+        sky.async = true;
+        sky.onload = function () { if (window.STEUK_BOOT_SKY) window.STEUK_BOOT_SKY(); };
+        document.head.appendChild(sky);
         if (MODE === 'briefing' && !document.querySelector('script[data-brief]')) {
           var b = document.createElement('script');
           b.src = withVersion(ROOT + 'orbital-briefing.js');

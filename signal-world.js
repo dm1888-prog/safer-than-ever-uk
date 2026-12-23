@@ -134,8 +134,9 @@
         '<p class="fine">Scotland is heavily represented because many rows come from the Judiciary of Scotland sentencing feed. That is coverage, not a crime rate.</p>' +
         '<button type="button" class="sw-legbtn" id="sw-legend" aria-expanded="false">Decorative vs data</button>' +
         '<div class="sw-legend" id="sw-legend-box" hidden>' +
-        '<p><b>DATA</b> voxel height and pulse = last-24h archive volume by region. Scan beam and HUD = the record in view. Arrival strikes = records since your last visit.</p>' +
-        '<p><b>DECORATIVE</b> starfield, sun angle, saucer silhouette, voxel colour by region. Not a danger score.</p>' +
+        '<p><b>DATA</b> voxel height and pulse = last-24h archive volume by region. Scan beam and HUD = the record in view. Arrival strikes = records since your last visit. Constellation stars = real records in a linked case thread.</p>' +
+        '<p><b>DECORATIVE</b> starfield, sun angle, saucer silhouette, voxel colour by region, constellation star positions. Not a danger score.</p>' +
+        '<p><a href="cases.html">P500 Case Constellations</a></p>' +
         '</div>';
       document.body.appendChild(hud);
     }
@@ -214,6 +215,7 @@
     gl.bindBuffer(gl.ARRAY_BUFFER, inst);
     gl.bufferData(gl.ARRAY_BUFFER, data, gl.STATIC_DRAW);
 
+    var skyDraw = null;
     var cam = { x: 0, y: 38, z: 52, tx: 0, ty: 0, tz: 0 };
     var goal = { x: 0, y: 38, z: 52, tx: 0, ty: 0, tz: 0 };
     var lock = { x: 0, z: 0, on: 0 };
@@ -341,6 +343,7 @@
         gl.uniform1f(gl.getUniformLocation(beamP, 'uAlpha'), 0.7 * (1 - u));
         gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
       });
+      if (skyDraw) skyDraw(vp, still, t, paper());
       gl.bindVertexArray(null);
     }
 
@@ -371,6 +374,10 @@
         goal.x = 0; goal.y = 38; goal.z = 52; goal.tx = 0; goal.ty = 0; goal.tz = 0;
         lock.on = 0;
         if (still) { cam.x = goal.x; cam.y = goal.y; cam.z = goal.z; cam.tx = 0; cam.ty = 0; cam.tz = 0; }
+      },
+      attachSky: function (fn) {
+        skyDraw = fn;
+        draw(performance.now());
       }
     };
     try { document.dispatchEvent(new Event('steuk-signal-ready')); } catch (e) {}
